@@ -743,23 +743,23 @@ def main():
                             "title": SCENES[index][0], "narration": paragraphs[index]})
         bed = outdoor_bed if index in (3, 8) else indoor_bed
         ambience.append({"path": bed, "start": round(start, 3), "end": round(end, 3),
-                         "gain": 0.018 if index not in (3, 8) else 0.025,
+                         "gain": 0.10 if index not in (3, 8) else 0.08,
                          "loop": True, "fadeIn": 0.4, "fadeOut": 0.5})
         if index in (3, 8):
             ambience.append({"path": water_bed, "start": round(start, 3), "end": round(end, 3),
-                             "gain": 0.025, "loop": True, "fadeIn": 0.8, "fadeOut": 0.8})
+                             "gain": 0.14, "loop": True, "fadeIn": 0.8, "fadeOut": 0.8})
 
     water_path = "audio/audio/rubberduck-water-40/splash_01.ogg"
     sfx = [{
         "kind": "file", "path": paper_cue,
         "time": round(scene_ranges[0][0] + 7.0, 3),
-        "gain": 0.12, "duration": 0.72, "fadeIn": 0.02,
+        "gain": 0.50, "duration": 0.72, "fadeIn": 0.02,
         "fadeOut": 0.12, "role": "price tag rustles as Barlas begins his price investigation",
     }]
     for scene_index, offset in ((3, 14.0), (8, 9.0)):
         sfx.append({"kind": "file", "path": water_path,
                     "time": round(scene_ranges[scene_index][0] + offset, 3),
-                    "gain": 0.22, "duration": 1.15, "fadeIn": 0.02,
+                    "gain": 0.45, "duration": 1.15, "fadeIn": 0.02,
                     "fadeOut": 0.18, "role": "duck splashes as it enters the pool"})
 
     project = {
@@ -769,7 +769,7 @@ def main():
         "height": HEIGHT,
         "fps": 30,
         "voice": {"path": "narration-final.mp3", "lead": 0, "tail": 0},
-        "music": {"path": "audio/audio/music/bgm-easy-lemon.mp3", "gain": 0.045},
+        "music": {"path": "audio/audio/music/bgm-easy-lemon.mp3", "gain": 0.17},
         "ambience": ambience,
         "captions": [{"start": round(c["start"], 3), "end": round(c["end"], 3), "text": c["text"]} for c in captions],
         "shots": shots,
@@ -813,9 +813,9 @@ def main():
             "out": round(end, 3),
             "text": paragraphs[index],
             "ambience": "poolside air and water loops" if index in (3, 8) else "quiet general ambience loop",
-            "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+            "music": "Easy Lemon — audible under narration, gain 0.17",
             "physical_cues": [cue for cue in sfx if start <= cue["time"] < end],
-            "mix_priority": "Turkish narration foreground; low ambience and music underneath",
+            "mix_priority": "Turkish narration foreground; music audible underneath; ambience subtle; brief effects distinct without covering words",
         })
     (PRODUCTION / "sound-script.json").write_text(
         json.dumps({"schema_version": 1, "scenes": sound_rows}, ensure_ascii=False, indent=2) + "\n",

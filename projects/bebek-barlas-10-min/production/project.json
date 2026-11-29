@@ -11,14 +11,14 @@
   },
   "music": {
     "path": "audio/audio/music/bgm-easy-lemon.mp3",
-    "gain": 0.045
+    "gain": 0.17
   },
   "ambience": [
     {
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 0.0,
       "end": 39.025,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -27,7 +27,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 39.025,
       "end": 80.9,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -36,7 +36,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 80.9,
       "end": 121.562,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -45,7 +45,7 @@
       "path": "audio-library/audio/kresiek-amb-outside/amb_outdoor1_loop.ogg",
       "start": 121.562,
       "end": 164.262,
-      "gain": 0.025,
+      "gain": 0.08,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -54,7 +54,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_water_01.ogg",
       "start": 121.562,
       "end": 164.262,
-      "gain": 0.025,
+      "gain": 0.14,
       "loop": true,
       "fadeIn": 0.8,
       "fadeOut": 0.8
@@ -63,7 +63,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 164.262,
       "end": 209.387,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -72,7 +72,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 209.387,
       "end": 255.162,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -81,7 +81,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 255.162,
       "end": 301.585,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -90,7 +90,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 301.585,
       "end": 344.61,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -99,7 +99,7 @@
       "path": "audio-library/audio/kresiek-amb-outside/amb_outdoor1_loop.ogg",
       "start": 344.61,
       "end": 390.96,
-      "gain": 0.025,
+      "gain": 0.08,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -108,7 +108,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_water_01.ogg",
       "start": 344.61,
       "end": 390.96,
-      "gain": 0.025,
+      "gain": 0.14,
       "loop": true,
       "fadeIn": 0.8,
       "fadeOut": 0.8
@@ -117,7 +117,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 390.96,
       "end": 438.147,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -126,7 +126,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 438.147,
       "end": 493.797,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -135,7 +135,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 493.797,
       "end": 537.847,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -144,7 +144,7 @@
       "path": "audio-library/audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
       "start": 537.847,
       "end": 600.0,
-      "gain": 0.018,
+      "gain": 0.1,
       "loop": true,
       "fadeIn": 0.4,
       "fadeOut": 0.5
@@ -9236,7 +9236,7 @@
       "kind": "file",
       "path": "audio-library-paper/audio/owlish-home-202/Paper & Stationery/Stationery_01.wav",
       "time": 7.0,
-      "gain": 0.12,
+      "gain": 0.5,
       "duration": 0.72,
       "fadeIn": 0.02,
       "fadeOut": 0.12,
@@ -9246,7 +9246,7 @@
       "kind": "file",
       "path": "audio/audio/rubberduck-water-40/splash_01.ogg",
       "time": 135.562,
-      "gain": 0.22,
+      "gain": 0.45,
       "duration": 1.15,
       "fadeIn": 0.02,
       "fadeOut": 0.18,
@@ -9256,7 +9256,7 @@
       "kind": "file",
       "path": "audio/audio/rubberduck-water-40/splash_01.ogg",
       "time": 353.61,
-      "gain": 0.22,
+      "gain": 0.45,
       "duration": 1.15,
       "fadeIn": 0.02,
       "fadeOut": 0.18,
