@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "purpose": "project_selected_audio",
+  "catalog_sha256": "83e5eae2452b5010e8b62eceeacefddfd28aba5fc85f976f788ddb9d3497fdf6",
+  "assets": [
+    {
+      "id": "kresiek-amb-outside-amb-outdoor1-loop",
+      "title": "Amb Outdoor1 Loop",
+      "kind": "sfx",
+      "category": "ambience",
+      "tags": [
+        "environment",
+        "loop-candidate",
+        "outdoor",
+        "室外",
+        "环境"
+      ],
+      "author": "Kresiek The Furry",
+      "source_id": "kresiek-amb-outside",
+      "source_url": "https://opengameart.org/content/amb-outside-1",
+      "path": "audio/kresiek-amb-outside/amb_outdoor1_loop.ogg",
+      "sha256": "5af2486b996457462cebb0f50beeb7014a9ca973b00605171c05b11671124fc6",
+      "original_sha256": "5af2486b996457462cebb0f50beeb7014a9ca973b00605171c05b11671124fc6",
+      "original_filename": "amb_outdoor1_loop.ogg",
+      "canonical_pcm_sha256": "eb1d4875453d40f07fb82e1878072164922b791089ad335376b09495e9c7d152",
+      "duration": 29.868413,
+      "sample_rate": 44100,
+      "channels": 1,
+      "bytes": 289001,
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/kresiek-amb-outside/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "AMB Outside 1 — Kresiek The Furry (CC0 1.0)",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass",
+        "peak_dbfs": -0.32,
+        "rms_dbfs": -18.8,
+        "near_full_scale_samples": 0
+      },
+      "roles": [
+        "environment-bed"
+      ],
+      "style_hints": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B8"
+      ]
+    },
+    {
+      "id": "rubberduck-general-100-2-sfx100v2-loop-ambient-01",
+      "title": "sfx100v2 loop ambient 01",
+      "kind": "sfx",
+      "category": "general-ambience",
+      "tags": [
+        "general-ambience",
+        "ambience-loop"
+      ],
+      "author": "rubberduck",
+      "source_id": "rubberduck-general-100-2",
+      "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+      "original_filename": "sfx100v2_loop_ambient_01.ogg",
+      "original_sha256": "da300375993cd5b807c497523a05ec8e9ee0912ea3500efd733eb5d4c4614fc6",
+      "sha256": "da300375993cd5b807c497523a05ec8e9ee0912ea3500efd733eb5d4c4614fc6",
+      "canonical_pcm_sha256": "f845d5da06b29b7824700125a2d28dbd3b51ab5e177c08587b4f899fc5382f08",
+      "duration": 10.08575,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 200436,
+      "path": "audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
+      "roles": [
+        "environment-bed"
+      ],
+      "loopable_from_source": true,
+      "source_role": "ambience-loop",
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass"
+      },
+      "review_note": "Source-description and source-filename category only; no invented detailed action labels. Level and timing must be auditioned in the destination shot.",
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/rubberduck-general-100-2/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "100 CC0 SFX #2 - rubberduck (https://opengameart.org/content/100-cc0-sfx-2), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "style_hints": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B8"
+      ]
+    },
+    {
+      "id": "rubberduck-general-100-2-sfx100v2-loop-water-01",
+      "title": "sfx100v2 loop water 01",
+      "kind": "sfx",
+      "category": "water-ambience",
+      "tags": [
+        "water-ambience",
+        "ambience-loop"
+      ],
+      "author": "rubberduck",
+      "source_id": "rubberduck-general-100-2",
+      "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+      "original_filename": "sfx100v2_loop_water_01.ogg",
+      "original_sha256": "955a367cf87f150f7868e2ecf5745ef13cec2c78a29304eda27e74f1fea06c57",
+      "sha256": "955a367cf87f150f7868e2ecf5745ef13cec2c78a29304eda27e74f1fea06c57",
+      "canonical_pcm_sha256": "81e6cea3954932f7ff89d98a3eb195953a85d3867363c119dbfc5becaa4090de",
+      "duration": 6.367208,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 72644,
+      "path": "audio/rubberduck-general-100-2/sfx100v2_loop_water_01.ogg",
+      "roles": [
+        "environment-bed",
+        "water-action"
+      ],
+      "loopable_from_source": true,
+      "source_role": "ambience-loop",
+      "modifications": [],
+      "verified_at": "2026-11-14",
+      "qa": {
+        "decode": "pass"
+      },
+      "review_note": "Source-description and source-filename category only; no invented detailed action labels. Level and timing must be auditioned in the destination shot.",
+      "license": {
+        "id": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "evidence_paths": [
+          "licenses/CC0-1.0-legalcode.html.txt",
+          "evidence/rubberduck-general-100-2/acquisition.json"
+        ],
+        "attribution_required": false,
+        "attribution": "100 CC0 SFX #2 - rubberduck (https://opengameart.org/content/100-cc0-sfx-2), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+        "commercial_use": true,
+        "redistribution": true,
+        "modifications_allowed": true
+      },
+      "style_hints": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B8"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kresiek-amb-outside",
+      "title": "AMB Outside 1",
+      "author": "Kresiek The Furry",
+      "source_url": "https://opengameart.org/content/amb-outside-1",
+      "download_url": "https://opengameart.org/sites/default/files/amb_outdoor1_loop.ogg",
+      "license_spdx": "CC0-1.0",
+      "verified_at": "2026-11-14",
+      "archive_sha256": "5af2486b996457462cebb0f50beeb7014a9ca973b00605171c05b11671124fc6",
+      "archive_bytes": 289001,
+      "source_page_sha256": "d197dd359074a0b3ac1f9a84c29c1a960ca99e9467b4c07d69716a588fc8d8db",
+      "note": "Download signatures may expire; use the source page. Original audio bytes retained. Web snapshots are inert text.",
+      "license_id": "CC0-1.0",
+      "evidence_paths": [
+        "licenses/CC0-1.0-legalcode.html.txt",
+        "evidence/kresiek-amb-outside/acquisition.json"
+      ]
+    },
+    {
+      "id": "rubberduck-general-100-2",
+      "title": "100 CC0 SFX #2",
+      "author": "rubberduck",
+      "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+      "license_id": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_declaration_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "retrieved_at": "2026-11-14T07:07:36.173537+00:00",
+      "description": "another pack with 100 CC0 sfx Note: the preview does not contain all sounds, it also contains loopable sfx which are shorter in the preview. Included are: air flowing, door, various footstep, glass, hit, item, loops (ambient, machine, construction site, highway / street, flowing water), metal / metal hit, misc, stones, switch, thunder and wood / wood hit - sounds",
+      "attribution_notice": "",
+      "license_declaration": "License(s): CC0",
+      "downloads": [
+        {
+          "url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+          "filename": "sfx_100_v2.zip",
+          "sha256": "0fc61b4494e2e893c0c015ced4877b3f689c7d84a48cb61daecd7ddb52db797b",
+          "bytes": 2367871
+        }
+      ],
+      "download_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+      "source_page_sha256": "15a1e167aa334a903c7f973234de3848cd5641b189e9dae215ad8eb0f93ddf47",
+      "evidence_paths": [
+        "licenses/CC0-1.0-legalcode.html.txt",
+        "evidence/rubberduck-general-100-2/acquisition.json"
+      ]
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "licenses/CC0-1.0-legalcode.html.txt",
+      "sha256": "b43732f4c1463b087cf10d4daf8d8766514b2bf8f21bc5ef50905f95be227726"
+    },
+    {
+      "path": "evidence/kresiek-amb-outside/acquisition.json",
+      "sha256": "f5537e46bc76545e9af758c9339dcc5a7d46d7311bcba6f036c3a5ff37340cd3"
+    },
+    {
+      "path": "evidence/rubberduck-general-100-2/acquisition.json",
+      "sha256": "d43b1df356a81be0b8437da6ee4c40f6e6fd8aed8a06b5940c39a4c1e2912b3f"
+    }
+  ],
+  "required_credits_path": "CREDITS.md",
+  "files": [
+    {
+      "path": "audio/kresiek-amb-outside/amb_outdoor1_loop.ogg",
+      "sha256": "5af2486b996457462cebb0f50beeb7014a9ca973b00605171c05b11671124fc6",
+      "bytes": 289001,
+      "role": "audio"
+    },
+    {
+      "path": "licenses/CC0-1.0-legalcode.html.txt",
+      "sha256": "b43732f4c1463b087cf10d4daf8d8766514b2bf8f21bc5ef50905f95be227726",
+      "bytes": 32223,
+      "role": "license_evidence"
+    },
+    {
+      "path": "evidence/kresiek-amb-outside/acquisition.json",
+      "sha256": "f5537e46bc76545e9af758c9339dcc5a7d46d7311bcba6f036c3a5ff37340cd3",
+      "bytes": 641,
+      "role": "license_evidence"
+    },
+    {
+      "path": "audio/rubberduck-general-100-2/sfx100v2_loop_ambient_01.ogg",
+      "sha256": "da300375993cd5b807c497523a05ec8e9ee0912ea3500efd733eb5d4c4614fc6",
+      "bytes": 200436,
+      "role": "audio"
+    },
+    {
+      "path": "evidence/rubberduck-general-100-2/acquisition.json",
+      "sha256": "d43b1df356a81be0b8437da6ee4c40f6e6fd8aed8a06b5940c39a4c1e2912b3f",
+      "bytes": 1286,
+      "role": "license_evidence"
+    },
+    {
+      "path": "audio/rubberduck-general-100-2/sfx100v2_loop_water_01.ogg",
+      "sha256": "955a367cf87f150f7868e2ecf5745ef13cec2c78a29304eda27e74f1fea06c57",
+      "bytes": 72644,
+      "role": "audio"
+    },
+    {
+      "path": "CREDITS.md",
+      "sha256": "7567368b4af1cf23cc1a4beebbb30c1d53682ef88aeaf59bcd39b7cd1c731cbb",
+      "bytes": 922,
+      "role": "credits"
+    }
+  ]
+}

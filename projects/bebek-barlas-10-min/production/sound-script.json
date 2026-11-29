@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "scenes": [
+    {
+      "scene": 1,
+      "in": 0.0,
+      "out": 39.025,
+      "text": "Merhaba, ben Bebek Barlas. Dünyaya geleli üç gün oldu ama ailemin evindeki avizenin fiyatını öğrenmek için iki gündür çalışıyorum. Çalışmak derken gözlerimi açıp tavana bakıyorum. Babam buna merak diyor; ben bütçe araştırması diyorum. Ailem havuz kenarında bir villada yaşıyor. Ben henüz emekleyemiyorum ama havuza komşu oldum. İlk günümde hedeflerim basitti: uyku, süt ve avizenin fiyatı. Sıralamayı her saat değiştiriyorum; açlık hızlı karar aldırıyor.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [
+        {
+          "kind": "file",
+          "path": "audio-library-paper/audio/owlish-home-202/Paper & Stationery/Stationery_01.wav",
+          "time": 7.0,
+          "gain": 0.12,
+          "duration": 0.72,
+          "fadeIn": 0.02,
+          "fadeOut": 0.12,
+          "role": "price tag rustles as Barlas begins his price investigation"
+        }
+      ],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 2,
+      "in": 39.025,
+      "out": 80.9,
+      "text": "Doğumdan sonra doktorlar beni masaya yatırıp sorular sordu: Kilosu? Boyu? Bebek mi? Son soruda kendimi tanıdım. Doktor biraz uyumam gerektiğini söyledi. Nihayet uzmanlığım onaylanmıştı. Annem beni kucağına alınca herkes gülümsedi. Babam, ailemize hoş geldin, dedi. Ben cevap olarak esnedim; ilk iş görüşmem başarılı geçti. Hem maaş istemedim hem de toplantı süresini kısalttım. Hemşire bir dosya uzattı. İmza atamadım ama parmak izimle avize araştırmasına başladım.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 3,
+      "in": 80.9,
+      "out": 121.562,
+      "text": "Ablam Zeynep beş yaşında ve ailedeki en tecrübeli kişi. Beni ilk gördüğünde anneme, bunu geri verebilir miyiz, diye sordu. Annem Zeynep, dedi. Ablam, soruyorum, paketini açtık, diye açıkladı. Ben itiraz edemedim; ağzımda emzik, elimde sözleşme yoktu. Zeynep bana baktı, sonra beşiğime. İade süresi kaç gün, diye sordu. Babam, bu aileye katılmak ömürlük, dedi. Ben o sırada uyudum. Küçük yaşta bile sözleşme maddelerini dinlememeyi biliyordum.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 4,
+      "in": 121.562,
+      "out": 164.262,
+      "text": "Sonra havuz kenarına çıktık. Havuz denizin özel ders alanı gibiydi: mavi, geniş ve benden çok daha kendinden emin. Zeynep yüzme biliyor musun, diye sordu. Altı saat önce dünyayı bile görmemiştim; havuzda otuz saniyede finansal beklentim yükseldi. Ablam oyuncak ördeği suya bıraktı. Ördek hemen yüzdü. Ben şezlongda kaldım. Zeynep, bak, ördek senden önce başladı, dedi. Bahçıvan suyu kontrol etti. Ben de kontrol ettim: Su çok ıslaktı. İlk havuz incelemem olumlu, içine girme planım ertelendi.",
+      "ambience": "poolside air and water loops",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [
+        {
+          "kind": "file",
+          "path": "audio/audio/rubberduck-water-40/splash_01.ogg",
+          "time": 135.562,
+          "gain": 0.22,
+          "duration": 1.15,
+          "fadeIn": 0.02,
+          "fadeOut": 0.18,
+          "role": "duck splashes as it enters the pool"
+        }
+      ],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 5,
+      "in": 164.262,
+      "out": 209.387,
+      "text": "Villada her şey pahalı görünüyordu. Işık düğmesi bile sanki bana basmadan önce danışmanına sor diyordu. Perdeler uzaktan kumandayla açıldı. Benim gözlerim daha uzaktan kumandayla açılmıyor. Kahve makinesi kendi kendine çalıştı; mutfak şefi ona benden daha çok söz hakkı verdi. Zeynep beşiğime baktı ve bunun fiyatı sekiz bin liraymış, dedi. O zaman beni geri verebilirler, diye düşündüm. Zeynep, iade süresi doldu, dedi. Ben daha üç günlükken iade masasında kaybettim. Evdeki en küçük kişi bendim ama en uzun faturaya dönüşüyordum.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 6,
+      "in": 209.387,
+      "out": 255.162,
+      "text": "Evde güvenlik kamerası vardı. Zeynep beni mi izliyor, diye sordu. Ben kameraya baktım. Kamera kırmızı ışığını yaktı. Seni değil, çizimlerini izliyor olabilir, dedim. Zeynep resmini buzdolabına asınca kamera artık sanata bakıyordu. Sonra bana buzdolabına yaklaşmamamı söyledi. İçinde süt var, senin değil. Bu ailede adalet biraz karışıktı. Buzdolabında süt, mutfakta şef, havuzda ördek vardı. Benim payıma ise ölçülü bir biberon düştü. Biberon küçük ama avize araştırmasına yakıt sağlıyordu.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 7,
+      "in": 255.162,
+      "out": 301.585,
+      "text": "Babam akşam aile toplantısı yaptı. Barlas, ilk işin ödülünü seç, dedi. Zeynep tahtaya üç seçenek yazdı: süt, uyku, havuz. Sonra bir de avizenin fiyatını ekledi. Dördünden üçünü seç, dedi. Ben bütün gün toplantıdaydım. Uykuyu seçtim. Babam bunu stratejik karar saydı. Zeynep, peki büyüyünce ne olmak istiyorsun, diye sordu. Biraz daha küçük, dedim. Bu evde büyümek havuz kullanma sorumluluğu getiriyordu. Benim kariyer planım, toplantıdan önce uyumak ve toplantıdan sonra yine uyumaktı.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 8,
+      "in": 301.585,
+      "out": 344.61,
+      "text": "Mutfaktaki şef bana günün menüsünü sordu. Havuç, muz ve süt, dedi. Menü üç seçenekliydi, ama hepsi aynı tabaktaydı. Zeynep havucu gösterip sarı bir şeyi çiğne, dedi. Çiğnemek için diş gerekiyordu. Benim dişlerim daha açılış tarihini açıklamamıştı. Şef muzu ezdi ve kaşığı yaklaştırdı. Ben ciddi bir restoran eleştirmeni gibi kaşığa baktım. Bir lokma aldım. Herkes alkışladı. Bu evde bir lokma yemek, havuz açılışından daha büyük etkinlikti. Ben notumu verdim: Muz iyi, sunum fazla yakından.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 9,
+      "in": 344.61,
+      "out": 390.96,
+      "text": "Zeynep havuzda hazine avı düzenledi. Hazine bir oyuncak halkaydı. Haritayı açtı, yönü gösterdi ve ördeği görevlendirdi. Ördek yine suya girdi; ben yine kuru kaldım. Zeynep, sen de katıl, dedi. Ben şezlongdan parmağımla halkayı gösterdim. Orada. Zeynep halkayı aldı. Bana teşekkür etti. İlk kez bir görevde çok yorulmadan başarılı oldum. Sonra oyuncak top havuz kenarından yuvarlandı. Babam topu yakaladı. Ben de gözlerimle yakaladım. Ailem buna takım çalışması dedi; ben uzaktan kumandalı liderlik diyorum.",
+      "ambience": "poolside air and water loops",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [
+        {
+          "kind": "file",
+          "path": "audio/audio/rubberduck-water-40/splash_01.ogg",
+          "time": 353.61,
+          "gain": 0.22,
+          "duration": 1.15,
+          "fadeIn": 0.02,
+          "fadeOut": 0.18,
+          "role": "duck splashes as it enters the pool"
+        }
+      ],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 10,
+      "in": 390.96,
+      "out": 438.147,
+      "text": "Gece olunca avize parladı. Zeynep, çok pahalıymış, dedi. Sonunda benimle aynı soruşturmadaydı. Avizenin fiyatını babama sorduk. Babam gülümsedi ama rakam söylemedi. Bu şüpheliydi. Zeynep büyüteç getirdi. Büyüteçle avize daha büyük göründü, fiyatı yine görünmedi. Seni geri veremeyiz, dedi Zeynep. Neden, diye sordum. İade bedeli senden pahalı olabilir. Ben bir an sustum. Demek ailede herkesin bir fiyatı vardı; benimki henüz etikete sığmamıştı. Avize parladı, soruşturma devam etti.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 11,
+      "in": 438.147,
+      "out": 493.797,
+      "text": "Zeynep bir hesap makinesi getirdi. Avizenin fiyatını bulacağımızı söyledi. Ekrana bir yazdı, sonra iki sıfır ekledi. Ben gözlerimi kırptım; rakamlar tavana kadar çıktı. Babam, bu yalnızca tahmin, dedi. Zeynep, peki gerçek fiyatı, diye sordu. Babam avizeye baktı, avize babama baktı. İkisi de cevap vermedi. Annem, önemli olan ışığı güzel, dedi. Bence önemli olan elektrik faturasının kime geldiğiydi. Zeynep hesap makinesini bana uzattı. Tuşlara basamadım. Yanlışlıkla ekranı kapattım. Soruşturma böylece aile tarihinin en sessiz başarısızlığı olarak kayda geçti. Avize hâlâ parlıyordu; biz hâlâ bilmiyorduk.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 12,
+      "in": 493.797,
+      "out": 537.847,
+      "text": "Annem uyku saatinin geldiğini söyledi. Yatağım yumuşaktı; neredeyse villadaki en pahalı şey kadar yumuşak. Zeynep, bebekler hemen uyur, dedi. Ben gözlerimi kapattım. İki saniye sonra açtım. Zeynep, uyudun mu, diye sordu. Evet, dedim, ama toplantı notlarını düşünüyorum. Odanın ışığı kısıldı, koridordan havuzun mavi yansıması duvara düştü. İlk defa havuz güzel görünüyordu; uzaktan ve sessizce. Annem battaniyemi düzeltti. Ben süt, uyku ve avizeyi düşündüm. Önce uyku kazandı.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    },
+    {
+      "scene": 13,
+      "in": 537.847,
+      "out": 600.0,
+      "text": "İlk günüm böyle geçti: hastanede ölçüldüm, havuzla tanıştım, menüyü eleştirdim ve bir aile toplantısında uykuyu seçtim. Zeynep hâlâ beni geri verip veremeyeceklerini merak ediyor. Ben artık eminim: Bu evde iade masası yok. Ailem zengin olabilir ama benim bütçem üç maddeden oluşuyor: uyku, süt ve avizenin fiyatını öğrenmek. Belki bir gün havuza da girerim. Şimdilik ördek benim yerime yüzüyor. Ben Bebek Barlas. Üç günlük hayatımın sonunda bir şeyi öğrendim: Dünyada çok pahalı şey var; ama en kıymetlisi, kimsenin sana toplantı daveti göndermediği on dakikalık bir uyku. Zeynep hesap makinesini de kapatsın. Eğer yarın avize cevap verirse, ilk sorum fiyatı değil olacak: Nereden alındın? İyi geceler. Ben şimdi bütçeyi rüyamda çıkaracağım.",
+      "ambience": "quiet general ambience loop",
+      "music": "Easy Lemon — warm voice-led bed, gain 0.045",
+      "physical_cues": [],
+      "mix_priority": "Turkish narration foreground; low ambience and music underneath"
+    }
+  ]
+}
