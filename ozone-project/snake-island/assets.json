@@ -1,0 +1,24 @@
+{
+ "style": "Painterly 2D cartoon illustration, dark-brown ink contours, cel shading with painterly texture, cinematic lighting. No text, no letters, no numbers, no watermark.",
+ "bgStyle": "Vertical 9:16 empty background scene, no people, open empty ground in the lower middle for characters.",
+ "sprStyle": "Single isolated subject, fully visible, on a completely flat plain pure bright green background (#00FF00), no ground, no shadow, no scenery.",
+ "seed": 4242,
+ "bg": {
+  "island": "a lonely rocky green island rising from a deep blue ocean off the coast of Brazil, steep cliffs, thick jungle, a small white lighthouse on top, dramatic clouds.",
+  "jungle": "inside the dense jungle of a tropical island, tangled branches, rocks and vines, dim green light, empty.",
+  "sea": "a wide blue ocean with a distant mainland coastline on the horizon, a rocky green island in the middle, waves.",
+  "boat": "the deck of a grey navy patrol boat at sea, a rocky green island in the distance, sunny day, empty deck.",
+  "lighthouse": "an old abandoned white lighthouse on a rocky island at dusk, overgrown with vines, the lamp glowing, eerie purple sky."
+ },
+ "spr": {
+  "h_shock": {
+   "p": "Close-up head and shoulders of a cute stick-figure character with a round cream-white head, two black dot eyes and a small mouth, thin black stick arms and legs, wearing a khaki explorer shirt, shorts, boots and a long green-and-white striped scarf, eyes wide and mouth open in terror, sweat drops, jungle light."
+  },
+  "h_back": {
+   "p": "a cute stick-figure character with a round cream-white head, two black dot eyes and a small mouth, thin black stick arms and legs, wearing a khaki explorer shirt, shorts, boots and a long green-and-white striped scarf, standing seen from behind three-quarter, frozen, looking at something scary in front of him."
+  },
+  "snake": "a golden lancehead viper snake, bright golden-yellow scales, coiled and ready to strike, side view facing left, painterly.",
+  "snakes": "a tangle of many golden-yellow vipers coiled together on a branch, scary.",
+  "bird": "a small brown songbird flying, wings spread, side view facing right."
+ }
+}

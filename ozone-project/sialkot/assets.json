@@ -1,0 +1,27 @@
+{
+ "style": "Painterly 2D cartoon illustration, dark-brown ink contours, cel shading with painterly texture, warm cinematic lighting. No text, no letters, no numbers, no logos, no flags, no watermark.",
+ "bgStyle": "Vertical 9:16 empty background scene, no people, no characters, open empty floor area in the lower middle for characters.",
+ "sprStyle": "Single isolated subject, full body fully visible with space around it, centred, on a completely flat plain pure bright green background (#00FF00), no ground, no shadow, no scenery.",
+ "bg": {
+  "stadium": "a huge football stadium at night under bright floodlights, green pitch, packed crowd stands with camera flashes, view from the pitch level.",
+  "city": "an old Pakistani city street in Sialkot, brick buildings, small workshops with open shutters, rickshaws parked, warm afternoon sun, power lines.",
+  "colonial": "a sunny 1890s British colonial army parade ground in the Punjab, white colonial bungalow with veranda, big old banyan tree, dusty ground.",
+  "workshop": "a small traditional Pakistani football stitching workshop, low wooden benches, piles of white leather panels, spools of thread on shelves, soft window light, cosy.",
+  "factory": "a big bright modern football factory hall, long rows of work tables, white footballs stacked in tall cages, clean industrial lights.",
+  "world": "a cartoon globe of the Earth floating in a starry dark blue space background, glowing atmosphere, flight path arcs."
+ },
+ "spr": {
+  "k_stitch1": "a stick-figure craftsman with a round cream-white head, black dot eyes, short black beard, white prayer cap, white shalwar kameez, thin black stick arms and legs, sitting cross-legged holding a white leather football between his knees, pushing a needle into the ball with both hands close to the ball, focused.",
+  "k_stitch2": "a stick-figure craftsman with a round cream-white head, black dot eyes, short black beard, white prayer cap, white shalwar kameez, thin black stick arms and legs, sitting cross-legged holding a white leather football between his knees, one arm stretched wide out to the side pulling a long thread tight, focused.",
+  "k_proud": "a stick-figure craftsman with a round cream-white head, black dot eyes, short black beard, white prayer cap, white shalwar kameez, thin black stick arms and legs, standing and proudly holding up a shiny white football with both hands, big smile.",
+  "o_sad": "a stick-figure British army officer from the 1890s with a round cream-white head, black dot eyes, big ginger moustache, white pith helmet, red military jacket, thin black stick arms and legs, sad, holding a torn flat deflated old brown leather football.",
+  "o_happy": "a stick-figure British army officer from the 1890s with a round cream-white head, black dot eyes, big ginger moustache, white pith helmet, red military jacket, thin black stick arms and legs, amazed delighted, holding up a perfectly repaired round brown leather football.",
+  "p_wind": "a stick-figure footballer with a round cream-white head, black dot eyes, plain white jersey and shorts, thin black stick arms and legs, running side view facing right, kicking leg swung far back ready to kick, arms out for balance.",
+  "p_kick": "a stick-figure footballer with a round cream-white head, black dot eyes, plain white jersey and shorts, thin black stick arms and legs, side view facing right, kicking leg extended high forward after the kick, arms out, joyful.",
+  "ball": "a modern white football with black and gold panel pattern, perfectly round, shiny.",
+  "oldball": "an old round brown leather 1890s football with laces.",
+  "panels": "a neat pile of loose white leather hexagon and pentagon football panels with stitch holes.",
+  "trophy": "a big shiny golden cup trophy with two handles on a small base.",
+  "crate": "a wooden shipping crate overflowing with white footballs."
+ }
+}

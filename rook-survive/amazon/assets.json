@@ -1,0 +1,96 @@
+{
+ "style": "Painterly 2D cartoon illustration, dark-brown ink contours, cel shading with painterly texture, cinematic lighting, rich atmosphere. No text, no letters, no numbers, no logos, no watermark.",
+ "bgStyle": "Wide 16:9 empty background scene, no people, no animals, no vehicles, open empty ground in the lower middle for characters.",
+ "sprStyle": "Single isolated subject, full body fully visible, on a completely flat plain pure bright green background (#00FF00), no ground, no shadow, no scenery.",
+ "sprStyleM": "Single isolated subject, full body visible, on a completely flat plain pure bright magenta background (#FF00FF), no ground, no shadow, no scenery.",
+ "ratio": "16:9",
+ "seed": 4242,
+ "bg": {
+  "arizona": "a sunny Arizona suburban front garden, green lawn, cactus and palm trees, sprinklers, a big expensive house, hot blue sky.",
+  "camp": "a small research camp in a clearing in the Amazon rainforest beside a small river, green tents, a blue cooking tarp, a folding table with a small solar panel charger, misty morning.",
+  "trail": "a narrow trail cut through dense Amazon rainforest, huge trees and hanging vines, light rain, green dim light.",
+  "deep": "deep inside dense Amazon rainforest with no path, giant tree roots, ferns, vines, everything looks the same in every direction, dim green light, mist.",
+  "night": "Amazon rainforest at night, very dark, giant tree roots, fireflies, faint blue moonlight through leaves.",
+  "canopy": "an aerial view of the endless Amazon rainforest canopy, a solid green roof of trees to the horizon, low mist, grey sky.",
+  "stream": "a small clear stream winding through dense Amazon rainforest, mossy rocks, fallen logs across it, soft light.",
+  "river": "a wide brown Amazon river with dense jungle on both banks, a sandy shallow edge in the foreground, warm afternoon light.",
+  "nursery": "a cosy small plant nursery shop interior, wooden counter, shelves full of potted plants and orchids, sunlight through big windows."
+ },
+ "spr": {
+  "rw0": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, walking in strict side view facing RIGHT, CONTACT pose: right foot stepping forward heel first, left foot behind on its toes, arms swinging opposite.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_photo": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, standing side view facing right, holding a smartphone up with both hands taking a photo, leaning forward, curious.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_shout": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, standing front view, both hands cupped around his mouth, shouting, worried.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_sit": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, sitting on the ground against a tree root, wrapped in a dark green rain poncho, knees up, tired, front view.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_whistle": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, standing front view, blowing hard into a small bright orange whistle held in one hand, cheeks puffed.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_drink": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, standing side view facing right, holding a clear water bottle up under a dripping giant leaf to catch rainwater.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_machete": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, standing side view facing right, swinging a machete down at a young palm tree trunk, determined.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_weak": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, sitting exhausted in shallow water up to his waist, head down, dirty, very tired, front view.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_happy": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, standing front view, cheering with both fists up, overjoyed, dirty and thin.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "r_close": {
+   "p": "the same character as in image 1: exactly the same round white face with black dot eyes, fitted bright green hoodie with the hood up, white gloves, white sneakers, thin black stick legs, now also wearing a small brown backpack, close-up head and shoulders portrait, worried, looking around, rain drops on his hood.",
+   "refs": [
+    "spr/r_master.jpg"
+   ],
+   "magenta": true
+  },
+  "alvarez": "a stick-figure woman scientist with a round white face, two black dot eyes, a wide khaki field hat, khaki shirt with many pockets, binoculars around her neck, thin black stick arms and legs, standing with one hand raised in warning, side view facing right.",
+  "orchid": "a beautiful small purple orchid flower with a strange spotted pattern growing on mossy tree bark, close-up.",
+  "helicopter": "a red and white rescue helicopter flying, side view facing right.",
+  "canoe": "a long dark wooden canoe with a small grey outboard motor at the back, carrying two stick-figure fishermen with round white faces, straw hats and white shirts, side view facing left, nothing else in the image.",
+  "whistle": "a small bright orange plastic whistle on a black cord, close-up."
+ }
+}

@@ -1,0 +1,14 @@
+import { createRequire } from 'module';
+import fs from 'fs';
+const require = createRequire(new URL('../../skills/directing-stickman-videos/package.json', import.meta.url));
+const { createCanvas, GlobalFonts } = require('@napi-rs/canvas');
+GlobalFonts.registerFromPath('fonts/NotoNastaliqUrdu.ttf', 'Nastaliq');
+const c = createCanvas(1400, 700), x = c.getContext('2d');
+x.textAlign = 'center'; x.direction = 'rtl'; x.font = '700 300px Nastaliq';
+x.lineJoin = 'round';
+x.shadowColor = 'rgba(255,190,60,.8)'; x.shadowBlur = 50; x.fillStyle = '#ffcf4a'; x.fillText('رازدان', 700, 430); x.shadowBlur = 0;
+x.lineWidth = 16; x.strokeStyle = '#2a1606'; x.strokeText('رازدان', 700, 430);
+const g = x.createLinearGradient(0, 180, 0, 520); g.addColorStop(0, '#fff3b0'); g.addColorStop(.5, '#ffc93c'); g.addColorStop(1, '#d98a12');
+x.fillStyle = g; x.fillText('رازدان', 700, 430);
+x.font = '900 64px "Segoe UI Black"'; x.direction = 'ltr'; x.lineWidth = 10; x.strokeText('RAAZDAN', 700, 620); x.fillStyle = '#fff6dc'; x.fillText('RAAZDAN', 700, 620);
+fs.writeFileSync('raazdan_calligraphy.png', c.toBuffer('image/png'));

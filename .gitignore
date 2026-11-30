@@ -6,3 +6,19 @@ node_modules/
 __pycache__/
 *.pyc
 autopilot-work/
+
+# Raazdan / Rook Survive: media is rebuilt from scripts, never committed
+ozone-project/**/*.mp4
+ozone-project/**/*.wav
+ozone-project/**/*.jpg
+ozone-project/**/*.png
+ozone-project/**/*.ttf
+ozone-project/**/*.log
+ozone-project/**/*.request.json
+ozone-project/**/prev/
+rook-survive/**/*.mp4
+rook-survive/**/*.wav
+rook-survive/**/*.jpg
+rook-survive/**/*.png
+rook-survive/**/*.log
+rook-survive/**/*.request.json

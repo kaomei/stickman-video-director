@@ -1,0 +1,51 @@
+{
+ "style": "Painterly 2D cartoon illustration, dark-brown ink contours, cel shading with painterly texture, cinematic lighting, rich atmosphere. No text, no letters, no numbers, no signs with writing, no logos, no watermark.",
+ "bgStyle": "Wide 16:9 empty background scene, no people, no characters, open empty floor area in the lower middle for characters.",
+ "sprStyle": "Single isolated subject, full body fully visible with space around it, centred, on a completely flat plain pure bright green background (#00FF00), no ground, no shadow, no scenery.",
+ "bg": {
+  "diner": "interior of a worn American truck stop diner in Texas at early morning, long counter with red stools, flat-top grill, coffee pots, warm yellow light, rain on the windows.",
+  "house": "a small worn wooden house in a Texas suburb at golden hour, peeling paint, front porch, a mailbox at the front, dry lawn.",
+  "pool": "an indoor sea survival training pool, a metal helicopter cabin training frame hanging from a crane above deep blue water, safety divers platform, harsh white lights.",
+  "dock": "a Gulf of Mexico harbour at sunrise, calm water, a wooden dock in the lower part of the frame, distant offshore oil platforms on the horizon, seagulls.",
+  "galley": "a small cramped tugboat galley kitchen, stainless steel counters, a stove with pots, cups on shelves, porthole windows, warm light.",
+  "office": "a cramped engineer office below deck in a ship, metal walls with pipes, tools hanging on the walls, a red toolbox on the floor, a metal shelf with an old mattress, a round porthole, dim yellow work light.",
+  "storm": "the open sea at night in a violent storm, huge dark waves as tall as houses, rain, lightning in the clouds, no boats.",
+  "seabed": "the dark deep seabed thirty metres underwater, sandy bottom, faint blue light from far above, floating particles, eerie and silent.",
+  "underwater_dark": "pitch dark flooded upside-down ship corridor underwater, pipes and a doorway, faint blue-green glow, floating debris.",
+  "surface": "a calm sea on a sunny morning after a storm, a large white dive support ship with a crane, divers platform, small waves.",
+  "chamber": "inside a steel decompression chamber on a ship, a narrow tube-shaped room with round thick portholes, a padded bench, gauges and valves, cool light.",
+  "bedroom": "a small cosy bedroom at night, a single bed with a blanket, a window with moonlight, a bedside table.",
+  "porch": "the front porch of a small wooden Texas house on a bright sunny morning, a rocking chair, flowers, blue sky."
+ },
+ "spr": {
+  "tug": "a sturdy red and white tugboat, side view facing right, wheelhouse on top, tyres hanging on the sides.",
+  "r_cook": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, wearing a white apron, standing at work holding a spatula, tired but smiling, front three-quarter view.",
+  "r_walk1": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, walking side view facing right, left leg forward, carrying a duffel bag.",
+  "r_walk2": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, walking side view facing right, right leg forward in a long step, carrying a duffel bag.",
+  "r_think": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, standing with arms crossed, deep in thought, worried, front view.",
+  "r_happy": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, standing and cheering with both fists up, very happy, front view.",
+  "mom": "a kind tired stick-figure woman with a round white head, two black dot eyes, grey hair in a bun, a pink diner waitress uniform with a white apron, thin black stick arms and legs, holding a small gift box, warm smile, side view facing right.",
+  "r_swim": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, struggling in water up to his chest, head tilted up gasping for air, arms splashing, scared, front view, only the upper body.",
+  "r_lie": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, lying on his back with knees slightly bent, hands resting on his chest, eyes half closed, calm but exhausted, side view, head to the left.",
+  "r_scared": "close-up head and shoulders portrait of Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, soaking wet, terrified wide eyes, mouth open, water drops.",
+  "r_hammer": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, holding a big hammer high and about to strike, determined, side view facing right.",
+  "r_reach": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, reaching one hand forward desperately, side view facing right, wet, hopeful.",
+  "diver": "a professional deep sea diver in a full yellow diving helmet and dark drysuit, holding a bright torch, swimming side view facing left.",
+  "watch": "a cheap black plastic diving watch with glowing green hands and dots, strap open, glowing softly.",
+  "r_blanket": "Rook, a smart athletic stick-figure man with a confident posture, round white head, two black dot eyes and a small mouth, thin black stick arms and legs, a fitted bright green hoodie with the hood always up covering the top of his head, white gloves, white sneakers, sitting on a bench wrapped in a grey blanket, holding a cup, exhausted but alive, small smile, front view."
+ },
+ "sprStyleM": "Single isolated subject, full body fully visible with space around it, centred, on a completely flat plain pure bright magenta background (#FF00FF), no ground, no shadow, no scenery.",
+ "magenta": [
+  "r_cook",
+  "r_walk1",
+  "r_walk2",
+  "r_think",
+  "r_happy",
+  "r_swim",
+  "r_lie",
+  "r_scared",
+  "r_hammer",
+  "r_reach",
+  "r_blanket"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "style": "Painterly 2D cartoon illustration, dark-brown ink contours, cel shading with painterly texture, warm cinematic lighting. No text, no letters, no numbers, no logos, no flags, no watermark.",
+ "bgStyle": "Vertical 9:16 empty background scene, no people, open empty floor in the lower middle for characters.",
+ "sprStyle": "Single isolated subject, full body visible, on a completely flat plain pure bright green background (#00FF00), no ground, no shadow, no scenery.",
+ "seed": 4242,
+ "bg": {
+  "village": "a peaceful village in Punjab, Pakistan, green wheat fields, a small brick house with a courtyard, a buffalo cart, warm morning light.",
+  "room": "a simple Pakistani family room in 2004, a wooden desk with an old beige CRT computer monitor and keyboard, a window with afternoon light, books.",
+  "lab": "a 2004 computer exam centre, rows of old beige computers on desks, plain walls, fluorescent lights, empty chairs.",
+  "campus": "a big modern glass office campus in the USA surrounded by tall green pine trees and lawns, blue sky, no signs, no logos.",
+  "stage": "an elegant award ceremony stage with golden curtains, spotlights and a wooden podium, red carpet, empty.",
+  "techpark": "a tall modern glass technology park tower in Lahore at dusk, lights glowing, palm trees, a plaza in front, no signs.",
+  "stars": "a calm night sky full of stars over quiet green fields, a soft glow on the horizon, peaceful."
+ },
+ "spr": {
+  "a_type": {
+   "p": "The same girl as in image 1, exactly the same face, braids, white shalwar kameez and sky-blue dupatta, same proportions, sitting on a chair at a desk typing on a keyboard, eyes bright and focused, side view facing right.",
+   "refs": [
+    "spr/a_master.jpg"
+   ]
+  },
+  "a_cert": {
+   "p": "The same girl as in image 1, exactly the same face, braids, white shalwar kameez and sky-blue dupatta, same proportions, standing front view, holding up a framed certificate with both hands, overjoyed, big smile.",
+   "refs": [
+    "spr/a_master.jpg"
+   ]
+  },
+  "a_award": {
+   "p": "The same girl as in image 1, exactly the same face, braids, white shalwar kameez and sky-blue dupatta, same proportions, standing front view on a stage, holding a golden award plaque to her chest, proud and shy smile.",
+   "refs": [
+    "spr/a_master.jpg"
+   ]
+  },
+  "a_close": {
+   "p": "The same girl as in image 1, exactly the same face, braids, white shalwar kameez and sky-blue dupatta, same proportions, close-up head and shoulders portrait, smiling warmly, eyes full of hope.",
+   "refs": [
+    "spr/a_master.jpg"
+   ]
+  },
+  "a_w0": {
+   "p": "The same girl as in image 1, exactly the same face, braids, white shalwar kameez and sky-blue dupatta, same proportions, WALKING in strict side view facing RIGHT, CONTACT pose: front foot stepping forward heel first, back foot behind on its toes, legs apart, arms swinging opposite.",
+   "refs": [
+    "spr/a_master.jpg"
+   ]
+  },
+  "a_w1": {
+   "p": "The same girl as in image 1, exactly the same face, braids, white shalwar kameez and sky-blue dupatta, same proportions, WALKING in strict side view facing RIGHT, PASSING pose: standing on one foot directly under her, the other foot lifted and passing beside it, legs together, arms by her sides.",
+   "refs": [
+    "spr/a_master.jpg"
+   ]
+  },
+  "a_w2": {
+   "p": "The same girl as in image 1, exactly the same face, braids, white shalwar kameez and sky-blue dupatta, same proportions, WALKING in strict side view facing RIGHT, CONTACT pose with the OTHER foot forward: front foot stepping forward heel first, back foot behind on its toes, arms swinging opposite.",
+   "refs": [
+    "spr/a_master.jpg"
+   ]
+  },
+  "a_w3": {
+   "p": "The same girl as in image 1, exactly the same face, braids, white shalwar kameez and sky-blue dupatta, same proportions, WALKING in strict side view facing RIGHT, PASSING pose: standing tall on the other foot, the lifted foot passing beside it, arms relaxed.",
+   "refs": [
+    "spr/a_master.jpg"
+   ]
+  },
+  "gates": "a friendly stick-figure man with a round cream-white head seen from BEHIND, short brown hair, a blue sweater and khaki trousers, thin black stick arms and legs, reaching one hand out for a handshake, back view.",
+  "cert": "a framed official computer certification certificate with a gold seal and ribbon, close-up, no readable text."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "style": "High-quality realistic 3D animated render, bright sunny daylight, detailed textures, funny. No text, no letters, no numbers, no logos, no watermark.",
+ "bgStyle": "Vertical 9:16 empty background scene, realistic 3D render, no people, no animals, no vehicles, open empty road in the lower middle.",
+ "sprStyle": "Single isolated subject, fully visible. The background must be ONE completely flat, uniform, pure bright green colour (#00FF00) everywhere, no gradient, no floor, no shadow.",
+ "seed": 4242,
+ "bg": {
+  "junction": "a Pakistani city road junction on a sunny day, a tall traffic light on a pole showing RED, colourful shop fronts, a zebra crossing, empty road.",
+  "road": "a wide empty Pakistani city road on a sunny day, shops and trees along the far side, long and straight, side view.",
+  "closeup": "a soft blurred sunny city street bokeh background, no objects."
+ },
+ "spr": {
+  "car": {
+   "p": "Exactly the same character as in image 1 (Sheru Bhai: realistic white lion, cream-white mane, cream-white suit with gold embroidery and gold buttons, gold chain with lion medallion), FULL BODY with cream shoes, driving a shiny white open-top luxury sports car, side view facing RIGHT, one paw on the steering wheel, cool pose; the whole car and Sheru visible.",
+   "refs": [
+    "../_cast/sheru/full.jpg"
+   ]
+  },
+  "s_offer": {
+   "p": "Exactly the same character as in image 1 (Sheru Bhai: realistic white lion, cream-white mane, cream-white suit with gold embroidery and gold buttons, gold chain with lion medallion), FULL BODY with cream shoes, holding out a shiny gold brick with one hand, smug smile, side view facing right.",
+   "refs": [
+    "../_cast/sheru/full.jpg"
+   ]
+  },
+  "s_shy": {
+   "p": "Exactly the same character as in image 1 (Sheru Bhai: realistic white lion, cream-white mane, cream-white suit with gold embroidery and gold buttons, gold chain with lion medallion), FULL BODY with cream shoes, scratching the back of his mane, embarrassed sheepish smile, front view.",
+   "refs": [
+    "../_cast/sheru/full.jpg"
+   ]
+  },
+  "o_stop": {
+   "p": "Exactly the same character as in image 1 (owl traffic officer: owl head, round glasses, white peaked cap, dark blue uniform, yellow reflective vest, black boots), FULL BODY, standing side view facing LEFT, one hand raised in a firm STOP gesture, the ticket book in the other hand, stern.",
+   "refs": [
+    "../_cast/owl/full.jpg"
+   ]
+  },
+  "o_write": {
+   "p": "Exactly the same character as in image 1 (owl traffic officer: owl head, round glasses, white peaked cap, dark blue uniform, yellow reflective vest, black boots), FULL BODY, writing on the ticket book with a pen, serious, front view.",
+   "refs": [
+    "../_cast/owl/full.jpg"
+   ]
+  },
+  "c_laugh": {
+   "p": "Exactly the same character as in image 1 (Cheetah Seth: realistic cheetah head, thin moustache, yellow silk shalwar kameez, maroon embroidered waistcoat, gold watch), FULL BODY, laughing smugly and holding out one green paper banknote (no readable text), side view facing left.",
+   "refs": [
+    "../sheru-boti/spr/c_shock.jpg"
+   ]
+  },
+  "goldbrick": "a single shiny gold bar brick, close-up, glowing, realistic 3D render."
+ }
+}

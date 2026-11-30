@@ -1,0 +1,28 @@
+{
+ "style": "Painterly 2D cartoon illustration, dark-brown ink contours, cel shading with painterly texture, soft emotional cinematic lighting. No text, no letters, no numbers, no signs with writing, no watermark.",
+ "bgStyle": "Vertical 9:16 empty background scene, no people, no animals, open empty ground in the lower middle for characters.",
+ "sprStyle": "Single isolated subject, full body fully visible with space around it, centred, on a completely flat plain pure bright green background (#00FF00), no ground, no shadow, no scenery.",
+ "bg": {
+  "home": "a small traditional 1920s Japanese wooden house with a little garden gate and cherry blossom tree, gentle morning light.",
+  "morning": "the entrance of an old 1920s Japanese railway station, wooden and brick building, clear morning sunlight, paved square in front.",
+  "evening": "the entrance of an old 1920s Japanese railway station at golden evening sunset, warm lamps just turning on, long shadows, paved square in front.",
+  "rain": "the entrance of an old 1920s Japanese railway station on a rainy grey evening, puddles reflecting lamps, paved square in front.",
+  "snow": "the entrance of an old 1920s Japanese railway station on a snowy winter evening, deep snow on the ground and roof, warm lamps glowing.",
+  "autumn": "the entrance of an old 1920s Japanese railway station in autumn, orange maple trees, fallen leaves on the paved square, soft afternoon light.",
+  "plaza": "a modern busy Tokyo city square at blue dusk, tall glowing buildings, an empty space in the centre of the square, trees."
+ },
+ "spr": {
+  "prof_walk": "a kind stick-figure professor with a round cream-white head, black dot eyes, round glasses, grey moustache, a 1920s brown suit and a bowler hat, carrying a leather briefcase, thin black stick arms and legs, walking side view facing right, smiling.",
+  "prof_pet": "a kind stick-figure professor with a round cream-white head, black dot eyes, round glasses, grey moustache, a 1920s brown suit and a bowler hat, thin black stick arms and legs, kneeling down on one knee and reaching out one hand lovingly, warm smile, side view facing right.",
+  "dog_sit": "a fluffy cream-white Japanese Akita dog with curled tail and pointy ears, sitting upright, side view facing left, loyal patient expression looking forward.",
+  "dog_walk": "a fluffy cream-white Japanese Akita dog with curled tail and pointy ears, trotting happily, side view facing right, tongue out.",
+  "dog_jump": "a fluffy cream-white Japanese Akita dog with curled tail and pointy ears, jumping up joyfully with front paws in the air, side view facing left, very happy.",
+  "dog_lie": "an old tired fluffy cream-white Japanese Akita dog with curled tail, lying down with head on its paws, side view facing left, sad patient eyes looking up.",
+  "puppy": "a tiny cute fluffy cream-white Akita puppy sitting, big round eyes, pointy ears, adorable.",
+  "statue": "a bronze statue of a sitting Akita dog on a stone pedestal, side view facing left, greenish bronze metal.",
+  "woman": "a kind stick-figure woman with a round cream-white head, black dot eyes, black hair bun, a blue 1930s kimono, thin black stick arms and legs, crouching and offering a small bowl of food with both hands, side view facing left, gentle smile.",
+  "prof_walk2": "a kind stick-figure professor with a round cream-white head, black dot eyes, round glasses, grey moustache, a 1920s brown suit and a bowler hat, carrying a leather briefcase, thin black stick arms and legs, mid-stride walking side view facing right, the OTHER leg forward, legs wide apart in a long step, briefcase swinging forward, smiling.",
+  "dog_walk2": "a fluffy cream-white Japanese Akita dog with curled tail and pointy ears, trotting happily mid-stride with front legs stretched forward and back legs stretched back, side view facing right, tongue out.",
+  "dog_sit2": "a fluffy cream-white Japanese Akita dog with curled tail and pointy ears, sitting upright, side view facing left, loyal patient expression head lifted up hopefully, ears perked, looking up at the station door."
+ }
+}
