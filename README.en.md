@@ -708,7 +708,7 @@ An integrated finishing pack for both **Model Engine and Code Engine**: generate
 ### What the kit delivers:
 
 - **Thumbnail Image**: One landscape 16:9 cover matched to your video’s approved character style, color palette, and core conflict. Generated directly when a suitable image tool is available and any required cost is approved.
-- **5 High-CTR Title Variants**: Formulated for search intent, curiosity gaps, and broad viewer appeal.
+- **5 High-CTR Title Variants**: Formulated for search intent, curiosity gaps, and broad viewer appeal, backed by 30 built-in [YouTube title frameworks](skills/directing-stickman-videos/references/youtube-title-formats.md).
 - **YouTube Studio Description & SEO**: Topic summary, relevant tags, and timestamps when supported by the final cut or a verified timeline.
 - **Pinned Comment Hook**: One relevant question inviting genuine viewer discussion.
 - **Pre-Publish Checklist**: Mobile safe zones, contrast, content accuracy, and media-rights review status. Content-ID clearance and monetization eligibility are not guaranteed.
