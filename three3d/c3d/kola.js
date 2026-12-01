@@ -160,7 +160,7 @@ const SHOTS = [
     const k = u / d; look(P.clone().add(V(0.5 - 0.2 * k, 2.7 - 0.15 * k, 3.2 - 0.7 * k)), P.clone().add(V(0.2, 1.45, -0.4)), 38); dof(camera.position.distanceTo(POT.position.clone().add(P)), 0.02);
     if (u > d * 0.66) lab('PHIR BHAR GAYA!', POT.position.clone().add(P).add(V(0, 0.75, 0)), '#ffe36b', 64); },
   (u, d, t) => { EARTH.visible = true; setLook('space'); setSky('space'); ESPH.rotation.y = 0; const k = eio(u / d), P = EARTH.position;
-    look(P.clone().add(V(lerp(13, 16, k), lerp(8, 5, k), lerp(13, 16, k))), P.clone().add(V(0, 0.6, 0)), 40); sun.intensity = 3.2;
+    look(P.clone().add(V(lerp(5, 8.5, k), lerp(11, 7, k), lerp(25, 24, k))), P.clone().add(V(0.6, 0.4, 0)), 40); sun.intensity = 3.2;
     lab('12 KM', ESPH.localToWorld(V(0, 7.6, 0)), '#ff6b5a', 64); lab('CENTER: 6,371 KM', P.clone().add(V(0.6, -1.6, 0.6)), '#ffffff', 56);
     cardAt('SIRF 1/500', d * 0.45, d - 0.05, 330, 150); },
   (u, d, t) => { SITE.visible = true; setLook('cold'); setSky('grey'); TOWER.visible = false; PIPE.visible = false; PIPEBAND.visible = false; RACK.forEach(r => r.visible = false);

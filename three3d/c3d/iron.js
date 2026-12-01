@@ -106,8 +106,8 @@ const P0 = V(0, 0, 0);
 const castAt = (c, x, z, cp, tx = 0, tz = 0, b = 0.3) => { const a = yawTo(x, z, cp.x, cp.z); let d = yawTo(x, z, tx, tz) - a; d = Math.atan2(Math.sin(d), Math.cos(d)); place(c, x, z, a + d * b); };
 const SHOTS = [
   (u, d, t) => { QUTUB.visible = true; RAIN.visible = true; setLook('rain'); setSky('grey'); const k = eio(u / d);
-    const cp = vl(V(3.6, 1.35, 5.4), V(5.2, 5.5, 7.5), k); castAt(hero, 1.15, 1.75, cp, 0, 0, 0.25); idle(hero, t); headTurn(hero, 0, -0.35); face(hero, 'wide');
-    look(cp, vl(V(0.9, 1.6, 1.0), V(0.2, 5.0, 0), k), lerp(36, 40, k)); dof(cp.distanceTo(V(0.9, 1.5, 1.4)), 0.006);
+    const cp = vl(V(3.6, 1.35, 5.4), V(4.8, 3.4, 8.2), k); castAt(hero, 1.15, 1.75, cp, 0, 0, 0.25); idle(hero, t); headTurn(hero, 0, -0.35); face(hero, 'wide');
+    look(cp, vl(V(0.9, 1.6, 1.0), V(0.5, 3.6, 0.4), k), lerp(36, 40, k)); dof(cp.distanceTo(V(0.9, 1.5, 1.4)), 0.006);
     cardAt('1600 SAAL', 0.3, d * 0.55); if (u > d * 0.6) cardAt('ZANG? NAHI!', d * 0.6, d - 0.05, 330, 120, '#ff8a6b'); },
   (u, d, t) => { QUTUB.visible = true; RAIN.visible = false; setLook('warm'); setSky('warm'); const k = eio(u / d);
     const cp = vl(V(14, 3, 22), V(9, 2.2, 14), k); castAt(hero, 2.2, 2.4, cp, 0, 0, 0.35); idle(hero, t); pointAt(hero, V(-26, 30, -85)); face(hero, 'grin');
@@ -141,9 +141,10 @@ const SHOTS = [
     if (u >= d * 0.5) pointAt(sci, L0.clone().add(V(0.6, 1.75, -2.85)), 'Left');
     const cp = L0.clone().add(V(lerp(0.9, 0.4, k), 1.55, lerp(3.4, 2.7, k))); look(cp, L0.clone().add(V(-0.1, 1.2, -0.5)), 40); dof(cp.distanceTo(L0.clone().add(V(-0.45, 1.2, -0.75))), 0.01);
     cardAt('2002 · IIT KANPUR', 0.3, d * 0.55, 300, 100); if (u > d * 0.55) cardAt('1600 SAAL PEHLE!', d * 0.58, d - 0.05, 300, 110, '#ff8a6b'); },
-  (u, d, t) => { QUTUB.visible = true; RAIN.visible = false; setLook('warm'); setSky('warm'); const k = eio(u / d); const cp = vl(V(0.6, 1.4, 6.8), V(0.4, 3.0, 4.6), k);
-    const spots = [[-1.3, 2.4], [1.5, 2.3], [-0.2, 3.0], [2.4, 1.2], [-2.3, 1.3]]; [hero, tourist, ...crowd].forEach((c, i) => { const [x, z] = spots[i]; castAt(c, x, z, cp, 0, 0, 0.75); idle(c, t + i); face(c, i === 0 ? 'wide' : i === 1 ? 'pale' : 'serious'); headTurn(c, 0, -0.3); c.noFaceCheck = true; });
-    look(cp, vl(V(0, 2.4, 0), V(0, 4.8, 0), k), lerp(38, 36, k)); dof(cp.distanceTo(V(0, 4, 0)), 0.006); },
+  (u, d, t) => { QUTUB.visible = true; RAIN.visible = false; setLook('warm'); setSky('warm'); const k1 = eio(clamp(u / (d * 0.65))), k2 = eio(clamp((u - d * 0.65) / (d * 0.35)));
+    const cp = vl(vl(V(0.4, 1.6, 9.4), V(0.3, 1.8, 8.2), k1), V(0.5, 6.4, 2.6), k2);
+    const spots = [[-0.72, 2.45], [0.78, 2.35], [-1.35, 0.55], [1.4, 0.45]]; [hero, tourist, crowd[0], crowd[1]].forEach((c, i) => { const [x, z] = spots[i]; castAt(c, x, z, V(0.4, 0, 9.4), 0, 0, 0.15); idle(c, t + i); face(c, i === 0 ? 'wide' : i === 1 ? 'pale' : 'serious'); headTurn(c, 0, -0.25); });
+    look(cp, vl(V(0, 1.9, 0.8), V(0, 6.8, 0), k2), lerp(40, 36, k2)); dof(cp.distanceTo(V(0, 1.6, 1.4)), 0.006); },
 ];
 // time-lapse sun (shot 3)
 const SUN_SPIN = a => { K.SUNDIR.set(Math.cos(a), 0.35 + 0.45 * Math.abs(Math.sin(a * 0.5)), Math.sin(a)).normalize(); };

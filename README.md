@@ -204,6 +204,31 @@ Still deciding on a style? Below, you’ll find detailed descriptions, suggested
 
 <a id="quick-start"></a>
 
+## 🇵🇰 Raazdan fork: two house styles
+
+This fork adds two named production styles for the Raazdan Shorts channel (simple Hindustani, 9:16, 60 fps, off-screen Gemini voice). Both are made fully in code from a script and a voice file. The hero never speaks.
+
+| Style | How it is made | Looks like | Use it for |
+|---|---|---|---|
+| **Raazdan Paint** | AI-painted background plates and hero pose sprites (Cloudflare FLUX worker), layered and animated in code (`.claude/skills/desi-stickman-shorts/lib/layered.mjs`, `lib/motion.mjs`) | Warm painterly storybook 2D with parallax, pose swaps, maps, counters and colourful pill tags | Journeys, people and legends |
+| **Raazdan 3D** | three.js scenes on a shared kit (`three3d/c3d/kit.js`): rigged stick characters, real-material sets, cinematic grade, bloom, depth of field and ambient occlusion, rendered frame by frame in headless Chrome (`three3d/render.mjs`) | Toon-shaded 3D with drawn faces, small word captions and bold number cards | Science and "how is that possible" stories with objects to cut open or zoom into |
+
+**Raazdan 3D quick start**
+```bash
+cd three3d && npm install                     # three, postprocessing, n8ao, puppeteer-core
+# download the rig once: three.js examples/models/gltf/Xbot.glb -> three3d/c3d/assets/rigs/Xbot.glb
+PAGE=c3d/<topic>.html node render.mjs <projectDir> --preview   # stills + brightness and face checks
+PAGE=c3d/<topic>.html node render.mjs <projectDir>             # final MP4 with voice and music
+```
+A project folder needs `script.txt` (voice header + paragraphs) and `narration.wav`. One shot function per paragraph goes in `c3d/<topic>.js`.
+
+The full rules (looks, faces, brightness, script formula, thumbnails) are in `.claude/skills/desi-stickman-shorts/SKILL.md`.
+
+**Credits:**
+- The 3D character rig and post chain come from [claude-3d-animated-shorts](https://github.com/thuann-vn/claude-3d-animated-shorts) (MIT; licence kept in `three3d/c3d/`).
+- The 3D props are from Kenney and KayKit (CC0).
+- Music: Kevin MacLeod (CC BY 4.0).
+
 ## 🧭 Get started
 
 <strong>For results as close as possible to the sample videos, we recommend AI tools with strong coding capabilities, such as Codex or Claude Code.</strong>
