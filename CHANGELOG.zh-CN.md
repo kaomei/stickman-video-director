@@ -2,6 +2,13 @@
 
 [🇺🇸 English](CHANGELOG.md) · [🇨🇳 简体中文](CHANGELOG.zh-CN.md)
 
+## 2026-12-01 — 可选：发布到平台
+
+- 缩略图与发布包之后新增可选参考文档 `publishing-to-platforms.md` 和脚本 `scripts/publish-to-platforms.mjs`，通过第三方服务 Upload-Post 把已确认的视频发布或定时发布到用户自己的 YouTube、TikTok、Instagram 等账号。
+- 仅在用户明确要求发布时使用。先预览将要发送的平台、标题、时间、封面和 AI 生成标注，用户确认后才发送；不加 `--confirm` 时不发送任何内容。
+- 复用发布包已有的标题、描述、标签、封面和置顶评论。API 密钥只放在本地 `.env`；未配置时其他功能不受影响。
+- 结果不确定时只查询同一 `request_id` 的状态，不会自动重发；结果可记录到现有项目检查点的 `platform_publishing`。
+
 ## 2026-11-27 — A5 与 A6 制作指引（v2026.11.27.2）
 
 - A5 沿用第一支定稿样片的人物画法，按不同朝代调整服饰、道具和场景。

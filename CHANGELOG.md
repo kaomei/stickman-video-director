@@ -6,6 +6,13 @@
 >
 > Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
+## 2026-12-01 — Optional publishing to platforms
+
+- Added an optional reference, `publishing-to-platforms.md`, and a script, `scripts/publish-to-platforms.mjs`, after the Thumbnail & Publishing Kit. They publish or schedule an approved video on the user's own YouTube, TikTok, Instagram and other accounts through Upload-Post, a third-party service.
+- Used only when the user explicitly asks to publish. It first previews the platforms, title, time, cover and AI-generated label, and sends only after the user confirms; without `--confirm` nothing is sent.
+- Reuses the kit's titles, description, tags, cover and pinned comment. The API key stays in the local `.env`; without it everything else works as before.
+- When an outcome is uncertain it checks the status of the same `request_id` and never resends on its own. The result can be recorded as `platform_publishing` in the existing project checkpoint.
+
 ## 2026-11-27 — A5 and A6 guidance (v2026.11.27.2)
 
 - A5 uses the approved first sample's character design and adapts clothing, props, and settings to each period.
