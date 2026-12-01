@@ -20,7 +20,7 @@ import { createRequire } from 'module';
 const require = createRequire(new URL('../../../../skills/directing-stickman-videos/package.json', import.meta.url));
 const sharp = require('sharp');
 
-const WORKERS = [['IMAGE_WORKER_URL', 'IMAGE_WORKER_KEY'], ...[2, 3, 4, 5].map(n => [`IMAGE_WORKER_URL_${n}`, `IMAGE_WORKER_KEY_${n}`])]
+const WORKERS = [["IMAGE_WORKER_URL", "IMAGE_WORKER_KEY"], ...[2, 3, 4, 5].map(n => process.env[`IMAGE_WORKER_URL_${n}`] ? [`IMAGE_WORKER_URL_${n}`, `IMAGE_WORKER_KEY_${n}`] : [`IMAGE_WORKER_URL${n}`, `IMAGE_WORKER_KEY${n}`])]
   .filter(([u]) => process.env[u]).map(([u, k]) => ({ base: process.env[u], key: process.env[k] }));
 if (!WORKERS.length) { console.error('Set IMAGE_WORKER_URL (load .env first)'); process.exit(1); }
 let wi = 0;

@@ -10,11 +10,19 @@ Builds on `skills/directing-stickman-videos` (B2 colourful hand-drawn grammar, a
 ## Channels
 | | Raazdan (formerly Desi Stickman) | Rook Survive |
 |---|---|---|
-| Format | 9:16 Short, 1080x1920, 30 fps, 35–55 s | 16:9, 1920x1080, 24 fps, ~6–7 min |
-| Language | Urdu narration, **no subtitles** (big 1–3 word English callouts only) | English narration |
+| Format | 9:16 Short, 1080x1920, 60 fps, 45–70 s | 16:9, 1920x1080, 24 fps, over 8 min (mid-roll ads) |
+| Language | **Simple Hindustani** (understood in Pakistan, India and Bangladesh — see script-framework.md §0) narration, **no subtitles** (big 1–3 word English callouts only) | English narration |
 | Voice | Gemini TTS **Achernar** (soft sweet female — user-approved; Kore sounded angry) | Gemini TTS **Charon** (male) |
 | Hero | round cream head, dot eyes, **green-white scarf** | **Rook**: round white face in olive hood, white gloves, brown backpack |
 | Topics | unique world mysteries / places / history (not average social topics) | fictional survival story built on real survival science; unusual settings |
+
+## ★ DEFAULT METHOD (user, 2026-12-01: "this was the best way to make Shorts")
+Every new Raazdan Short and Rook video is made like `ozone-project/al-jazari/` (Short) and `rook-survive/slot-canyon/` (long):
+1. **Script** in simple Hindustani with the engagement devices in `script-framework.md` §0 (viewer is inside the story, mid-video guess, everyday comparisons). Facts checked, hedged.
+2. **Voice**: Achernar (Raazdan, header copied from the last Short) / locked Charon header (Rook). Check every file for dead air with silencedetect.
+3. **Art = layered AI**: 5–7 EMPTY backgrounds + our hero as AI-drawn pose sprites (master from the reference image → ~10 poses + 2 face close-ups, magenta key) from the Cloudflare workers. The hero acts in poses that swap on the voice beat; he never speaks.
+4. **Code on top** (`lib/layered.mjs` + `lib/motion.mjs`): one shared camera per shot, pose swaps with squash, alive warp, tags/pills, counters, map routes, graphs, diagrams, rising water, whip/fade cuts.
+5. **Gates**: contact sheet of every shot → fix → full render in the background → UPLOAD.md (titles, teaser description + channel line, 15–20 tags, category, pinned comment, thumbnail prompt, schedule).
 
 ## Workflow
 1. **Topic + facts**: pick something visual and little-covered; verify facts (web search). Hedge disputed facts ("kaha jata hai").
@@ -221,3 +229,34 @@ Source skills: `claude-animation-skills/skills/{map-route,graph,minimalistic-gra
 
 ## UPLOAD.md description + tags (user, 2026-11-30)
 Description = (1) a 1–2 line teaser that does NOT give away the ending (Roman Urdu + Urdu script), (2) the fixed channel line: "Raazdan par har roz duniya ke ajeeb raaz, Islami tareekh ke chhupe qissay aur Pakistan ki anokhi baatein, aasaan Urdu mein. 🔍" + its Urdu-script version, (3) credits. Then a **Tags** section: 15–20 comma-separated tags (topic name, "<topic> in Urdu", the Pakistani hook, niche words like Islamic history / Islami tareekh / history in Urdu / Urdu shorts, Raazdan, ajeeb raaz).
+
+## Raazdan hero as AI sprites (user, 2026-12-01: "our stickman inside the AI images, frames, not speaking")
+Example: `ozone-project/al-jazari/render.mjs`. Reference = `ozone-project/Gemini_Generated_Image_4bld494bld494bld.jpg` (hero with the green-white scarf). Master: ref → "FULL BODY, small in frame, arms down, holding nothing, entire background flat magenta #FF00FF" (the ref dominates otherwise: same pose, yellow circle). Then ~10 poses + 2 face close-ups from the master (`sprStyleM`, magenta list). In code: `hero(c, t, [[t0,'h_a'],[t1,'h_b']], x, y, h)` swaps poses on the beat with a 0.18 s squash; alive strip-warp; never lip-sync.
+- `keyOut` now also keys by distance to the corner-sampled background colour (AI "magenta" drifts to dark red-pink and left a box).
+- `.env` may name extra keys `IMAGE_WORKER_URL2`/`IMAGE_WORKER_KEY2` (no underscore); `gen-image.mjs` accepts both. `GEMINI_API_KEY2` = fallback TTS key on 429/failure.
+- Rook long videos: Gemini 2.5 TTS sometimes stops after one paragraph and pads minutes of silence (part 1 was 186 s with 18 s of speech). Always check each part with silencedetect (d=1.5) and regenerate broken parts. Join parts with 0.8 s gaps into `narration.wav` and build `script.txt` (header + all paragraphs) so `L.timeline` can cut per paragraph. Example: `rook-survive/slot-canyon/render.mjs` (37 paragraphs, 74 shots, ~8:13).
+
+## 3D method (three.js) — added 2026-12-01
+Reference look: 3D toon-shaded characters with big round heads and drawn faces (e.g. "Why They Put Tires on a Train" Shorts), warm light, one bold white word caption at the bottom.
+- Engine: `three3d/` (run `npm i` there once: three + puppeteer-core). `comp.html` builds scenes and exposes `setup(data)` + `renderFrame(t)`; `render.mjs <projectDir> [--preview]` serves it, steps headless Chrome frame by frame, pipes screenshots to ffmpeg and mixes voice + music (same pattern as claude-animate-3js / HyperFrames).
+- Kit inside comp.html: `toon()` (3-step MeshToonMaterial), `ol()` inverted-hull outline, `person({scarf,coat,hair,skin})` with face-texture expressions (normal/smile/happy/shock/wow/think) and poses (idle/point/shock/cheer/think/hold/peek), `drive(p,t,track)` pose+squash track, `label()` sprites, snow, pines, rig, strata cross-section, earth cutaway (clipping planes).
+- Hero in 3D = cream sphere head + green/white striped scarf. Never speaks (mouth static).
+- Shots per paragraph via `SHOTS[i](u,d)`; captions are word timings spread by character length.
+- Always run `--preview` first and look at a contact sheet. Watch: vertical 9:16 frames are narrow, so keep the camera ≥12 units from characters; keep labels away from the caption line (y≈1330 px).
+- First video: `ozone-project/kola-hole/`.
+- **v2 (2026-12-01, user-approved direction "improve graphics like Ricks Clips / Timeless moments"):** `three3d/c3d/` uses the MIT engine from thuann-vn/claude-3d-animated-shorts (stickrig.js on the Xbot rig, post.js: ACES grade, bloom, DOF, SMAA, n8ao AO; licence file kept). Scene file `c3d/kola.js` (faces block + pose helpers copied from its main.js). Render: `PAGE=c3d/kola.html node render.mjs <projectDir> [--preview]`. Frames come from `window.frame(t)` (canvas → JPEG), never page screenshots (those cost ~1 s/frame).
+- Reference style: white/cream round heads with drawn deadpan faces, bean bodies, noodle limbs, mittens; PBR sets with real lighting; small 1–3 word captions at 70 % height (Inter Black), Anton cards for numbers.
+- Script formula (story-first): odd act as fact in line 1 → why there → a doubter's funny quoted line → stubborn reply → time passes → twist → science + number + everyday comparison → last line cut mid-sentence to loop.
+- In 9:16 the horizontal view is narrow (about ±11° at fov 38). Keep two-person shots within about 2 m of each other, or pull the camera back. Characters must face the camera side, because faces are decals on the front.
+
+## ★ 3D kit v3 (2026-12-01) — the default for 3D Shorts
+- Full upstream skill copied to `.claude/skills/3d-animated-shorts/` (SKILL.md, engine, tools, references, upstream-2d; MIT). Props copied to `three3d/c3d/assets/props/` (Kenney furniture 141 .glb, KayKit 53 .gltf, CC0). Rig: `c3d/assets/rigs/Xbot.glb`. Fonts: `c3d/film/`.
+- **Engine = `three3d/c3d/kit.js`** (generated by `tools/mkkit.cjs` from Kola v2). It holds the renderer, post chain, LOOKs, faces, cast (`person()`, `makeHero()` with scarf), pose helpers (`place, idle, pointAt, chin, cheer, handsUp, crouch, laughPose, headTurn, arm, leg`), materials (`std, mk, G, noiseTex`), sky (`setSky`), camera (`look, dof, shake`), overlay (`lab, bangAt, cardAt`, small Inter captions, Anton cards) and `run({shots, groups, reset, pre, thumb})`.
+- **A scene file** (`c3d/<topic>.js` + `<topic>.html`) only builds sets and `SHOTS[i](u, d, t)`, one per script paragraph. Example: `c3d/kola.js`.
+- Render: `PAGE=c3d/<topic>.html node render.mjs <projectDir> --preview`. The preview prints **luma per shot** and **face warnings**. Fix everything before the full render.
+
+### Fixes learned from the Kola review (user: "faces off, colours extra light")
+- **Brightness:** the reference channels average luma about 100–130. Snow/white sets ran at 186–202. The kit LOOKs now use exposure about 0.7, contrast 1.2, saturation 1.18 and vignette 0.55, with darker skies. Keep large surfaces mid-grey or blue (snow `#b9c4d1`, walls `#b89f84`), so the white heads stay the brightest thing in frame.
+- **Faces:** faces are decals on the front of the head, so a character turned away shows no face. Turn characters toward the camera (use `yawCam` or a blend between their target and the camera, about 25–45 %) and keep `FACEWARN` empty. The old "calm" face (lid-only eyes) read as blank, so it now uses visible dot eyes. Characters blink automatically (0.12 s every ~3.7 s).
+- **Occlusion:** check that props (pots, caps, desks) don't hide heads. Crouches deeper than 0.2 hide the face behind foreground props.
+- **Thumbnail:** cut `ref_hero.jpg` and `ref_site.jpg` from the video (crop above the captions). Write an AI prompt that uses them as references, and add a two-part hook in Anton text afterwards (white top "...", yellow bottom "...?").

@@ -18,9 +18,13 @@ export const BG = {}, SP = {}, META = {};
 function keyOut(img, mag) {
   const w = img.width, h = img.height, cv = K.createCanvas(w, h), c = cv.getContext('2d'); c.drawImage(img, 0, 0);
   const d = c.getImageData(0, 0, w, h), p = d.data; let x0 = w, y0 = h, x1 = 0, y1 = 0;
+  // sample the real background colour from the 4 corners (AI keys drift: dark/red magenta, yellow-green) and key by distance too
+  const smp = []; for (const [cx, cy] of [[4, 4], [w - 14, 4], [4, h - 14], [w - 14, h - 14]]) for (let yy = 0; yy < 10; yy++) for (let xx = 0; xx < 10; xx++) { const j = ((cy + yy) * w + cx + xx) * 4; smp.push([p[j], p[j + 1], p[j + 2]]); }
+  const BGC = [0, 1, 2].map(k => smp.map(v => v[k]).sort((a, b) => a - b)[smp.length >> 1]);
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
     const i = (y * w + x) * 4, r = p[i], g = p[i + 1], b = p[i + 2], k = mag ? Math.min(r, b) - g : g - Math.max(r, b);
-    const a = k > 70 ? 0 : k < 25 ? 1 : 1 - (k - 25) / 45;
+    const dist = Math.hypot(r - BGC[0], g - BGC[1], b - BGC[2]), ad = dist < 55 ? 0 : dist > 100 ? 1 : (dist - 55) / 45;
+    const a = Math.min(ad, k > 70 ? 0 : k < 25 ? 1 : 1 - (k - 25) / 45);
     if (k > 0) { if (mag) { const m = g + 20; p[i] = Math.min(r, m + 30); p[i + 2] = Math.min(b, m + 30); } else p[i + 1] = Math.max(r, b) + (g - Math.max(r, b)) * .15; }
     p[i + 3] = Math.round(a * 255);
     if (a > .5) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }

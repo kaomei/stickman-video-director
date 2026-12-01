@@ -1,0 +1,17 @@
+{
+  "name": "three3d",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "n8ao": "^2.0.1",
+    "postprocessing": "^6.39.6",
+    "puppeteer-core": "^25.19.0",
+    "three": "^0.170.0"
+  }
+}

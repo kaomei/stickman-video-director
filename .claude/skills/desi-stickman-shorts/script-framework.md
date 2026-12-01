@@ -2,7 +2,46 @@
 
 Sources: our `viral-video-writing` skill (hook-craft, story, retention, writing) + 2026 web research (But/Therefore chains, staircase retention, loop endings, kinetic-type rules). Use for EVERY script.
 
-## 0. Facts sheet first
+## 0. ★ Simple + engaging (user, 2026-12-01: "not engaging; must be easy for Indian and Bangla viewers too") — READ FIRST
+**Audience:** Pakistan, India and Bangladesh. Write the Hindustani everyone knows from films and cricket commentary — not literary Urdu, not shuddh Hindi. If a word needs a dictionary, swap it. Common English words are fine (history, engineer, robot, record, km, plan).
+
+**Word swaps (use the right side):**
+| Avoid | Use |
+|---|---|
+| tareekh, tareekh-daan | history, itihaas → just "history" |
+| maeeshat | paisa, business, bazaar |
+| sakhawat, khairaat | dil khol ke baant diya, daan |
+| ulama | padhe-likhe log, scholars |
+| qazi | judge |
+| gumbad | dome, gol chhat |
+| shahaab-e-saaqib | meteor, aasmaan se gira pathar |
+| khala | space, aasmaan ke paar |
+| gumshuda | khoya hua |
+| mashhoor | famous |
+| taqreeban | lagbhag / kareeb |
+| mumkin | possible, ho sakta hai |
+| haqeeqat | sach |
+| Islami / Muslim | keep — but explain any religious term in 2 words |
+Keep sentences like spoken WhatsApp voice notes: 6–12 words, one idea each.
+
+**Engagement devices (use at least 4 per Short):**
+1. **Put the viewer inside the scene** in line 1–2: "Socho, aap 1206 mein ek mehal mein baithe ho…" / "Imagine karo…".
+2. **A guess with a beat of waiting**: "Andaza lagao, kitne saal? … Baara." Give the viewer 1 s to guess (a pause + a counter on screen).
+3. **Direct "you" lines** every ~15 s: "Aap hote to kya karte?", "Aapke phone mein jitni battery hai, utni bhi nahi thi."
+4. **Everyday comparisons** the whole subcontinent knows: a cricket ground, a train journey (Karachi–Lahore, Delhi–Kolkata), a chai cup, a rickshaw, a phone charger, a wedding crowd.
+5. **Tiny tension, then release**: "Lekin ek problem thi…" (once), then the answer within 5 s.
+6. **Emotion word on one moment**: "Socho uska dil kaisa dhadka hoga." Feel something, not only know something.
+7. **Mid-video open loop**: "Aur sab se ajeeb cheez aakhir mein hai." — and actually pay it off.
+8. **End with a choice, not a fact**: a one-word A/B the viewer can answer instantly ("HAAN ya NAHI", "SONA ya KITAAB").
+**Neighbour hooks:** prefer places/people the whole region shares (Delhi, Lahore, Multan, Dhaka, Bengal, the Indus, the Mughals) so all three countries feel "ye hamari kahani hai". Never make one country look bad.
+
+**Presenting:** the hero REACTS to each beat (shock on the twist, thinking on the guess, cheer on the payoff) — he is the viewer's stand-in. Big pill labels show the key word as it is spoken; a counter or graphic appears on every number.
+
+**Before / after example (Al-Jazari line):**
+- Before: "Usne apni kitaab mein pachaas se zyada mashinen likhin. Har ek ka naqsha, har purza samjha kar."
+- After: "Andaza lagao, us ek aadmi ne kitni machines banayi? … Pachaas se zyada! Aur har ek ka poora naksha, taaki koi bhi bana sake."
+
+## 0b. Facts sheet first
 List every fact + source link. No fact = no line. Disputed facts get "kaha jata hai / reportedly". Never invent numbers.
 
 ## 1. Pick the shape

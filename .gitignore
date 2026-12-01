@@ -23,3 +23,12 @@ rook-survive/**/*.png
 rook-survive/**/*.log
 rook-survive/**/*.request.json
 .imgcache/
+
+# Video project folders stay local (user, 2026-12-02)
+ozone-project/
+rook-survive/
+
+# 3D engine: deps, downloaded rig, local backups
+three3d/node_modules/
+three3d/c3d/assets/rigs/
+three3d/c3d/*.v[0-9].js
