@@ -1,0 +1,13 @@
+{
+  "style": "bright painterly 2D cartoon illustration, dark-brown ink outlines, saturated warm colours, soft purple-blue shadows, warm rim light, vertical composition",
+  "bgStyle": "no text, no letters, no watermark",
+  "seed": 1325, "model": "4b",
+  "bg": {
+    "tangier": "the old walled port town of Tangier in Morocco at dawn, white houses, a minaret, the sea and boats behind, an empty dirt road leading out of the town gate in the lower foreground, no people",
+    "delhi": "a grand 14th-century Delhi sultanate palace court hall with red sandstone arches and carpets, a golden throne in the distance, warm light, empty floor in the foreground, no people",
+    "maldives": "a tropical Maldives island beach in the 14th century, turquoise water, palm trees, a wooden dhow boat on the shore, bright sun, empty sand in the foreground, no people",
+    "china": "a busy medieval Chinese harbour with large junk ships with red sails, pagoda rooftops, lanterns, evening light, empty dock in the foreground, no people",
+    "storm": "a small wooden sailing ship in a violent storm at sea, huge dark waves, lightning, rain, dramatic",
+    "scribe": "an old scholar in a turban writing in a big manuscript book with a reed pen by an oil lamp at night, cosy room with shelves of old books, warm glow"
+  }
+}

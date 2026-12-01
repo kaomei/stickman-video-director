@@ -197,4 +197,27 @@ Example: `ozone-project/snake-island/render_code.mjs` (Snake Island, 16 shots, 7
 - Preview without a voice: the script falls back to placeholder 3.2 s shots so the art can be checked while waiting for the TTS limit.
 
 ## Topic check before writing (user, 2026-11-30: "I already covered that")
-The RSS feed shows only the latest 15 videos. Before choosing a topic, fetch BOTH channel tabs (`/shorts` and `/videos`) and read every title. Already covered (2026-11-30): Socotra blood trees, Point Nemo, Lake Natron, Oymyakon, Derinkuyu, Darvaza, Kawah Ijen blue fire, Khewra pink salt, a 5,000-year-old Pakistani city, Fatima al-Fihri, Snake Island, Hachiko, Rolex, Lamborghini/tractor, Sialkot football, Yamaguchi, Arfa Karim, Bikila, Europe boat dream, cigarettes, degree vs abbu's phone, the 12-hour driver, Sheru Bhai.
+The RSS feed shows only the latest 15 videos. Before choosing a topic, fetch BOTH channel tabs (`/shorts` and `/videos`) and read every title. Already covered (2026-11-30): Socotra blood trees, Point Nemo, Lake Natron, Oymyakon, Derinkuyu, Darvaza, Kawah Ijen blue fire, Khewra pink salt, a 5,000-year-old Pakistani city, Fatima al-Fihri, Snake Island, Hachiko, Rolex, Lamborghini/tractor, Sialkot football, Yamaguchi, Arfa Karim, Bikila, Europe boat dream, cigarettes, degree vs abbu's phone, the 12-hour driver, Sheru Bhai. Made since then (do not repeat): Waitomo glowworm cave, Eye of the Sahara (Richat), Mansa Musa's Hajj.
+
+## Human-sounding scripts, not AI slop (user, 2026-11-30: "it feels a little like AI slop")
+Research summary (YouTube renamed "repetitious" to **"inauthentic content"** on 2025-07-15: mass-produced, template-like videos with only the place name changed lose monetisation). Each Short must vary the hook type, the structure, the person at the centre and the visual devices.
+- **No label lines** ("Ye hai X ka Y"). Name the thing inside a sentence. **"Lekin" at most once** per script.
+- **Open with a moment, not a mystery voice:** a year, a place, a person doing something ("Saal 1324. Cairo ke bazaar mein ek mehmaan aaya…"). No "kya aap jaante hain".
+- **A person at the centre** (a king, an astronaut, a nomad), not just a place.
+- **Not every line is a cliffhanger:** 2–3 re-hooks per minute; let other lines breathe.
+- **Relatable numbers:** "chaar hazaar kilometer, Karachi se Dhaka jitna". Never a bare number.
+- **One opinion or aside** in the narrator's voice ("Mujhe sab se achhi baat ye lagti hai…"). One small joke at most.
+- **Vary the rhythm:** a long line, then a two-word line ("Sach mein, sirf sona."). Lines under ~14 words.
+- **Payoff at 70–80 %**, then a one-word comment ask that follows from the story. No moral lecture, no "hairat angez".
+- **Visual every 2–3 s matched to the noun being spoken.** Write the last line first so the ending loops to the hook.
+
+## lib/motion.mjs — ported from claude-animation-skills (2026-11-30). Use for maps, graphs, labels, walking.
+Source skills: `claude-animation-skills/skills/{map-route,graph,minimalistic-graphics,kurzgesagt,stick-figure}`.
+- **Map route:** `makePath(points, r, step)` rounds corners and resamples evenly (constant marker speed). `route(c, P, p, t)` draws a white casing + accent line revealed to p, with a pulsing head marker (1.6 Hz). `pinDrop(c, x, y, t, t0)` falls, bounces once and squashes (volume-preserving). `card()` is the white ETA/destination card (title = live distance counter, subtitle = relatable comparison). `placeLabel()` has a white halo. Camera starts zoomed on the head (z≈1.6) and pulls back to the overview by ~85 %.
+- **Graph:** `graph(c, box, values, vmax, p, t, {tEnd})` = Catmull-Rom line reveal, tip dot with a cut-out ring, landing halo + dotted drop line. `counter()` for one big number that snaps to the final value. Taste: one line, one number, no clutter.
+- **Labels:** `tag()` = kurzgesagt pill, pops with back.out(2.2) and keeps a small hand-placed tilt (−3° / +4°). Use pills for names and key facts instead of plain titles sometimes, so videos don't all look the same.
+- **Motion feel:** `kf()` keyframes; `walk(t)` + `walkBob(t)` give the hero a proper walk (knee bends only on the forward swing); `punch()` 3.5 % payoff pulse; `burst()` / `sparkle()` for coins and sparkles. Anticipation 0.05 s, stagger 0.03–0.29 s, labels trail their object by 0.2 s, hold the payoff ~1 s, the hero never stands still (bob, sway, blink).
+- **Hybrid art (default when the worker has quota):** 5–7 AI backgrounds from the Cloudflare worker (no people needed), and everything that moves or explains — hero, crowd, map, graph, tags, coins — drawn in code. Example: `ozone-project/mansa-musa/render.mjs`.
+
+## UPLOAD.md description + tags (user, 2026-11-30)
+Description = (1) a 1–2 line teaser that does NOT give away the ending (Roman Urdu + Urdu script), (2) the fixed channel line: "Raazdan par har roz duniya ke ajeeb raaz, Islami tareekh ke chhupe qissay aur Pakistan ki anokhi baatein, aasaan Urdu mein. 🔍" + its Urdu-script version, (3) credits. Then a **Tags** section: 15–20 comma-separated tags (topic name, "<topic> in Urdu", the Pakistani hook, niche words like Islamic history / Islami tareekh / history in Urdu / Urdu shorts, Raazdan, ajeeb raaz).

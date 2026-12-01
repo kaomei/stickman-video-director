@@ -22,3 +22,4 @@ rook-survive/**/*.jpg
 rook-survive/**/*.png
 rook-survive/**/*.log
 rook-survive/**/*.request.json
+.imgcache/
