@@ -38,3 +38,5 @@ When file access exists, save the cover and a `publishing/metadata.md` containin
 In an existing project checkpoint, record `publishing_kit` with offer status (offered/accepted/declined/deferred), publishing language, style/reference identities, actual image tool/job IDs, completed artifact paths and pending checks. Use scoped fingerprints where available: a script/title change need not regenerate unchanged art; a cover revision never rerenders the film. If a job's outcome is unknown, inspect the job and saved artifact before retrying. Do not create a second state system in a plain conversation.
 
 Summarize the real result: image generated or blocked/text-only, five titles, description/tags, one comment, and checklist with unresolved items. Delivery is not automatic publication. A missing image tool must not prevent delivery of the approved video or the completed text pack; offer no new unrelated work.
+
+If the user later explicitly asks to publish or schedule the approved video on their accounts, follow [optional publishing to platforms](publishing-to-platforms.md). Do not offer it as part of the kit.
