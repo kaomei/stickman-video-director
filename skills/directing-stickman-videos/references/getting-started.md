@@ -2,6 +2,10 @@
 
 ## Installation handoff and first invocation
 
+**B9 selection:** honor B9 / 白板图解风 / Whiteboard Animation directly and load [its guide](b9-live-sketch.md), [acceptance](b9-live-sketch-acceptance.md) and [approved references](../assets/b9/reference-index.json). It uses project-local code to author editable strokes; do not advertise a shared `--style B9` command or a portable generic renderer. Reuse supplied choices and explain specific execution gaps without redirecting to B1 or requiring an extra test-film approval.
+
+**B9 scope:** use the established V29/V30 effect and B9's internal process calibration plus independent six-gate review within the authorized work. Do not add another mandatory sample-approval stage or run the shared `approve` command. Reuse valid approvals and accepted assets for a local revision; review its affected range and joins. The sample-first steps below apply to the other B styles. Script, scope and cost changes still need their corresponding authorization.
+
 **B8 selection:** when the user names [B8 · 希腊神话风](b8-greek-mythology.md), honor it directly and load its [approved default standard](b8-approved-standard.md) plus bundled drawing/motion references. Do not send the user back to a catalog, ask them to restate the drawing style, or fall back to B1. Its [installed workflow](b8-installed-workflow.md) provides shared `init --style B8`, a dedicated whole-cel renderer, a portable approved replay, drawing prompts and proposal/keypose boards. Author and review story-specific artwork; bundled examples do not approve a new story. Confirm the story/cast/shot proposal, reusing known choices and valid approvals. This does not change any other style.
 
 If installation fails while cloning the repository, follow [installation troubleshooting](installation-troubleshooting.md) before continuing the handoff.

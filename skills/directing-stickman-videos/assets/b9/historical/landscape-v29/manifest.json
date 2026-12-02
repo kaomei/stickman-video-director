@@ -1,0 +1,126 @@
+{
+  "version": "V29",
+  "status": "user_approved",
+  "scope": "Key-action Foley addition, including deep breath",
+  "video": "source-project/outputs/battery-recharge/key-action-sfx-v29/battery-recharge-key-action-sfx-v29.mp4",
+  "preview": "source-project/outputs/battery-recharge/key-action-sfx-v29/breath-and-phone-preview-v29.mp4",
+  "folder": "source-project/outputs/battery-recharge/key-action-sfx-v29",
+  "baseline": "source-project/outputs/battery-recharge/full-acceptance-v28/battery-recharge-full-acceptance-v28.mp4",
+  "created_at": "2026-11-13T05:30:27.228855+00:00",
+  "user_acceptance": {
+    "status": "approved",
+    "user_quote": "挺好的，很完美很喜欢，下一步怎么做",
+    "scope": "Current complete V29 delivery, including preserved V28 drawing/captions/Brian/music and V29 key-action audio.",
+    "video_sha256": "fafa6a72c4ee2d8f45a86a536c027b339a0b7f97caf40fd83f75c282aef9e6c2",
+    "recorded_at": "2026-11-13T05:35:10.699823+00:00",
+    "not_a_claim": "No claim of exact1:1 equivalence to reference or permission to publish."
+  },
+  "files": {
+    "added-events.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/added-events.json",
+      "bytes": 1876,
+      "sha256": "55a413ec600ca5e30fb741a20acac7330b80be695b4aba8404e798e5575d1445"
+    },
+    "added-key-action-stem.wav": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/added-key-action-stem.wav",
+      "bytes": 14028102,
+      "sha256": "08ddb849b893b63caae4f314fb96b6351381b1af922e6bcb69972e53862d89f9"
+    },
+    "audio-contract.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/audio-contract.json",
+      "bytes": 837,
+      "sha256": "b9f1fe49d293ef2ac3825e6278de111f88e454648b4a4da67a0405d4fe11162e"
+    },
+    "audio-master.wav": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/audio-master.wav",
+      "bytes": 14028102,
+      "sha256": "59d130abed5318860e1e9de7fdba2097039b303595609f0f817c39a63720c60f"
+    },
+    "audio-qc.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/audio-qc.json",
+      "bytes": 4009,
+      "sha256": "1a125afd459ee5353ccb44cc8a843759ff545e370980a050ab16bddd56e0fa88"
+    },
+    "battery-recharge-key-action-sfx-v29.mp4": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/battery-recharge-key-action-sfx-v29.mp4",
+      "bytes": 1647011,
+      "sha256": "fafa6a72c4ee2d8f45a86a536c027b339a0b7f97caf40fd83f75c282aef9e6c2"
+    },
+    "breath-and-phone-preview-v29.mp4": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/breath-and-phone-preview-v29.mp4",
+      "bytes": 297683,
+      "sha256": "9d45c5605451fbc838242f9a685accc5de922b5380602304813606c99fe9806d"
+    },
+    "caption-layout.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/caption-layout.json",
+      "bytes": 15357,
+      "sha256": "a861372ade0b0c4c6c7ff383b5393a238bcf5944ea9ad18a46c20ea299918463"
+    },
+    "captions-en.srt": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/captions-en.srt",
+      "bytes": 1439,
+      "sha256": "15c4bcb8dcbf869d902e16bb2a37e99de46066de8e4166072b5a55c6d361e199"
+    },
+    "effects-stem.wav": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/effects-stem.wav",
+      "bytes": 14028102,
+      "sha256": "3832d02635df64d72352acc5c232a2f346bf882f74815dd51ffdccf7b1a05dd8"
+    },
+    "inherited-v28-acceptance-review.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/inherited-v28-acceptance-review.json",
+      "bytes": 144972,
+      "sha256": "90f7d25b05f20d0bfc9cfcbb28f632e9873f05ed013b94bb1b0e8a580faf4115"
+    },
+    "inherited-v28-验收说明.md": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/inherited-v28-验收说明.md",
+      "bytes": 1413,
+      "sha256": "5848c86d72197bc23551851000bafde5cf61070e60e35799b6d3f0a9fd9a6947"
+    },
+    "music-stem.wav": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/music-stem.wav",
+      "bytes": 14028102,
+      "sha256": "52ca2073d3a1c3aa243f2913a0a01e3c19592d2da82e34fa82b7621809ba5cc5"
+    },
+    "narration-en.txt": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/narration-en.txt",
+      "bytes": 673,
+      "sha256": "65c393eb124dc1b59c5d9989eceb7c425dcacccf5ece0c316b1e60c7acce3d69"
+    },
+    "narration-en.wav": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/narration-en.wav",
+      "bytes": 14028102,
+      "sha256": "07e95b483898550020e15e900191eda3028761afa12cc235eb7f57a4c53b05f1"
+    },
+    "pen-events.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/pen-events.json",
+      "bytes": 548557,
+      "sha256": "3379f1a59681f36fa86ff97c334b4102c4b1ca08f8ef8c5002068e8d3492531f"
+    },
+    "sound-credits.md": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/sound-credits.md",
+      "bytes": 1057,
+      "sha256": "0e393bbe10e880f668e1a5cdb0368643f0dce10e52c3aa90944bde89acf166dc"
+    },
+    "source-ledger.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/source-ledger.json",
+      "bytes": 2930,
+      "sha256": "e42b8ae43e8dd56bd0efbac22f95e4fe6398e2d1afdd73391d52a56c27abb426"
+    },
+    "spotting-list.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/spotting-list.json",
+      "bytes": 5023,
+      "sha256": "7665b49b8f732bf3110ebdfb2d060725eab10ffe4d218c3aba3ee48a5ad474d3"
+    },
+    "timeline.json": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/timeline.json",
+      "bytes": 31095,
+      "sha256": "2935cc14e26c2cb1d661ad2b80a25c32c60281f53a9613916b8558870d70ebc2"
+    },
+    "修改说明.md": {
+      "path": "source-project/outputs/battery-recharge/key-action-sfx-v29/修改说明.md",
+      "bytes": 724,
+      "sha256": "3f044de1c2230dac1bac96666da33854f29774fa8484ec373eafae0becdc42a0"
+    }
+  },
+  "approved_at": "2026-11-13T05:35:10.699823+00:00"
+}

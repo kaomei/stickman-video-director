@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
-대본·내레이션·자막·사운드까지 한 번에 · 검증된 17가지 스타일 · Claude Code, Codex 등 지원
+대본·내레이션·자막·사운드까지 한 번에 · 검증된 18가지 스타일 · Claude Code, Codex 등 지원
 
 💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상
 
@@ -124,7 +124,12 @@
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -662,9 +667,39 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: 곧 공개…
+### B9: Whiteboard Animation
+
+설명에 맞춰 생각이 그림으로 완성됩니다. 이 화풍은 YouTube [@abettermind](https://www.youtube.com/@abettermind)(**구독자 약 4만 명**)에서 영감을 받았습니다. 스틱맨, 사물, 화살표와 글자를 한 획씩 더하고, 선택·글자 수정·이동·정렬 과정을 읽기 쉽게 보여 주며 하나의 도해를 만듭니다.
+
+- **화면의 특징**: 깨끗한 흰 바탕, 가는 검은 손그림 선, 절제된 강조색과 회색 손글씨 한 줄 자막. 인물과 사물의 필치를 통일합니다.
+- **도해를 전개하는 방식**: 기존 그림에 새 획을 더해 행동, 비교와 인과관계를 설명합니다. 편집 동작에는 목적을 부여하고 가로·세로 화면마다 구도를 새로 설계합니다.
+- **추천 콘텐츠**: 지식 설명, 심리와 일상 습관, 단계별 절차, 비교, 그림으로 보여 주면 이해하기 쉬운 개념.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">샘플 1: 가짜 충전</th>
+    <th width="50%" align="center">샘플 2: 인생의 Ctrl+Z 버튼</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="샘플 1: 가짜 충전" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="샘플 2: 인생의 Ctrl+Z 버튼" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">한 획씩 쌓이는 도해 · 핵심 동작 효과음</td>
+    <td align="center">한 획씩 그리기 · 선택, 드래그, 정렬</td>
+  </tr>
+</table>
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: 곧 공개…
 
 새로운 Code Engine 스타일과 코드 애니메이션을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
 

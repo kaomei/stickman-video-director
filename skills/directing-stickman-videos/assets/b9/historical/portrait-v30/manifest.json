@@ -1,0 +1,56 @@
+{
+  "version": "V30",
+  "status": "approved",
+  "created_at": "2026-11-13T05:49:15.638148+00:00",
+  "request": "看看竖版的效果",
+  "video": "source-project/outputs/battery-recharge/portrait-v30/battery-recharge-portrait-v30.mp4",
+  "sha256": "7285205dda3ce9f894a70564941a092fd69068f879e1d64e23a27086467b3d50",
+  "folder": "source-project/outputs/battery-recharge/portrait-v30",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "frames": 1169,
+  "duration_seconds": 48.708333,
+  "baseline": {
+    "version": "V29",
+    "video": "source-project/outputs/battery-recharge/key-action-sfx-v29/battery-recharge-key-action-sfx-v29.mp4",
+    "sha256": "fafa6a72c4ee2d8f45a86a536c027b339a0b7f97caf40fd83f75c282aef9e6c2",
+    "user_approved": true
+  },
+  "adaptation": {
+    "method": "Native editable-geometry reflow and rerasterization; no finished-video crop",
+    "changes": [
+      "Vertical arrangement of diagrams, arrows and current-scene components",
+      "Width-driven semantic reflow to 32 single-line gray handwritten captions"
+    ],
+    "preserved": [
+      "Authored event timings and pen pace",
+      "Pen treatment, white canvas and ending content",
+      "English wording and complete approved audio"
+    ]
+  },
+  "audio": {
+    "exact_packet_copy_from_v29": true,
+    "packet_payload_sha256": "676596639f1b632efab63888478b47f6a7cb19e6fe54789ead9985e7b969fcf9",
+    "approved_audio_assets_directory": "source-project/outputs/battery-recharge/key-action-sfx-v29"
+  },
+  "files": {
+    "poster": "source-project/outputs/battery-recharge/portrait-v30/poster.jpg",
+    "last_frame": "source-project/outputs/battery-recharge/portrait-v30/last-frame.jpg",
+    "captions": "source-project/outputs/battery-recharge/portrait-v30/captions-en.srt",
+    "caption_layout": "source-project/outputs/battery-recharge/portrait-v30/caption-layout.json",
+    "layout_spec": "source-project/outputs/battery-recharge/portrait-v30/layout-spec.json",
+    "technical_qc": "source-project/outputs/battery-recharge/portrait-v30/technical-qc.json",
+    "acceptance_review": "source-project/outputs/battery-recharge/portrait-v30/acceptance-review.json"
+  },
+  "source_renderer": "source-project/work/battery-portrait-v30/render.py",
+  "review_artifacts": "source-project/work/battery-portrait-v30/encoded-process/manifest.json",
+  "user_acceptance": {
+    "status": "approved",
+    "user_quote": "可以的",
+    "scope": "V30 complete native 9:16 video as delivered, including portrait composition, subtitle reflow and preserved approved audio.",
+    "video_sha256": "7285205dda3ce9f894a70564941a092fd69068f879e1d64e23a27086467b3d50",
+    "recorded_at": "2026-11-13T05:50:31.604008+00:00"
+  },
+  "updated_at": "2026-11-13T05:50:31.604008+00:00"
+}

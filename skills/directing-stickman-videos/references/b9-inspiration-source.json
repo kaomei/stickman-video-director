@@ -1,0 +1,14 @@
+{
+  "schema": "b9-inspiration-source/1",
+  "scope": "Historical visual-style attribution for the B9 README introductions; no ownership, endorsement or media license claim.",
+  "recorded_at": "2026-11-14T11:33:32.169803+00:00",
+  "source": {
+    "url": "https://www.youtube.com/@abettermind",
+    "channel": "A Better Mind",
+    "public_subscriber_display": "3.99万位订阅者",
+    "public_video_count": "33",
+    "checked_date": "2026-11-14",
+    "verification": "YouTube channel header observed directly via browser accessibility state",
+    "rounding": "README counts are approximate, reflecting the precision of the public display"
+  }
+}

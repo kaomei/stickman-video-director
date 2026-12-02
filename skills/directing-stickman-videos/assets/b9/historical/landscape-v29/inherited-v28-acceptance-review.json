@@ -1,0 +1,4103 @@
+{
+  "template_only": false,
+  "standard": "source-project/docs/drawing-acceptance.md",
+  "status": "ready_for_user_review",
+  "version": "V28",
+  "created_at": "2026-11-13T04:48:34.883970+00:00",
+  "scope_seconds": [
+    0,
+    48.708333333333
+  ],
+  "baseline_video": "source-project/outputs/battery-recharge/rich-continuous-ending-v27/battery-recharge-rich-continuous-ending-v27.mp4",
+  "output_video": "source-project/outputs/battery-recharge/full-acceptance-v28/battery-recharge-full-acceptance-v28.mp4",
+  "output_sha256": "143aa78c58730529b2d5e1c05092d914cb09dc89c37b863c51f85490ae001e30",
+  "reference_anchors": [
+    {
+      "video": "videoplayback.mp4",
+      "time_seconds": [
+        20,
+        32
+      ],
+      "method": "288 consecutive encoded frames viewed, not just end images",
+      "evidence": [
+        "source-project/work/battery-full-acceptance-v28/reference-20-32-frames/frames-0480-0527.jpg",
+        "source-project/work/battery-full-acceptance-v28/reference-20-32-frames/frames-0528-0575.jpg",
+        "source-project/work/battery-full-acceptance-v28/reference-20-32-frames/frames-0576-0623.jpg",
+        "source-project/work/battery-full-acceptance-v28/reference-20-32-frames/frames-0624-0671.jpg",
+        "source-project/work/battery-full-acceptance-v28/reference-20-32-frames/frames-0672-0719.jpg",
+        "source-project/work/battery-full-acceptance-v28/reference-20-32-frames/frames-0720-0767.jpg"
+      ],
+      "observed": "文字/标记逐步补充；新画方框停笔校直；对当前组件套索、重排并改文字。操作有解释用途。"
+    },
+    {
+      "time_seconds": [
+        20,
+        60
+      ],
+      "method": "Context locator only; not evidence of continuous playback",
+      "evidence": "source-project/work/battery-reference-operation-v19/reference20-60-context.jpg",
+      "observed": "关系箭头、标签、前后状态和当前图编辑共同建立解释图，而不是逐个孤立图标快切。"
+    },
+    {
+      "video": "source-project/outputs/battery-recharge/full-acceptance-v28/battery-recharge-full-acceptance-v28.mp4",
+      "time_seconds": [
+        0,
+        15.96
+      ],
+      "evidence": "source-project/outputs/battery-recharge/full-acceptance-v28/pen-and-character-comparison.png",
+      "observed": "已确认前段用于校准人物身份、粗圆端笔形与逐笔递进；V28保留其全部编码画面。"
+    }
+  ],
+  "preserved_assets_and_prior_checks": [
+    {
+      "version": "V28",
+      "status": "pass",
+      "created_at": "2026-11-13T04:43:55.235169+00:00",
+      "source": "source-project/outputs/battery-recharge/rich-continuous-ending-v27/battery-recharge-rich-continuous-ending-v27.mp4",
+      "video": "source-project/outputs/battery-recharge/full-acceptance-v28/battery-recharge-full-acceptance-v28.mp4",
+      "fps": 24,
+      "frames": 1169,
+      "duration_seconds": 48.708333333333,
+      "modified_frames": [
+        782,
+        1016
+      ],
+      "modified_seconds": [
+        32.583333333333336,
+        42.375
+      ],
+      "preserved_decoded_frame_ranges_exact": [
+        [
+          0,
+          781
+        ],
+        [
+          1017,
+          1168
+        ]
+      ],
+      "preserved_decoded_frame_count": 934,
+      "audio_packet_exact": true,
+      "audio_packet_sha256": "SHA256=6145dd297e63a7327f6b30731bc2d1e9a4b48a65d8569ba88c5ec7ad7f6c82d0",
+      "unchanged_assets": {
+        "narration-en.wav": {
+          "sha256": "07e95b483898550020e15e900191eda3028761afa12cc235eb7f57a4c53b05f1",
+          "exact": true
+        },
+        "narration-en.txt": {
+          "sha256": "65c393eb124dc1b59c5d9989eceb7c425dcacccf5ece0c316b1e60c7acce3d69",
+          "exact": true
+        },
+        "music-stem.wav": {
+          "sha256": "52ca2073d3a1c3aa243f2913a0a01e3c19592d2da82e34fa82b7621809ba5cc5",
+          "exact": true
+        },
+        "effects-stem.wav": {
+          "sha256": "ca81b1d73e735879f516d1e20e7364262d0b9d7a289094de1475cd8707fbf591",
+          "exact": true
+        },
+        "audio-master.wav": {
+          "sha256": "6257ae290bd9cf33c75db510756450903a9ea500bd25bebae4db88de563617fa",
+          "exact": true
+        },
+        "captions-en.srt": {
+          "sha256": "15c4bcb8dcbf869d902e16bb2a37e99de46066de8e4166072b5a55c6d361e199",
+          "exact": true
+        },
+        "caption-layout.json": {
+          "sha256": "a861372ade0b0c4c6c7ff383b5393a238bcf5944ea9ad18a46c20ea299918463",
+          "exact": true
+        },
+        "sound-credits.md": {
+          "sha256": "e4059cfbc65b70d06801d6b66bdd6eefff67d086acba8a56e702e3836cdd56d6",
+          "exact": true
+        },
+        "source-ledger.json": {
+          "sha256": "932287e9d8bfb52c8e7140220de5996eef68836726c2b4a732b57da5c6cb40fd",
+          "exact": true
+        },
+        "audio-contract.json": {
+          "sha256": "484b05a8bb8e2eea29a9207ca2af82ec403b3b8f1cc8ebca86e79df1f4f942cf",
+          "exact": true
+        },
+        "inherited-v23-audio-qc.json": {
+          "sha256": "45c29dfe6ff170e523a264012cffa01b6047cc8b392fe6420c728fd79b13b7cc",
+          "exact": true
+        }
+      },
+      "copied_ending_evidence": "continuous-ink-audit.json copied exactly from V27; all152 encoded ending frames exact",
+      "new_complete_nonletter_strokes_matching_any_V27_scene": {
+        "forced-input-into-depleted-brain": 0,
+        "current-screen-pause-and-whole-person-breath": 0
+      },
+      "full_decode": "pass",
+      "new_voice_generation": 0,
+      "new_audio_events": 0,
+      "paid_calls": 0,
+      "new_uploads": 0,
+      "visual_acceptance_report": "source-project/outputs/battery-recharge/full-acceptance-v28/acceptance-review.json",
+      "review_completed_at": "2026-11-13T04:48:34.883970+00:00"
+    },
+    {
+      "cue_list_exact": true,
+      "frames_checked": 235,
+      "source_assets_exact": true,
+      "min_encoded_caption_shape_jaccard": 0.9927650915668098,
+      "max_mean_abs_rgb": 0.16022135416666666,
+      "note": "Small compression differences allowed; original caption font layers, semantic wording and timings are unchanged.",
+      "frames": [
+        {
+          "frame": 782,
+          "time": 32.583333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.16022135416666666
+        },
+        {
+          "frame": 783,
+          "time": 32.625,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1579235600490196
+        },
+        {
+          "frame": 784,
+          "time": 32.666666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 785,
+          "time": 32.708333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 786,
+          "time": 32.75,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 787,
+          "time": 32.791666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 788,
+          "time": 32.833333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 789,
+          "time": 32.875,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 790,
+          "time": 32.916666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 791,
+          "time": 32.958333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 792,
+          "time": 33.0,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 793,
+          "time": 33.041666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 794,
+          "time": 33.083333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 795,
+          "time": 33.125,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 796,
+          "time": 33.166666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.15769761029411763
+        },
+        {
+          "frame": 797,
+          "time": 33.208333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 798,
+          "time": 33.25,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.15769761029411763
+        },
+        {
+          "frame": 799,
+          "time": 33.291666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.15769761029411763
+        },
+        {
+          "frame": 800,
+          "time": 33.333333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.15769761029411763
+        },
+        {
+          "frame": 801,
+          "time": 33.375,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 802,
+          "time": 33.416666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577205882352941
+        },
+        {
+          "frame": 803,
+          "time": 33.458333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 804,
+          "time": 33.5,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577205882352941
+        },
+        {
+          "frame": 805,
+          "time": 33.541666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 806,
+          "time": 33.583333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 807,
+          "time": 33.625,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 808,
+          "time": 33.666666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 809,
+          "time": 33.708333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 810,
+          "time": 33.75,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 811,
+          "time": 33.791666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 812,
+          "time": 33.833333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 813,
+          "time": 33.875,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 814,
+          "time": 33.916666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 815,
+          "time": 33.958333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 816,
+          "time": 34.0,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 817,
+          "time": 34.041666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 818,
+          "time": 34.083333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 819,
+          "time": 34.125,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 820,
+          "time": 34.166666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 821,
+          "time": 34.208333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 822,
+          "time": 34.25,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 823,
+          "time": 34.291666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 824,
+          "time": 34.333333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 825,
+          "time": 34.375,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 826,
+          "time": 34.416666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 827,
+          "time": 34.458333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 828,
+          "time": 34.5,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 829,
+          "time": 34.541666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 830,
+          "time": 34.583333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 831,
+          "time": 34.625,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 832,
+          "time": 34.666666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 833,
+          "time": 34.708333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 834,
+          "time": 34.75,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 835,
+          "time": 34.791666666666664,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 836,
+          "time": 34.833333333333336,
+          "shape_jaccard": 0.9927650915668098,
+          "mean_abs_rgb": 0.1577090992647059
+        },
+        {
+          "frame": 837,
+          "time": 34.875,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 838,
+          "time": 34.916666666666664,
+          "shape_jaccard": 0.9972426470588235,
+          "mean_abs_rgb": 0.05848268995098039
+        },
+        {
+          "frame": 839,
+          "time": 34.958333333333336,
+          "shape_jaccard": 0.9972426470588235,
+          "mean_abs_rgb": 0.05796951593137255
+        },
+        {
+          "frame": 840,
+          "time": 35.0,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05873544730392157
+        },
+        {
+          "frame": 841,
+          "time": 35.041666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05817248774509804
+        },
+        {
+          "frame": 842,
+          "time": 35.083333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05818397671568627
+        },
+        {
+          "frame": 843,
+          "time": 35.125,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 844,
+          "time": 35.166666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 845,
+          "time": 35.208333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 846,
+          "time": 35.25,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 847,
+          "time": 35.291666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 848,
+          "time": 35.333333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 849,
+          "time": 35.375,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 850,
+          "time": 35.416666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 851,
+          "time": 35.458333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 852,
+          "time": 35.5,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 853,
+          "time": 35.541666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 854,
+          "time": 35.583333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 855,
+          "time": 35.625,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 856,
+          "time": 35.666666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 857,
+          "time": 35.708333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 858,
+          "time": 35.75,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 859,
+          "time": 35.791666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 860,
+          "time": 35.833333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 861,
+          "time": 35.875,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 862,
+          "time": 35.916666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 863,
+          "time": 35.958333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 864,
+          "time": 36.0,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 865,
+          "time": 36.041666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 866,
+          "time": 36.083333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 867,
+          "time": 36.125,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 868,
+          "time": 36.166666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 869,
+          "time": 36.208333333333336,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 870,
+          "time": 36.25,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 871,
+          "time": 36.291666666666664,
+          "shape_jaccard": 0.9963235294117647,
+          "mean_abs_rgb": 0.05806525735294118
+        },
+        {
+          "frame": 872,
+          "time": 36.333333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 873,
+          "time": 36.375,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 874,
+          "time": 36.416666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 875,
+          "time": 36.458333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 876,
+          "time": 36.5,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 877,
+          "time": 36.541666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 878,
+          "time": 36.583333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 879,
+          "time": 36.625,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 880,
+          "time": 36.666666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 881,
+          "time": 36.708333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 882,
+          "time": 36.75,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 883,
+          "time": 36.791666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 884,
+          "time": 36.833333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 885,
+          "time": 36.875,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 886,
+          "time": 36.916666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 1.1488970588235294e-05
+        },
+        {
+          "frame": 887,
+          "time": 36.958333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008003982843137255
+        },
+        {
+          "frame": 888,
+          "time": 37.0,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008003982843137255
+        },
+        {
+          "frame": 889,
+          "time": 37.041666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008348651960784313
+        },
+        {
+          "frame": 890,
+          "time": 37.083333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008118872549019608
+        },
+        {
+          "frame": 891,
+          "time": 37.125,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008003982843137255
+        },
+        {
+          "frame": 892,
+          "time": 37.166666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008003982843137255
+        },
+        {
+          "frame": 893,
+          "time": 37.208333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008003982843137255
+        },
+        {
+          "frame": 894,
+          "time": 37.25,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008003982843137255
+        },
+        {
+          "frame": 895,
+          "time": 37.291666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008003982843137255
+        },
+        {
+          "frame": 896,
+          "time": 37.333333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0009076286764705883
+        },
+        {
+          "frame": 897,
+          "time": 37.375,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 898,
+          "time": 37.416666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0009191176470588235
+        },
+        {
+          "frame": 899,
+          "time": 37.458333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0009420955882352941
+        },
+        {
+          "frame": 900,
+          "time": 37.5,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0009191176470588235
+        },
+        {
+          "frame": 901,
+          "time": 37.541666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 902,
+          "time": 37.583333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 903,
+          "time": 37.625,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 904,
+          "time": 37.666666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 905,
+          "time": 37.708333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 906,
+          "time": 37.75,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 907,
+          "time": 37.791666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 908,
+          "time": 37.833333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 909,
+          "time": 37.875,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 910,
+          "time": 37.916666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 911,
+          "time": 37.958333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 912,
+          "time": 38.0,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 913,
+          "time": 38.041666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 914,
+          "time": 38.083333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 915,
+          "time": 38.125,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 916,
+          "time": 38.166666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 917,
+          "time": 38.208333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008425245098039216
+        },
+        {
+          "frame": 918,
+          "time": 38.25,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 919,
+          "time": 38.291666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0009229473039215686
+        },
+        {
+          "frame": 920,
+          "time": 38.333333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 921,
+          "time": 38.375,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 922,
+          "time": 38.416666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0009880514705882353
+        },
+        {
+          "frame": 923,
+          "time": 38.458333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 924,
+          "time": 38.5,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 925,
+          "time": 38.541666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0009114583333333333
+        },
+        {
+          "frame": 926,
+          "time": 38.583333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008923100490196078
+        },
+        {
+          "frame": 927,
+          "time": 38.625,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 928,
+          "time": 38.666666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0010493259803921568
+        },
+        {
+          "frame": 929,
+          "time": 38.708333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008655024509803921
+        },
+        {
+          "frame": 930,
+          "time": 38.75,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 931,
+          "time": 38.791666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 932,
+          "time": 38.833333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008310355392156862
+        },
+        {
+          "frame": 933,
+          "time": 38.875,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008655024509803921
+        },
+        {
+          "frame": 934,
+          "time": 38.916666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0009037990196078432
+        },
+        {
+          "frame": 935,
+          "time": 38.958333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008923100490196078
+        },
+        {
+          "frame": 936,
+          "time": 39.0,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008655024509803921
+        },
+        {
+          "frame": 937,
+          "time": 39.041666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0011106004901960784
+        },
+        {
+          "frame": 938,
+          "time": 39.083333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0008808210784313726
+        },
+        {
+          "frame": 939,
+          "time": 39.125,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 940,
+          "time": 39.166666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 941,
+          "time": 39.208333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 942,
+          "time": 39.25,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 943,
+          "time": 39.291666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 944,
+          "time": 39.333333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 945,
+          "time": 39.375,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 946,
+          "time": 39.416666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 947,
+          "time": 39.458333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 948,
+          "time": 39.5,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 949,
+          "time": 39.541666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 950,
+          "time": 39.583333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 951,
+          "time": 39.625,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 952,
+          "time": 39.666666666666664,
+          "shape_jaccard": 0.999512432959532,
+          "mean_abs_rgb": 0.008632046568627452
+        },
+        {
+          "frame": 953,
+          "time": 39.708333333333336,
+          "shape_jaccard": 0.999512432959532,
+          "mean_abs_rgb": 0.00935968137254902
+        },
+        {
+          "frame": 954,
+          "time": 39.75,
+          "shape_jaccard": 0.999512432959532,
+          "mean_abs_rgb": 0.012545955882352942
+        },
+        {
+          "frame": 955,
+          "time": 39.791666666666664,
+          "shape_jaccard": 0.999512432959532,
+          "mean_abs_rgb": 0.012974877450980393
+        },
+        {
+          "frame": 956,
+          "time": 39.833333333333336,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.010079656862745099
+        },
+        {
+          "frame": 957,
+          "time": 39.875,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.009666053921568628
+        },
+        {
+          "frame": 958,
+          "time": 39.916666666666664,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.00942861519607843
+        },
+        {
+          "frame": 959,
+          "time": 39.958333333333336,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.00938265931372549
+        },
+        {
+          "frame": 960,
+          "time": 40.0,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.009401807598039215
+        },
+        {
+          "frame": 961,
+          "time": 40.041666666666664,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.00939031862745098
+        },
+        {
+          "frame": 962,
+          "time": 40.083333333333336,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.00942861519607843
+        },
+        {
+          "frame": 963,
+          "time": 40.125,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.00942095588235294
+        },
+        {
+          "frame": 964,
+          "time": 40.166666666666664,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.009344362745098039
+        },
+        {
+          "frame": 965,
+          "time": 40.208333333333336,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.00942861519607843
+        },
+        {
+          "frame": 966,
+          "time": 40.25,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.010087316176470589
+        },
+        {
+          "frame": 967,
+          "time": 40.291666666666664,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.009455422794117646
+        },
+        {
+          "frame": 968,
+          "time": 40.333333333333336,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.009639246323529412
+        },
+        {
+          "frame": 969,
+          "time": 40.375,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.010190716911764706
+        },
+        {
+          "frame": 970,
+          "time": 40.416666666666664,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.01037454044117647
+        },
+        {
+          "frame": 971,
+          "time": 40.458333333333336,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.010914522058823529
+        },
+        {
+          "frame": 972,
+          "time": 40.5,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.010914522058823529
+        },
+        {
+          "frame": 973,
+          "time": 40.541666666666664,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.010914522058823529
+        },
+        {
+          "frame": 974,
+          "time": 40.583333333333336,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.010914522058823529
+        },
+        {
+          "frame": 975,
+          "time": 40.625,
+          "shape_jaccard": 0.9990253411306043,
+          "mean_abs_rgb": 0.011190257352941177
+        },
+        {
+          "frame": 976,
+          "time": 40.666666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0014935661764705881
+        },
+        {
+          "frame": 977,
+          "time": 40.708333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0014935661764705881
+        },
+        {
+          "frame": 978,
+          "time": 40.75,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0014935661764705881
+        },
+        {
+          "frame": 979,
+          "time": 40.791666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0014935661764705881
+        },
+        {
+          "frame": 980,
+          "time": 40.833333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0014935661764705881
+        },
+        {
+          "frame": 981,
+          "time": 40.875,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 982,
+          "time": 40.916666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 983,
+          "time": 40.958333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 984,
+          "time": 41.0,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 985,
+          "time": 41.041666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 986,
+          "time": 41.083333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 987,
+          "time": 41.125,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 988,
+          "time": 41.166666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 989,
+          "time": 41.208333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 990,
+          "time": 41.25,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 991,
+          "time": 41.291666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 992,
+          "time": 41.333333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 993,
+          "time": 41.375,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 994,
+          "time": 41.416666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 995,
+          "time": 41.458333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 996,
+          "time": 41.5,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 997,
+          "time": 41.541666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 998,
+          "time": 41.583333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 999,
+          "time": 41.625,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1000,
+          "time": 41.666666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1001,
+          "time": 41.708333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1002,
+          "time": 41.75,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1003,
+          "time": 41.791666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1004,
+          "time": 41.833333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1005,
+          "time": 41.875,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1006,
+          "time": 41.916666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1007,
+          "time": 41.958333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1008,
+          "time": 42.0,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1009,
+          "time": 42.041666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1010,
+          "time": 42.083333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1011,
+          "time": 42.125,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1012,
+          "time": 42.166666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1013,
+          "time": 42.208333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1014,
+          "time": 42.25,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1015,
+          "time": 42.291666666666664,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        },
+        {
+          "frame": 1016,
+          "time": 42.333333333333336,
+          "shape_jaccard": 1.0,
+          "mean_abs_rgb": 0.0
+        }
+      ]
+    },
+    {
+      "frame_steps_checked": 233,
+      "captured_before_editor_chrome": true,
+      "missing_ink_beyond_1_5px": 0,
+      "max_edge_shift_px": 1.0,
+      "edits": {
+        "789": {
+          "kind": "straighten fresh source frame",
+          "rect": [
+            284,
+            256,
+            404,
+            432
+          ]
+        },
+        "898": {
+          "kind": "straighten fresh current screen",
+          "rect": [
+            342,
+            192,
+            552,
+            512
+          ]
+        },
+        "954": {
+          "kind": "replace play with pause",
+          "rect": [
+            412,
+            306,
+            480,
+            390
+          ]
+        },
+        "959": {
+          "kind": "close first current eye",
+          "rect": [
+            814,
+            280,
+            858,
+            322
+          ]
+        },
+        "962": {
+          "kind": "close second current eye",
+          "rect": [
+            866,
+            280,
+            912,
+            322
+          ]
+        },
+        "965": {
+          "kind": "relax current mouth",
+          "rect": [
+            840,
+            334,
+            890,
+            359
+          ]
+        }
+      },
+      "notes": "Only frame-local snap/play/eye/mouth edits are exempt. Subpixel raster edge changes are recorded with1.5px tolerance; no entire scene or subject is excluded."
+    },
+    {
+      "path": "source-project/outputs/battery-recharge/full-acceptance-v28/continuous-ink-audit.json",
+      "scope_seconds": [
+        42.375,
+        48.708333333333
+      ],
+      "reused_reason": "V27结尾152帧完全一致，原151个同镜笔迹步骤无移除证据继续有效"
+    }
+  ],
+  "checks": [
+    {
+      "id": "drawing_process",
+      "verdict": "pass",
+      "findings": [
+        "全片1169帧已用连续序列检查；最终235个修改帧及两端余量重新检查。保留的934帧解码后与已复查V27逐帧一致。",
+        "后段按具体动词与关系先后落笔；同图保留并展开输入、信息流、前后电量和床面休息过程。",
+        "重画两镜独立编写新路径，使用既有真实路径绘制器和笔触；未从其他镜头搬运完成物件。233个同镜帧步骤无未声明的笔迹删除，动态栅格边缘最大变化1px。"
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            16,
+            24
+          ],
+          "frame": 384,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0384-0431.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "触屏→信息流→时间；逐笔累积而非复用人物",
+          "reason_for_verdict": "动词、数量、时间各有新内容"
+        },
+        {
+          "time_seconds": [
+            33.167,
+            36.25
+          ],
+          "frame": 796,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0770-0817.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "输入关系先于脑部细节；后续保留低电量脑部",
+          "reason_for_verdict": "主体保留并承担下一句解释"
+        },
+        {
+          "time_seconds": [
+            42.375,
+            48.667
+          ],
+          "frame": 1017,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1008-1055.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "翻面过程成为床面和休息场景的一部分",
+          "reason_for_verdict": "未删主体重画；没有两个简单小图快切"
+        }
+      ]
+    },
+    {
+      "id": "narration_and_picture",
+      "verdict": "pass",
+      "findings": [
+        "逐条记录23个实际语音意群及其首个动作、解释目标、新内容和停顿理由。",
+        "重画脑图在34.47s建立低电量，对应32.56–34.865s的already exhausted brain；34.91s起噪音逐步进入。",
+        "39.75s编码帧已经是完整暂停符号；随后闭眼和呼吸，42.34s切入新的握持/翻面过程。"
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            34.5,
+            34.865
+          ],
+          "frame": 828,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0818-0865.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "低电量在疲惫大脑意群结束前清楚出现",
+          "reason_for_verdict": "修复原图状态提示不足"
+        },
+        {
+          "time_seconds": [
+            39.75,
+            40.667
+          ],
+          "frame": 954,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "暂停、闭眼、扶胸与breathe按指令展开",
+          "reason_for_verdict": "呼吸成为可读动作"
+        }
+      ]
+    },
+    {
+      "id": "composition_and_richness",
+      "verdict": "pass",
+      "findings": [
+        "16–32s以手/手机、卡片/数量/时钟、电量前后关系推进，未重复从人物头开始。",
+        "32–42s改成输入源→疲惫大脑和屏幕←完整人物两张有关系的图；去掉无解释用途的组件微移。",
+        "42–48s保留V27累积构图，手机落点、床垫、枕头、床架和恢复含义完整。留白围绕解释主体，环境没有替代因果。"
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            23.9,
+            24.08
+          ],
+          "frame": 574,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0528-0575.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "手、手机、三张信息卡和时钟共存",
+          "reason_for_verdict": "数量及时间结果有明确关系"
+        },
+        {
+          "time_seconds": [
+            36.25,
+            36.917
+          ],
+          "frame": 870,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "输入源、噪音流、低电量脑和受压位置共存",
+          "reason_for_verdict": "每项新增内容解释输入或后果"
+        },
+        {
+          "time_seconds": [
+            48.4,
+            48.7083
+          ],
+          "frame": 1162,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1152-1168.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "前后手机状态与完整休息床图保留",
+          "reason_for_verdict": "延续用户认可的V27结尾方向"
+        }
+      ]
+    },
+    {
+      "id": "character_and_pen_shape",
+      "verdict": "pass",
+      "findings": [
+        "按1280×720实际输出尺寸裁切并排检查前段人物、工作人物、新呼吸人物和结尾人物。",
+        "新人物使用同类不规则圆头、竖向眼睛、短弧嘴与粗圆端笔触；闭眼后仍是完整熟悉人物。",
+        "新画物件沿用已确认粗细和笔触，无细线图标包替代；不是仅以1.22宽度系数为判断依据。"
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            2.5,
+            8.292,
+            41.5,
+            48.417
+          ],
+          "absolute_path": "source-project/outputs/battery-recharge/full-acceptance-v28/pen-and-character-comparison.png",
+          "comparison_version_and_time": "同一最终V28：已保留前段与新画呼吸段、V27结尾",
+          "observed_detail": "原始尺寸200px局部，无按人物大小另行缩放",
+          "reason_for_verdict": "轮廓、五官、笔端与视觉粗细可直接比较"
+        }
+      ]
+    },
+    {
+      "id": "contact_and_live_editing",
+      "verdict": "pass",
+      "findings": [
+        "逐帧检查触屏接触、卡片选择/移动/释放、电量结果套索对齐、当前暂停替换以及结尾握持与床面承托。",
+        "新呼吸人物手臂落在胸部；暂停符号一次切换到完整双线，没有单点残留；眼睛、嘴形仅在当前对象原位修改。",
+        "编辑UI仅在对应操作期间出现；新两镜无目的不明的小幅拖动；当前画布之外的对象没有搬运。"
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            18.5,
+            18.8
+          ],
+          "frame": 444,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0432-0479.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "圆形简化触点与屏幕相交",
+          "reason_for_verdict": "接触先于手机细节完成"
+        },
+        {
+          "time_seconds": [
+            21.77,
+            22.44
+          ],
+          "frame": 522,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "卡片选择框随新画组件排到同一列",
+          "reason_for_verdict": "移动有信息流解释用途，无原位副本"
+        },
+        {
+          "time_seconds": [
+            30.37,
+            31.09
+          ],
+          "frame": 729,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0720-0767.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "结果组套索后与before对齐",
+          "reason_for_verdict": "数字、标签与电池一起移动"
+        },
+        {
+          "time_seconds": [
+            39.5,
+            40.25
+          ],
+          "frame": 948,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "扶胸接触、点击、完整暂停和闭眼",
+          "reason_for_verdict": "动作和编辑均有明确用途"
+        },
+        {
+          "time_seconds": [
+            44.3,
+            48.667
+          ],
+          "frame": 1063,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1056-1103.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "背面手机贴床面，头由枕头承托，床架接地",
+          "reason_for_verdict": "接触和支撑成立"
+        }
+      ]
+    },
+    {
+      "id": "technical_and_preservation",
+      "verdict": "pass",
+      "findings": [
+        "1169帧、24fps、1280×720、48.708333s完整解码通过。逐帧序列未见转场叠化、幽灵轮廓或整体黑尾。",
+        "0–781与1017–1168共934个解码帧完全相同；完整音频packet payload完全一致，Brian、配乐和原音效均未改变。",
+        "字幕源文件、布局、语义cue列表及时序完全相同；235个修改帧字幕区域最小形状Jaccard为0.992765。",
+        "32.542→32.583、36.917→36.958、42.333→42.375等接缝为单一画面硬切，新镜第一笔可见。"
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            0,
+            48.708333
+          ],
+          "absolute_path": "source-project/outputs/battery-recharge/full-acceptance-v28/technical-qc.json",
+          "comparison_version_and_time": "V27与最终V28",
+          "observed_detail": "全解码、精确保留帧和音轨校验",
+          "reason_for_verdict": "授权范围外内容保持；编码完整"
+        },
+        {
+          "time_seconds": [
+            32.542,
+            32.625
+          ],
+          "frame": 781,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0768-0815.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "电量对照直接切到输入源起笔",
+          "reason_for_verdict": "无交叉淡化和空帧"
+        },
+        {
+          "time_seconds": [
+            36.917,
+            37.042
+          ],
+          "frame": 886,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "脑图直接切到当前屏幕起笔",
+          "reason_for_verdict": "无残影"
+        },
+        {
+          "time_seconds": [
+            42.333,
+            42.458
+          ],
+          "frame": 1016,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-1010-1029.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "呼吸图切到握持接触起笔",
+          "reason_for_verdict": "接缝干净"
+        },
+        {
+          "time_seconds": [
+            48.667,
+            48.708333
+          ],
+          "frame": 1168,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1152-1168.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "末帧仍为白底完整休息图",
+          "reason_for_verdict": "无渐暗或黑尾"
+        }
+      ]
+    }
+  ],
+  "semantic_beats": [
+    {
+      "speech_interval_seconds": [
+        0.24,
+        2.64
+      ],
+      "spoken_text": "There is a battery bar hovering above your head.",
+      "explanatory_goal": "建立人有电量的设定",
+      "first_action_or_contact": "先新画人物头部，再建立头顶电量条",
+      "new_content_and_relationships": [
+        "头部、五官、身体",
+        "头顶悬浮电池"
+      ],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "起笔、认出人物和电量条逐步完成；白底不需要额外环境",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            0.24,
+            0.24
+          ],
+          "frame": 6,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0000-0047.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "建立人有电量的设定"
+        },
+        {
+          "time_seconds": [
+            1.44,
+            1.44
+          ],
+          "frame": 35,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0000-0047.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "建立人有电量的设定"
+        },
+        {
+          "time_seconds": [
+            2.5983333333333336,
+            2.5983333333333336
+          ],
+          "frame": 62,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0048-0095.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "建立人有电量的设定"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        3.2,
+        5.58
+      ],
+      "spoken_text": "After twelve hours of work and fake smiles,",
+      "explanatory_goal": "把劳累和强颜欢笑放到工作情境",
+      "first_action_or_contact": "新画办公人物与工作接触位置",
+      "new_content_and_relationships": [
+        "桌面、显示器和坐姿",
+        "时钟与12 hours说明"
+      ],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "同图逐步补出工作场景；不搬运上一镜人物",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            3.2,
+            3.2
+          ],
+          "frame": 77,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0048-0095.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "把劳累和强颜欢笑放到工作情境"
+        },
+        {
+          "time_seconds": [
+            4.390000000000001,
+            4.390000000000001
+          ],
+          "frame": 105,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0096-0143.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "把劳累和强颜欢笑放到工作情境"
+        },
+        {
+          "time_seconds": [
+            5.538333333333333,
+            5.538333333333333
+          ],
+          "frame": 133,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0096-0143.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "把劳累和强颜欢笑放到工作情境"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        5.86,
+        7.48
+      ],
+      "spoken_text": "it flashes at five percent.",
+      "explanatory_goal": "把电量降至5%的后果读清",
+      "first_action_or_contact": "在当前工作图上建立低电量状态",
+      "new_content_and_relationships": [
+        "红色少量电量",
+        "5%标签与疲惫表情"
+      ],
+      "retained_content": [
+        "工作人物、桌面、时钟"
+      ],
+      "planned_pause_or_edit_reason": "短暂停笔让低电量读清",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            5.86,
+            5.86
+          ],
+          "frame": 141,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0096-0143.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "把电量降至5%的后果读清"
+        },
+        {
+          "time_seconds": [
+            6.67,
+            6.67
+          ],
+          "frame": 160,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0144-0191.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "把电量降至5%的后果读清"
+        },
+        {
+          "time_seconds": [
+            7.4383333333333335,
+            7.4383333333333335
+          ],
+          "frame": 179,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0144-0191.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "把电量降至5%的后果读清"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        7.76,
+        8.56
+      ],
+      "spoken_text": "Critical low.",
+      "explanatory_goal": "强化临界状态",
+      "first_action_or_contact": "补当前电量条的警示信息",
+      "new_content_and_relationships": [
+        "Critical low红色说明"
+      ],
+      "retained_content": [
+        "当前工作图与5%"
+      ],
+      "planned_pause_or_edit_reason": "此处阅读警示的停顿有语义用途",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            7.76,
+            7.76
+          ],
+          "frame": 186,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0144-0191.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "强化临界状态"
+        },
+        {
+          "time_seconds": [
+            8.16,
+            8.16
+          ],
+          "frame": 196,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0192-0239.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "强化临界状态"
+        },
+        {
+          "time_seconds": [
+            8.518333333333334,
+            8.518333333333334
+          ],
+          "frame": 204,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0192-0239.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "强化临界状态"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        9.32,
+        10.5
+      ],
+      "spoken_text": "You collapse into bed,",
+      "explanatory_goal": "进入床上休息的预期",
+      "first_action_or_contact": "新画床面与靠在枕头处的人物接触",
+      "new_content_and_relationships": [
+        "床架、床面",
+        "蜷卧休息的人物"
+      ],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "硬切至新画起笔；没有人物残影叠加",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            9.32,
+            9.32
+          ],
+          "frame": 224,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0192-0239.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "进入床上休息的预期"
+        },
+        {
+          "time_seconds": [
+            9.91,
+            9.91
+          ],
+          "frame": 238,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0192-0239.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "进入床上休息的预期"
+        },
+        {
+          "time_seconds": [
+            10.458333333333334,
+            10.458333333333334
+          ],
+          "frame": 251,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0240-0287.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "进入床上休息的预期"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        10.84,
+        12.66
+      ],
+      "spoken_text": "turn off the lights, and whisper:",
+      "explanatory_goal": "建立关灯准备睡觉的动作",
+      "first_action_or_contact": "沿当前床图补灯和伸手接触",
+      "new_content_and_relationships": [
+        "床头灯",
+        "开关动作与低电量说明"
+      ],
+      "retained_content": [
+        "刚画好的床与人物"
+      ],
+      "planned_pause_or_edit_reason": "关灯保持白底；不靠整体黑场表达",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            10.84,
+            10.84
+          ],
+          "frame": 260,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0240-0287.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "建立关灯准备睡觉的动作"
+        },
+        {
+          "time_seconds": [
+            11.75,
+            11.75
+          ],
+          "frame": 282,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0240-0287.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "建立关灯准备睡觉的动作"
+        },
+        {
+          "time_seconds": [
+            12.618333333333334,
+            12.618333333333334
+          ],
+          "frame": 303,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0288-0335.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "建立关灯准备睡觉的动作"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        13.02,
+        15.26
+      ],
+      "spoken_text": "'Finally... time to recharge.'",
+      "explanatory_goal": "表达终于能休息的期待",
+      "first_action_or_contact": "在当前休息图补期待文字",
+      "new_content_and_relationships": [
+        "Finally…文字递进"
+      ],
+      "retained_content": [
+        "当前床、灯、休息人物、5%"
+      ],
+      "planned_pause_or_edit_reason": "结句停顿服务于期待，下一句立即转入手部特写",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            13.02,
+            13.02
+          ],
+          "frame": 312,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0288-0335.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "表达终于能休息的期待"
+        },
+        {
+          "time_seconds": [
+            14.14,
+            14.14
+          ],
+          "frame": 339,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0336-0383.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "表达终于能休息的期待"
+        },
+        {
+          "time_seconds": [
+            15.218333333333334,
+            15.218333333333334
+          ],
+          "frame": 365,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0336-0383.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "表达终于能休息的期待"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        15.96,
+        18.51
+      ],
+      "spoken_text": "But your thumb instinctively reaches for the phone.",
+      "explanatory_goal": "表现本能伸手摸手机",
+      "first_action_or_contact": "先画触点、简化圆手和手臂，再补手机",
+      "new_content_and_relationships": [
+        "手与屏幕接触",
+        "手机外形与床面提示"
+      ],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "动作接触先于手机细节；不使用复杂畸形手",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            15.96,
+            15.96
+          ],
+          "frame": 383,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0336-0383.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "表现本能伸手摸手机"
+        },
+        {
+          "time_seconds": [
+            17.235,
+            17.235
+          ],
+          "frame": 414,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0384-0431.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "表现本能伸手摸手机"
+        },
+        {
+          "time_seconds": [
+            18.468333333333334,
+            18.468333333333334
+          ],
+          "frame": 443,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0432-0479.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "表现本能伸手摸手机"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        18.82,
+        19.82
+      ],
+      "spoken_text": "You start scrolling.",
+      "explanatory_goal": "把伸手变为刷屏",
+      "first_action_or_contact": "在当前手机中补信息与滑动提示",
+      "new_content_and_relationships": [
+        "屏内信息线",
+        "滑动/输入关系"
+      ],
+      "retained_content": [
+        "触屏手和手机"
+      ],
+      "planned_pause_or_edit_reason": "保留刚画好的接触关系，继续展开同图",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            18.82,
+            18.82
+          ],
+          "frame": 452,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0432-0479.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "把伸手变为刷屏"
+        },
+        {
+          "time_seconds": [
+            19.32,
+            19.32
+          ],
+          "frame": 464,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0432-0479.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "把伸手变为刷屏"
+        },
+        {
+          "time_seconds": [
+            19.778333333333332,
+            19.778333333333332
+          ],
+          "frame": 475,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0432-0479.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "把伸手变为刷屏"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        20.28,
+        20.94
+      ],
+      "spoken_text": "One video.",
+      "explanatory_goal": "从一个视频建立数量起点",
+      "first_action_or_contact": "新画第一张播放卡片并输入数量",
+      "new_content_and_relationships": [
+        "第一张视频卡片",
+        "输入1 video"
+      ],
+      "retained_content": [
+        "当前手机、手和屏内信息"
+      ],
+      "planned_pause_or_edit_reason": "输入光标短暂出现，标签是可编辑信息",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            20.28,
+            20.28
+          ],
+          "frame": 487,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "从一个视频建立数量起点"
+        },
+        {
+          "time_seconds": [
+            20.61,
+            20.61
+          ],
+          "frame": 495,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "从一个视频建立数量起点"
+        },
+        {
+          "time_seconds": [
+            20.898333333333333,
+            20.898333333333333
+          ],
+          "frame": 502,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "从一个视频建立数量起点"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        21.3,
+        22.14
+      ],
+      "spoken_text": "Ten videos.",
+      "explanatory_goal": "从一次消费升级为信息流",
+      "first_action_or_contact": "改当前数量，独立新画另外两张卡片再排齐",
+      "new_content_and_relationships": [
+        "10 videos替换1 video",
+        "第二、第三卡片及信息流排序"
+      ],
+      "retained_content": [
+        "第一张卡片、手机及手"
+      ],
+      "planned_pause_or_edit_reason": "移动仅用于当前新画卡片的排列；无原位副本",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            21.3,
+            21.3
+          ],
+          "frame": 511,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "从一次消费升级为信息流"
+        },
+        {
+          "time_seconds": [
+            21.72,
+            21.72
+          ],
+          "frame": 521,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "从一次消费升级为信息流"
+        },
+        {
+          "time_seconds": [
+            22.098333333333333,
+            22.098333333333333
+          ],
+          "frame": 530,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0528-0575.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "从一次消费升级为信息流"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        22.42,
+        23.52
+      ],
+      "spoken_text": "An hour passes.",
+      "explanatory_goal": "把重复刷屏和时间流逝联系起来",
+      "first_action_or_contact": "在信息流旁新画时钟",
+      "new_content_and_relationships": [
+        "时钟、指针与时间标记"
+      ],
+      "retained_content": [
+        "刷屏手机和三张卡片"
+      ],
+      "planned_pause_or_edit_reason": "时钟在同图建立时间后果，不清图换一个孤立小图",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            22.42,
+            22.42
+          ],
+          "frame": 538,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0528-0575.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "把重复刷屏和时间流逝联系起来"
+        },
+        {
+          "time_seconds": [
+            22.97,
+            22.97
+          ],
+          "frame": 551,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0528-0575.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "把重复刷屏和时间流逝联系起来"
+        },
+        {
+          "time_seconds": [
+            23.47833333333333,
+            23.47833333333333
+          ],
+          "frame": 563,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0528-0575.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "把重复刷屏和时间流逝联系起来"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        24.08,
+        25.98
+      ],
+      "spoken_text": "You check the battery above your head.",
+      "explanatory_goal": "检查起始电量",
+      "first_action_or_contact": "先画新的电池并标before",
+      "new_content_and_relationships": [
+        "电池边框校直",
+        "5%与before"
+      ],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "从当前电量起点建立后续前后关系",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            24.08,
+            24.08
+          ],
+          "frame": 578,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0576-0623.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "检查起始电量"
+        },
+        {
+          "time_seconds": [
+            25.03,
+            25.03
+          ],
+          "frame": 601,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0576-0623.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "检查起始电量"
+        },
+        {
+          "time_seconds": [
+            25.938333333333333,
+            25.938333333333333
+          ],
+          "frame": 623,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0576-0623.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "检查起始电量"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        26.18,
+        27.14
+      ],
+      "spoken_text": "It didn't charge.",
+      "explanatory_goal": "说明看似休息却没有充电",
+      "first_action_or_contact": "在当前电池旁画插头及否定",
+      "new_content_and_relationships": [
+        "充电连接/插头",
+        "红色叉号"
+      ],
+      "retained_content": [
+        "before电池与5%"
+      ],
+      "planned_pause_or_edit_reason": "插头和叉号把没有充电具体化",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            26.18,
+            26.18
+          ],
+          "frame": 628,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0624-0671.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "说明看似休息却没有充电"
+        },
+        {
+          "time_seconds": [
+            26.66,
+            26.66
+          ],
+          "frame": 640,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0624-0671.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "说明看似休息却没有充电"
+        },
+        {
+          "time_seconds": [
+            27.098333333333333,
+            27.098333333333333
+          ],
+          "frame": 650,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0624-0671.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "说明看似休息却没有充电"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        27.46,
+        28.8
+      ],
+      "spoken_text": "It turned toxic gray...",
+      "explanatory_goal": "建立电量变灰的结果状态",
+      "first_action_or_contact": "在同图新画after电池",
+      "new_content_and_relationships": [
+        "after电池校直",
+        "灰色内容与after标签"
+      ],
+      "retained_content": [
+        "before与失败充电提示"
+      ],
+      "planned_pause_or_edit_reason": "两个状态独立新画并保留，防止前后状态混淆",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            27.46,
+            27.46
+          ],
+          "frame": 659,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0624-0671.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "建立电量变灰的结果状态"
+        },
+        {
+          "time_seconds": [
+            28.130000000000003,
+            28.130000000000003
+          ],
+          "frame": 675,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0672-0719.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "建立电量变灰的结果状态"
+        },
+        {
+          "time_seconds": [
+            28.758333333333333,
+            28.758333333333333
+          ],
+          "frame": 690,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0672-0719.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "建立电量变灰的结果状态"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        29.08,
+        30.63
+      ],
+      "spoken_text": "and dropped to negative twenty.",
+      "explanatory_goal": "把负电量结果联系到5%起点",
+      "first_action_or_contact": "画关系箭头，输入-20，再将当前结果成组对齐",
+      "new_content_and_relationships": [
+        "因果弧线",
+        "-20输入和结果组对齐"
+      ],
+      "retained_content": [
+        "before5%、after灰电池、失败充电"
+      ],
+      "planned_pause_or_edit_reason": "套索跟随当前结果组件；标签随组移动且不留副本",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            29.08,
+            29.08
+          ],
+          "frame": 698,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0672-0719.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "把负电量结果联系到5%起点"
+        },
+        {
+          "time_seconds": [
+            29.854999999999997,
+            29.854999999999997
+          ],
+          "frame": 717,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0672-0719.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "把负电量结果联系到5%起点"
+        },
+        {
+          "time_seconds": [
+            30.58833333333333,
+            30.58833333333333
+          ],
+          "frame": 734,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0720-0767.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "把负电量结果联系到5%起点"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        31.18,
+        32.08
+      ],
+      "spoken_text": "You didn't rest.",
+      "explanatory_goal": "否定这是休息",
+      "first_action_or_contact": "补rest文字并作否定标记",
+      "new_content_and_relationships": [
+        "rest与否定划线"
+      ],
+      "retained_content": [
+        "完整5%→-20对照图"
+      ],
+      "planned_pause_or_edit_reason": "否定标记在下一句前完成，使上一图结论可读",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            31.18,
+            31.18
+          ],
+          "frame": 748,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0720-0767.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "否定这是休息"
+        },
+        {
+          "time_seconds": [
+            31.63,
+            31.63
+          ],
+          "frame": 759,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0720-0767.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "否定这是休息"
+        },
+        {
+          "time_seconds": [
+            32.038333333333334,
+            32.038333333333334
+          ],
+          "frame": 769,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0768-0815.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "否定这是休息"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        32.56,
+        34.865
+      ],
+      "spoken_text": "You just forced an already exhausted brain",
+      "explanatory_goal": "表现已经疲惫的大脑仍被迫接收输入",
+      "first_action_or_contact": "先画输入源和进入关系，再建立脑部与低电量",
+      "new_content_and_relationships": [
+        "输入源校直",
+        "输入箭头",
+        "脑轮廓、脑沟、脑干",
+        "低电量电池"
+      ],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "34.47s前低电量状态已出现，早于此意群结束；没有无意义小幅拖动",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            32.56,
+            32.56
+          ],
+          "frame": 781,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0768-0815.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "表现已经疲惫的大脑仍被迫接收输入"
+        },
+        {
+          "time_seconds": [
+            33.712500000000006,
+            33.712500000000006
+          ],
+          "frame": 809,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0770-0817.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "表现已经疲惫的大脑仍被迫接收输入"
+        },
+        {
+          "time_seconds": [
+            34.82333333333334,
+            34.82333333333334
+          ],
+          "frame": 836,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0818-0865.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "表现已经疲惫的大脑仍被迫接收输入"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        34.9,
+        36.32
+      ],
+      "spoken_text": "to consume more noise.",
+      "explanatory_goal": "让更多噪音进入产生压力",
+      "first_action_or_contact": "保留输入关系，再增加内容和脑部结果",
+      "new_content_and_relationships": [
+        "源内波形与noise输入",
+        "两路额外噪音流",
+        "入口红色受压标记与脑内折线"
+      ],
+      "retained_content": [
+        "输入源、箭头、大脑及低电量"
+      ],
+      "planned_pause_or_edit_reason": "36.20–36.92s保留后果供读图，包含语音尾部和句间停顿",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            34.9,
+            34.9
+          ],
+          "frame": 838,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0818-0865.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "让更多噪音进入产生压力"
+        },
+        {
+          "time_seconds": [
+            35.61,
+            35.61
+          ],
+          "frame": 855,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0818-0865.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "让更多噪音进入产生压力"
+        },
+        {
+          "time_seconds": [
+            36.278333333333336,
+            36.278333333333336
+          ],
+          "frame": 871,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "让更多噪音进入产生压力"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        36.92,
+        39.12
+      ],
+      "spoken_text": "You stare at this very screen right now.",
+      "explanatory_goal": "把正在看屏幕的人与图中观看关系对应",
+      "first_action_or_contact": "新画屏幕，先建立观看箭头，再画完整熟悉人物",
+      "new_content_and_relationships": [
+        "屏幕校直及播放组件",
+        "观看箭头",
+        "完整头、身体、扶胸手臂、双腿",
+        "you输入"
+      ],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "人物没有退化为鼻唇碎片；不做无解释用途的15px拖动",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            36.92,
+            36.92
+          ],
+          "frame": 886,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "把正在看屏幕的人与图中观看关系对应"
+        },
+        {
+          "time_seconds": [
+            38.019999999999996,
+            38.019999999999996
+          ],
+          "frame": 912,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "把正在看屏幕的人与图中观看关系对应"
+        },
+        {
+          "time_seconds": [
+            39.07833333333333,
+            39.07833333333333
+          ],
+          "frame": 938,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "把正在看屏幕的人与图中观看关系对应"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        39.64,
+        40.64
+      ],
+      "spoken_text": "Take a deep breath.",
+      "explanatory_goal": "暂停消费并实际呼吸",
+      "first_action_or_contact": "点击当前播放组件换为暂停，随后闭眼和放松",
+      "new_content_and_relationships": [
+        "播放→暂停一次清楚替换",
+        "原位闭眼和嘴形放松",
+        "breathe输入",
+        "胸口呼吸弧线"
+      ],
+      "retained_content": [
+        "当前屏幕、观看关系和完整人物"
+      ],
+      "planned_pause_or_edit_reason": "41.39–42.34s约0.95秒留给呼吸；是明确的动作停顿",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            39.64,
+            39.64
+          ],
+          "frame": 951,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "暂停消费并实际呼吸"
+        },
+        {
+          "time_seconds": [
+            40.14,
+            40.14
+          ],
+          "frame": 963,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0962-1009.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "暂停消费并实际呼吸"
+        },
+        {
+          "time_seconds": [
+            40.598333333333336,
+            40.598333333333336
+          ],
+          "frame": 974,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0962-1009.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "暂停消费并实际呼吸"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        42.34,
+        44.8
+      ],
+      "spoken_text": "Flip the phone face-down onto the mattress.",
+      "explanatory_goal": "把翻手机和床面承托建成一个过程",
+      "first_action_or_contact": "先画握持接触，保留初态再画方向与新落点",
+      "new_content_and_relationships": [
+        "手扶正面手机",
+        "翻面方向箭头",
+        "独立新画背面手机",
+        "承接的床面"
+      ],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "两个状态各自新画且保留，不删手机/手，不旋转完成素材",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            42.34,
+            42.34
+          ],
+          "frame": 1016,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-1010-1029.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "把翻手机和床面承托建成一个过程"
+        },
+        {
+          "time_seconds": [
+            43.57,
+            43.57
+          ],
+          "frame": 1046,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1008-1055.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "把翻手机和床面承托建成一个过程"
+        },
+        {
+          "time_seconds": [
+            44.75833333333333,
+            44.75833333333333
+          ],
+          "frame": 1074,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1056-1103.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "把翻手机和床面承托建成一个过程"
+        }
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        45.2,
+        46.7
+      ],
+      "spoken_text": "And let the darkness heal you.",
+      "explanatory_goal": "把安静休息和恢复连成完整场景",
+      "first_action_or_contact": "沿床面继续画枕头承头和卧姿，再补支撑与恢复信息",
+      "new_content_and_relationships": [
+        "枕头、闭眼人物、被子",
+        "床架、支脚、地面",
+        "夜窗月亮",
+        "初步充电与rest输入"
+      ],
+      "retained_content": [
+        "握持初态、翻面箭头、落床手机和床面"
+      ],
+      "planned_pause_or_edit_reason": "保留同一解释图直至白底末帧；后续无旁白时间用于补完整承托和恢复结论",
+      "start_middle_end_evidence": [
+        {
+          "time_seconds": [
+            45.2,
+            45.2
+          ],
+          "frame": 1085,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1056-1103.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群起点",
+          "reason_for_verdict": "把安静休息和恢复连成完整场景"
+        },
+        {
+          "time_seconds": [
+            45.95,
+            45.95
+          ],
+          "frame": 1103,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1056-1103.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群中段",
+          "reason_for_verdict": "把安静休息和恢复连成完整场景"
+        },
+        {
+          "time_seconds": [
+            46.65833333333334,
+            46.65833333333334
+          ],
+          "frame": 1120,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1104-1151.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "意群末端",
+          "reason_for_verdict": "把安静休息和恢复连成完整场景"
+        }
+      ]
+    }
+  ],
+  "declared_semantic_edits": [
+    {
+      "interval_seconds": [
+        21.77,
+        22.12
+      ],
+      "current_canvas_object_ids": [
+        "simple-touch-feed-elapsed:15",
+        "simple-touch-feed-elapsed:16"
+      ],
+      "kind": "drag",
+      "semantic_reason": "Place freshly drawn second feed component below the first",
+      "expected_change": [
+        -54,
+        49
+      ],
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            21.77,
+            22.12
+          ],
+          "frame": 522,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Place freshly drawn second feed component below the first",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        22.13,
+        22.44
+      ],
+      "current_canvas_object_ids": [
+        "simple-touch-feed-elapsed:17",
+        "simple-touch-feed-elapsed:18",
+        "simple-touch-feed-elapsed:19"
+      ],
+      "kind": "drag",
+      "semantic_reason": "Align freshly drawn third component into the vertical feed",
+      "expected_change": [
+        -103,
+        98
+      ],
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            22.13,
+            22.44
+          ],
+          "frame": 531,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0528-0575.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Align freshly drawn third component into the vertical feed",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        20.83,
+        21.03
+      ],
+      "current_canvas_object_ids": [],
+      "kind": "text",
+      "semantic_reason": "Type the first count as an editable label",
+      "expected_change": "1 video",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            20.83,
+            21.03
+          ],
+          "frame": 500,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Type the first count as an editable label",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        21.29,
+        21.49
+      ],
+      "current_canvas_object_ids": [],
+      "kind": "text",
+      "semantic_reason": "Replace count with ten when narration escalates",
+      "expected_change": "10 videos",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            21.29,
+            21.49
+          ],
+          "frame": 511,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Replace count with ten when narration escalates",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        24.58,
+        24.92
+      ],
+      "current_canvas_object_ids": [
+        "battery-before-after:0"
+      ],
+      "kind": "snap",
+      "semantic_reason": "Hold-to-straighten the newly drawn battery enclosure, as in reference26.9–27.5s",
+      "expected_change": [
+        [
+          146,
+          127
+        ],
+        [
+          270,
+          127
+        ],
+        [
+          270,
+          184
+        ],
+        [
+          146,
+          184
+        ],
+        [
+          146,
+          127
+        ]
+      ],
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            24.58,
+            24.92
+          ],
+          "frame": 590,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0576-0623.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Hold-to-straighten the newly drawn battery enclosure, as in reference26.9–27.5s",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        28.04,
+        28.13
+      ],
+      "current_canvas_object_ids": [
+        "battery-before-after:14"
+      ],
+      "kind": "snap",
+      "semantic_reason": "Straighten the current outcome enclosure before adding its interior",
+      "expected_change": [
+        [
+          396,
+          140
+        ],
+        [
+          518,
+          140
+        ],
+        [
+          518,
+          197
+        ],
+        [
+          396,
+          197
+        ],
+        [
+          396,
+          140
+        ]
+      ],
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            28.04,
+            28.13
+          ],
+          "frame": 673,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0672-0719.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Straighten the current outcome enclosure before adding its interior",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        30.37,
+        31.09
+      ],
+      "current_canvas_object_ids": [
+        "battery-before-after:14",
+        "battery-before-after:15",
+        "battery-before-after:16",
+        "battery-before-after:17",
+        "battery-before-after:18",
+        "battery-before-after:46",
+        "battery-before-after:47",
+        "battery-before-after:48",
+        "battery-before-after:49",
+        "battery-before-after:50",
+        "battery-before-after:51",
+        "battery-before-after:52",
+        "battery-before-after:53",
+        "battery-before-after:54",
+        "battery-before-after:55",
+        "battery-before-after:56",
+        "battery-before-after:57",
+        "battery-before-after:58",
+        "battery-before-after:59",
+        "battery-before-after:60",
+        "battery-before-after:61"
+      ],
+      "kind": "drag",
+      "semantic_reason": "Lasso the newly completed AFTER component and align it with BEFORE",
+      "expected_change": [
+        -20,
+        -12
+      ],
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            30.37,
+            31.09
+          ],
+          "frame": 729,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0720-0767.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Lasso the newly completed AFTER component and align it with BEFORE",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        29.64,
+        30.24
+      ],
+      "current_canvas_object_ids": [],
+      "kind": "text",
+      "semantic_reason": "Enter the negative result as an editable numeric component",
+      "expected_change": "-20",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            29.64,
+            30.24
+          ],
+          "frame": 711,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0672-0719.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Enter the negative result as an editable numeric component",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        32.78,
+        32.96
+      ],
+      "current_canvas_object_ids": [
+        "forced-input-into-depleted-brain:0"
+      ],
+      "kind": "snap",
+      "semantic_reason": "Hold to straighten this newly drawn input frame before adding content",
+      "expected_change": [
+        [
+          145,
+          132
+        ],
+        [
+          198,
+          132
+        ],
+        [
+          198,
+          212
+        ],
+        [
+          145,
+          212
+        ],
+        [
+          145,
+          132
+        ]
+      ],
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            32.78,
+            32.96
+          ],
+          "frame": 787,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0770-0817.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "Hold to straighten this newly drawn input frame before adding content",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        35.1,
+        35.485
+      ],
+      "current_canvas_object_ids": [],
+      "kind": "text",
+      "semantic_reason": "Name the newly drawn input when the narration says consume more noise",
+      "expected_change": "noise",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            35.1,
+            35.485
+          ],
+          "frame": 842,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0818-0865.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "Name the newly drawn input when the narration says consume more noise",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        37.31,
+        37.48
+      ],
+      "current_canvas_object_ids": [
+        "current-screen-pause-and-whole-person-breath:0"
+      ],
+      "kind": "snap",
+      "semantic_reason": "Straighten the just-drawn current screen, preserving its location and identity",
+      "expected_change": [
+        [
+          174,
+          101
+        ],
+        [
+          270,
+          101
+        ],
+        [
+          270,
+          252
+        ],
+        [
+          174,
+          252
+        ],
+        [
+          174,
+          101
+        ]
+      ],
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            37.31,
+            37.48
+          ],
+          "frame": 895,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "Straighten the just-drawn current screen, preserving its location and identity",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        39.4,
+        39.6
+      ],
+      "current_canvas_object_ids": [],
+      "kind": "text",
+      "semantic_reason": "Identify the viewer at the end of the direct-address line",
+      "expected_change": "you",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            39.4,
+            39.6
+          ],
+          "frame": 946,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "Identify the viewer at the end of the direct-address line",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        39.62,
+        39.83
+      ],
+      "current_canvas_object_ids": [],
+      "kind": "click",
+      "semantic_reason": "Pause the current video at the breathing instruction",
+      "expected_change": "click current playback",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            39.62,
+            39.83
+          ],
+          "frame": 951,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "Pause the current video at the breathing instruction",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        40.26,
+        40.87499999999999
+      ],
+      "current_canvas_object_ids": [],
+      "kind": "text",
+      "semantic_reason": "Name the action after playback has paused, supporting a real breath interval",
+      "expected_change": "breathe",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            40.26,
+            40.87499999999999
+          ],
+          "frame": 966,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0962-1009.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "Name the action after playback has paused, supporting a real breath interval",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        47.94,
+        48.33
+      ],
+      "current_canvas_object_ids": [],
+      "kind": "text",
+      "semantic_reason": "Type the meaning of the new charge: actual rest",
+      "expected_change": "rest",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            47.94,
+            48.33
+          ],
+          "frame": 1151,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1104-1151.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "Type the meaning of the new charge: actual rest",
+          "reason_for_verdict": "只编辑当前镜头新画的对象"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        39.73,
+        39.75
+      ],
+      "current_canvas_object_ids": [
+        "current-screen-pause-and-whole-person-breath:play→pause"
+      ],
+      "kind": "current_object_state_edit",
+      "semantic_reason": "暂停消费，原位替换为完整双线",
+      "expected_change": "play→pause",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            39.73,
+            39.75
+          ],
+          "frame": 954,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "暂停消费，原位替换为完整双线",
+          "reason_for_verdict": "修改范围仅为对应组件，完整主体持续保留"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        39.92,
+        40.02
+      ],
+      "current_canvas_object_ids": [
+        "current-screen-pause-and-whole-person-breath:first eye"
+      ],
+      "kind": "current_object_state_edit",
+      "semantic_reason": "闭眼开始呼吸",
+      "expected_change": "first eye",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            39.92,
+            40.02
+          ],
+          "frame": 958,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "闭眼开始呼吸",
+          "reason_for_verdict": "修改范围仅为对应组件，完整主体持续保留"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        40.06,
+        40.16
+      ],
+      "current_canvas_object_ids": [
+        "current-screen-pause-and-whole-person-breath:second eye"
+      ],
+      "kind": "current_object_state_edit",
+      "semantic_reason": "同一人物完成闭眼",
+      "expected_change": "second eye",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            40.06,
+            40.16
+          ],
+          "frame": 961,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "同一人物完成闭眼",
+          "reason_for_verdict": "修改范围仅为对应组件，完整主体持续保留"
+        }
+      ]
+    },
+    {
+      "interval_seconds": [
+        40.18,
+        40.26
+      ],
+      "current_canvas_object_ids": [
+        "current-screen-pause-and-whole-person-breath:mouth"
+      ],
+      "kind": "current_object_state_edit",
+      "semantic_reason": "由紧绷转为放松",
+      "expected_change": "mouth",
+      "continuous_frame_evidence": [
+        {
+          "time_seconds": [
+            40.18,
+            40.26
+          ],
+          "frame": 964,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0962-1009.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "由紧绷转为放松",
+          "reason_for_verdict": "修改范围仅为对应组件，完整主体持续保留"
+        }
+      ]
+    }
+  ],
+  "continuous_review": {
+    "method": "All-frame visual sequences with time/frame labels; actual encoded outputs; full-size risk/pen/contact details. Normal-speed audiovisual playback not observed.",
+    "covered_intervals_seconds": [
+      [
+        0,
+        48.708333333333
+      ]
+    ],
+    "normal_speed_playback_observed": false,
+    "audio_monitoring_repeated": false,
+    "all_frame_sequences_if_playback_unavailable": [
+      {
+        "source": "V27 reviewed this turn",
+        "frames": [
+          0,
+          1168
+        ],
+        "count": 1169,
+        "paths": [
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0000-0047.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0048-0095.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0096-0143.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0144-0191.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0192-0239.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0240-0287.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0288-0335.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0336-0383.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0384-0431.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0432-0479.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0528-0575.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0576-0623.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0624-0671.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0672-0719.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0720-0767.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0768-0815.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0816-0863.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0864-0911.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0912-0959.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0960-1007.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1008-1055.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1056-1103.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1104-1151.jpg",
+          "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1152-1168.jpg"
+        ]
+      },
+      {
+        "source": "Final V28 modified sequence and margins",
+        "frames": [
+          770,
+          1029
+        ],
+        "count": 260,
+        "paths": [
+          "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0770-0817.jpg",
+          "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0818-0865.jpg",
+          "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0962-1009.jpg",
+          "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-1010-1029.jpg"
+        ]
+      },
+      {
+        "source": "V28 exact-frame preservation connects full coverage",
+        "frames": [
+          [
+            0,
+            781
+          ],
+          [
+            1017,
+            1168
+          ]
+        ],
+        "count": 934,
+        "evidence": "source-project/outputs/battery-recharge/full-acceptance-v28/technical-qc.json"
+      }
+    ],
+    "risk_intervals_and_contact_frames": [
+      {
+        "interval_seconds": [
+          16,
+          18.8
+        ],
+        "evidence": {
+          "time_seconds": [
+            16,
+            18.8
+          ],
+          "frame": 384,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0384-0431.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "手/屏幕接触",
+          "reason_for_verdict": "连续序列覆盖该操作及相邻帧"
+        }
+      },
+      {
+        "interval_seconds": [
+          21.27,
+          22.94
+        ],
+        "evidence": {
+          "time_seconds": [
+            21.27,
+            22.94
+          ],
+          "frame": 510,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0480-0527.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "卡片选中移动与释放",
+          "reason_for_verdict": "连续序列覆盖该操作及相邻帧"
+        }
+      },
+      {
+        "interval_seconds": [
+          29.87,
+          31.59
+        ],
+        "evidence": {
+          "time_seconds": [
+            29.87,
+            31.59
+          ],
+          "frame": 717,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0672-0719.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "电量套索及对齐",
+          "reason_for_verdict": "连续序列覆盖该操作及相邻帧"
+        }
+      },
+      {
+        "interval_seconds": [
+          32.34,
+          33.34
+        ],
+        "evidence": {
+          "time_seconds": [
+            32.34,
+            33.34
+          ],
+          "frame": 776,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0768-0815.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "新源方框校直",
+          "reason_for_verdict": "连续序列覆盖该操作及相邻帧"
+        }
+      },
+      {
+        "interval_seconds": [
+          36.89,
+          37.98
+        ],
+        "evidence": {
+          "time_seconds": [
+            36.89,
+            37.98
+          ],
+          "frame": 885,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "新屏幕校直",
+          "reason_for_verdict": "连续序列覆盖该操作及相邻帧"
+        }
+      },
+      {
+        "interval_seconds": [
+          39.208,
+          40.292
+        ],
+        "evidence": {
+          "time_seconds": [
+            39.208,
+            40.292
+          ],
+          "frame": 941,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "暂停替换及闭眼接缝",
+          "reason_for_verdict": "连续序列覆盖该操作及相邻帧"
+        }
+      },
+      {
+        "interval_seconds": [
+          42.34,
+          44.8
+        ],
+        "evidence": {
+          "time_seconds": [
+            42.34,
+            44.8
+          ],
+          "frame": 1016,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-1010-1029.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "握持与手机落床",
+          "reason_for_verdict": "连续序列覆盖该操作及相邻帧"
+        }
+      },
+      {
+        "interval_seconds": [
+          44.3,
+          48.7083
+        ],
+        "evidence": {
+          "time_seconds": [
+            44.3,
+            48.7083
+          ],
+          "frame": 1063,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1056-1103.jpg",
+          "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+          "observed_detail": "枕头、床面与床架支撑",
+          "reason_for_verdict": "连续序列覆盖该操作及相邻帧"
+        }
+      }
+    ],
+    "encoded_boundary_and_end_checks": [
+      {
+        "time_seconds": [
+          2.667,
+          3.333
+        ],
+        "frame": 64,
+        "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0048-0095.jpg",
+        "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+        "observed_detail": "人物转工作新画",
+        "reason_for_verdict": "实际编码帧检查"
+      },
+      {
+        "time_seconds": [
+          8.958,
+          9.667
+        ],
+        "frame": 215,
+        "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0192-0239.jpg",
+        "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+        "observed_detail": "工作转床图",
+        "reason_for_verdict": "实际编码帧检查"
+      },
+      {
+        "time_seconds": [
+          15.5,
+          16.5
+        ],
+        "frame": 372,
+        "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0336-0383.jpg",
+        "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+        "observed_detail": "床图转手部特写",
+        "reason_for_verdict": "实际编码帧检查"
+      },
+      {
+        "time_seconds": [
+          23.6,
+          24.6
+        ],
+        "frame": 566,
+        "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0528-0575.jpg",
+        "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+        "observed_detail": "刷屏转电量",
+        "reason_for_verdict": "实际编码帧检查"
+      },
+      {
+        "time_seconds": [
+          32.04,
+          33.08
+        ],
+        "frame": 769,
+        "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-0768-0815.jpg",
+        "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+        "observed_detail": "电量转输入",
+        "reason_for_verdict": "实际编码帧检查"
+      },
+      {
+        "time_seconds": [
+          36.4,
+          37.5
+        ],
+        "frame": 874,
+        "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+        "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+        "observed_detail": "输入转屏幕",
+        "reason_for_verdict": "实际编码帧检查"
+      },
+      {
+        "time_seconds": [
+          41.84,
+          42.875
+        ],
+        "frame": 1004,
+        "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0962-1009.jpg",
+        "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+        "observed_detail": "呼吸转握持",
+        "reason_for_verdict": "实际编码帧检查"
+      },
+      {
+        "time_seconds": [
+          48,
+          48.708333
+        ],
+        "frame": 1152,
+        "absolute_path": "source-project/work/battery-full-acceptance-v28/v27-frames/frames-1152-1168.jpg",
+        "comparison_version_and_time": "V27；本轮未修改帧已验证解码后完全一致",
+        "observed_detail": "白底末尾",
+        "reason_for_verdict": "实际编码帧检查"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "id": "R1",
+      "interval_seconds": [
+        32.56,
+        36.92
+      ],
+      "object": "输入与疲惫大脑图",
+      "problem": "疲惫状态提示不足，输入关系出现晚，源组件6px移动无解释用途",
+      "cause": "构图和落笔先后未充分对应already exhausted与forced input",
+      "correction": "独立重画输入源→脑部，34.47s前建立低电量，再累积噪音与受压结果；取消微移",
+      "recheck_evidence": [
+        {
+          "time_seconds": [
+            33.167,
+            34.5
+          ],
+          "frame": 796,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0770-0817.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "关系先建立、低电量及时出现",
+          "reason_for_verdict": "因果与起始状态清楚"
+        },
+        {
+          "time_seconds": [
+            36.25,
+            36.917
+          ],
+          "frame": 870,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0866-0913.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "同图累积噪音和后果",
+          "reason_for_verdict": "无无故删除或拖动"
+        }
+      ],
+      "status": "closed"
+    },
+    {
+      "id": "R2",
+      "interval_seconds": [
+        36.92,
+        42.34
+      ],
+      "object": "屏幕和呼吸人物图",
+      "problem": "孤立鼻唇片段不像熟悉人物呼吸，屏幕15px平移贡献不足",
+      "cause": "过度简化动作主体，软件操作未承担新的解释",
+      "correction": "独立重画屏幕与完整人物，先建立观看关系，再点击暂停、闭眼、扶胸、呼吸；取消小幅拖动",
+      "recheck_evidence": [
+        {
+          "time_seconds": [
+            39.5,
+            39.625
+          ],
+          "frame": 948,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "完整人物和扶胸姿势已建立",
+          "reason_for_verdict": "熟悉人物身份和接触可读"
+        },
+        {
+          "time_seconds": [
+            40.25,
+            42.333
+          ],
+          "frame": 966,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0962-1009.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "闭眼、放松嘴形、胸口弧线和呼吸停顿",
+          "reason_for_verdict": "动作清楚且画布保留"
+        }
+      ],
+      "status": "closed"
+    },
+    {
+      "id": "R3",
+      "interval_seconds": [
+        39.708333,
+        39.791667
+      ],
+      "object": "播放→暂停替换",
+      "problem": "首次V28复查发现中间帧暂停符号曾只剩单点",
+      "cause": "先隐藏播放三角，再逐笔出现暂停两线，产生不完整中间状态",
+      "correction": "把此软件组件状态替换设为39.73s原位一次切换；不改变其他绘图路径或音轨",
+      "recheck_evidence": [
+        {
+          "time_seconds": [
+            39.708333,
+            39.791667
+          ],
+          "frame": 953,
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/v28-revised-encoded-frames/frames-0914-0961.jpg",
+          "comparison_version_and_time": "本轮最终 V28 编码帧；对照 V27 同时间及已确认前15秒",
+          "observed_detail": "953帧仍为播放，954帧已为完整双暂停线",
+          "reason_for_verdict": "最终编码没有单点中间态"
+        },
+        {
+          "time_seconds": [
+            39.75,
+            39.75
+          ],
+          "absolute_path": "source-project/work/battery-full-acceptance-v28/encoded-details/0954.png",
+          "comparison_version_and_time": "最终V28第954帧",
+          "observed_detail": "完整双线及对应点击光标",
+          "reason_for_verdict": "修复后实际编码状态完整"
+        }
+      ],
+      "status": "closed"
+    }
+  ],
+  "unresolved_limitations": [
+    "未观察正常速度音画播放；按标准采用覆盖全部帧的序列审查。此次未重新听音，完整音轨与V27精确一致，复用既有音频QC。",
+    "自动笔迹检查允许动态栅格压力/抗锯齿造成1.5px以内边缘阈值变化，实际最大1px；它不替代构图和过程人工判断。",
+    "这是制作方六项检查后的待用户审片版，不表示用户最终认可，也不保证与参考片审美完全相同。"
+  ],
+  "user_acceptance": {
+    "status": "pending",
+    "quote": "用户本次要求：按标准从头到尾再验收，不达标继续改。",
+    "scope": "V28整片尚待用户审片；V27结尾的“好多了”仅保留为该范围改善方向认可。"
+  }
+}

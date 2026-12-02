@@ -95,7 +95,7 @@ for engine in ("a", "b"):
 choices = re.findall(r"^\| ([AB]\d+)" + r" \| ([^|]+)" * 6 + r" \|$", picker, re.M)
 assert [style for style, *_ in choices] == [
     *(f"A{i}" for i in range(1, 10)),
-    *(f"B{i}" for i in range(1, 9)),
+    *(f"B{i}" for i in range(1, 10)),
 ]
 for style, english, chinese, *guidance in choices:
     assert all(field.strip() for field in guidance), style

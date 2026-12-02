@@ -1,0 +1,138 @@
+{
+  "version": "V29",
+  "created_at": "2026-11-13T05:30:27.228855+00:00",
+  "picture_stream_exact": true,
+  "picture_stream_hash": "SHA256=0d971738b84728d7295c733f3fe946c02b0c0d8c640b8e210d156f27299e6b61",
+  "copied_assets_exact": {
+    "narration-en.wav": true,
+    "narration-en.txt": true,
+    "music-stem.wav": true,
+    "captions-en.srt": true,
+    "caption-layout.json": true,
+    "pen-events.json": true
+  },
+  "voice_gain": 1,
+  "music_unchanged": true,
+  "retained_prior_events": 15,
+  "added_key_action_events": [
+    {
+      "start": 18.86,
+      "end": 18.986,
+      "source": "touch",
+      "trigger": "First scroll: fingertip makes brief glass contact; no scrape",
+      "peak_ceiling_dbfs": -29.0,
+      "speech_duck": true,
+      "perspective": "close, dry, centered"
+    },
+    {
+      "start": 22.38,
+      "end": 22.475,
+      "source": "touch",
+      "trigger": "Third newly drawn video card released into alignment",
+      "peak_ceiling_dbfs": -31.0,
+      "speech_duck": true,
+      "perspective": "close, dry, centered"
+    },
+    {
+      "start": 30.24,
+      "end": 30.373333,
+      "source": "battery-motif",
+      "trigger": "Negative-twenty entry complete: established low-battery cue in lower register",
+      "peak_ceiling_dbfs": -28.0,
+      "speech_duck": true,
+      "perspective": "close, dry, centered"
+    },
+    {
+      "start": 39.73,
+      "end": 39.836,
+      "source": "touch",
+      "trigger": "Play component changes to pause at39.73s",
+      "peak_ceiling_dbfs": -25.0,
+      "speech_duck": true,
+      "perspective": "close, dry, centered"
+    },
+    {
+      "start": 40.3,
+      "end": 42.29,
+      "source": "breath-rrehl-717167",
+      "trigger": "Natural inhalation then exhalation while eyes close and chest arcs appear",
+      "peak_ceiling_dbfs": -21.5,
+      "speech_duck": true,
+      "perspective": "close, dry, centered",
+      "source_segments": [
+        [
+          0.09,
+          1.05
+        ],
+        [
+          1.9,
+          2.85
+        ]
+      ],
+      "source_speed": 1.0,
+      "inhale_window": [
+        40.3,
+        41.26
+      ],
+      "hold_window": [
+        41.26,
+        41.34
+      ],
+      "exhale_window": [
+        41.34,
+        42.29
+      ],
+      "onset_during_speech_ducked": true
+    },
+    {
+      "start": 43.12,
+      "end": 43.234,
+      "source": "touch",
+      "trigger": "Small finger contact as grip changes for phone turn; no cloth friction",
+      "peak_ceiling_dbfs": -29.5,
+      "speech_duck": true,
+      "perspective": "close, dry, centered"
+    }
+  ],
+  "added_locations": 6,
+  "outside_addition_windows_fx_exact": true,
+  "preservation_error": 0.0,
+  "stem_sum_error": 1.1920928955078125e-07,
+  "added_stem_reconstruction_error": 0.0,
+  "no_new_sfx_after_44_6": true,
+  "master_peak_dbfs": -1.489335852526978,
+  "master_measurement": {
+    "input_i": "-15.97",
+    "input_tp": "-1.48",
+    "input_lra": "3.70",
+    "input_thresh": "-27.08",
+    "output_i": "-15.88",
+    "output_tp": "-1.50",
+    "output_lra": "2.70",
+    "output_thresh": "-26.84",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.12"
+  },
+  "encoded_measurement": {
+    "input_i": "-16.00",
+    "input_tp": "-1.49",
+    "input_lra": "3.70",
+    "input_thresh": "-27.11",
+    "output_i": "-15.88",
+    "output_tp": "-1.50",
+    "output_lra": "2.70",
+    "output_thresh": "-26.83",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.12"
+  },
+  "mono_level_delta_db": -0.032059368131462554,
+  "added_stem_stereo_correlation": 1,
+  "duration_seconds": 48.708333,
+  "frames": 1169,
+  "complete_decode": "passed",
+  "sync_method": "Actual V28 software-operation times / contact times; breath occupies40.30–42.29s, no picture timing changes",
+  "harshness_controls": "No pencil/swipe/cloth-friction sources; new taps band-limited <=3.6kHz; breathing band-limited <=4.2kHz with soft fades",
+  "subjective_listening": "Unavailable; not claimed. User playback review pending.",
+  "paid_calls": 0,
+  "new_uploads": 0
+}

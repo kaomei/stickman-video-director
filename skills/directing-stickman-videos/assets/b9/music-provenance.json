@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-14T02:21:09.395261+00:00",
+  "status": "credited_video_use_source_verified_distribution_scope_unresolved",
+  "track": {
+    "title": "TipToes",
+    "artist": "Myuu (Nicolas Gasparini)",
+    "official_url": "https://www.youtube.com/watch?v=lJKeIzPzrWE",
+    "applies_to": [
+      "approved-landscape-v29.mp4",
+      "approved-portrait-v30.mp4"
+    ]
+  },
+  "evidence": [
+    {
+      "url": "https://www.youtube.com/watch?v=lJKeIzPzrWE",
+      "authority": "Official artist channel",
+      "observation": "Track description permits credited use and identifies the track as part of YouTube Audio Library.",
+      "short_quote": "Free to use as long as credit is given."
+    },
+    {
+      "url": "https://www.thedarkpiano.com/faq",
+      "authority": "Artist official FAQ",
+      "observation": "FAQ distinguishes credited noncommercial project use from commercial uses requiring contact. It does not explicitly address bundling the finished samples inside an open-source Skill archive.",
+      "short_quote": "as long as it is not for commercial purposes"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/3376882",
+      "authority": "YouTube official help",
+      "observation": "Audio Library is for music used in videos; a library mention alone does not establish an unrestricted GitHub redistribution or sublicensing grant."
+    }
+  ],
+  "local_source_record": {
+    "path": "source-project/work/battery-original-music-v20/sources/myuu-tiptoes.info.json",
+    "sha256": "c104d213b0311752470bfb2de076ea55d2339ab19610b68cd1e77a1c41c741c0",
+    "track_id": "lJKeIzPzrWE",
+    "license_field": null
+  },
+  "required_credit": "Music: TipToes by Myuu (Nicolas Gasparini) — https://www.youtube.com/watch?v=lJKeIzPzrWE",
+  "constraints": [
+    "No raw music stem is included in the B9 additions.",
+    "Code license is not an independent grant to extract or reuse third-party audio.",
+    "Preserve exact accepted sample audio; no replacement or mute authorized.",
+    "Do not mark unrestricted redistribution/commercial use cleared from these sources alone."
+  ],
+  "ctrlz_v2": {
+    "music": "none",
+    "effects": "Original project-local synthesis",
+    "voice": "Existing authorized generated Brian narration; no new generation",
+    "evidence": "historical/ctrlz-v2/audio-contract.json",
+    "scope": "No Myuu recording appears in this sample; does not independently establish every provider account term."
+  },
+  "external_messages_sent": false,
+  "historical_candidate_review": {
+    "status": "needs_permission_scope_confirmation",
+    "blocking_public_distribution": true,
+    "clear_with": "Record an applicable explicit license or written permission covering GitHub distribution of these finished MP4 reference samples; keep any commercial/sublicensing limits attached. Otherwise obtain user direction for a separately reviewed media-distribution change."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "context": "Local B9 landscape test",
+  "hierarchy": "Brian VO foreground; sparse synthesized button/undo cues beneath; no music",
+  "spec": {
+    "lufs": -16,
+    "true_peak_max_dbtp": -1.5,
+    "authority": "conservative local-review heuristic, not a platform rule"
+  },
+  "monitoring": "Listening unavailable in agent environment; complete human listening still pending",
+  "sources": {
+    "voice": "Fresh Brian TTS; original MP3 preserved",
+    "effects": "Original local synthesis, no external sampled sounds"
+  },
+  "deliverable": "Stereo AAC 48kHz in MP4"
+}

@@ -1,0 +1,584 @@
+{
+  "cap_height_px": 39,
+  "stroke_width_px": 2,
+  "color": "#565656",
+  "style": "same pen alphabet, one semantic line at a time",
+  "cues": [
+    {
+      "id": "0.0",
+      "parent_id": 0,
+      "start": 0.24,
+      "end": 1.29,
+      "text": "There is a battery bar",
+      "lines": 1,
+      "bbox_logical": [
+        81.7777961869438,
+        527.0,
+        278.22220381305624,
+        544.6346873395438
+      ],
+      "source_word_indices": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "0.1",
+      "parent_id": 0,
+      "start": 1.3,
+      "end": 2.64,
+      "text": "hovering above your head.",
+      "lines": 1,
+      "bbox_logical": [
+        67.10812868938282,
+        527.0,
+        292.89187131061715,
+        545.899195316736
+      ],
+      "source_word_indices": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": "1.0",
+      "parent_id": 1,
+      "start": 3.2,
+      "end": 4.53,
+      "text": "After twelve hours of work",
+      "lines": 1,
+      "bbox_logical": [
+        59.240474725848685,
+        527.0,
+        300.7595252741513,
+        540.6687808841392
+      ],
+      "source_word_indices": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "1.1",
+      "parent_id": 1,
+      "start": 4.54,
+      "end": 5.58,
+      "text": "and fake smiles,",
+      "lines": 1,
+      "bbox_logical": [
+        110.91600832614186,
+        527.0,
+        249.08399167385812,
+        542.1625411111374
+      ],
+      "source_word_indices": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "2.0",
+      "parent_id": 2,
+      "start": 5.86,
+      "end": 7.48,
+      "text": "it flashes at five percent.",
+      "lines": 1,
+      "bbox_logical": [
+        67.37552135962152,
+        527.0,
+        292.62447864037847,
+        546.7465478898082
+      ],
+      "source_word_indices": [
+        17,
+        20
+      ]
+    },
+    {
+      "id": "3.0",
+      "parent_id": 3,
+      "start": 7.76,
+      "end": 8.56,
+      "text": "Critical low.",
+      "lines": 1,
+      "bbox_logical": [
+        128.70688793099887,
+        527.0,
+        231.2931120690011,
+        540.3570059171816
+      ],
+      "source_word_indices": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "4.0",
+      "parent_id": 4,
+      "start": 9.32,
+      "end": 10.5,
+      "text": "You collapse into bed,",
+      "lines": 1,
+      "bbox_logical": [
+        84.65269375618242,
+        527.0,
+        275.34730624381757,
+        546.3526754999172
+      ],
+      "source_word_indices": [
+        23,
+        26
+      ]
+    },
+    {
+      "id": "5.0",
+      "parent_id": 5,
+      "start": 10.84,
+      "end": 12.0,
+      "text": "turn off the lights,",
+      "lines": 1,
+      "bbox_logical": [
+        95.90360544469475,
+        527.0,
+        264.09639455530527,
+        546.1693451067254
+      ],
+      "source_word_indices": [
+        27,
+        30
+      ]
+    },
+    {
+      "id": "5.1",
+      "parent_id": 5,
+      "start": 12.08,
+      "end": 12.66,
+      "text": "and whisper:",
+      "lines": 1,
+      "bbox_logical": [
+        126.97441640449526,
+        527.0,
+        233.02558359550477,
+        546.3535256679141
+      ],
+      "source_word_indices": [
+        31,
+        32
+      ]
+    },
+    {
+      "id": "6.0",
+      "parent_id": 6,
+      "start": 13.02,
+      "end": 13.9,
+      "text": "'Finally...",
+      "lines": 1,
+      "bbox_logical": [
+        143.58246436646942,
+        527.0,
+        216.41753563353058,
+        544.3654846689224
+      ],
+      "source_word_indices": [
+        33,
+        33
+      ]
+    },
+    {
+      "id": "6.1",
+      "parent_id": 6,
+      "start": 14.0,
+      "end": 15.26,
+      "text": "time to recharge.'",
+      "lines": 1,
+      "bbox_logical": [
+        102.3565952063692,
+        527.0,
+        257.6434047936308,
+        546.5783395306212
+      ],
+      "source_word_indices": [
+        34,
+        36
+      ]
+    },
+    {
+      "id": "7.0",
+      "parent_id": 7,
+      "start": 15.96,
+      "end": 17.36,
+      "text": "But your thumb instinctively",
+      "lines": 1,
+      "bbox_logical": [
+        53.23796861246403,
+        527.0,
+        306.76203138753596,
+        545.4075496138703
+      ],
+      "source_word_indices": [
+        37,
+        40
+      ]
+    },
+    {
+      "id": "7.1",
+      "parent_id": 7,
+      "start": 17.38,
+      "end": 18.51,
+      "text": "reaches for the phone.",
+      "lines": 1,
+      "bbox_logical": [
+        80.81296711177096,
+        527.0,
+        279.18703288822906,
+        546.634464093779
+      ],
+      "source_word_indices": [
+        41,
+        44
+      ]
+    },
+    {
+      "id": "8.0",
+      "parent_id": 8,
+      "start": 18.82,
+      "end": 19.82,
+      "text": "You start scrolling.",
+      "lines": 1,
+      "bbox_logical": [
+        95.70977497569153,
+        527.0,
+        264.2902250243085,
+        546.1393769327642
+      ],
+      "source_word_indices": [
+        45,
+        47
+      ]
+    },
+    {
+      "id": "9.0",
+      "parent_id": 9,
+      "start": 20.28,
+      "end": 20.94,
+      "text": "One video.",
+      "lines": 1,
+      "bbox_logical": [
+        136.88626559812712,
+        527.0,
+        223.11373440187288,
+        540.4089344185427
+      ],
+      "source_word_indices": [
+        48,
+        49
+      ]
+    },
+    {
+      "id": "10.0",
+      "parent_id": 10,
+      "start": 21.3,
+      "end": 22.14,
+      "text": "Ten videos.",
+      "lines": 1,
+      "bbox_logical": [
+        132.14246436646943,
+        527.0,
+        227.85753563353055,
+        540.6038763166974
+      ],
+      "source_word_indices": [
+        50,
+        51
+      ]
+    },
+    {
+      "id": "11.0",
+      "parent_id": 11,
+      "start": 22.42,
+      "end": 23.52,
+      "text": "An hour passes.",
+      "lines": 1,
+      "bbox_logical": [
+        111.95862656145628,
+        527.0,
+        248.0413734385437,
+        546.6225167479266
+      ],
+      "source_word_indices": [
+        52,
+        54
+      ]
+    },
+    {
+      "id": "12.0",
+      "parent_id": 12,
+      "start": 24.08,
+      "end": 24.88,
+      "text": "You check the battery",
+      "lines": 1,
+      "bbox_logical": [
+        80.9914767017535,
+        527.0,
+        279.0085232982465,
+        544.5396291425911
+      ],
+      "source_word_indices": [
+        55,
+        58
+      ]
+    },
+    {
+      "id": "12.1",
+      "parent_id": 12,
+      "start": 24.9,
+      "end": 25.98,
+      "text": "above your head.",
+      "lines": 1,
+      "bbox_logical": [
+        107.9912701202409,
+        527.0,
+        252.00872987975907,
+        544.9816932985218
+      ],
+      "source_word_indices": [
+        59,
+        61
+      ]
+    },
+    {
+      "id": "13.0",
+      "parent_id": 13,
+      "start": 26.18,
+      "end": 27.14,
+      "text": "It didn't charge.",
+      "lines": 1,
+      "bbox_logical": [
+        109.31046852323315,
+        527.0,
+        250.68953147676683,
+        546.5783395306212
+      ],
+      "source_word_indices": [
+        62,
+        64
+      ]
+    },
+    {
+      "id": "14.0",
+      "parent_id": 14,
+      "start": 27.46,
+      "end": 28.8,
+      "text": "It turned toxic gray...",
+      "lines": 1,
+      "bbox_logical": [
+        84.93196619202129,
+        527.0,
+        275.06803380797874,
+        546.8271946727574
+      ],
+      "source_word_indices": [
+        65,
+        68
+      ]
+    },
+    {
+      "id": "15.0",
+      "parent_id": 15,
+      "start": 29.08,
+      "end": 30.63,
+      "text": "and dropped to negative twenty.",
+      "lines": 1,
+      "bbox_logical": [
+        38.462606610371125,
+        527.0,
+        321.53739338962885,
+        546.3726622889734
+      ],
+      "source_word_indices": [
+        69,
+        73
+      ]
+    },
+    {
+      "id": "16.0",
+      "parent_id": 16,
+      "start": 31.18,
+      "end": 32.08,
+      "text": "You didn't rest.",
+      "lines": 1,
+      "bbox_logical": [
+        113.56263223350578,
+        527.0,
+        246.43736776649422,
+        540.2400575899712
+      ],
+      "source_word_indices": [
+        74,
+        76
+      ]
+    },
+    {
+      "id": "17.0",
+      "parent_id": 17,
+      "start": 32.56,
+      "end": 33.32,
+      "text": "You just forced",
+      "lines": 1,
+      "bbox_logical": [
+        111.76362656145629,
+        527.0,
+        248.2363734385437,
+        544.8111170530746
+      ],
+      "source_word_indices": [
+        77,
+        79
+      ]
+    },
+    {
+      "id": "17.1",
+      "parent_id": 17,
+      "start": 33.34,
+      "end": 34.865,
+      "text": "an already exhausted brain",
+      "lines": 1,
+      "bbox_logical": [
+        62.30911457758599,
+        527.0,
+        297.690885422414,
+        544.8788592277846
+      ],
+      "source_word_indices": [
+        80,
+        83
+      ]
+    },
+    {
+      "id": "18.0",
+      "parent_id": 18,
+      "start": 34.9,
+      "end": 36.32,
+      "text": "to consume more noise.",
+      "lines": 1,
+      "bbox_logical": [
+        78.53796711177097,
+        527.0,
+        281.46203288822903,
+        539.5100293910799
+      ],
+      "source_word_indices": [
+        84,
+        87
+      ]
+    },
+    {
+      "id": "19.0",
+      "parent_id": 19,
+      "start": 36.92,
+      "end": 38.44,
+      "text": "You stare at this very screen",
+      "lines": 1,
+      "bbox_logical": [
+        50.045854787400145,
+        527.0,
+        309.9541452125999,
+        544.7878469043907
+      ],
+      "source_word_indices": [
+        88,
+        93
+      ]
+    },
+    {
+      "id": "19.1",
+      "parent_id": 19,
+      "start": 38.46,
+      "end": 39.12,
+      "text": "right now.",
+      "lines": 1,
+      "bbox_logical": [
+        137.82803018137076,
+        527.0,
+        222.17196981862924,
+        546.1097702544758
+      ],
+      "source_word_indices": [
+        94,
+        95
+      ]
+    },
+    {
+      "id": "20.0",
+      "parent_id": 20,
+      "start": 39.64,
+      "end": 40.64,
+      "text": "Take a deep breath.",
+      "lines": 1,
+      "bbox_logical": [
+        94.15905568983209,
+        527.0,
+        265.8409443101679,
+        545.7136766436861
+      ],
+      "source_word_indices": [
+        96,
+        99
+      ]
+    },
+    {
+      "id": "21.0",
+      "parent_id": 21,
+      "start": 42.34,
+      "end": 43.74,
+      "text": "Flip the phone face-down",
+      "lines": 1,
+      "bbox_logical": [
+        68.32662851247223,
+        527.0,
+        291.6733714875278,
+        546.515417169886
+      ],
+      "source_word_indices": [
+        100,
+        104
+      ]
+    },
+    {
+      "id": "21.1",
+      "parent_id": 21,
+      "start": 43.76,
+      "end": 44.8,
+      "text": "onto the mattress.",
+      "lines": 1,
+      "bbox_logical": [
+        97.88469524992642,
+        527.0,
+        262.11530475007356,
+        540.8602066651054
+      ],
+      "source_word_indices": [
+        105,
+        107
+      ]
+    },
+    {
+      "id": "22.0",
+      "parent_id": 22,
+      "start": 45.2,
+      "end": 46.7,
+      "text": "And let the darkness heal you.",
+      "lines": 1,
+      "bbox_logical": [
+        47.023983392575246,
+        527.0,
+        312.97601660742475,
+        544.7046397658912
+      ],
+      "source_word_indices": [
+        108,
+        113
+      ]
+    }
+  ]
+}
