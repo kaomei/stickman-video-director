@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>
-脚本、配音、字幕与音效全包 · 17 款实操验证的画风 · 支持 Claude Code、Codex 等
+脚本、配音、字幕与音效全包 · 18 款实操验证的画风 · 支持 Claude Code、Codex 等
 
 💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片
 
@@ -124,7 +124,12 @@
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>白板图解风</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · 白板图解风" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -662,9 +667,39 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9：待更新…
+### B9：白板图解风
+
+像有人边讲边画，把一个道理逐步解释清楚。画风灵感来自 YouTube [@abettermind](https://www.youtube.com/@abettermind)（**约 4 万订阅者**）。火柴人、物件、箭头与文字逐笔出现，累积成完整的解释图；选中、改字、拖动与对齐的过程清楚可读，让观众看见思路如何建立。
+
+- **画面质感**：干净白底、细黑手绘线条、少量强调色与灰色手写单行字幕，人物和物件保持统一笔触。
+- **图解表现**：新笔迹接续已有内容，逐步建立动作、对比与因果；必要的现场编辑服务理解，横竖版分别原生构图，保住关系与阅读顺序。
+- **适合内容**：知识解释、心理与生活习惯、流程步骤、前后对比，以及适合用画面演示的抽象概念。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">样片 1：虚假充电</th>
+    <th width="50%" align="center">样片 2：人生撤回按钮</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="样片 1：虚假充电" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="样片 2：人生撤回按钮" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">逐笔累积图解 · 关键动作音效</td>
+    <td align="center">全画面逐笔绘制 · 选中、拖动与对齐</td>
+  </tr>
+</table>
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10：待更新…
 
 新的代码引擎画风与代码动画正在准备中。[为项目点个 Star](#road-to-10000-stars--creator-ecosystem)，关注后续更新。
 

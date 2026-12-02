@@ -1,0 +1,185 @@
+{
+  "style": "B9 · 白板图解风 · Whiteboard Animation",
+  "reference_role": "User-approved landscape regression for global serial drawing and perceptible completed-owner editor drag; supplements V29/V30.",
+  "video": "../../approved-landscape-ctrlz-v2.mp4",
+  "sha256": "f0f804b658519daf7dbb7c331326dfc9c67a56c7107527b919e893638af157cf",
+  "aspect_ratio": "16:9",
+  "user_acceptance": {
+    "status": "accepted",
+    "recorded_at": "2026-11-14T01:17:37.346336+00:00",
+    "scope": "Delivered Ctrl+Z landscape v2; drawing and editor-drag effect. Not approval of future outputs or evidence of unperformed agent playback/listening."
+  },
+  "single_pen": {
+    "real_paths": 544,
+    "peak_simultaneous_writing": 1,
+    "overlap_seconds": 0,
+    "encoded_frames_reviewed": 2592,
+    "scope": "Schedule plus full encoded-frame review; normal-speed agent observation not claimed."
+  },
+  "editor_drags": [
+    {
+      "id": "align-zero-regret",
+      "scene": 2,
+      "owners": [
+        "zeroregret"
+      ],
+      "source_offset": [
+        300,
+        48
+      ],
+      "select": [
+        16.83,
+        17.06
+      ],
+      "motion": [
+        17.06,
+        17.57
+      ],
+      "land": [
+        17.57,
+        17.68
+      ],
+      "release": [
+        17.68,
+        17.86
+      ],
+      "reason": "Move the completed second zero-loss statement into alignment below the first, making the flawless-life summary coherent.",
+      "source_bounds": [
+        1006.7309203423698,
+        268.1954507282385,
+        1173.2690796576303,
+        324.0100944270461
+      ],
+      "delta": [
+        -300.0,
+        -48.0
+      ],
+      "destination_bounds": [
+        706.7309203423698,
+        220.19545072823848,
+        873.2690796576303,
+        276.0100944270461
+      ],
+      "grab": [
+        1164.2690796576303,
+        277.1954507282385
+      ],
+      "interval": [
+        16.83,
+        17.86
+      ]
+    },
+    {
+      "id": "place-rejected-successes",
+      "scene": 3,
+      "owners": [
+        "trophy",
+        "successes"
+      ],
+      "source_offset": [
+        170,
+        38
+      ],
+      "select": [
+        25.97,
+        26.14
+      ],
+      "motion": [
+        26.14,
+        26.57
+      ],
+      "land": [
+        26.57,
+        26.66
+      ],
+      "release": [
+        26.66,
+        26.78
+      ],
+      "reason": "Arrange the completed trophy and its label as the left-side candidate cause; draw the rejected cause arrow only after placement.",
+      "source_bounds": [
+        439.33447308272326,
+        194.0,
+        630.6655269172768,
+        328.40895957781987
+      ],
+      "delta": [
+        -170.0,
+        -38.0
+      ],
+      "destination_bounds": [
+        269.33447308272326,
+        156.0,
+        460.6655269172768,
+        290.40895957781987
+      ],
+      "grab": [
+        621.6655269172768,
+        203.0
+      ],
+      "interval": [
+        25.97,
+        26.78
+      ]
+    },
+    {
+      "id": "place-mistake-memory",
+      "scene": 3,
+      "owners": [
+        "mistakememory",
+        "mistakelabel"
+      ],
+      "source_offset": [
+        -65,
+        90
+      ],
+      "select": [
+        28.39,
+        28.52
+      ],
+      "motion": [
+        28.52,
+        28.84
+      ],
+      "land": [
+        28.84,
+        28.94
+      ],
+      "release": [
+        28.94,
+        29.03
+      ],
+      "reason": "Place the completed mistake-memory card and label into the first evidence row before drawing its relationship to identity.",
+      "source_bounds": [
+        115.69999999999999,
+        390.4,
+        374.95785082745374,
+        456.4
+      ],
+      "delta": [
+        65.0,
+        -90.0
+      ],
+      "destination_bounds": [
+        180.7,
+        300.4,
+        439.95785082745374,
+        366.4
+      ],
+      "grab": [
+        365.95785082745374,
+        399.4
+      ],
+      "interval": [
+        28.39,
+        29.03
+      ]
+    }
+  ],
+  "transfer_rule": "Use semantic ordering and perceptible select/continuous owner move/land/release, with writing paused. Do not copy this story geometry, three-operation count, seconds or pixel displacements into every script.",
+  "agent_observation": {
+    "normal_speed_playback_observed": false,
+    "new_full_listening_observed": false
+  },
+  "publication": "local_only_unpublished"
+}

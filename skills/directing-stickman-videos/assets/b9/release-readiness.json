@@ -1,0 +1,32 @@
+{
+  "style": "B9",
+  "version": "v2026.12.02",
+  "owner_acceptance": {
+    "status": "passed",
+    "date": "2026-11-22T23:04:11+08:00",
+    "scope": "Three final audiovisual reference files"
+  },
+  "references": [
+    {
+      "id": "landscape-v29",
+      "sha256": "fafa6a72c4ee2d8f45a86a536c027b339a0b7f97caf40fd83f75c282aef9e6c2",
+      "asset": "skills/directing-stickman-videos/assets/b9/approved-landscape-v29.mp4",
+      "aspect_ratio": "16:9",
+      "duration_seconds": 48.708333
+    },
+    {
+      "id": "portrait-v30",
+      "sha256": "7285205dda3ce9f894a70564941a092fd69068f879e1d64e23a27086467b3d50",
+      "asset": "skills/directing-stickman-videos/assets/b9/approved-portrait-v30.mp4",
+      "aspect_ratio": "9:16",
+      "duration_seconds": 48.708333
+    },
+    {
+      "id": "landscape-ctrlz-v2",
+      "sha256": "f0f804b658519daf7dbb7c331326dfc9c67a56c7107527b919e893638af157cf",
+      "asset": "skills/directing-stickman-videos/assets/b9/approved-landscape-ctrlz-v2.mp4",
+      "aspect_ratio": "16:9",
+      "duration_seconds": 43.2
+    }
+  ]
+}

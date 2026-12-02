@@ -10,7 +10,7 @@
 ![MIT Lisansı](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>
-Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 17 stil · Claude Code, Codex ve dahası
+Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 18 stil · Claude Code, Codex ve dahası
 
 💬 Tek mesaj → ✅ Senaryoyu ve önizlemeyi onaylayın → 🎬 Hazır video
 
@@ -124,7 +124,12 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 17 stil · Claude Code, 
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voksel Sandbox" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -662,9 +667,39 @@ Bir dal altına dönüşür, akşam yemeği ise bir krize. Görsel stil, YouTube
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: Yakında…
+### B9: Whiteboard Animation
+
+Bir fikrin anlatılırken çizime dönüşmesini izleyin. Görsel stil, YouTube’daki [@abettermind](https://www.youtube.com/@abettermind) kanalından (**yaklaşık 40 bin abone**) ilham alır. Çöp adamlar, nesneler, oklar ve notlar çizgi çizgi büyüyen bir şema kurar; seçimler, yazı düzeltmeleri ve sürükleme işlemleri açıkça görülür.
+
+- **Görsel kimlik**: Temiz beyaz zemin, ince siyah el çizgileri, ölçülü vurgu renkleri ve tek satırlık gri el yazısı altyazılar.
+- **Şemanın gelişimi**: Yeni çizgiler öncekileri tamamlayarak hareketleri, karşılaştırmaları ve neden-sonuç ilişkilerini açıklar. Anlamlı düzenlemeler ve her ekran oranına özel kompozisyon, ilişkileri okunur tutar.
+- **Uygun içerikler**: Bilgilendirici anlatımlar, psikoloji ve günlük alışkanlıklar, süreçler, karşılaştırmalar ve görsel gösterimle açıklanan kavramlar.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Örnek 1: Sahte Şarj</th>
+    <th width="50%" align="center">Örnek 2: Ctrl+Z Düğmesi</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="Örnek 1: Sahte Şarj" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="Örnek 2: Ctrl+Z Düğmesi" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Adım adım çizim · Önemli hareketlerde ses efektleri</td>
+    <td align="center">Çizgi çizgi çizim · Seçme, sürükleme ve hizalama</td>
+  </tr>
+</table>
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: Yakında…
 
 Yeni Code Engine stilleri ve kod tabanlı animasyonlar hazırlanıyor. [Projeye yıldız verin](#road-to-10000-stars--creator-ecosystem) ve gelecek güncellemeleri takip edin!
 

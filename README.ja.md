@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>
-台本・音声・字幕・効果音までおまかせ · 実戦検証済みの17画風 · Claude Code・Codex 対応
+台本・音声・字幕・効果音までおまかせ · 実戦検証済みの18画風 · Claude Code・Codex 対応
 
 💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画
 
@@ -124,7 +124,12 @@
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · ボクセルサンドボックス風" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -662,9 +667,39 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: 近日公開…
+### B9: Whiteboard Animation
+
+説明に合わせて、考えが少しずつ絵になります。画風はYouTubeの[@abettermind](https://www.youtube.com/@abettermind)（**登録者約4万人**）に着想を得ています。棒人間、物、矢印、文字を一筆ずつ描き足し、選択、文字の修正、移動や整列も見せながら、一つの図解を組み立てます。
+
+- **映像の特徴**：すっきりした白地、細い黒の手描き線、控えめな差し色、灰色の手書き風一行字幕。人物と物の筆致をそろえます。
+- **図解の見せ方**：描いた内容を残しながら、動作、比較、因果関係を段階的に説明。編集操作にも意味を持たせ、横・縦それぞれの画面に合わせて構図を設計します。
+- **おすすめの題材**：知識の解説、心理や日常の習慣、手順、比較、絵で示すと理解しやすい概念。
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">サンプル 1：偽りの充電</th>
+    <th width="50%" align="center">サンプル 2：人生の Ctrl+Z ボタン</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="サンプル 1：偽りの充電" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="サンプル 2：人生の Ctrl+Z ボタン" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">一筆ずつ展開する図解 · 要所の効果音</td>
+    <td align="center">一筆ずつ描画 · 選択・ドラッグ・整列</td>
+  </tr>
+</table>
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: 近日公開…
 
 新しい Code Engine の画風とコードアニメーションを準備中です。[プロジェクトに Star を付けて](#road-to-10000-stars--creator-ecosystem)、今後の更新をチェックしてください！
 

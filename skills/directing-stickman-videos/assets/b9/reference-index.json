@@ -1,0 +1,54 @@
+{
+  "style": "B9 · 白板图解风 · Whiteboard Animation",
+  "status": "published_reference",
+  "references": [
+    {
+      "id": "landscape-v29",
+      "aspect_ratio": "16:9",
+      "video": "approved-landscape-v29.mp4",
+      "sha256": "fafa6a72c4ee2d8f45a86a536c027b339a0b7f97caf40fd83f75c282aef9e6c2",
+      "user_acceptance": {
+        "scope": "complete delivered film for this aspect ratio; not blanket approval of future output or pixel-identical source equivalence",
+        "status": "accepted"
+      },
+      "historical_record_directory": "historical/landscape-v29",
+      "production_reference": "Use authored stroke process and explanatory method, not copied finished story objects."
+    },
+    {
+      "id": "portrait-v30",
+      "aspect_ratio": "9:16",
+      "video": "approved-portrait-v30.mp4",
+      "sha256": "7285205dda3ce9f894a70564941a092fd69068f879e1d64e23a27086467b3d50",
+      "user_acceptance": {
+        "scope": "complete delivered film for this aspect ratio; not blanket approval of future output or pixel-identical source equivalence",
+        "status": "accepted"
+      },
+      "historical_record_directory": "historical/portrait-v30",
+      "production_reference": "Use authored stroke process and explanatory method, not copied finished story objects."
+    },
+    {
+      "id": "landscape-ctrlz-v2",
+      "aspect_ratio": "16:9",
+      "video": "approved-landscape-ctrlz-v2.mp4",
+      "sha256": "f0f804b658519daf7dbb7c331326dfc9c67a56c7107527b919e893638af157cf",
+      "user_acceptance": {
+        "status": "accepted",
+        "recorded_at": "2026-11-14T01:17:37.346336+00:00",
+        "scope": "Delivered Ctrl+Z landscape v2; drawing and editor-drag effect. Not approval of future outputs or evidence of unperformed agent playback/listening."
+      },
+      "historical_record_directory": "historical/ctrlz-v2",
+      "production_reference": "User-approved landscape regression for global serial drawing and perceptible completed-owner editor drag; supplements V29/V30. See acceptance record for three operations; times/count are illustrative, not universal.",
+      "agent_observation": {
+        "normal_speed_playback_observed": false,
+        "new_full_listening_observed": false
+      }
+    }
+  ],
+  "caption_identity": "Animation pen alphabet / editable stroke paths; final gray static single semantic line; verify new-language glyph coverage",
+  "audio_scope": "Exact approved samples retain their original accepted audio. Same-script ratio adaptations preserve it. New scripts require their own authorized voice/music/effects.",
+  "provenance": "The historical records describe source-project artifacts. The relative video paths identify the bundled reference files.",
+  "review_honesty": "V30 original visual review used complete encoded-frame sequence boards; it did not claim normal-speed playback or fresh listening. Preserve that record unchanged. New outputs require their own checks.",
+  "distribution_boundary": "See CREDITS.md and the dated music provenance for the third-party recording. The code license covers no additional music rights.",
+  "sound_credits": "CREDITS.md",
+  "music_provenance": "music-provenance.json"
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Key-action Foley addition, including deep breath",
+  "baseline": "source-project/outputs/battery-recharge/full-acceptance-v28/battery-recharge-full-acceptance-v28.mp4",
+  "preserve": [
+    "Exact V28 picture stream / 1169frames",
+    "Exact Brian WAV and gain1",
+    "Exact music WAV and automation",
+    "Exact caption files",
+    "Existing V28 Foley outside six new windows"
+  ],
+  "added_locations": 6,
+  "duration_seconds": 48.708333333333336,
+  "delivery_target": "Project working aim near -16LUFS, encoded true peak <= -1.4dBTP; not a YouTube formal specification",
+  "no_scratch_layers": true,
+  "monitoring": "Waveform/spectrum, sync points, stem isolation, codec, numeric loudness and mono checks. Subjective listening unavailable; not claimed.",
+  "paid_calls": 0,
+  "new_uploads": 0
+}

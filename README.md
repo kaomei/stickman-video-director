@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Send your AI agent one message — get back a finished stickman video.**<br>
-Script, voiceover, captions & sound · 17 battle-tested styles · For Claude Code, Codex & more
+Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Code, Codex & more
 
 💬 One message → ✅ Approve script & preview → 🎬 Finished video
 
@@ -124,7 +124,12 @@ Script, voiceover, captions & sound · 17 battle-tested styles · For Claude Cod
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -662,9 +667,39 @@ A branch turns to gold, and dinner becomes a crisis. The visual style is inspire
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: Coming soon…
+### B9: Whiteboard Animation
+
+Watch an idea take shape as it is explained. The visual style is inspired by YouTube's [@abettermind](https://www.youtube.com/@abettermind) (**about 40K subscribers**). Stick figures, objects, arrows, and notes are drawn stroke by stroke into a growing diagram, with readable selections, text edits, and dragging that show how the explanation is built.
+
+- **Visual identity**: A clean white canvas, fine hand-drawn black lines, restrained color accents, and gray handwritten single-line captions. Characters and objects share the same pen treatment.
+- **Diagrams in motion**: New marks build on earlier ones to reveal actions, comparisons, and cause and effect. Meaningful edits and native landscape or portrait composition keep the relationships easy to follow.
+- **Best for**: Knowledge explainers, psychology and everyday habits, processes, comparisons, and ideas that benefit from a visual demonstration.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Example 1: The Fake Recharge</th>
+    <th width="50%" align="center">Example 2: The Ctrl+Z Button</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="Example 1: The Fake Recharge" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="Example 2: The Ctrl+Z Button" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Progressive drawing · Key-action SFX</td>
+    <td align="center">Stroke-by-stroke drawing · Select, drag and align</td>
+  </tr>
+</table>
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: Coming soon…
 
 New Code Engine styles and procedural animations are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.
 

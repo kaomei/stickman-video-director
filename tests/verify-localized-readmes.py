@@ -29,7 +29,7 @@ assert "# 🎬 Stickman Video Director" in source
 english_hero = source.split("</div>", 1)[0]
 assert "**Scale your faceless channel with automated stickman animations.**" in english_hero
 english_intro = (
-    '**Send your AI agent one message — get back a finished stickman video.**<br>\nScript, voiceover, captions & sound · 17 battle-tested styles · For Claude Code, Codex & more',
+    '**Send your AI agent one message — get back a finished stickman video.**<br>\nScript, voiceover, captions & sound · 18 battle-tested styles · For Claude Code, Codex & more',
     '💬 One message → ✅ Approve script & preview → 🎬 Finished video',
     "**No After Effects. No $50/mo SaaS tax. Ship daily without burnout.**",
 )
@@ -39,43 +39,43 @@ assert "For your first video, see the [detailed tutorial on X](https://x.com/Ave
 # User-approved hero copy; publication and integration use their actual style counts.
 approved_localized_hero = {
     'zh-CN': ('**用全自动火柴人动画，规模化量产你的无人出镜频道。**',
-        '**发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>\n脚本、配音、字幕与音效全包 · 17 款实操验证的画风 · 支持 Claude Code、Codex 等',
+        '**发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>\n脚本、配音、字幕与音效全包 · 18 款实操验证的画风 · 支持 Claude Code、Codex 等',
         '💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片',
         '**告别繁琐动效手搓，不交每月几十刀的软件订阅税。日更内容，轻松无压力。**',
         '[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)',
         '*⭐ 欢迎点亮 Star，第一时间解锁最新画风与功能更新！*'),
     'ja': ('**自動化された棒人間アニメーションで、顔出しなしチャンネルを規模化・量産へ。**',
-        '**AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>\n台本・音声・字幕・効果音までおまかせ · 実戦検証済みの17画風 · Claude Code・Codex 対応',
+        '**AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>\n台本・音声・字幕・効果音までおまかせ · 実戦検証済みの18画風 · Claude Code・Codex 対応',
         '💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画',
         '**面倒な動画編集・アニメ付けは不要。月額50ドルのSaaS税もゼロ。毎日投稿を、もっと楽に。**',
         '[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [ロードマップ](#road-to-10000-stars--creator-ecosystem) · [コミュニティ](#community)',
         '*⭐ 次のスタイル追加や新機能を見逃さないよう、ぜひ Star をお願いします！*'),
     'ko': ('**자동화된 스틱맨 애니메이션으로 얼굴 없는 유튜브 채널을 대량 양산하세요.**',
-        '**AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>\n대본·내레이션·자막·사운드까지 한 번에 · 검증된 17가지 스타일 · Claude Code, Codex 등 지원',
+        '**AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>\n대본·내레이션·자막·사운드까지 한 번에 · 검증된 18가지 스타일 · Claude Code, Codex 등 지원',
         '💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상',
         '**복잡한 모션 그래픽 작업 불필요. 매달 50달러의 SaaS 구독료도 제로. 지치지 않고 매일 업로드.**',
         '[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)',
         '*⭐ 저장소를 Star하고 다음 스타일 업데이트와 새로운 기능을 가장 먼저 확인하세요.*'),
     'pt-BR': ('**Escale sua rede de canais dark com animações automatizadas de boneco-palito.**',
-        '**Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>\nRoteiro, locução, legendas e som · 17 estilos testados · Para Claude Code, Codex e mais',
+        '**Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>\nRoteiro, locução, legendas e som · 18 estilos testados · Para Claude Code, Codex e mais',
         '💬 Uma mensagem → ✅ Aprove o roteiro e a prévia → 🎬 Vídeo pronto',
         '**Chega de sofrer no After Effects. Sem taxa de US$ 50/mês em SaaS. Poste todo dia sem esgotamento.**',
         '[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Comunidade](#community)',
         '*⭐ Deixe uma estrela no projeto para acompanhar os próximos estilos e novidades.*'),
     'fr': ("**Industrialisez votre réseau de chaînes sans visage grâce à l'animation automatisée.**",
-        '**Un seul message à votre agent IA — et votre vidéo de bonshommes bâtons est prête.**<br>\nScript, voix off, sous-titres et son · 17 styles éprouvés · Pour Claude Code, Codex et plus',
+        '**Un seul message à votre agent IA — et votre vidéo de bonshommes bâtons est prête.**<br>\nScript, voix off, sous-titres et son · 18 styles éprouvés · Pour Claude Code, Codex et plus',
         '💬 Un message → ✅ Validez le script et l’aperçu → 🎬 Vidéo terminée',
         '**Oubliez les galères sur After Effects. Fini la taxe SaaS à 50 $/mois. Publiez quotidiennement sans épuisement.**',
         '[Démarrage](#quick-start) · [Guide sur X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Communauté](#community)',
         '*⭐ Ajoutez une étoile au projet pour ne manquer aucun nouveau style ni mise à jour.*'),
     'tr': ('**Yüzsüz kanal ağınızı otomatik çöp adam animasyonlarıyla ölçeklendirin.**',
-        '**Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>\nSenaryo, seslendirme, altyazı ve ses · Kanıtlanmış 17 stil · Claude Code, Codex ve dahası',
+        '**Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>\nSenaryo, seslendirme, altyazı ve ses · Kanıtlanmış 18 stil · Claude Code, Codex ve dahası',
         '💬 Tek mesaj → ✅ Senaryoyu ve önizlemeyi onaylayın → 🎬 Hazır video',
         "**Karmaşık After Effects kurgularına son. Aylık 50$'lık SaaS vergisi yok. Tükenmeden her gün yayınlayın.**",
         '[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)',
         '*⭐ Yeni stil güncellemelerini ve özellikleri kaçırmamak için projeye Star verin.*'),
     'id': ('**Skalakan jaringan channel tanpa wajah Anda dengan animasi stickman otomatis.**',
-        '**Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>\nNaskah, voiceover, subtitle & suara · 17 gaya teruji · Untuk Claude Code, Codex & lainnya',
+        '**Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>\nNaskah, voiceover, subtitle & suara · 18 gaya teruji · Untuk Claude Code, Codex & lainnya',
         '💬 Satu pesan → ✅ Setujui naskah & pratinjau → 🎬 Video jadi',
         '**Tanpa ribet animasi After Effects. Tanpa pajak langganan SaaS $50/bulan. Upload tiap hari tanpa burnout.**',
         '[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)',
@@ -112,7 +112,7 @@ def verify_next_style_teasers(text, name, gallery_styles, label):
         assert not re.search(r"\b\d[\d,.\s]*\s*Stars?\b", visible_teaser, re.I), (name, series, "next-style teaser has no numeric Star unlock promise")
 
 expected_images = images(cn)
-assert len(expected_images) == 61 and len(set(expected_images)) == 45
+assert len(expected_images) == 64 and len(set(expected_images)) == 47
 pinned = "https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@"
 b6_previews = [
     pinned + "7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/" + filename
@@ -181,7 +181,7 @@ for name in selected:
     else:
         locale = name[7:-3]
         assert tuple(hero_blocks[index] for index in (3, 5, 6, 7, 8, 9)) == approved_localized_hero[locale], (name, "exact approved localized hero copy")
-    assert "17" in hero_blocks[5], (name, "actual published style count in introduction")
+    assert "18" in hero_blocks[5], (name, "actual published style count in introduction")
     assert hero_blocks[9].startswith(("⭐ *", "*⭐ ")) and hero_blocks[9].endswith("*"), (name, "italic Star CTA")
     assert "Styles-" not in top and "img.shields.io/badge/Styles" not in top, (name, "removed Styles badge")
     active = "en" if name == "README.md" else name[7:-3]
@@ -263,7 +263,7 @@ for name in selected:
     hero = text.split('<table width="100%">', 1)[1].split("</table>", 1)[0]
     rows = re.findall(r"<tr>(.*?)</tr>", hero, re.S)
     gallery_styles = re.findall(r'href="#([^"]+)"><img', hero)
-    assert gallery_styles == ['a1', 'b1', 'a2', 'b2', 'a3', 'b3', 'a4', 'b4', 'style-5', 'b5', 'a6', 'b6', 'a7', 'b7', 'a8', 'b8', 'a9'], name
+    assert gallery_styles == ['a1', 'b1', 'a2', 'b2', 'a3', 'b3', 'a4', 'b4', 'style-5', 'b5', 'a6', 'b6', 'a7', 'b7', 'a8', 'b8', 'a9', 'b9'], name
     # Keep A styles on the left and B styles on the right, with no spanning rows.
     assert len(rows) == (len(gallery_styles) + 1) // 2, name
     assert all(row.count('<td width="50%"') == 2 for row in rows), name
@@ -274,7 +274,7 @@ for name in selected:
     if placeholders:
         assert placeholders == [cells[-1]] and "<img" in cells[-2], name
         assert not cells[-1].strip(), (name, "last B cell is empty")
-    assert text.count('width="90%"') == 17 and text.count('width="360"') == 34, name
+    assert text.count('width="90%"') == 18 and text.count('width="360"') == 36, name
     # French typography separates a heading label from its colon with a space.
     style_ids = re.findall(r"^### ([AB]\d+)\s*[:：]", text, re.M)
     card_ids = ["a5" if style == "style-5" else style for style in gallery_styles]
@@ -298,7 +298,7 @@ for name in selected:
     assert "Tested Flow workflow:" not in text and "Click either GIF" not in text, name
     assert "Veo 3.1 Fast" not in a6, (name, "operational model guidance stays in Skill")
     assert "Omni" not in a6, (name, "A6 does not inherit the legacy model")
-    assert "17" in hero_blocks[5], (name, "seventeen published A+B visual styles")
+    assert "18" in hero_blocks[5], (name, "eighteen published A+B visual styles")
     a8 = section(text, "a8", '<a id="a9"></a>')
     assert len(re.findall(r"^- \*\*", a8, re.M)) == 2, (name, "A8 highlights and use cases")
     a8_videos = ["assets/readme/style-8-graphic-novel-2.mp4", "assets/readme/style-8-graphic-novel.mp4"]
@@ -330,6 +330,13 @@ for name in selected:
     assert all((root / "assets/readme" / (stem + ".mp4")).is_file() for stem in a9_names), name
     assert images(hero)[gallery_styles.index("a9")] == a9_previews[1], (name, "A9 homepage uses the mushroom grove")
     assert text.count("](#road-to-10000-stars--creator-ecosystem)") == 2, (name, "B9 update link plus roadmap navigation")
+    b9 = section(text, "b9", '<a id="b10"></a>')
+    b9_images = images(b9)
+    assert [url.rsplit("/", 1)[-1] for url in b9_images] == ["b9-live-sketch-landscape.gif", "b9-live-sketch-ctrlz-v2.gif"], name
+    assert all(re.fullmatch(re.escape(pinned) + r"[0-9a-f]{40}/assets/readme/previews/[^/]+\.gif", url) for url in b9_images), name
+    assert images(hero)[gallery_styles.index("b9")] == b9_images[0], name
+    b9_download = "https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-"
+    assert re.findall(r'<a href="([^"]+\.mp4)">', b9) == [b9_download + "fake-recharge.mp4", b9_download + "ctrl-z.mp4"], name
     b8 = section(text, "b8", '<a id="b9"></a>')
     b8_preview_names = ("b8-midas-approved-r3-v1.gif", "b8-greek-mythology.gif")
     b8_previews = images(b8)
@@ -429,7 +436,7 @@ for name in selected:
             next_id, _, title = entries[-1]
             assert title == "Coming soon…", (name, series, "placeholder follows the latest released style")
             assert f"### {next_id}: Coming soon…\n\n{teaser}" in text, (name, series, "approved placeholder copy")
-        assert re.findall(r"^### (B\d+): (.+)$", text, re.M) == [("B1", "Minimal Line Art"), ("B2", "Colorful Hand-Drawn"), ("B3", "Retro TV"), ("B4", "Survival Thriller"), ("B5", "Avatar Explainer"), ("B6", "Meme Story Animation"), ("B7", "Pixel Theater"), ("B8", "Greek Mythology"), ("B9", "Coming soon…")], (name, "approved B style names plus the next-style teaser")
+        assert re.findall(r"^### (B\d+): (.+)$", text, re.M) == [("B1", "Minimal Line Art"), ("B2", "Colorful Hand-Drawn"), ("B3", "Retro TV"), ("B4", "Survival Thriller"), ("B5", "Avatar Explainer"), ("B6", "Meme Story Animation"), ("B7", "Pixel Theater"), ("B8", "Greek Mythology"), ("B9", "Whiteboard Animation"), ("B10", "Coming soon…")], (name, "approved B style names plus the next-style teaser")
         assert "<strong>Retro TV</strong><br>" in hero and "Retro TV Style" not in text, (name, "concise English B3 name in gallery and section")
     for variant in ("A1.1", "A1.2", "A2.1", "A2.2"):
         assert variant in text, (name, variant)

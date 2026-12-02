@@ -1,0 +1,930 @@
+{
+  "template_only": false,
+  "standard": "source-project/docs/drawing-acceptance.md",
+  "status": "user_approved",
+  "version": "V30 portrait",
+  "reviewed_at": "2026-11-13T05:49:15.638148+00:00",
+  "scope_seconds": [
+    0,
+    48.708333
+  ],
+  "baseline_video": "source-project/outputs/battery-recharge/key-action-sfx-v29/battery-recharge-key-action-sfx-v29.mp4",
+  "output_video": "source-project/outputs/battery-recharge/portrait-v30/battery-recharge-portrait-v30.mp4",
+  "reference_anchors": [
+    {
+      "version": "V29",
+      "interval_seconds": [
+        0,
+        48.708333
+      ],
+      "role": "User-approved direct source for this aspect-ratio adaptation; same semantic content and authored event clocks."
+    }
+  ],
+  "preserved_assets_and_prior_checks": [
+    "Exact approved V29 AAC packet payload; prior mix acceptance inherited.",
+    "Original English wording and current pen alphabet/pressure treatment.",
+    "Existing source reference interpretation inherited from approved V29; this review assesses native portrait reflow."
+  ],
+  "checks": [
+    {
+      "id": "drawing_process",
+      "verdict": "pass",
+      "findings": [
+        "Editable contours and authored pen events replayed in native 360×640 coordinates at 3× raster size. Original event clocks and pace retained; seven relationship paths rerouted for vertical composition.",
+        "Every encoded frame examined in chronological sequence. Later diagrams build through useful new marks; the final scene accumulates phone, support, sleeper, bed, window and recovery information."
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            15.96,
+            23.7
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-03.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 15.96–23.70s; native portrait geometry",
+          "observed_detail": "Hand/contact leads into freshly drawn phone, cards, quantity edit and clock.",
+          "reason_for_verdict": "Action-first drawing and explanatory progression remain readable."
+        },
+        {
+          "time_seconds": [
+            42.34,
+            48.708333
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-10.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 42.34–48.71s; native portrait geometry",
+          "observed_detail": "Initial phone, flip direction and separately drawn face-down result remain as bed and sleeper are completed.",
+          "reason_for_verdict": "No deletion to restart the ending and no static isolated mini-scenes."
+        }
+      ]
+    },
+    {
+      "id": "narration_and_picture",
+      "verdict": "pass",
+      "findings": [
+        "All approved words preserved in order. Width-driven caption splits use semantic phrase boundaries and actual aligned word times.",
+        "Layout reflow preserves each approved explanation: accumulating videos, failed recharge, negative battery, brain input, pause/breath, phone down/rest."
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            20.28,
+            23.52
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 20.28–23.52s; native portrait geometry",
+          "observed_detail": "1 video changes to 10 videos; further card components stack below and clock completes.",
+          "reason_for_verdict": "Edits explain accumulating consumption and elapsed time."
+        },
+        {
+          "time_seconds": [
+            24.08,
+            32.08
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 24.08–32.08s; native portrait geometry",
+          "observed_detail": "5% start above, crossed recharge connection, toxic-gray outcome below and −20/rest correction.",
+          "reason_for_verdict": "Start, failed expectation and result are distinct in the vertical layout."
+        },
+        {
+          "time_seconds": [
+            39.64,
+            42.34
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-09.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 39.64–42.34s; native portrait geometry",
+          "observed_detail": "Pause edit, closing eyes and breathing arcs precede the approved breath interval.",
+          "reason_for_verdict": "Visual emphasis follows the key action; approved breath audio timing retained."
+        }
+      ]
+    },
+    {
+      "id": "composition_and_richness",
+      "verdict": "pass",
+      "findings": [
+        "Landscape left-to-right relationships reflowed into vertical progressions; subject and subtitle stay within the portrait canvas.",
+        "Post-16s progression uses objects, relationships, actions and diagrams instead of repeated full figures. Final bed scene remains cumulative and complete."
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            23.7,
+            23.7
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-23.70.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 23.70–23.70s; native portrait geometry",
+          "observed_detail": "Phone, card column and clock fit with separation.",
+          "reason_for_verdict": "Quantity/time relationship remains understandable."
+        },
+        {
+          "time_seconds": [
+            31.12,
+            31.12
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-31.12.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 31.12–31.12s; native portrait geometry",
+          "observed_detail": "Upper/lower battery states, curved arrow and result label remain separate.",
+          "reason_for_verdict": "Arrow points toward the result without label or subtitle collision."
+        },
+        {
+          "time_seconds": [
+            48.4,
+            48.4
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-48.40.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 48.40–48.40s; native portrait geometry",
+          "observed_detail": "Full white-background rest diagram includes mattress support, sleeping figure, retained phone, night window and recovery battery.",
+          "reason_for_verdict": "Ending retains the approved richness in native portrait proportions."
+        }
+      ]
+    },
+    {
+      "id": "character_and_pen_shape",
+      "verdict": "pass",
+      "findings": [
+        "V29 editable character/prop geometry and pressure variation retained. Stroke width is independent of scene geometry scale.",
+        "Portrait process boards inspected from front through ending; no visible drop to fine-line diagram style after 16s. Gray handwritten caption alphabet retained."
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            8.5,
+            8.5
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-8.50.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 8.50–8.50s; native portrait geometry",
+          "observed_detail": "Front character, clock and battery use the approved coarse pen contours.",
+          "reason_for_verdict": "Native remapping preserves character identity and pen ends."
+        },
+        {
+          "time_seconds": [
+            31.12,
+            31.12
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-31.12.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 31.12–31.12s; native portrait geometry",
+          "observed_detail": "Battery diagrams retain variable pen texture and thickness.",
+          "reason_for_verdict": "Later objects use the same pen treatment rather than thin substitute outlines."
+        },
+        {
+          "time_seconds": [
+            48.4,
+            48.4
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-48.40.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 48.40–48.40s; native portrait geometry",
+          "observed_detail": "Small sleeping head and bed contours remain visually bold.",
+          "reason_for_verdict": "Geometry reduction did not proportionally reduce line width."
+        }
+      ]
+    },
+    {
+      "id": "contact_and_live_editing",
+      "verdict": "pass",
+      "findings": [
+        "Current-scene selections, controls and dragged objects share the same native coordinate mapping. No stationary duplicate remains during movement.",
+        "Initial hand/phone, flip direction, new face-down phone, mattress and sleeper contacts reviewed through their construction frames."
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            19.0,
+            23.7
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-04.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 19.00–23.70s; native portrait geometry",
+          "observed_detail": "Quantity edit, card selection, vertical movement and release occur on the single current component.",
+          "reason_for_verdict": "UI stays with its object and explains accumulation."
+        },
+        {
+          "time_seconds": [
+            29.08,
+            31.12
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 29.08–31.12s; native portrait geometry",
+          "observed_detail": "New negative battery is lasso-selected and aligned below the starting state.",
+          "reason_for_verdict": "Selection and release support the before/after relationship."
+        },
+        {
+          "time_seconds": [
+            42.34,
+            48.4
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-10.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 42.34–48.40s; native portrait geometry",
+          "observed_detail": "Hand/phone start and independently drawn final phone are joined by direction; mattress reaches the final phone and supports sleeper.",
+          "reason_for_verdict": "Contact locations remain coherent throughout drawing."
+        }
+      ]
+    },
+    {
+      "id": "technical_and_preservation",
+      "verdict": "pass",
+      "findings": [
+        "All 1169 encoded frames decoded at 1080×1920, 24fps; duration 48.708333s. No all-black frame. Only frame 0 is blank before the first pen.",
+        "Hard transitions and live edits reviewed across all encoded frames; no crossfades or ghost copies observed.",
+        "AAC compressed packet payload exactly matches approved V29. No voice, music or SFX regenerated. Caption wording unchanged; 32 semantic cues without overlap and inside safe area."
+      ],
+      "evidence": [
+        {
+          "time_seconds": [
+            0,
+            48.708333
+          ],
+          "absolute_path": "source-project/outputs/battery-recharge/portrait-v30/technical-qc.json",
+          "comparison_version_and_time": "Approved V29, corresponding 0.00–48.71s; native portrait geometry",
+          "observed_detail": "Full decode, audio packet hash, subtitle alignment/coverage and pixel bounds recorded.",
+          "reason_for_verdict": "Technical and preservation checks pass."
+        },
+        {
+          "time_seconds": [
+            48.0,
+            48.708333
+          ],
+          "absolute_path": "source-project/work/battery-portrait-v30/encoded-process/frames-12.jpg",
+          "comparison_version_and_time": "Approved V29, corresponding 48.00–48.71s; native portrait geometry",
+          "observed_detail": "White final composition remains visible to the last encoded frame.",
+          "reason_for_verdict": "No black fade or black tail."
+        }
+      ]
+    }
+  ],
+  "semantic_beats": [
+    {
+      "speech_interval_seconds": [
+        0.24,
+        2.64
+      ],
+      "spoken_text": "There is a battery bar hovering above your head.",
+      "explanatory_goal": "Establish personal battery",
+      "first_action_or_contact": "Battery and current protagonist",
+      "new_content_and_relationships": [
+        "Battery above the newly drawn character"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-00.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-00.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-00.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        3.2,
+        5.58
+      ],
+      "spoken_text": "After twelve hours of work and fake smiles,",
+      "explanatory_goal": "Explain exhausting work",
+      "first_action_or_contact": "Work posture and desk",
+      "new_content_and_relationships": [
+        "Desk, work scene and fatigue marks"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-00.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-01.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-01.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        5.86,
+        7.48
+      ],
+      "spoken_text": "it flashes at five percent.",
+      "explanatory_goal": "Show depleted state",
+      "first_action_or_contact": "Low battery result",
+      "new_content_and_relationships": [
+        "5% battery and low-state emphasis"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-01.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-01.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-01.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        7.76,
+        8.56
+      ],
+      "spoken_text": "Critical low.",
+      "explanatory_goal": "Make critical low readable",
+      "first_action_or_contact": "Critical low mark",
+      "new_content_and_relationships": [
+        "Low-state emphasis and readable label"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-01.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-02.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-02.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        9.32,
+        10.5
+      ],
+      "spoken_text": "You collapse into bed,",
+      "explanatory_goal": "Show collapse into bed",
+      "first_action_or_contact": "Bed/contact construction",
+      "new_content_and_relationships": [
+        "Bed support and resting posture"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-02.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-02.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-02.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        10.84,
+        12.66
+      ],
+      "spoken_text": "turn off the lights, and whisper:",
+      "explanatory_goal": "Show settling and light switch",
+      "first_action_or_contact": "Switch/light action",
+      "new_content_and_relationships": [
+        "Local light and whisper setup"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-02.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-02.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-03.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        13.02,
+        15.26
+      ],
+      "spoken_text": "'Finally... time to recharge.'",
+      "explanatory_goal": "Establish recharge expectation",
+      "first_action_or_contact": "Whisper and recharge relation",
+      "new_content_and_relationships": [
+        "Finally speech and recharge expectation"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-03.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-03.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-03.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        15.96,
+        18.51
+      ],
+      "spoken_text": "But your thumb instinctively reaches for the phone.",
+      "explanatory_goal": "Show automatic phone reach",
+      "first_action_or_contact": "Arm and hand contact",
+      "new_content_and_relationships": [
+        "Independent phone and contact contours"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-03.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-04.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-04.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        18.82,
+        19.82
+      ],
+      "spoken_text": "You start scrolling.",
+      "explanatory_goal": "Establish scrolling",
+      "first_action_or_contact": "Phone and first feed component",
+      "new_content_and_relationships": [
+        "First fresh video card and phone contents"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-04.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-04.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-04.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        20.28,
+        20.94
+      ],
+      "spoken_text": "One video.",
+      "explanatory_goal": "Show one item consumed",
+      "first_action_or_contact": "1 video text",
+      "new_content_and_relationships": [
+        "Quantity caption attached to current feed"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        21.3,
+        22.14
+      ],
+      "spoken_text": "Ten videos.",
+      "explanatory_goal": "Show quantity growth",
+      "first_action_or_contact": "1 → 10 edit",
+      "new_content_and_relationships": [
+        "Further independently drawn cards and vertical placement"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        22.42,
+        23.52
+      ],
+      "spoken_text": "An hour passes.",
+      "explanatory_goal": "Show time cost",
+      "first_action_or_contact": "Clock construction",
+      "new_content_and_relationships": [
+        "Clock face and hands below feed"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        24.08,
+        25.98
+      ],
+      "spoken_text": "You check the battery above your head.",
+      "explanatory_goal": "Return to battery state",
+      "first_action_or_contact": "Starting 5% battery",
+      "new_content_and_relationships": [
+        "Fresh upper battery establishes before state"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        26.18,
+        27.14
+      ],
+      "spoken_text": "It didn't charge.",
+      "explanatory_goal": "Break recharge expectation",
+      "first_action_or_contact": "Crossed recharge relation",
+      "new_content_and_relationships": [
+        "Plug/recharge relationship is rejected"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        27.46,
+        28.8
+      ],
+      "spoken_text": "It turned toxic gray...",
+      "explanatory_goal": "Show toxic depleted state",
+      "first_action_or_contact": "Gray battery result",
+      "new_content_and_relationships": [
+        "Independent lower after-state battery"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        29.08,
+        30.63
+      ],
+      "spoken_text": "and dropped to negative twenty.",
+      "explanatory_goal": "Show negative outcome",
+      "first_action_or_contact": "−20 input and result alignment",
+      "new_content_and_relationships": [
+        "Before/after arrow, selection and lower alignment"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        31.18,
+        32.08
+      ],
+      "spoken_text": "You didn't rest.",
+      "explanatory_goal": "Correct the idea of rest",
+      "first_action_or_contact": "Rest label correction",
+      "new_content_and_relationships": [
+        "Rest label crossed out under result"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-08.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        32.56,
+        34.865
+      ],
+      "spoken_text": "You just forced an already exhausted brain",
+      "explanatory_goal": "Explain brain still receiving input",
+      "first_action_or_contact": "Phone/input relation",
+      "new_content_and_relationships": [
+        "Phone above, arrow into independently drawn brain"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-08.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-08.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-08.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        34.9,
+        36.32
+      ],
+      "spoken_text": "to consume more noise.",
+      "explanatory_goal": "Show noise overload",
+      "first_action_or_contact": "Input waveforms and strain",
+      "new_content_and_relationships": [
+        "Noise label, waves, brain strain and depleted battery"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-08.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-08.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-09.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        36.92,
+        39.12
+      ],
+      "spoken_text": "You stare at this very screen right now.",
+      "explanatory_goal": "Connect to current viewer",
+      "first_action_or_contact": "Screen/viewer relation",
+      "new_content_and_relationships": [
+        "Screen above, viewer below, connecting gaze and YOU label"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-09.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-09.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-09.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        39.64,
+        40.64
+      ],
+      "spoken_text": "Take a deep breath.",
+      "explanatory_goal": "Invite a breath",
+      "first_action_or_contact": "Play→pause and closing eyes",
+      "new_content_and_relationships": [
+        "Relaxed mouth, chest arcs and breathe label"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock and reading pauses; preserve approved inserted breath interval.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-09.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-10.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-10.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        42.34,
+        44.8
+      ],
+      "spoken_text": "Flip the phone face-down onto the mattress.",
+      "explanatory_goal": "Show phone flip onto mattress",
+      "first_action_or_contact": "Initial held phone and down direction",
+      "new_content_and_relationships": [
+        "New face-down phone and supporting mattress"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-10.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-10.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-11.jpg"
+      ]
+    },
+    {
+      "speech_interval_seconds": [
+        45.2,
+        46.7
+      ],
+      "spoken_text": "And let the darkness heal you.",
+      "explanatory_goal": "Complete rest/recovery",
+      "first_action_or_contact": "Pillow/head support",
+      "new_content_and_relationships": [
+        "Blanket, bed frame/legs, ground, night window and recovery battery"
+      ],
+      "retained_content": [
+        "Current-scene completed explanatory marks remain unless a declared text/component edit changes them."
+      ],
+      "planned_pause_or_edit_reason": "Inherit approved V29 pen-event clock; only geometry and semantic subtitle width reflow.",
+      "start_middle_end_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-11.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-11.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-11.jpg"
+      ]
+    }
+  ],
+  "declared_semantic_edits": [
+    {
+      "interval_seconds": [
+        19,
+        23.7
+      ],
+      "kind": "Text replacement, current card selection/move/alignment",
+      "semantic_reason": "Explain one video becoming many and a growing feed.",
+      "expected_change": "New cards stack downward in portrait; one clear current object during each move.",
+      "continuous_frame_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-04.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg"
+      ]
+    },
+    {
+      "interval_seconds": [
+        29.08,
+        31.12
+      ],
+      "kind": "Negative result text and lasso alignment",
+      "semantic_reason": "Place result below the starting battery.",
+      "expected_change": "After-state moves into vertical comparison alignment.",
+      "continuous_frame_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg"
+      ]
+    },
+    {
+      "interval_seconds": [
+        39.64,
+        41.6
+      ],
+      "kind": "Play to pause and expression correction",
+      "semantic_reason": "Stop consumption and begin rest.",
+      "expected_change": "Pause symbol, closed eyes and relaxed breathing.",
+      "continuous_frame_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-09.jpg",
+        "source-project/work/battery-portrait-v30/encoded-process/frames-10.jpg"
+      ]
+    }
+  ],
+  "continuous_review": {
+    "method": "Chronological contact sheets containing every actual encoded frame, plus actual-size risk frames. No normal-speed playback claimed.",
+    "covered_intervals_seconds": [
+      [
+        0,
+        48.708333
+      ]
+    ],
+    "normal_speed_playback_observed": false,
+    "all_frame_sequences_if_playback_unavailable": [
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-00.jpg",
+        "first_frame": 0,
+        "last_frame": 95
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-01.jpg",
+        "first_frame": 96,
+        "last_frame": 191
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-02.jpg",
+        "first_frame": 192,
+        "last_frame": 287
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-03.jpg",
+        "first_frame": 288,
+        "last_frame": 383
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-04.jpg",
+        "first_frame": 384,
+        "last_frame": 479
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-05.jpg",
+        "first_frame": 480,
+        "last_frame": 575
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-06.jpg",
+        "first_frame": 576,
+        "last_frame": 671
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-07.jpg",
+        "first_frame": 672,
+        "last_frame": 767
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-08.jpg",
+        "first_frame": 768,
+        "last_frame": 863
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-09.jpg",
+        "first_frame": 864,
+        "last_frame": 959
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-10.jpg",
+        "first_frame": 960,
+        "last_frame": 1055
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-11.jpg",
+        "first_frame": 1056,
+        "last_frame": 1151
+      },
+      {
+        "path": "source-project/work/battery-portrait-v30/encoded-process/frames-12.jpg",
+        "first_frame": 1152,
+        "last_frame": 1168
+      }
+    ],
+    "risk_intervals_and_contact_frames": [
+      {
+        "interval_seconds": [
+          15.5,
+          24.1
+        ],
+        "detail": "Phone reach, video edits, card movement and transition"
+      },
+      {
+        "interval_seconds": [
+          28.58,
+          31.62
+        ],
+        "detail": "Result text, lasso alignment, arrow readability"
+      },
+      {
+        "interval_seconds": [
+          39.14,
+          42.84
+        ],
+        "detail": "Pause, expression edit, breath and transition"
+      },
+      {
+        "interval_seconds": [
+          42.34,
+          48.708333
+        ],
+        "detail": "Held phone, independent flip result, mattress/pillow contact and cumulative white ending"
+      }
+    ],
+    "encoded_boundary_and_end_checks": [
+      "All scene boundaries present in the every-frame boards.",
+      "Last 17 frames remain on white with completed resting diagram."
+    ]
+  },
+  "issues": [
+    {
+      "interval_seconds": [
+        3,
+        8
+      ],
+      "object": "Front clock pointer default bundle",
+      "problem": "Initial layout test left pointer marks in source coordinates.",
+      "cause": "Default start=-1 bundle lacked native map.",
+      "correction": "Native-map default clock geometry before final rendering.",
+      "recheck_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-process/frames-01.jpg",
+        "source-project/work/battery-portrait-v30/encoded-8.50.jpg"
+      ],
+      "status": "resolved"
+    },
+    {
+      "interval_seconds": [
+        13,
+        15.3
+      ],
+      "object": "Finally speech leader",
+      "problem": "Initial portrait leader crossed battery.",
+      "cause": "Landscape leader path intersected remapped battery.",
+      "correction": "Reroute to right of battery in original geometry before rendering.",
+      "recheck_evidence": [
+        "source-project/work/battery-portrait-v30/encoded-14.80.jpg"
+      ],
+      "status": "resolved"
+    }
+  ],
+  "unresolved_limitations": [
+    "No actual normal-speed playback or new listening session through available tools; every encoded frame was visually examined, and exact audio packet equality preserves the approved soundtrack.",
+    "No new claim of 1:1 equivalence to the external reference. Portrait version remains pending user review."
+  ],
+  "user_acceptance": {
+    "status": "approved",
+    "user_quote": "可以的",
+    "scope": "V30 complete native 9:16 video as delivered, including portrait composition, subtitle reflow and preserved approved audio.",
+    "video_sha256": "7285205dda3ce9f894a70564941a092fd69068f879e1d64e23a27086467b3d50",
+    "recorded_at": "2026-11-13T05:50:31.604008+00:00"
+  },
+  "updated_at": "2026-11-13T05:50:31.604008+00:00"
+}

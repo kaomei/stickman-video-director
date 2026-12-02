@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>
-Roteiro, locução, legendas e som · 17 estilos testados · Para Claude Code, Codex e mais
+Roteiro, locução, legendas e som · 18 estilos testados · Para Claude Code, Codex e mais
 
 💬 Uma mensagem → ✅ Aprove o roteiro e a prévia → 🎬 Vídeo pronto
 
@@ -124,7 +124,12 @@ Roteiro, locução, legendas e som · 17 estilos testados · Para Claude Code, C
 <a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Sandbox Voxel" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b9:hero:start -->
+<td width="50%" align="center">
+<b>B9-</b><strong>Whiteboard Animation</strong><br>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+</td>
+<!-- b9:hero:end -->
 </tr>
 </table>
 
@@ -662,9 +667,39 @@ Um galho vira ouro, e o jantar se transforma em uma crise. O estilo visual é in
 
 ---
 
+<!-- b9:section:start -->
 <a id="b9"></a>
 
-### B9: Em breve…
+### B9: Whiteboard Animation
+
+Veja uma ideia tomar forma enquanto é explicada. O estilo visual é inspirado no [@abettermind](https://www.youtube.com/@abettermind) do YouTube (**cerca de 40 mil inscritos**). Personagens, objetos, setas e anotações surgem traço a traço em um diagrama que cresce, com seleções, correções de texto e movimentos fáceis de acompanhar.
+
+- **Identidade visual**: Fundo branco limpo, linhas pretas finas desenhadas à mão, poucas cores de destaque e legendas manuscritas cinza em uma única linha.
+- **Diagramas em movimento**: Novos traços se somam aos anteriores para explicar ações, comparações e relações de causa e efeito. Edições com propósito e uma composição própria para cada formato mantêm a leitura clara.
+- **Ideal para**: Explicações educativas, psicologia e hábitos cotidianos, processos, comparações e conceitos que se beneficiam de uma demonstração visual.
+
+<table width="100%">
+  <tr>
+    <th width="50%" align="center">Exemplo 1: A falsa recarga</th>
+    <th width="50%" align="center">Exemplo 2: O botão Ctrl+Z</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="Exemplo 1: A falsa recarga" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="Exemplo 2: O botão Ctrl+Z" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Desenho progressivo · Efeitos sonoros pontuais</td>
+    <td align="center">Desenho traço a traço · Seleção, arraste e alinhamento</td>
+  </tr>
+</table>
+
+<!-- b9:section:end -->
+
+---
+
+<a id="b10"></a>
+
+### B10: Em breve…
 
 Novos estilos Code Engine e animações por código estão em preparação. [Dê uma estrela ao projeto](#road-to-10000-stars--creator-ecosystem) e acompanhe as próximas atualizações!
 

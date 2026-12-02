@@ -1,0 +1,734 @@
+{
+  "font_family": "Animation pen alphabet / editable stroke paths",
+  "cap_height_px": 26,
+  "baseline_y": 664,
+  "stroke_width_px": 1.45,
+  "color": "#565656",
+  "layout": "one semantic line at a time; static handlettering; no box, outline, shadow or bounce",
+  "cues": [
+    {
+      "id": "0",
+      "start": 0.24,
+      "end": 2.64,
+      "text": "There is a battery bar hovering above your head.",
+      "source_start": 0.24,
+      "source_end": 2.32,
+      "source_word_indices": [
+        0,
+        8
+      ],
+      "old_start": 0.15,
+      "old_end": 2.995,
+      "lines": 1,
+      "characters_per_second": 20.0,
+      "bbox": [
+        209,
+        636,
+        1072,
+        679
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "1",
+      "start": 3.2,
+      "end": 5.58,
+      "text": "After twelve hours of work and fake smiles,",
+      "source_start": 3.2,
+      "source_end": 5.48,
+      "source_word_indices": [
+        9,
+        16
+      ],
+      "old_start": 3.2,
+      "old_end": 5.789,
+      "lines": 1,
+      "characters_per_second": 18.07,
+      "bbox": [
+        251,
+        637,
+        1029,
+        671
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "2",
+      "start": 5.86,
+      "end": 7.48,
+      "text": "it flashes at five percent.",
+      "source_start": 5.86,
+      "source_end": 7.38,
+      "source_word_indices": [
+        17,
+        20
+      ],
+      "old_start": 6.05,
+      "old_end": 8.045,
+      "lines": 1,
+      "characters_per_second": 16.67,
+      "bbox": [
+        413,
+        636,
+        867,
+        679
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "3",
+      "start": 7.76,
+      "end": 8.56,
+      "text": "Critical low.",
+      "source_start": 7.76,
+      "source_end": 8.46,
+      "source_word_indices": [
+        21,
+        22
+      ],
+      "old_start": 8.095,
+      "old_end": 8.976,
+      "lines": 1,
+      "characters_per_second": 16.25,
+      "bbox": [
+        536,
+        636,
+        744,
+        666
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "4",
+      "start": 9.32,
+      "end": 10.5,
+      "text": "You collapse into bed,",
+      "source_start": 9.32,
+      "source_end": 10.4,
+      "source_word_indices": [
+        23,
+        26
+      ],
+      "old_start": 9.15,
+      "old_end": 10.467,
+      "lines": 1,
+      "characters_per_second": 18.64,
+      "bbox": [
+        448,
+        636,
+        832,
+        678
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "5",
+      "start": 10.84,
+      "end": 12.66,
+      "text": "turn off the lights, and whisper:",
+      "source_start": 10.84,
+      "source_end": 12.56,
+      "source_word_indices": [
+        27,
+        32
+      ],
+      "old_start": 10.507,
+      "old_end": 12.449,
+      "lines": 1,
+      "characters_per_second": 18.13,
+      "bbox": [
+        356,
+        636,
+        924,
+        678
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "6",
+      "start": 13.02,
+      "end": 15.26,
+      "text": "'Finally... time to recharge.'",
+      "source_start": 13.02,
+      "source_end": 15.16,
+      "source_word_indices": [
+        33,
+        36
+      ],
+      "old_start": 12.55,
+      "old_end": 14.82,
+      "lines": 1,
+      "characters_per_second": 13.39,
+      "bbox": [
+        401,
+        636,
+        879,
+        678
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "reach",
+      "start": 15.96,
+      "end": 18.51,
+      "text": "But your thumb instinctively reaches for the phone.",
+      "source_start": 15.96,
+      "source_end": 18.34,
+      "source_word_indices": [
+        37,
+        44
+      ],
+      "old_start": 15.15,
+      "old_end": 18.180375,
+      "lines": 1,
+      "characters_per_second": 20.0,
+      "bbox": [
+        178,
+        636,
+        1102,
+        679
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "scrolling",
+      "start": 18.82,
+      "end": 19.82,
+      "text": "You start scrolling.",
+      "source_start": 18.82,
+      "source_end": 19.7,
+      "source_word_indices": [
+        45,
+        47
+      ],
+      "old_start": 18.390375,
+      "old_end": 19.718979,
+      "lines": 1,
+      "characters_per_second": 20.0,
+      "bbox": [
+        470,
+        636,
+        810,
+        678
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "one_video",
+      "start": 20.28,
+      "end": 20.94,
+      "text": "One video.",
+      "source_start": 20.28,
+      "source_end": 20.84,
+      "source_word_indices": [
+        48,
+        49
+      ],
+      "old_start": 19.948979,
+      "old_end": 20.83925,
+      "lines": 1,
+      "characters_per_second": 15.15,
+      "bbox": [
+        552,
+        637,
+        728,
+        666
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "ten_videos",
+      "start": 21.3,
+      "end": 22.14,
+      "text": "Ten videos.",
+      "source_start": 21.3,
+      "source_end": 22.04,
+      "source_word_indices": [
+        50,
+        51
+      ],
+      "old_start": 21.14925,
+      "old_end": 22.263167,
+      "lines": 1,
+      "characters_per_second": 13.1,
+      "bbox": [
+        543,
+        637,
+        737,
+        667
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "hour",
+      "start": 22.42,
+      "end": 23.52,
+      "text": "An hour passes.",
+      "source_start": 22.42,
+      "source_end": 23.42,
+      "source_word_indices": [
+        52,
+        54
+      ],
+      "old_start": 22.573167,
+      "old_end": 23.848229,
+      "lines": 1,
+      "characters_per_second": 13.64,
+      "bbox": [
+        503,
+        636,
+        778,
+        679
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "check",
+      "start": 24.08,
+      "end": 25.98,
+      "text": "You check the battery above your head.",
+      "source_start": 24.08,
+      "source_end": 25.58,
+      "source_word_indices": [
+        55,
+        61
+      ],
+      "old_start": 24.278229,
+      "old_end": 26.364771,
+      "lines": 1,
+      "characters_per_second": 20.0,
+      "bbox": [
+        288,
+        636,
+        992,
+        675
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "no_charge",
+      "start": 26.18,
+      "end": 27.14,
+      "text": "It didn't charge.",
+      "source_start": 26.18,
+      "source_end": 27.04,
+      "source_word_indices": [
+        62,
+        64
+      ],
+      "old_start": 26.594771,
+      "old_end": 27.869875,
+      "lines": 1,
+      "characters_per_second": 17.71,
+      "bbox": [
+        497,
+        637,
+        783,
+        679
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "toxic",
+      "start": 27.46,
+      "end": 28.8,
+      "text": "It turned toxic gray...",
+      "source_start": 27.46,
+      "source_end": 28.7,
+      "source_word_indices": [
+        65,
+        68
+      ],
+      "old_start": 28.159875,
+      "old_end": 30.033792,
+      "lines": 1,
+      "characters_per_second": 17.16,
+      "bbox": [
+        448,
+        637,
+        832,
+        679
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "negative",
+      "start": 29.08,
+      "end": 30.63,
+      "text": "and dropped to negative twenty.",
+      "source_start": 29.08,
+      "source_end": 30.28,
+      "source_word_indices": [
+        69,
+        73
+      ],
+      "old_start": 30.243792,
+      "old_end": 32.180479,
+      "lines": 1,
+      "characters_per_second": 20.0,
+      "bbox": [
+        356,
+        637,
+        925,
+        679
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "no_rest",
+      "start": 31.18,
+      "end": 32.08,
+      "text": "You didn't rest.",
+      "source_start": 31.18,
+      "source_end": 31.98,
+      "source_word_indices": [
+        74,
+        76
+      ],
+      "old_start": 32.660479,
+      "old_end": 33.921958,
+      "lines": 1,
+      "characters_per_second": 17.78,
+      "bbox": [
+        506,
+        637,
+        774,
+        666
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "forced",
+      "start": 32.56,
+      "end": 34.865,
+      "text": "You just forced an already exhausted brain",
+      "source_start": 32.56,
+      "source_end": 34.86,
+      "source_word_indices": [
+        77,
+        83
+      ],
+      "old_start": 34.251958,
+      "old_end": 37.095583,
+      "lines": 1,
+      "characters_per_second": 18.22,
+      "bbox": [
+        258,
+        636,
+        1022,
+        675
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "noise",
+      "start": 34.9,
+      "end": 36.32,
+      "text": "to consume more noise.",
+      "source_start": 34.9,
+      "source_end": 36.22,
+      "source_word_indices": [
+        84,
+        87
+      ],
+      "old_start": 37.125583,
+      "old_end": 38.6985,
+      "lines": 1,
+      "characters_per_second": 15.49,
+      "bbox": [
+        436,
+        639,
+        845,
+        667
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "screen",
+      "start": 36.92,
+      "end": 39.12,
+      "text": "You stare at this very screen right now.",
+      "source_start": 36.92,
+      "source_end": 39.02,
+      "source_word_indices": [
+        88,
+        95
+      ],
+      "old_start": 39.2785,
+      "old_end": 42.0225,
+      "lines": 1,
+      "characters_per_second": 18.18,
+      "bbox": [
+        285,
+        636,
+        995,
+        679
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "breathe",
+      "start": 39.64,
+      "end": 40.64,
+      "text": "Take a deep breath.",
+      "source_start": 39.64,
+      "source_end": 40.54,
+      "source_word_indices": [
+        96,
+        99
+      ],
+      "old_start": 42.4025,
+      "old_end": 43.865937,
+      "lines": 1,
+      "characters_per_second": 19.0,
+      "bbox": [
+        467,
+        636,
+        813,
+        677
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "flip",
+      "start": 42.34,
+      "end": 44.8,
+      "text": "Flip the phone face-down onto the mattress.",
+      "source_start": 41.1,
+      "source_end": 43.46,
+      "source_word_indices": [
+        100,
+        107
+      ],
+      "old_start": 45.695937,
+      "old_end": 48.740271,
+      "lines": 1,
+      "characters_per_second": 17.48,
+      "bbox": [
+        243,
+        636,
+        1038,
+        678
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    },
+    {
+      "id": "darkness",
+      "start": 45.2,
+      "end": 46.7,
+      "text": "And let the darkness heal you.",
+      "source_start": 43.96,
+      "source_end": 45.28,
+      "source_word_indices": [
+        108,
+        113
+      ],
+      "old_start": 49.150271,
+      "old_end": 51.27675,
+      "lines": 1,
+      "characters_per_second": 20.0,
+      "bbox": [
+        373,
+        636,
+        908,
+        675
+      ],
+      "cap_height_px": 26,
+      "stroke_width_px": 1.45,
+      "color_rgba": [
+        86,
+        86,
+        86,
+        255
+      ],
+      "lettering": "same editable single-stroke pen alphabet as in-scene text"
+    }
+  ],
+  "timing_basis": "Brian original narration, measured word boundaries; semantic one-line cues retained.",
+  "animation_stroke_multiplier": 1.4,
+  "source_traced_contours": "unchanged",
+  "cleaned_reference_asset_indices": [
+    31,
+    32,
+    34,
+    35,
+    36
+  ],
+  "character_stroke_multiplier": 2.0
+}

@@ -1,0 +1,195 @@
+{
+  "template_only": true,
+  "standard": "references/b9-live-sketch-acceptance.md",
+  "status": "not_checked",
+  "version": "",
+  "scope_seconds": [],
+  "baseline_video": "",
+  "output_video": "",
+  "format": {
+    "aspect_ratio": "",
+    "output_size_pixels": [],
+    "logical_canvas_size": [],
+    "production_scope": "",
+    "approved_format_baseline": ""
+  },
+  "reference_anchors": [],
+  "preserved_assets_and_prior_checks": [],
+  "checks": [
+    {
+      "id": "drawing_process",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "narration_and_picture",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "composition_and_richness",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "character_and_pen_shape",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "contact_and_live_editing",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "technical_and_preservation",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    }
+  ],
+  "semantic_beats": [],
+  "declared_semantic_edits": [],
+  "format_layout_review": {
+    "verdict": "not_checked",
+    "native_composition_method": "",
+    "reading_order_and_relationships": [],
+    "pen_shape_and_visual_width": [],
+    "caption_semantics_timing_and_safe_area": [],
+    "arrows_contacts_and_live_edit_coordinates": [],
+    "ending_accumulation_and_support": [],
+    "evidence": []
+  },
+  "cross_format_review": {
+    "applicable": false,
+    "delivered_format_review_paths": [],
+    "verdict": "not_checked",
+    "semantic_beat_comparisons": [],
+    "audio_preservation_evidence": [],
+    "caption_wording_and_alignment_evidence": [],
+    "unresolved_differences": []
+  },
+  "continuous_review": {
+    "method": "not_checked",
+    "covered_intervals_seconds": [],
+    "normal_speed_playback_observed": false,
+    "all_frame_sequences_if_playback_unavailable": [],
+    "risk_intervals_and_contact_frames": [],
+    "encoded_boundary_and_end_checks": []
+  },
+  "issues": [],
+  "unresolved_limitations": [],
+  "user_acceptance": {
+    "status": "not_requested",
+    "quote": "",
+    "scope": ""
+  },
+  "field_guidance": {
+    "evidence_item": {
+      "time_seconds": [],
+      "absolute_path": "",
+      "comparison_version_and_time": "",
+      "observed_detail": "",
+      "reason_for_verdict": ""
+    },
+    "semantic_beat_item": {
+      "speech_interval_seconds": [],
+      "spoken_text": "",
+      "explanatory_goal": "",
+      "first_action_or_contact": "",
+      "native_composition_and_reading_order": "",
+      "new_content_and_relationships": [],
+      "retained_content": [],
+      "planned_pause_or_edit_reason": "",
+      "start_middle_end_evidence": []
+    },
+    "format_review_guidance": "For each newly delivered aspect ratio, identify the actual output size and approved V29 landscape or V30 portrait baseline. Record native editable-geometry composition, readable relationships, fixed visual pen weight, semantic single-line captions, arrows/contact/UI alignment and cumulative ending. Use time-indexed evidence from that encoded output; feed these findings into the six required checks. Do not mark a format checked from another format's review.",
+    "cross_format_guidance": "Set applicable=true only when delivering both formats for the same script. Link each independently completed review and compare corresponding semantic beats, operations, audio preservation and full caption wording/alignment. Explain spatial differences and resolve missing information. New-script scenes must be independently designed; same-script aspect-ratio reflow may remap that scene's original editable strokes. Do not fabricate retrospective checks in approved historical records.",
+    "edit_item": {
+      "interval_seconds": [],
+      "current_canvas_object_ids": [],
+      "kind": "",
+      "semantic_reason": "",
+      "expected_change": "",
+      "continuous_frame_evidence": []
+    },
+    "issue_item": {
+      "interval_seconds": [],
+      "object": "",
+      "problem": "",
+      "cause": "",
+      "correction": "",
+      "recheck_evidence": [],
+      "status": "open"
+    },
+    "release_rule": "Fill actual findings and time-indexed evidence for the delivered format. All six required checks and its format layout review must pass, coverage must match scope, and no blocking issue may remain. If both formats are delivered, each needs an independent passing review and the applicable cross-format comparison must pass. Otherwise keep not_checked or needs_revision. A template is never a completed review; rules do not authorize extra production or retroactive claims. The single_pen_review and editor_drag_review must also pass for their declared production scope and feed the drawing and contact/edit gates. Missing evidence stays not_checked; known parallel writing or missing meaningful owner drag requires needs_revision. Never mark the new complete-film drag requirement not applicable. Record music_rights_review and its actual scope within technical_and_preservation; new used music with unresolved rights cannot be delivered as a cleared final. Approved historical audio is preserved and its existing distribution limitations remain in force.",
+    "reference_index": "assets/b9/reference-index.json — inspect both corresponding exact approved reference processes; copied historical checks are not new output reviews.",
+    "single_pen_guidance": "One growing path globally per current canvas, including all groups, handwritten lettering, arrows and frames. Run scripts/b9_check_stroke_schedule.py on a complete real-path ledger; do not hide concurrency behind different gids or fabricated scenes. Also inspect actual encoded continuous early and late intervals for a single visible writing front, lifts/travel and readable rhythm. A schedule pass alone cannot pass this review.",
+    "editor_drag_operation_item": {
+      "owner_id": "",
+      "semantic_reason": "",
+      "select_interval_seconds": [],
+      "motion_interval_seconds": [],
+      "land_interval_seconds": [],
+      "release_interval_seconds": [],
+      "source_bounds_px": [],
+      "intermediate_bounds_px": [],
+      "destination_bounds_px": [],
+      "cursor_and_selection_follow_owner": "not_checked",
+      "writing_paused_through_operation": "not_checked",
+      "landed_result_retained": "not_checked",
+      "reference_version_and_interval": "",
+      "continuous_evidence_including_half_second_context": [],
+      "normal_speed_perceptual_timing": "not_checked",
+      "verdict": "not_checked"
+    },
+    "editor_drag_guidance": "New complete films/tests require at least one meaningful editor drag of the same completed owner: select, continuously move through intermediate positions, land/align and release. Selection flashes, straightening a box, physical character movement and imperceptible jitter do not qualify. Review the whole operation plus at least 0.5 seconds of context on each side. For a partial revision declare its actual scope and preserved operation evidence; do not expand production just to fill a template. Missing a known required owner movement is fail; unavailable normal-speed viewing remains not_checked.",
+    "music_rights_guidance": "Apply references/music-sourcing-and-license.md automatically for actual new music. Record track fingerprints, authoritative license evidence, declared platforms/commercial/edit/distribution scope and completed ready-to-paste credits; pass only for covered actual use, or document actual no-music as not_used. Preserve unaffected approved audio and disclose existing unresolved sample-distribution rights without inventing retrospective clearance. Feed findings into technical_and_preservation; do not use a passing encode or credit alone as permission."
+  },
+  "style": "B9 · 白板图解风 · Whiteboard Animation",
+  "single_pen_review": {
+    "verdict": "not_checked",
+    "schedule_source": "",
+    "schedule_report": "",
+    "peak_simultaneous_writing": null,
+    "overlap_intervals_seconds": [],
+    "actual_encoded_tip_and_rhythm_findings": [],
+    "early_late_continuous_evidence": []
+  },
+  "editor_drag_review": {
+    "production_scope": "not_checked",
+    "verdict": "not_checked",
+    "operations": [],
+    "normal_speed_perceptual_timing": "not_checked",
+    "unresolved_findings": []
+  },
+  "music_rights_review": {
+    "verdict": "not_checked",
+    "production_scope": "",
+    "music_provenance_path": "",
+    "music_credits_path": "",
+    "tracks_actually_used": [],
+    "declared_use_and_distribution": {},
+    "required_attribution_delivery": [],
+    "preserved_audio_evidence": [],
+    "unresolved_rights": [],
+    "music_delivery_mode": "automatic_default_track_with_written_notice",
+    "default_track": "Tiptoes — Myuu (Nicolas Gasparini)",
+    "explicit_user_override": "",
+    "default_track_audible_review": {
+      "verdict": "not_checked",
+      "output_file": "",
+      "listening_evidence": ""
+    },
+    "delivery_classification": "not_checked",
+    "publication_permission_status": "not_checked",
+    "written_notice_path": "",
+    "delivery_notice_evidence": "",
+    "guidance": "Automatically mix the default track unless explicitly overridden. Record the actual authorized file and intended-use license, include written public-use conditions and attribution at delivery, and distinguish a local preview from a cleared final. Unknown use is not a noncommercial declaration; notice/credits are not authorization. No source-only or not_used claim when music is audible."
+  }
+}

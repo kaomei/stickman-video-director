@@ -6,6 +6,10 @@
 >
 > Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
+## 2026-12-02 — B9 Whiteboard Animation (v2026.12.02)
+
+- Added the B9 production guide, stroke schedule checks, and three approved reference films. The README gallery features the two landscape films, *The Fake Recharge* and *The Ctrl+Z Button*.
+
 ## 2026-11-27 — A5 and A6 guidance (v2026.11.27.2)
 
 - A5 uses the approved first sample's character design and adapts clothing, props, and settings to each period.
