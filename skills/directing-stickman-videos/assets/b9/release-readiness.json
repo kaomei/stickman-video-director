@@ -1,6 +1,6 @@
 {
   "style": "B9",
-  "version": "v2026.12.02",
+  "version": "v2026.12.03",
   "owner_acceptance": {
     "status": "passed",
     "date": "2026-11-22T23:04:11+08:00",
@@ -28,5 +28,28 @@
       "aspect_ratio": "16:9",
       "duration_seconds": 43.2
     }
-  ]
+  ],
+  "public_showcase": {
+    "selected_by_owner": "2026-12-03",
+    "films": [
+      {
+        "id": "b9-bridge",
+        "title_en": "Bridging the Gap",
+        "title_zh": "补上半座桥",
+        "video": "b9-bridge.mp4",
+        "aspect_ratio": "16:9",
+        "duration_seconds": 20,
+        "sha256": "bee2718e563ebd9cf4dc936195969f3ca81718ea247d5e6847b9d564f03539e5"
+      },
+      {
+        "id": "b9-umbrella",
+        "title_en": "One Umbrella for Two",
+        "title_zh": "一把伞，两个人",
+        "video": "b9-umbrella.mp4",
+        "aspect_ratio": "16:9",
+        "duration_seconds": 20,
+        "sha256": "43c1b127fd3a9a181df8897984cc8e2efed4734777da66723e3c4206af1bafcc"
+      }
+    ]
+  }
 }

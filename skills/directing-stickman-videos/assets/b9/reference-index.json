@@ -50,5 +50,25 @@
   "review_honesty": "V30 original visual review used complete encoded-frame sequence boards; it did not claim normal-speed playback or fresh listening. Preserve that record unchanged. New outputs require their own checks.",
   "distribution_boundary": "See CREDITS.md and the dated music provenance for the third-party recording. The code license covers no additional music rights.",
   "sound_credits": "CREDITS.md",
-  "music_provenance": "music-provenance.json"
+  "music_provenance": "music-provenance.json",
+  "public_showcase": [
+    {
+      "id": "b9-bridge",
+      "title_en": "Bridging the Gap",
+      "title_zh": "补上半座桥",
+      "video": "b9-bridge.mp4",
+      "aspect_ratio": "16:9",
+      "duration_seconds": 20,
+      "sha256": "bee2718e563ebd9cf4dc936195969f3ca81718ea247d5e6847b9d564f03539e5"
+    },
+    {
+      "id": "b9-umbrella",
+      "title_en": "One Umbrella for Two",
+      "title_zh": "一把伞，两个人",
+      "video": "b9-umbrella.mp4",
+      "aspect_ratio": "16:9",
+      "duration_seconds": 20,
+      "sha256": "43c1b127fd3a9a181df8897984cc8e2efed4734777da66723e3c4206af1bafcc"
+    }
+  ]
 }

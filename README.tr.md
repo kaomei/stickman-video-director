@@ -127,7 +127,7 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 18 stil · Claude Code, 
 <!-- b9:hero:start -->
 <td width="50%" align="center">
 <b>B9-</b><strong>Whiteboard Animation</strong><br>
-<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
 </tr>
@@ -680,18 +680,20 @@ Bir fikrin anlatılırken çizime dönüşmesini izleyin. Görsel stil, YouTube�
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Örnek 1: Sahte Şarj</th>
-    <th width="50%" align="center">Örnek 2: Ctrl+Z Düğmesi</th>
+    <th width="50%" align="center">Örnek 1: Köprünün Eksik Yarısı</th>
+    <th width="50%" align="center">Örnek 2: İki Kişiye Bir Şemsiye</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="Örnek 1: Sahte Şarj" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="Örnek 2: Ctrl+Z Düğmesi" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Örnek 1: Köprünün Eksik Yarısı" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Örnek 2: İki Kişiye Bir Şemsiye" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Adım adım çizim · Önemli hareketlerde ses efektleri</td>
-    <td align="center">Çizgi çizgi çizim · Seçme, sürükleme ve hizalama</td>
+    <td align="center">Tahtayı kopyalayın, boşluğa sürükleyin ve ek yerini köprü ayağıyla hizalayın.</td>
+    <td align="center">Şemsiyenin parçalarını gruplayıp taşıyın, ardından iki arkadaşın da sığması için şemsiyeyi genişletin.</td>
   </tr>
 </table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
 
 <!-- b9:section:end -->
 

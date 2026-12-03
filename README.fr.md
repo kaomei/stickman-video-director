@@ -127,7 +127,7 @@ Script, voix off, sous-titres et son · 18 styles éprouvés · Pour Claude Code
 <!-- b9:hero:start -->
 <td width="50%" align="center">
 <b>B9-</b><strong>Whiteboard Animation</strong><br>
-<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
 </tr>
@@ -680,18 +680,20 @@ Une idée se dessine au fil de l’explication. Le style visuel s’inspire de [
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Exemple 1 : La fausse recharge</th>
-    <th width="50%" align="center">Exemple 2 : Le bouton Ctrl+Z</th>
+    <th width="50%" align="center">Exemple 1 : Compléter le pont</th>
+    <th width="50%" align="center">Exemple 2 : Un parapluie pour deux</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="Exemple 1 : La fausse recharge" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="Exemple 2 : Le bouton Ctrl+Z" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Exemple 1 : Compléter le pont" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Exemple 2 : Un parapluie pour deux" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Dessin progressif · Effets sonores ciblés</td>
-    <td align="center">Dessin trait par trait · Sélection, déplacement et alignement</td>
+    <td align="center">Copier une planche, la déplacer et aligner le joint sur la pile du pont.</td>
+    <td align="center">Grouper les éléments du parapluie, le déplacer et l’élargir pour abriter les deux amis.</td>
   </tr>
 </table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
 
 <!-- b9:section:end -->
 

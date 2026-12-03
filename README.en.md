@@ -127,7 +127,7 @@ Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Cod
 <!-- b9:hero:start -->
 <td width="50%" align="center">
 <b>B9-</b><strong>Whiteboard Animation</strong><br>
-<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
 </tr>
@@ -680,18 +680,20 @@ Watch an idea take shape as it is explained. The visual style is inspired by You
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Example 1: The Fake Recharge</th>
-    <th width="50%" align="center">Example 2: The Ctrl+Z Button</th>
+    <th width="50%" align="center">Example 1: Bridging the Gap</th>
+    <th width="50%" align="center">Example 2: One Umbrella for Two</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="Example 1: The Fake Recharge" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="Example 2: The Ctrl+Z Button" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Example 1: Bridging the Gap" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Example 2: One Umbrella for Two" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Progressive drawing · Key-action SFX</td>
-    <td align="center">Stroke-by-stroke drawing · Select, drag and align</td>
+    <td align="center">Copy a plank, drag it across the gap and align the joint.</td>
+    <td align="center">Group the umbrella, move it and widen it to shelter both friends.</td>
   </tr>
 </table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
 
 <!-- b9:section:end -->
 

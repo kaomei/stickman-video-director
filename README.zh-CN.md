@@ -127,7 +127,7 @@
 <!-- b9:hero:start -->
 <td width="50%" align="center">
 <b>B9-</b><strong>白板图解风</strong><br>
-<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="B9 · 白板图解风" width="90%"></a>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · 白板图解风" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
 </tr>
@@ -680,18 +680,20 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">样片 1：虚假充电</th>
-    <th width="50%" align="center">样片 2：人生撤回按钮</th>
+    <th width="50%" align="center">样片 1：补上半座桥</th>
+    <th width="50%" align="center">样片 2：一把伞，两个人</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-fake-recharge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-landscape.gif" alt="样片 1：虚假充电" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-ctrl-z.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@05c0a2136b834cf78a8c6d3b7421de7cc7849142/assets/readme/previews/b9-live-sketch-ctrlz-v2.gif" alt="样片 2：人生撤回按钮" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="样片 1：补上半座桥" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="样片 2：一把伞，两个人" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">逐笔累积图解 · 关键动作音效</td>
-    <td align="center">全画面逐笔绘制 · 选中、拖动与对齐</td>
+    <td align="center">复制木板，拖过缺口，把接缝对齐桥墩。</td>
+    <td align="center">组合伞面和伞柄，移动、拉宽雨伞，让两个人都躲进伞下。</td>
   </tr>
 </table>
+
+♫ [Tiptoes — Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE)
 
 <!-- b9:section:end -->
 
