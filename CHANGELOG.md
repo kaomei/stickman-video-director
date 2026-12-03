@@ -6,6 +6,10 @@
 >
 > Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
+## 2026-12-03 — B9 showcase films (v2026.12.03)
+
+- The B9 gallery now plays two 20-second films, *Bridging the Gap* and *One Umbrella for Two*. Both are included in the Skill download.
+
 ## 2026-12-02 — B9 Whiteboard Animation (v2026.12.02)
 
 - Added the B9 production guide, stroke schedule checks, and three approved reference films. The README gallery features the two landscape films, *The Fake Recharge* and *The Ctrl+Z Button*.

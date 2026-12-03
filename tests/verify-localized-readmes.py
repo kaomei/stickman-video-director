@@ -332,11 +332,11 @@ for name in selected:
     assert text.count("](#road-to-10000-stars--creator-ecosystem)") == 2, (name, "B9 update link plus roadmap navigation")
     b9 = section(text, "b9", '<a id="b10"></a>')
     b9_images = images(b9)
-    assert [url.rsplit("/", 1)[-1] for url in b9_images] == ["b9-live-sketch-landscape.gif", "b9-live-sketch-ctrlz-v2.gif"], name
+    assert [url.rsplit("/", 1)[-1] for url in b9_images] == ["b9-bridge.gif", "b9-umbrella.gif"], name
     assert all(re.fullmatch(re.escape(pinned) + r"[0-9a-f]{40}/assets/readme/previews/[^/]+\.gif", url) for url in b9_images), name
     assert images(hero)[gallery_styles.index("b9")] == b9_images[0], name
-    b9_download = "https://github.com/kaomei/stickman-video-director/releases/download/v2026.12.02/b9-"
-    assert re.findall(r'<a href="([^"]+\.mp4)">', b9) == [b9_download + "fake-recharge.mp4", b9_download + "ctrl-z.mp4"], name
+    b9_player = "https://kaomei.github.io/stickman-video-director/b9/"
+    assert re.findall(r'<a href="([^"]+\.mp4)">', b9) == [b9_player + "b9-bridge.mp4", b9_player + "b9-umbrella.mp4"], name
     b8 = section(text, "b8", '<a id="b9"></a>')
     b8_preview_names = ("b8-midas-approved-r3-v1.gif", "b8-greek-mythology.gif")
     b8_previews = images(b8)

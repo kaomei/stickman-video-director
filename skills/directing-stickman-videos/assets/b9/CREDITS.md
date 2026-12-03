@@ -1,5 +1,9 @@
 # B9 reference sound credits and distribution boundary
 
+## B9 gallery films
+
+*Bridging the Gap* and *One Umbrella for Two* use excerpts of [Tiptoes by Myuu (Nicolas Gasparini)](https://www.youtube.com/watch?v=lJKeIzPzrWE), trimmed, faded and mixed under narration. See [the artist’s usage terms](https://www.thedarkpiano.com/faq).
+
 ## The Fake Recharge / 虚假充电 — V29 and V30
 
 Music: TipToes by Myuu (Nicolas Gasparini) — https://www.youtube.com/watch?v=lJKeIzPzrWE
