@@ -7,11 +7,12 @@ import * as L from '../.claude/skills/desi-stickman-shorts/lib/layered.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.resolve(HERE, '..');
 const PROJ = path.resolve(process.argv[2]), PREVIEW = process.argv.includes('--preview'), FPS = +(process.env.FPS || 60);
 const OUT = path.join(PROJ, path.basename(PROJ).replace(/-/g, '_') + '_short.mp4'), VID = path.join(PROJ, '_video.mp4'), VOICE = path.join(PROJ, 'narration.wav');
-const LEAD = .2, { DUR, paras, cuts } = L.timeline(VOICE, path.join(PROJ, 'script.txt'), LEAD, paras0());
+const LEAD = .2, TJ = path.join(PROJ, 'timing.json'), TIM = fs.existsSync(TJ) ? JSON.parse(fs.readFileSync(TJ, 'utf8')) : null;   // timing.json = exact Whisper word timing (scripts/word-timing.py)
+const { DUR, paras, cuts } = L.timeline(VOICE, path.join(PROJ, 'script.txt'), LEAD, paras0(), +(process.env.TAIL || 1.0), TIM && TIM.starts);
 function paras0() { return Array(20).fill(1); }
 const PB = [...cuts.map(c => c[1]), DUR];
 // word timings: spread each paragraph's words by character length
-const words = []; paras.forEach((p, i) => { const a = PB[i] + .1, b = PB[i + 1] - .35, ws = p.replace(/\.\.\./g, ' ').split(/\s+/).filter(Boolean);
+const words = TIM ? TIM.words.map(([s, e, w]) => [s + LEAD, e + LEAD, w]) : []; if (!TIM) paras.forEach((p, i) => { const a = PB[i] + .1, b = PB[i + 1] - .35, ws = p.replace(/\.\.\./g, ' ').split(/\s+/).filter(Boolean);
   const tot = ws.reduce((s, w) => s + w.length + 2, 0); let acc = 0; for (const w of ws) { const s = a + (b - a) * acc / tot; acc += w.length + 2; words.push([s, a + (b - a) * acc / tot, w.replace(/[.,?!:;]/g, '').toUpperCase()]); } });
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript' };
 const srv = http.createServer((q, r) => { const f = path.join(HERE, decodeURIComponent(q.url.split('?')[0])); if (!f.startsWith(HERE) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); }).listen(0);

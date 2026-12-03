@@ -117,7 +117,7 @@ export function counter(c, value, x, y, o = {}) {
 export function tag(c, txt, x, y, p, o = {}) {
   if (p <= 0) return; const s = backOutS(p, 2.2), size = o.size || 30;
   c.save(); c.font = `700 ${size}px "Segoe UI", "Arial", sans-serif`; const w = c.measureText(txt).width + size * 1.2, h = size * 1.6;
-  c.translate(x, y); c.rotate((o.tilt ?? -3) * Math.PI / 180 * (2 - s)); c.scale(s, s);
+  c.translate(x, y); c.scale(s, s);   // text is always straight (user rule 2026-12-03: no tilted text)
   c.fillStyle = o.bg || '#ff3d6e'; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, h / 2.6); c.fill();
   c.fillStyle = o.color || '#ffffff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt, 0, 2); c.restore();
 }

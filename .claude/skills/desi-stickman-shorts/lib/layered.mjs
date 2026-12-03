@@ -151,14 +151,14 @@ export function compositor(shots, SC, { vignette = .35 } = {}) {
 }
 
 // ---------- timing: paragraph cuts snapped to real pauses, n shots per paragraph ----------
-export function timeline(voice, script, lead, perPara, tailPad = 1.0) {
+export function timeline(voice, script, lead, perPara, tailPad = 1.0, starts = null) {   // starts: exact paragraph start times (s, from Whisper align) — avoids drift
   const VD = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', voice]).toString();
   const paras = fs.readFileSync(script, 'utf8').split('#### TRANSCRIPT').pop().split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
   const sd = spawnSync('ffmpeg', ['-nostdin', '-hide_banner', '-i', voice, '-af', 'silencedetect=n=-35dB:d=0.2', '-f', 'null', '-'], { encoding: 'utf8' });
   const ends = [...sd.stderr.matchAll(/silence_end: ([\d.]+)/g)].map(m => +m[1] + lead);
   const snap = (e, w) => { let b = e, bd = w; for (const x of ends) { const d = Math.abs(x - e); if (d < bd) { bd = d; b = x; } } return b; };
   const tot = paras.reduce((a, p) => a + p.length, 0); let acc = 0; const PB = [lead];
-  for (let i = 0; i < paras.length - 1; i++) { acc += paras[i].length; PB.push(snap(lead + acc / tot * VD, 2)); }
+  for (let i = 0; i < paras.length - 1; i++) { acc += paras[i].length; PB.push(starts ? lead + Math.max(0, starts[i + 1]) : snap(lead + acc / tot * VD, 2)); }
   const DUR = lead + VD + tailPad; PB.push(DUR);
   const cuts = []; paras.forEach((_, i) => { const a = PB[i], b = PB[i + 1], n = perPara[i] || 1; const cs = [a]; for (let k = 1; k < n; k++) cs.push(snap(a + (b - a) * k / n, (b - a) / (n * 3))); cs.push(b); for (let k = 0; k < n; k++) cuts.push([i, cs[k], cs[k + 1]]); });
   cuts[0][1] = 0;

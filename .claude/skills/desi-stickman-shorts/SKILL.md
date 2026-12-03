@@ -1,4 +1,13 @@
 ---
+
+## ★★★ START HERE — current way of working (2026-12-03; newest rules win over anything older below)
+1. Script first, user approves it. Rook: story rules + plot-hole pass; Raazdan: hook + formula + one-word comment ask.
+2. Voice: locked header per channel → `scripts/check-voice.py` on every part → `scripts/trim-pauses.py` (max pause 0.25–0.3 s) → `scripts/align-paragraphs.py` (cuts) / `scripts/word-timing.py` (captions). Never time-stretch.
+3. Shot list sentence by sentence; **every sentence gets a literal image** of what is said (see "Straight text + literal visuals").
+4. Art: AI images via `scripts/gen-image.mjs` (Rook master as ref, new cast "same art style as image 1"), three.js 3D inserts via `scripts/ins3d-render.mjs` for science/cut-aways.
+5. **No walking/running. No SFX. No tilted text. No on-screen narrator.**
+6. Contact sheet of every shot → fix → background render → check length, dead air, −14 LUFS → `UPLOAD.md`.
+Reference projects: `rook-survive/solar-storm/` (Rook v5), `ozone-project/matka-fridge/` (Raazdan 3D), `ozone-project/al-jazari/` (Raazdan Paint).
 name: desi-stickman-shorts
 description: Make Desi Stickman (Urdu, vertical Shorts) and Rook Survive (English, 16:9 survival stories) videos fully in code with the v2 animation kit — tapered limbs, rim light, contact shadows, spring-physics scarf, anticipation/overshoot, squash & stretch, depth fog, light rays, loop endings. Use when the user asks for a new Desi Stickman short, a Rook Survive video, upload packs, or thumbnail prompts.
 ---
@@ -288,3 +297,30 @@ Reference look: 3D toon-shaded characters with big round heads and drawn faces (
 - **Voice check:** after any re-record, compare its length and pause count with the previous take. If transcription is available (Gemini `gemini-3.8-flash`, retry on 503 with both keys), confirm every line is present. If not, ask the user to listen once before uploading.
 - **The renderer refuses to overwrite** an existing `narration.wav`, so move the old take aside first. On a 429, retry with `GEMINI_API_KEY2`.
 - Final approved examples: `ozone-project/kola-hole/` (58 s) and `ozone-project/iron-pillar/` (65 s). These are local only; the folders are git-ignored.
+
+## Rook Survive v4 lessons (2026-12-02, "Three Lights" cave video, `rook-survive/lost-cave/`)
+- **Walks = AI torso + code legs, frame by frame** (user: "what kind of walk is this… frame by frame"). The 2-frame AI walk looked stiff and the boots bent backwards; AI walk keys come out as the same wide stride, sometimes facing left, and helmet versions lose the white gloves. `walker()` in `lost-cave/render.mjs` cuts the AI sprite at the hoodie hem (row where opaque width < 30 % of the top-60 % max), centres the hips under the body, and draws two-bone IK legs + white boots every frame: 60 % planted stance (no foot sliding), arc swing with toe-up heel strike, step bob, tiny torso sway. Speed = stride ÷ stance time. Check with `WALKTEST=1 node render.mjs` (8-frame strip) before rendering.
+- **Reuse `.imgcache` and old sprites** (same seed + prompt = free). Copy `ref/r_master.jpg` and generic poses from the last Rook video; generate only new poses (helmet variants use refs `[r_master, a helmet pose]`).
+- **Dead air:** Gemini 2.5 TTS hid ~32 s of silence inside one part. After TTS always run `python scripts/trim-pauses.py vN.wav tN.wav` (caps every pause at 0.4 s, trims ends) and join parts with 0.35 s gaps. Target: no pause > 0.6 s except joins.
+- **Word check without Gemini:** `python scripts/check-voice.py t1.wav …` (local faster-whisper `small.en`, compares with `partN.txt`; numbers written as digits show up as harmless "missing"). Fix the TTS retry loop to delete `vN.wav.request.json` after a 429, or every retry is refused.
+- **Darkness shots:** never leave a frame pure black; add faint phosphenes (`ghosts()`), a light icon row, or a torch hole (`blackout()` with holes).
+- **Sync after trimming pauses (user: "video a little slower, audio a little faster"):** once pauses are capped, paragraph breaks look like sentence breaks, and `L.timeline`'s length-proportional cuts drift by up to ~4 s. Always run `python align.py` (Whisper word timestamps → `para_starts.json`, see `lost-cave/`) and pass it as the 6th argument of `L.timeline(...)`, so every paragraph cuts exactly on its first word.
+
+## ★ NO WALKING / RUNNING (user, 2026-12-03 — overrides every walk/run section above)
+Never show Rook or the Raazdan hero walking or running in AI-sprite videos: no walk/run cycles, no code-leg walker, no `r_walk*` / `r_run*` / `r_w*` sprites. Use acting poses (holding props, radio, map, sitting, driving, reacting, close-ups) and get motion from camera moves, cuts, environment FX and 3D inserts. Show travel with vehicles, maps or cutaways.
+
+## ★ Straight text + literal visuals (user, 2026-12-03 — applies to every Short and long video from now on)
+1. **No tilted text, ever.** Tags, pills, cards, titles and captions are always level (0°). `lib/motion.mjs` `tag()` no longer rotates (the old −3°/+4° hand-placed tilt is gone) and `three3d/c3d/kit.js` cards no longer rotate. Never pass `tilt`/`rot` to text.
+2. **Show exactly what the narrator says.** Every sentence gets a picture of the thing being said, in the right place and state, not a reused background with a text label on it. Examples: "her old furnace was dying" → an old furnace rattling with a dim flame; "gas station pumps run on electricity" → a dark pump with a dead screen; "he counted mile markers" → a snowy green mile-marker sign in the headlights; "Walt was relaying messages" → Walt at the radio with a notepad of names.
+   - Build the shot list from the script first: one row per sentence → subject, place, state, Rook's pose → then the image prompt. Aim for ~1 new image per 1–2 sentences (a long Rook video ≈ 45–60 images; spread generation over two days of worker quota, reuse locked approved images).
+   - Text on screen only adds a number or a name; it never replaces the picture.
+   - Contact sheet check: for every shot, read its sentence and ask "would a viewer with the sound off know what's being said?". If not, make the image.
+
+## Rook Survive v5 pipeline (2026-12-03, "The Night America Went Dark", `rook-survive/solar-storm/`, 8:09, user-approved)
+- **Idea:** user asked for "something like end times" → a grounded catastrophe with real science (solar storm / grid down), not zombies or religion. Keep the Rook story rules: backstory with a money reason, planted objects (atlas, CB radio, inverter) that pay off, wrong first instinct, explain the why, payoff + lingering detail.
+- **Voice:** 8 parts × 4 paragraphs, locked header + `gemini-2.5-flash-preview-tts` + Charon. `scripts/check-voice.py` on every part (Gemini once dropped two sentences from a part; regenerate that part only). `trim-pauses.py` with **MAXP 0.3** (user: "a little faster, no dead air"; 0.25 made it fall under 8:00). Join with 0.3 s gaps. Never time-stretch.
+- **Timing:** `scripts/align-paragraphs.py` → `para_starts.json` → 6th argument of `L.timeline`.
+- **Images:** one master (Rook, magenta key) + new cast generated with `refs: [r_master]` and the prompt "A different character in the same art style as image 1 (do NOT copy the green hoodie): …" on a green key (`sprStyle`). Consistent style, no leaked hoodie.
+- **No walking** (see the rule above). Characters drawn 25 % bigger than the old default (`R()` scales h×1.25 and clamps feet at y≤715).
+- **three.js inserts:** `ins3d.js` + `ins3d.mjs` render 8 s, 24 fps JPEG sequences (`ins/<scene>/f###.jpg`) at 1920×1080 with UnrealBloom (strength 0.35, threshold 0.75 — higher bloom washed everything out). In `render.mjs` a shot built with `ins3d('<scene>', overlay)` streams the matching frame from disk (`prep(t)` before each frame), stretched over the shot length.
+- Music: a different Kevin MacLeod track every video (this one `bgm-decisions.mp3`), volume 0.04, loudnorm −14.
