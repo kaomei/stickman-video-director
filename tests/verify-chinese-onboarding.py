@@ -205,7 +205,7 @@ for link in re.findall(r"\]\(([^)]+)\)", cn):
 
 previews = sorted(set(re.findall(r'src="(?:https://cdn\.jsdelivr\.net/gh/kaomei/stickman-video-director@[0-9a-f]{40}/)?(assets/readme/previews/[^" ]+\.gif)"', cn)))
 assert len(previews) == 37, "Keep the previously published previews and append both B9 examples"
-for stem in ("style-9-voxel-sandbox", "style-9-voxel-sandbox-2", "b9-live-sketch-landscape", "b9-live-sketch-ctrlz-v2"):
+for stem in ("style-9-voxel-sandbox", "style-9-voxel-sandbox-2", "b9-bridge", "b9-umbrella"):
     assert f"assets/readme/previews/{stem}.gif" in previews
 for filename in ("style-8-graphic-novel.gif", "style-8-graphic-novel-2.gif", "b8-midas-approved-r3-v1.gif", "b8-greek-mythology.gif"):
     assert f"assets/readme/previews/{filename}" in previews
