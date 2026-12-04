@@ -2,6 +2,10 @@
 
 [🇺🇸 English](CHANGELOG.md) · [🇨🇳 简体中文](CHANGELOG.zh-CN.md)
 
+## 2026-12-04 — 西班牙语 README（docs）
+
+- 新增西班牙语 README `README.es.md` 与西班牙语旁白指南 `references/voice-continuity-es.md`（改编自 `references/voice-continuity.md`）。10 份 README 的语言导航均已加入西班牙语，`tests/verify-localized-readmes.py` 也覆盖新语言。仅文档改动，未改代码。
+
 ## 2026-12-03 — B9 展示样片（v2026.12.03）
 
 - B9 展示区换为《补上半座桥》和《一把伞，两个人》。两支样片各 20 秒，可点击动图在线播放，也可随技能包下载。
