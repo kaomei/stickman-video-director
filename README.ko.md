@@ -192,8 +192,8 @@
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 로고" width="64"><br><strong>DeepTime</strong></a></td>
-<td><p>DeepTime은 중국 주요 AI 모델을 종량제로 제공하는 API 플랫폼입니다. Seedance(480p 초당 약 $0.028부터)와 MiniMax H3로 애니메이션·스틱맨 영상을 생성하고, DeepSeek, GLM, Kimi, Qwen 등도 함께 활용할 수 있습니다.</p><p>기간 한정 혜택: 조건 충족 충전 시 1:1 동일 크레딧 지급 — <a href="https://deeptimetoken.com/en/events/double-credit?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_offer_v1">최대 $15 보너스 API 크레딧 받기</a>.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 로고" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime은 중국 주요 AI 모델을 종량제로 제공하는 API 플랫폼입니다. Seedance(480p 초당 약 $0.028부터)와 MiniMax H3로 애니메이션·스틱맨 영상을 생성하고, DeepSeek, GLM, Kimi, Qwen 등도 함께 활용할 수 있습니다.</p><p>기간 한정 혜택: 조건 충족 충전 시 1:1 동일 크레딧 지급 — <a href="https://deeptimetoken.com/?r=qXc3">최대 $15 보너스 API 크레딧 받기</a>.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>

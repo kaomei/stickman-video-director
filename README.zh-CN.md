@@ -192,8 +192,8 @@
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime Logo" width="64"><br><strong>DeepTime</strong></a></td>
-<td><p>DeepTime 提供国产主流 AI 模型按量计费 API，支持 Seedance（480p 低至约 $0.028/秒）、MiniMax H3 生成动画与火柴人片段，以及 DeepSeek、GLM、Kimi、Qwen 等模型。</p><p>限时福利：符合条件的充值享 1:1 赠金，<a href="https://deeptimetoken.com/en/events/double-credit?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_offer_v1">领取最高 $15 API 额度</a>。</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime Logo" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime 提供国产主流 AI 模型按量计费 API，支持 Seedance（480p 低至约 $0.028/秒）、MiniMax H3 生成动画与火柴人片段，以及 DeepSeek、GLM、Kimi、Qwen 等模型。</p><p>限时福利：符合条件的充值享 1:1 赠金，<a href="https://deeptimetoken.com/?r=qXc3">领取最高 $15 API 额度</a>。</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt 官方 Logo" width="64"><br><strong>SJolt</strong></a></td>
