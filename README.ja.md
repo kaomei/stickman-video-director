@@ -192,8 +192,8 @@
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 公式ロゴ" width="64"><br><strong>DeepTime</strong></a></td>
-<td><p>DeepTime は中国の主要 AI モデルを従量課金で使える API プラットフォームです。Seedance（480p 約 $0.028/秒〜）や MiniMax H3 でのアニメ・棒人間動画生成に加え、DeepSeek・GLM・Kimi・Qwen なども利用できます。</p><p>期間限定特典：対象チャージで 1:1 の同額クレジットを付与 — <a href="https://deeptimetoken.com/?r=qXc3">最大 $15 のボーナス API クレジットを受け取る</a>。</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/zh-cn?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 公式ロゴ" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime は中国の主要 AI モデルを従量課金で使える API プラットフォームです。Seedance（480p 約 $0.028/秒〜）や MiniMax H3 でのアニメ・棒人間動画生成に加え、DeepSeek・GLM・Kimi・Qwen なども利用できます。</p><p>期間限定特典：対象チャージで 1:1 の同額クレジットを付与 — <a href="https://deeptimetoken.com/zh-cn?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">最大 $15 のボーナス API クレジットを受け取る</a>。</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
