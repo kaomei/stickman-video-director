@@ -192,6 +192,10 @@ Vous hésitez encore sur le style ? Retrouvez ci-dessous une présentation déta
 
 <table>
 <tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="Logo DeepTime" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime offre un accès API à l’usage aux principaux modèles d’IA chinois : générez des clips animés et stickman avec Seedance (dès 0,028 $/s en 480p) ou MiniMax H3, ainsi que DeepSeek, GLM, Kimi et Qwen.</p><p>Offre limitée : crédits doublés (1:1) sur les recharges éligibles — <a href="https://deeptimetoken.com/en/events/double-credit?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_offer_v1">obtenez jusqu’à 15 $ de crédits API offerts</a>.</p></td>
+</tr>
+<tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt réunit des modèles de génération d’images, de vidéos et d’audio dans une seule API. Comparez la qualité et le coût dans le Playground, puis intégrez le même flux de requêtes à votre projet, sans changer d’outils entre expérimentation et développement.</p><p>Suivez les tâches asynchrones et payez à l’usage, avec un solde commun aux modèles pris en charge. <a href="https://sjolt.ai/">Découvrez SJolt</a> pour explorer les modèles et essayer le Playground.</p></td>
 </tr>

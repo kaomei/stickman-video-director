@@ -192,6 +192,10 @@ Belum menentukan gaya? Di bawah ini tersedia penjelasan setiap gaya, topik yang 
 
 <table>
 <tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="Logo DeepTime" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime menyediakan akses API bayar-sesuai-pakai ke model AI terkemuka Tiongkok—buat klip animasi dan stickman dengan Seedance (mulai $0,028/detik di 480p) atau MiniMax H3, plus DeepSeek, GLM, Kimi, dan Qwen.</p><p>Penawaran terbatas: bonus kredit 1:1 untuk isi saldo yang memenuhi syarat — <a href="https://deeptimetoken.com/en/events/double-credit?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_offer_v1">dapatkan bonus kredit API hingga $15</a>.</p></td>
+</tr>
+<tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt menyatukan model pembuat gambar, video, dan audio melalui satu API. Bandingkan kualitas hasil dan biaya di Playground, lalu gunakan alur permintaan yang sama di proyek Anda, tanpa berganti alat dari eksperimen ke integrasi.</p><p>Pantau tugas asinkron dan bayar sesuai penggunaan, dengan satu saldo untuk berbagai model yang didukung. <a href="https://sjolt.ai/">Jelajahi SJolt</a> untuk melihat model dan mencoba Playground.</p></td>
 </tr>

@@ -192,6 +192,10 @@ Hangi stili seçeceğinize henüz karar vermediniz mi? Aşağıda her stilin ayr
 
 <table>
 <tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime logosu" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime, önde gelen Çin yapay zekâ modellerine kullandıkça öde API erişimi sunar: Seedance (480p saniye başı ~0,028 $’dan başlayan fiyatlarla) veya MiniMax H3 ile animasyon ve çöp adam klipleri üretin; DeepSeek, GLM, Kimi ve Qwen modellerini kullanın.</p><p>Sınırlı süreli fırsat: uygun yüklemelerde 1:1 eşleşen kredi — <a href="https://deeptimetoken.com/en/events/double-credit?r=SEib&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_offer_v1">15 $’a kadar bonus API kredisi alın</a>.</p></td>
+</tr>
+<tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
 <td><p>SJolt, görsel, video ve ses üretim modellerini tek bir API üzerinden sunar. Playground’da çıktı kalitesini ve maliyeti karşılaştırın, ardından aynı istek akışını projenize taşıyın; denemeden geliştirmeye geçerken araç değiştirmeniz gerekmez.</p><p>Asenkron görevleri takip edin, kullanım bazında ödeme yapın ve desteklenen modelleri tek bir bakiyeyle yönetin. <a href="https://sjolt.ai/">SJolt’u keşfedin</a> ve modelleri inceleyip Playground’u deneyin.</p></td>
 </tr>
