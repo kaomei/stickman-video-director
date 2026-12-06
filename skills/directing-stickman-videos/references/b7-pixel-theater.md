@@ -35,7 +35,7 @@ The user accepted **Fast Forward V11** on 2026-11-11 as the newer production/acc
 
 ### Sample-derived implementation defaults
 
-Use the bundled [pixel drawing primitives](../scripts/b7_pixel_primitives.py), rather than recreating the actor or choosing an ordinary bold font by eye. These defaults make the approved grammar executable; they are not a complete story renderer:
+Use the bundled [pixel drawing primitives](../scripts/b7_pixel_primitives.py) (plus [`scripts/b7_pure_pixel_kit.py`](../scripts/b7_pure_pixel_kit.py) for `1px` Bresenham lines, integer pixel circles, `11×16` bitmap cursor and `NEAREST` sub-canvas zooms, and [`scripts/b7_reflective_ending.py`](../scripts/b7_reflective_ending.py) for the mechanical-key sky typewriter ending), rather than recreating the actor or choosing an ordinary bold font by eye. These defaults make the approved grammar executable; they are not a complete story renderer:
 
 | Component | Approved baseline, measured in logical pixels |
 | --- | --- |

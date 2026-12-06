@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "style": "B8",
+  "pack_id": "olympian-pantheon-v1",
+  "inspiration_source": "https://www.youtube.com/@HeyHistorically",
+  "character_design_tier": "B-tier Hybrid Clothed Stickman (approved over A pure wire torso and C white flesh-tube cartoon)",
+  "anatomy_and_proportion_contract": {
+    "head_plus_hair_height_ratio": "0.36-0.38 of total standing height (balanced so tunic and long stick legs remain clearly visible; never top-heavy)",
+    "face": "Expressive simple white/pale-ivory mask face (#F5F1E9), sparse dark ink oval/dot eyes and brows (Zeus keeps signature solid dark oval eye with tiny white highlight dot), minimal mouth, sculpted cel-shaded Greek hair/beard with bold near-black contours and warm golden highlights",
+    "garment": "Loose sleeveless above-knee Greek chiton/tunic (~2/3 width of hair mass, 2-3 broad cel shadow planes), differentiated silhouette per character",
+    "limbs_and_hands": "Genuine thin single-stroke near-black stickman arms and long visible single-stroke stickman legs, small simplified pale/white rounded hands, modest curved dark line feet. NEVER white flesh-tube limbs, NEVER detached computer-spliced stick lines."
+  },
+  "files": [
+    {
+      "character_id": "zeus",
+      "role": "turnaround_2view_palace",
+      "path": "zeus-palace-sheet.jpg",
+      "sha256": "a217957200cc06036825e30e9d29315a3f3948f5ab049cce38f1609719761947",
+      "size": [
+        1774,
+        887
+      ],
+      "description": "Zeus (B1 approved clothed stickman) \u2014 Palace FRONT & 3/4 sheet with lightning bolt, white mask face, tiny white eye highlight, loose ivory chiton, single-stroke black stick limbs & small white hands"
+    },
+    {
+      "character_id": "zeus",
+      "role": "action_3pose_sheet",
+      "path": "zeus-action-sheet.jpg",
+      "sha256": "757725a80d61df0ba5c46bb16577b55c4a5ff3071563fee2a2858e94ab475920",
+      "size": [
+        2172,
+        724
+      ],
+      "description": "Zeus \u2014 3-pose full-body stickman action sheet on warm cream ground (#F4F1E9)"
+    },
+    {
+      "character_id": "poseidon",
+      "role": "turnaround_2view_palace",
+      "path": "poseidon-palace-sheet.jpg",
+      "sha256": "fea3d1be5838e5694a929a943599061d1456905f52a19e659043a2509edf958f",
+      "size": [
+        1774,
+        887
+      ],
+      "description": "Poseidon (God of the Seas, approved v8) \u2014 Palace FRONT & 3/4 sheet with sea-teal wave hair/beard, sleeveless belted teal tunic, bronze trident, single-stroke black stick limbs & small white hands"
+    },
+    {
+      "character_id": "poseidon",
+      "role": "states_2pose_sheet",
+      "path": "poseidon-states-sheet.jpg",
+      "sha256": "653ff7ea784e5a4012f06b87797786fc6527b59217b15e4d6d7744a0195a4972",
+      "size": [
+        1774,
+        887
+      ],
+      "description": "Poseidon \u2014 2-state full-body stickman sheet on warm cream ground (#F4F1E9)"
+    },
+    {
+      "character_id": "hades",
+      "role": "turnaround_2view_palace",
+      "path": "hades-palace-sheet.jpg",
+      "sha256": "567f0a4bed0aac98b02b15e604f8de464628dc7f5ab9f31bedc2a00a288af620",
+      "size": [
+        1774,
+        887
+      ],
+      "description": "Hades (Lord of the Underworld, approved v8) \u2014 Palace FRONT & 3/4 sheet with side-parted dark hair & grey temple streak, sleeveless charcoal-aubergine column robe, bronze bident, single-stroke black stick limbs & small white hands"
+    },
+    {
+      "character_id": "hades",
+      "role": "turnaround_3view_sheet",
+      "path": "hades-turnaround-3view.jpg",
+      "sha256": "6ee500ee3e4fad8b4ac0deff02212f4da11cb5b04f6d082eb05ad37939323e4c",
+      "size": [
+        1774,
+        887
+      ],
+      "description": "Hades \u2014 Full 3-view (Front / 3/4 / Back) stickman turnaround sheet on warm cream ground (#F4F1E9)"
+    },
+    {
+      "character_id": "athena",
+      "role": "turnaround_2view_palace",
+      "path": "athena-palace-sheet.jpg",
+      "sha256": "a6cef0b0ce5a24b7a6802c4f4fa16c3152a080f923c00f96499fe08c62c1be3a",
+      "size": [
+        1774,
+        887
+      ],
+      "description": "Athena \u2014 Palace FRONT & 3/4 clothed stickman sheet with Corinthian helmet, bronze cuirass top & cream skirt, spear, single-stroke black stick limbs & small white hands"
+    },
+    {
+      "character_id": "prometheus",
+      "role": "turnaround_3view_sheet",
+      "path": "prometheus-turnaround-3view.jpg",
+      "sha256": "b7239b01f0562d22fe821903ad5cf2c2f99dc02070b7a2b5a79b517ee4b1cfbe",
+      "size": [
+        1376,
+        768
+      ],
+      "description": "Prometheus \u2014 Full 3-view (Front / 3/4 / Back) B-tier clothed stickman turnaround sheet with fennel torch on warm cream ground (#F4F1E9)"
+    },
+    {
+      "role": "pantheon_style_board",
+      "path": "olympian-pantheon-board.jpg",
+      "sha256": "5aeadb64bdb0f2c112f6ffb0767c51e4682655ca2a77d39205adc8d4428f06c8",
+      "size": [
+        1640,
+        1776
+      ],
+      "description": "Unified B8 Olympian Stickman Pantheon board (Zeus, Poseidon, Hades, Athena, Prometheus \u2014 Front / 3/4 / Back & Action Sheets)"
+    }
+  ]
+}

@@ -4,6 +4,8 @@ B8 是 `directing-stickman-videos` 内的一条路线，安装入口与 B1–B3 
 
 ## 一次选择 B8 后的默认行为
 
+> **跨平台复刻 `@HeyHistorically` YouTube 原版画风与丝滑运镜规范（Claude Code / Antigravity / OpenCode / Codex）：** 从零生成新故事时，同步遵循 [B6 & B8 跨平台 YouTube 复刻规范](b6-b8-cross-platform-production.md) 与 `scripts/b6_b8_youtube_stage_engine.py`：优先选用 `nano-banana-2.1` 生成 `2K`（`2752×1536`）`2.5px` 粗黑线扁平赛璐璐古希腊大场景及无袖孔闭合锥形希顿长袍角色（全片远近景严锁 `1:2.3` 纯白 `#F6F1EC` 无鼻火柴人大头 + 纯黑 `#0F0D0D` 双骨火柴人四肢 + 粗黑边纯白卡通圆拳，严禁退化为肉色写实美漫人物或油画写实底图）；用 `project_bg_px()` 将 2D 赛璐璐动态火焰、村落亮窗、悬崖角色与 `2K` 原画零滑移锁定，按 `60fps` 编排开场横摇揭示、`0.5s` 快速推镜、高举火种/雷霆（`0.235 * body_h` 臂展越过卷发）与希腊回纹青铜双门三维穿门推镜。
+
 先读 [认可标准](b8-approved-standard.md)和[默认视觉检查](b8-visual-quality-gates.md)，实际看附带的画风板、接触板及横屏/竖屏实片。继续旧工程时先读既有 checkpoint，沿用角色、原文、完整配音、素材指纹和有效批准。不要为本流程重建旧工程；旧项目渲染器仍可保留，或只迁移获准镜头到本运行时。
 
 已确认样片是默认制作标准的来源，按[样片到制作方法的对应表](b8-approved-standard.md#从已确认样片反推制作标准)直接执行。新故事在本项目已有的提案、关键姿势与获准短动画中对照修正；不把另做测试片或重批固定画风设为采用标准的前提。

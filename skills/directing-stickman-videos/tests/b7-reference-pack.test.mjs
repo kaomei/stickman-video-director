@@ -223,7 +223,8 @@ test('B7 guide and evidence remain usable after relocation without another chat 
   fs.cpSync(pack, movedPack, {recursive: true});
   fs.cpSync(path.join(skill, 'references'), path.join(temporary, 'references'), {recursive: true});
   for (const relative of [manifest.implementation.path, manifest.implementation.tests,
-      manifest.ending_implementation.path, manifest.ending_implementation.tests]) {
+      manifest.ending_implementation.path, manifest.ending_implementation.tests,
+      '../../scripts/b7_pure_pixel_kit.py']) {
     const target = path.resolve(movedPack, relative);
     assert.ok(target.startsWith(temporary + path.sep));
     fs.mkdirSync(path.dirname(target), {recursive: true});

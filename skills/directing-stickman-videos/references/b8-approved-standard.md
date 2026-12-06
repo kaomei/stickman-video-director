@@ -12,6 +12,13 @@
 - [Midas 原生竖屏 V5 实片](../assets/b8/approved-midas-r3-v1/midas-b8-portrait-v5.mp4)：查看目标为 9:16 时的可见动作、全身反应、饮酒手臂方向与共同空间运动。
 - 竖屏实片抽帧的[开场接触板](../assets/b8/approved-midas-r3-v1/portrait-opening-contact-board.jpg)、[全身构图板](../assets/b8/approved-midas-r3-v1/portrait-fullbody-board.jpg)及[手臂方向板](../assets/b8/approved-midas-r3-v1/portrait-arm-direction-board.jpg)：与完整视频一起看，不以板图替代运动检查。
 - [指纹与反馈范围](../assets/b8/approved-midas-r3-v1/reference-manifest.json)：本版本原片 SHA-256 为 `30a056a2c8c6aead01a0ef295eefaa475781f4421265df32e28d177a3dbc15de`。
+- **奥林匹斯众神火柴人标准人设与三视图包（原版 B 档着装火柴人，`assets/b8/olympian-pantheon-v1/`）**：
+  - [众神火柴人总览板](../assets/b8/olympian-pantheon-v1/olympian-pantheon-board.jpg)（头+发须约占身高 `36%–38%`、简化白面具脸、赛璐珞雕塑发须、差异化无袖及膝希腊长袍、原生单笔黑细线火柴人四肢与小白圆手，杜绝白肉管卡通手脚与头重脚轻拼接感）
+  - **宙斯 Zeus**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/zeus-palace-sheet.jpg) · [纯底三态动作板](../assets/b8/olympian-pantheon-v1/zeus-action-sheet.jpg)
+  - **海神波塞冬 Poseidon**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/poseidon-palace-sheet.jpg) · [纯底双态设定板](../assets/b8/olympian-pantheon-v1/poseidon-states-sheet.jpg)
+  - **冥王哈迪斯 Hades**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/hades-palace-sheet.jpg) · [纯底正/3/4/背完整三视图](../assets/b8/olympian-pantheon-v1/hades-turnaround-3view.jpg)
+  - **雅典娜 Athena**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/athena-palace-sheet.jpg) · [资产指纹清单](../assets/b8/olympian-pantheon-v1/pantheon-manifest.json)
+  - 凡制作希腊诸神新故事，**必须先对齐/建立该 B 档着装火柴人多视角设定图（Front / 3/4 / Back）**，再以此为 `--reference` 生成整姿连贯火柴人动作片（`whole_pose: true`），严禁退化为 C 档粗白肉管四肢或生硬代码直线拼接。
 
 从 Skill 根目录执行 `node scripts/check-b8-reference-pack.mjs` 核验基准包，随后必须查看图片和运动；hash 通过不代表已经看过或审美达标。不能只读这份文字、另找随机希腊插画替代实际参考。参考包记录视觉基准；另附可独立复现的 Midas 场景包、面向新故事的整张 cel 分层运行时和 [安装后默认流程](b8-installed-workflow.md)。运行入口和批准记录按该流程核实。
 

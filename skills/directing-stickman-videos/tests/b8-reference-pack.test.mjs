@@ -52,3 +52,14 @@ test('bundled accepted B8 reference files have their recorded fingerprints',()=>
   const r=checkReferencePack(new URL('../assets/b8/approved-midas-r3-v1/reference-manifest.json',import.meta.url));
   assert.equal(r.ok,true,JSON.stringify(r.failures));
 });
+test('bundled B8 Olympian Stickman Pantheon sheets (Zeus, Poseidon, Hades, Athena, Prometheus) match SHA-256 manifest',()=>{
+  const manifestUrl=new URL('../assets/b8/olympian-pantheon-v1/pantheon-manifest.json',import.meta.url);
+  const manifest=JSON.parse(fs.readFileSync(manifestUrl,'utf8'));
+  const ids=new Set(manifest.files.filter(f=>f.character_id).map(f=>f.character_id));
+  assert.deepEqual([...ids],['zeus','poseidon','hades','athena','prometheus']);
+  for (const entry of manifest.files) {
+    const bytes=fs.readFileSync(new URL(`../assets/b8/olympian-pantheon-v1/${entry.path}`,import.meta.url));
+    const digest=crypto.createHash('sha256').update(bytes).digest('hex');
+    assert.equal(digest,entry.sha256,`SHA-256 mismatch for ${entry.path}`);
+  }
+});

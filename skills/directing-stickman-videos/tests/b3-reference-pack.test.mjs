@@ -79,6 +79,8 @@ test('B3 reference pack and guide remain usable after relocation without the Des
   const movedPack = path.join(temporary, 'assets/b3');
   fs.cpSync(pack, movedPack, {recursive: true});
   fs.cpSync(path.join(skill, 'references'), path.join(temporary, 'references'), {recursive: true});
+  fs.mkdirSync(path.join(temporary, 'scripts'), {recursive: true});
+  fs.copyFileSync(path.join(skill, 'scripts/b3_crt_engine.py'), path.join(temporary, 'scripts/b3_crt_engine.py'));
   for (const item of media) assert.ok(fs.statSync(inside(movedPack, item.path)).isFile());
   const guide = path.resolve(movedPack, manifest.guide);
   assert.ok(guide.startsWith(temporary + path.sep));

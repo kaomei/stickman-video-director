@@ -4,6 +4,8 @@ The user's outcome is a new film at the demonstrated drawing/animation quality. 
 
 ## Default route
 
+> **Cross-platform `@RicksClips3000` YouTube replication guardrails (Claude Code / Antigravity / OpenCode / Codex):** Before generating brand-new B6 stories via an external image API, read [B6 & B8 cross-platform YouTube replication](b6-b8-cross-platform-production.md) and `scripts/b6_b8_youtube_stage_engine.py`: use `nano-banana-2.1` `--size 2K` persistent 2D hand-inked matte gouache stages + `StageCamera25D` hyperbolic multi-plane accordion camera (`0.95x ↔ 2.25x` intra-scene whip push-ins, pull-backs, and whip-pans over foreground tables inside the same stage rather than static medium plates or detached macro B-roll), generate closed-contour coats (`NO armholes/arms/legs`), composite rotation-safe chin-anchored meme heads (`paste_anchored_sprite`) ABOVE Sample-1 `#2B1D19` stick-arms, and render background signs (`POLICE`) deterministically onto blank lanterns.
+
 Resolve the requested ratio through the [installed workflow](b-style-installed-workflow.md) first. The `16:9` commands below illustrate landscape only; for portrait, use the query's `9:16` arguments consistently through initialization, preview, review, approval and full render. Each ratio needs its own authored plans and evidence.
 
 B6 defaults to the user-approved bundled **Archivo Black** caption font, preserving the established caption geometry, outline, raster and phrase switching. New-story production does not require Arial or Arial Black. Initialization records the actual project font and provenance. Locally installed original fonts remain optional for historical V90 typography reproduction; see the [V90 recipe](b6-hong-kong-v90.md).
