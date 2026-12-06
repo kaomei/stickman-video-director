@@ -2,9 +2,11 @@
 
 [🇺🇸 English](CHANGELOG.md) · [🇨🇳 简体中文](CHANGELOG.zh-CN.md)
 
-## 2026-12-04 — 西班牙语 README（docs）
+## 2026-12-06 — B1–B9 跨平台参考锁、西班牙语 README 与 Windows B8 路径修复
 
-- 新增西班牙语 README `README.es.md` 与西班牙语旁白指南 `references/voice-continuity-es.md`（改编自 `references/voice-continuity.md`）。10 份 README 的语言导航均已加入西班牙语，`tests/verify-localized-readmes.py` 也覆盖新语言。仅文档改动，未改代码。
+- 为 `B1–B9` 各画风文档补齐内置 `--reference` 强制参考锚点，新增跨平台 B6/B8 运镜呈现引擎、奥林匹斯众神火柴人设定包及按需触发的 SJolt 生图适配器（`scripts/sjolt-image.mjs`）。
+- 合入西班牙语 `README.es.md`（由 `@saucedoa633-create` 贡献）与西班牙语旁白指南 `skills/directing-stickman-videos/references/voice-continuity-es.md`，10 份 README 语言导航与目录检查同步覆盖西班牙语。
+- 修复 Windows 环境下 `b8_portable.py` 与 `b6_production.py` 的反斜杠路径兼容问题（`#189`，由 `@dhkhanh84` 报告）。
 
 ## 2026-12-03 — B9 展示样片（v2026.12.03）
 

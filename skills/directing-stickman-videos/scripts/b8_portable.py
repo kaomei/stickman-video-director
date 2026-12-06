@@ -133,8 +133,8 @@ def _verify_references(project):
         path = _local(folder, item['path'], 'baseline reference')
         if not path.is_file() or sha_file(path) != item.get('sha256'):
             raise ValueError('Missing/changed approved baseline reference: ' + item['path'])
-        result.append({'path': str(path.relative_to(project)), 'sha256': item['sha256']})
-    result.append({'path': str(filename.relative_to(project)), 'sha256': sha_file(filename)})
+        result.append({'path': path.relative_to(project).as_posix(), 'sha256': item['sha256']})
+    result.append({'path': filename.relative_to(project).as_posix(), 'sha256': sha_file(filename)})
     return result
 
 
@@ -286,7 +286,7 @@ def _audit_project(filename, data):
     # in its own reference pack, are project-relative input records.
     checkpoint = data.get('checkpoint', 'checkpoint.json')
     for file in _regular_files(project):
-        relative = str(file.relative_to(project))
+        relative = file.relative_to(project).as_posix()
         if file.suffix == '.json' and (relative == checkpoint or relative.startswith('outputs/')):
             try:
                 inspect(_read(file), [], relative)
@@ -298,16 +298,17 @@ def _audit_project(filename, data):
 def _selection(project, value, label):
     if value is None:
         return None
-    path = pathlib.Path(value)
+    raw = str(value).replace('\\', '/') if isinstance(value, str) else value
+    path = pathlib.Path(raw)
     if path.is_absolute():
         try:
-            value = str(path.resolve().relative_to(project))
+            raw = path.resolve().relative_to(project).as_posix()
         except ValueError as exc:
             raise ValueError(label + ' must be inside the project') from exc
-    file = _local(project, str(value), label)
+    file = _local(project, str(raw), label)
     if not file.is_file():
-        raise ValueError(label + ' does not exist: ' + str(value))
-    return str(file.relative_to(project))
+        raise ValueError(label + ' does not exist: ' + str(raw))
+    return file.relative_to(project).as_posix()
 
 
 def deliver(project, output, film=None, review=None):
@@ -350,14 +351,15 @@ def deliver(project, output, film=None, review=None):
         records = []
         for source in files:
             relative = source.relative_to(base)
+            rel_posix = relative.as_posix()
             target = copied / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             before = sha_file(source)
             shutil.copy2(source, target)
             after = sha_file(target)
             if before != after or before != sha_file(source):
-                raise ValueError('Project changed during delivery copy: ' + str(relative))
-            records.append({'path': 'project/' + str(relative), 'source_path': str(relative),
+                raise ValueError('Project changed during delivery copy: ' + rel_posix)
+            records.append({'path': 'project/' + rel_posix, 'source_path': rel_posix,
                             'source_sha256': before, 'sha256': after, 'bytes': target.stat().st_size})
         copied_check = verify_runtime(copied)
         if not copied_check['ok']:

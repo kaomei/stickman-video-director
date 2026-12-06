@@ -2,7 +2,7 @@
 
 Scope: **narrated A1–A5 projects**, including external narration and native model speech. A6/A7 retain their own voice defaults. B · Code Engine（代码引擎） uses named TTS voices under `autopilot.md`; do not copy this document's descriptive profiles into any B-style TTS request. Apply the [independent A audio timeline contract](a-audio-timeline-and-review.md) for sound assembly and final listening.
 
-This is the common voice-identity contract for Style 1 Light/Dark, Style 2A, Style 2B and Style 3, plus Style 4 Cozy Storytelling. Voice identity belongs to the video, not to a visual style or a source clip. For a narrated finished film, default to a verified complete external narration master in the approved voice; tool-limited chunks join at semantic pauses before picture editing. Native speech remains an explicit alternative with its own mouth/performance constraints. Different videos may choose different voices; do not force every project into the tested male profile.
+This is the common voice-identity contract for Style 1 Light/Dark, Style 2A, Style 2B and Style 3, plus Style 4 Cozy Storytelling. Voice identity belongs to the video, not to a visual style or a source clip. For a narrated finished film, default to a verified complete external narration master in the approved voice; tool-limited chunks join at semantic pauses before picture editing. Native speech remains an explicit alternative with its own mouth/performance constraints. Different videos may choose different voices; do not force every project into the tested male profile. For Spanish-language narration (neutral Latin American or Peninsular accent, `tú`/`vos` consistency), also see [Spanish voice continuity](voice-continuity-es.md).
 
 ## Choose once in Phase A
 

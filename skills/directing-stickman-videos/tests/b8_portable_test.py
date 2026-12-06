@@ -199,10 +199,16 @@ class PortableTest(unittest.TestCase):
 
     def test_symlink_rejection_no_external_report_input_and_no_review_invention(self):
         self.install()
-        (self.base / 'assets/linked').symlink_to(self.root)
-        with self.assertRaisesRegex(ValueError, 'symlink'):
-            portable.deliver(self.base, self.root / 'no-links')
-        (self.base / 'assets/linked').unlink()
+        linked = self.base / 'assets/linked'
+        try:
+            linked.symlink_to(self.root)
+        except OSError as exc:
+            if getattr(exc, 'winerror', None) != 1314:
+                raise
+        else:
+            with self.assertRaisesRegex(ValueError, 'symlink'):
+                portable.deliver(self.base, self.root / 'no-links')
+            linked.unlink()
         with self.assertRaisesRegex(ValueError, 'inside the project'):
             portable.deliver(self.base, self.root / 'no-external-review', review=self.source / 'scripts/b8_workflow.py')
         result = portable.deliver(self.base, self.root / 'draft-handoff')
@@ -210,6 +216,27 @@ class PortableTest(unittest.TestCase):
         self.assertIsNone(result['review'])
         self.assertTrue(all(x == 'pending' for x in result['review_status'].values()))
         self.assertEqual(json.loads(pathlib.Path(result['project']).read_text())['title'], self.plan['title'])
+
+    def test_windows_backslash_selection_normalizes_to_posix_manifest_paths(self):
+        self.install()
+        out_dir = self.base / 'outputs'
+        out_dir.mkdir(exist_ok=True)
+        film = out_dir / 'b.mp4'
+        film.write_bytes(b'win-film-bytes')
+        report = out_dir / 'review.json'
+        report.write_text(json.dumps({
+            'visual_review': 'pending',
+            'actual_listening': 'pending',
+            'user_acceptance': 'pending',
+            'artifacts': [{'path': 'outputs/b.mp4', 'sha256': portable.sha_file(film)}],
+        }), encoding='utf-8')
+        result = portable.deliver(self.base, self.root / 'win-backslash-pair', film=r'outputs\b.mp4', review=r'outputs\review.json')
+        manifest = json.loads(pathlib.Path(result['manifest']).read_text(encoding='utf-8'))
+        self.assertEqual(manifest['film'], 'project/outputs/b.mp4')
+        self.assertEqual(manifest['review'], 'project/outputs/review.json')
+        for entry in manifest['files']:
+            self.assertNotIn('\\', entry['path'])
+            self.assertNotIn('\\', entry['source_path'])
 
 
 if __name__ == '__main__':

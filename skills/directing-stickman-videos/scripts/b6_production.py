@@ -360,7 +360,7 @@ def run(a):
             history=base/'approvals';history.mkdir(exist_ok=True)
             previous=history/f'{target.stem}-{sha(target)}.json'
             if not previous.exists():shutil.copyfile(target,previous)
-            record['supersedes']=str(previous.relative_to(base))
+            record['supersedes']=previous.relative_to(base).as_posix()
         save(target,record);return {'approval':str(target)}
     require(a.trusted_code,'Inspect authored source, then allow --trusted-code')
     start=round(a.start*30);end=round((a.start+(a.seconds if a.seconds is not None else p['duration']-a.start))*30)

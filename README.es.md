@@ -1,6 +1,6 @@
 <div align="center">
 
-[**🇺🇸 EN**](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [**🇪🇸 ES**](README.es.md)
+[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [**🇪🇸 ES**](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -193,7 +193,7 @@ Empieza con una idea, un artículo, un enlace web o un guion completo. Ambos mod
 <table>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime logo" width="64"><br><strong>DeepTime</strong></a></td>
-<td><p>DeepTime ofrece acceso por API de pago por uso a los principales modelos chinos de IA: genera clips animados y de stickman con Seedance (desde $0.028/s a 480p) o MiniMax H3, además de DeepSeek, GLM, Kimi y Qwen.</p><p>Oferta por tiempo limitado: créditos equivalentes 1:1 en recargas elegibles: <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">get up to $15 in bonus API credits</a>.</p></td>
+<td><p>DeepTime ofrece acceso por API de pago por uso a los principales modelos chinos de IA: genera clips animados y de stickman con Seedance (desde $0.028/s a 480p) o MiniMax H3, además de DeepSeek, GLM, Kimi y Qwen.</p><p>Oferta por tiempo limitado: créditos equivalentes 1:1 en recargas elegibles: <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">obtén hasta $15 en créditos adicionales de API</a>.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="Official SJolt logo" width="64"><br><strong>SJolt</strong></a></td>
@@ -752,7 +752,7 @@ Un paquete de acabado integrado para **Model Engine y Code Engine**: genera ganc
 - **5 variantes de título de alto CTR**: Formuladas para la intención de búsqueda, las brechas de curiosidad y el atractivo general, respaldadas por 30 [formatos de título de YouTube](skills/directing-stickman-videos/references/youtube-title-formats.md) integrados.
 - **Descripción y SEO para YouTube Studio**: Resumen del tema, etiquetas relevantes y marcas de tiempo cuando el corte final o una línea de tiempo verificada lo permiten.
 - **Gancho para el comentario fijado**: Una pregunta relevante que invite a una discusión real entre los espectadores.
-- **Lista de verificación previa a la publicación**: Zonas seguras en el móvil, contraste, precisión del contenido y estado de revisión de derechos de medios. La autorización de Content ID y la elegibilidad de monetización no están garantizadas.
+- **Lista de verificación previa a la publicación**: Zonas seguras en el móvil, contraste, precisión del contenido y estado de revisión de derechos de medios. La autorización de Content-ID y la elegibilidad de monetización no están garantizadas.
 
 ### Cómo activarlo:
 

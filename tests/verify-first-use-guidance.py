@@ -142,7 +142,7 @@ catalog_routing = guide_text.split("### Choose the public catalog language\n", 1
 catalog_rows = re.findall(r"^\| ([a-z]{2}) \| [^|]+ \| \[(README\.[^\]]+\.md)\]\((https://[^)]+)\) \|$", catalog_routing, re.M)
 expected_catalogs = {"en": "README.en.md", "zh": "README.zh-CN.md", "ja": "README.ja.md",
                      "ko": "README.ko.md", "fr": "README.fr.md", "pt": "README.pt-BR.md",
-                     "tr": "README.tr.md", "id": "README.id.md"}
+                     "tr": "README.tr.md", "id": "README.id.md", "es": "README.es.md"}
 assert len(catalog_rows) == len(expected_catalogs)
 assert {language: filename for language, filename, _ in catalog_rows} == expected_catalogs
 for language, filename, url in catalog_rows:

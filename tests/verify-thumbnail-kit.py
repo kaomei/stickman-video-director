@@ -77,7 +77,7 @@ for image_path in image_paths:
 roadmap_labels = {
     'en': 'Roadmap', 'zh-CN': '路线图', 'ja': 'ロードマップ', 'ko': '로드맵',
     'fr': 'Roadmap', 'pt-BR': 'Roadmap',
-    'tr': 'Yol Haritası', 'id': 'Roadmap',
+    'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta',
 }
 for locale, roadmap in roadmap_labels.items():
     filename = f'README.{locale}.md'
