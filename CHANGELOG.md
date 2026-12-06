@@ -6,6 +6,10 @@
 >
 > Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
+## 2026-12-04 — Spanish README (docs)
+
+- Added `README.es.md`, the first Spanish translation of the README, and `references/voice-continuity-es.md`, a Spanish narration guide adapted from `references/voice-continuity.md`. The language navigation in all 10 READMEs now includes Spanish, and `tests/verify-localized-readmes.py` covers the new locale. Docs only; no code changed.
+
 ## 2026-12-03 — B9 showcase films (v2026.12.03)
 
 - The B9 gallery now plays two 20-second films, *Bridging the Gap* and *One Umbrella for Two*. Both are included in the Skill download.
