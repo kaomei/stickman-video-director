@@ -826,10 +826,10 @@ Anda tidak perlu menulis kode sendiri atau membeli GPU kelas atas. Mode A dapat 
 - [x] **1,000 Stars**: Model Engine + 5 gaya visual inti telah dirilis
 - [x] **3,000 Stars**: Code Engine untuk membuat video dari naskah hingga jadi telah dirilis
 - [x] **6,000 Stars**: Lebih dari 10 gaya visual baru berkualitas tinggi telah dirilis
-- [ ] **🔥 10,000 Stars**:
+- [x] **10,000 Stars**:
   - Koleksi 1,000+ prompt naskah YouTube untuk mode A dan B
   - [Pustaka audio B](skills/directing-stickman-videos/references/b-audio-library.md): sudah tersedia — 774 SFX/transisi, 31 musik latar, dan 85 jingle singkat, berlisensi dan siap dipakai
-- [ ] **20,000 Stars**:
+- [ ] **🔥 20,000 Stars**:
   - Channel Autopilot — sebutkan niche channel Anda, lalu dapatkan video siap tayang untuk satu minggu, lengkap dengan thumbnail dan judul, sekaligus
   - Peluncuran Stickman AI Studio — aplikasi desktop open source: tempel naskah, pilih gaya, pratinjau dan sesuaikan setiap adegan di linimasa visual, lalu render. Tanpa terminal
   - Kejutan lainnya menanti — yuk, kita nantikan bersama

@@ -39,7 +39,7 @@ assert "## 接下来做什么" not in cn, "Keep the removed next-steps heading o
 assert "## Star 增长曲线" not in cn, "Use a reader-focused footer heading; retain the chart itself"
 footer = cn.split("## ⭐ 迈向 20,000 Stars", 1)[1].split("## 📄 许可证", 1)[0]
 footer_items = ("**每一颗 Star", "- [x] **1,000 Stars**", "- [x] **3,000 Stars**",
-                "- [x] **6,000 Stars**", "- [ ] **🔥 10,000 Stars**", "- [ ] **20,000 Stars**",
+                "- [x] **6,000 Stars**", "- [x] **10,000 Stars**", "- [ ] **🔥 20,000 Stars**",
                 '<div align="center">', '<a id="whats-next"></a>', "## 🔮 计划中的画风",
                 "## 💬 社区与投稿", "🔔 **在 X 上关注")
 assert [footer.index(s) for s in footer_items] == sorted(footer.index(s) for s in footer_items), "Place roadmap before the unchanged chart, then styles, submissions and the X follow link"

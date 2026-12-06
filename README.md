@@ -826,10 +826,10 @@ You don’t need to write code yourself or buy a high-end GPU. In Model Engine (
 - [x] **1,000 Stars**: Model Engine + 5 core visual styles
 - [x] **3,000 Stars**: Code Engine for end-to-end video generation
 - [x] **6,000 Stars**: 10+ high-quality new visual styles
-- [ ] **🔥 10,000 Stars**:
+- [x] **10,000 Stars**:
   - 1,000+ YouTube script prompts shared by modes A and B
   - [B sound library](skills/directing-stickman-videos/references/b-audio-library.md) — already available: 774 sound effects and transitions, 31 music tracks and 85 short musical stingers, licensed and ready to use
-- [ ] **20,000 Stars**:
+- [ ] **🔥 20,000 Stars**:
   - Channel Autopilot — give it your niche and get a week of ready-to-publish videos, with thumbnails and titles, in one run
   - Stickman AI Studio — an open-source desktop app: paste a script, pick a style, preview and tweak every scene on a visual timeline, then render. No terminal needed.
   - More surprises ahead — let’s discover them together

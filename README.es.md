@@ -826,10 +826,10 @@ No necesitas escribir código tú mismo ni comprar una GPU de gama alta. En Mode
 - [x] **1,000 Stars**: Model Engine + 5 estilos visuales principales
 - [x] **3,000 Stars**: Code Engine para generación de video de principio a fin
 - [x] **6,000 Stars**: Más de 10 estilos visuales nuevos de alta calidad
-- [ ] **🔥 10,000 Stars**:
+- [x] **10,000 Stars**:
   - Más de 1,000 prompts de guion de YouTube compartidos por los modos A y B
   - [Biblioteca de sonido B](skills/directing-stickman-videos/references/b-audio-library.md) — ya disponible: 774 efectos de sonido y transiciones, 31 pistas de música y 85 stingers musicales cortos, con licencia y listos para usar
-- [ ] **20,000 Stars**:
+- [ ] **🔥 20,000 Stars**:
   - Channel Autopilot: dale tu nicho y obtén una semana de videos listos para publicar, con miniaturas y títulos, en una sola ejecución
   - Stickman AI Studio: una app de escritorio de código abierto: pega un guion, elige un estilo, previsualiza y ajusta cada escena en una línea de tiempo visual, y luego renderiza. Sin terminal.
   - Más sorpresas en camino: descubrámoslas juntos
