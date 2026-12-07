@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>本プロジェクトをスポンサーとしてご支援いただいている APIMart に心より御礼申し上げます！APIMart は AI 画像・動画生成に特化した低価格 API プラットフォームです。GPT-Image-2 は1枚 $0.0085 から（1ドルで115枚以上）、Nano Banana 2 は1枚 $0.012 から（1ドルで80枚以上）利用でき、高速生成と長期的な安定性を兼ね備えています。画像と動画を共通の非同期 API で処理し、タスクを送信して ID を受け取り、コールバックで結果を取得できます。数万枚の一括生成でもタイムアウトせず、モデルを変えてもコードの変更は不要。月額料金なしの従量課金です — こちらの<a href="https://go.apimart.ai/tw-stickman-video-director">登録リンク</a>から登録してすぐ利用を始められます。</p></td>
+<td><p>本プロジェクトをスポンサーとしてご支援いただいている APIMart に心より御礼申し上げます！APIMart は AI 画像・動画生成に特化した低価格 API プラットフォームです。GPT-Image-2 は1枚 $0.0085 から（1ドルで115枚以上）、Nano Banana 2 は1枚 $0.012 から（1ドルで80枚以上）利用でき、高速生成と長期的な安定性を兼ね備えています。</p><p>画像と動画を共通の非同期 API で処理し、タスクを送信して ID を受け取り、コールバックで結果を取得できます。数万枚の一括生成でもタイムアウトせず、モデルを変えてもコードの変更は不要。月額料金なしの従量課金です — こちらの<a href="https://go.apimart.ai/tw-stickman-video-director">登録リンク</a>から登録してすぐ利用を始められます。</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>

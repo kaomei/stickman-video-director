@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>이 프로젝트를 후원해 주신 APIMart에 감사드립니다! APIMart는 AI 이미지·영상 생성에 특화된 저가 API 플랫폼입니다. GPT-Image-2는 장당 $0.0085부터(1달러당 115장 이상), Nano Banana 2는 장당 $0.012부터(1달러당 80장 이상) 제공하며 빠른 생성 속도와 장기적인 안정성을 갖추고 있습니다. 하나의 비동기 API로 이미지와 영상을 모두 처리하며, 작업을 제출해 ID를 받고 콜백으로 결과를 가져옵니다. 수만 장을 일괄 생성해도 타임아웃이 없고, 모델을 바꿔도 코드를 변경할 필요가 없습니다. 월 요금 없는 종량제 방식 — 이 <a href="https://go.apimart.ai/tw-stickman-video-director">가입 링크</a>를 통해 등록하고 바로 시작하세요.</p></td>
+<td><p>이 프로젝트를 후원해 주신 APIMart에 감사드립니다! APIMart는 AI 이미지·영상 생성에 특화된 저가 API 플랫폼입니다. GPT-Image-2는 장당 $0.0085부터(1달러당 115장 이상), Nano Banana 2는 장당 $0.012부터(1달러당 80장 이상) 제공하며 빠른 생성 속도와 장기적인 안정성을 갖추고 있습니다.</p><p>하나의 비동기 API로 이미지와 영상을 모두 처리하며, 작업을 제출해 ID를 받고 콜백으로 결과를 가져옵니다. 수만 장을 일괄 생성해도 타임아웃이 없고, 모델을 바꿔도 코드를 변경할 필요가 없습니다. 월 요금 없는 종량제 방식 — 이 <a href="https://go.apimart.ai/tw-stickman-video-director">가입 링크</a>를 통해 등록하고 바로 시작하세요.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>

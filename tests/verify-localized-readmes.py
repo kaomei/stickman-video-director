@@ -544,6 +544,7 @@ for name in selected:
     b5_second_images = [url for url in images(text) if url.endswith("/b5-character-explainer-crazymei.gif")]
     assert len(b5_second_images) == 1 and all(url.startswith(pinned) for url in b5_second_images), (name, "pin B5 second preview")
     apimart_row = re.findall(r'<tr>(.*?)</tr>', partner_block, re.S)[1]
+    assert apimart_row.count('<p>') == 2, (name, "two-paragraph APIMart introduction")
     assert all(token in apimart_row for token in ("GPT-Image-2", "0085", "115", "Nano Banana 2", "012", "80")), (name, "updated APIMart pricing and model coverage")
     assert text.index('<!-- project-sponsor:start -->') > text.index('<a id="creation-modes"></a>'), name
     assert text.index('<!-- project-sponsor:end -->') < text.index('<a id="quick-start"></a>'), name
