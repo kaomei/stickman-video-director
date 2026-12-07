@@ -196,12 +196,12 @@
 <td><p>DeepTime은 중국 주요 AI 모델을 종량제로 제공하는 API 플랫폼입니다. Seedance(480p 초당 약 $0.028부터)와 MiniMax H3로 애니메이션·스틱맨 영상을 생성하고, DeepSeek, GLM, Kimi, Qwen 등도 함께 활용할 수 있습니다.</p><p>기간 한정 혜택: 조건 충족 충전 시 1:1 동일 크레딧 지급 — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">최대 $15 보너스 API 크레딧 받기</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
-<td><p>SJolt는 이미지·영상·음성 생성 모델을 하나의 API로 제공합니다. Playground에서 결과의 품질과 비용을 비교한 뒤 같은 요청 흐름을 프로젝트에 연결할 수 있어, 실험에서 개발로 넘어가는 과정이 간편합니다.</p><p>비동기 작업 조회와 사용량 기반 결제를 지원하며, 하나의 잔액으로 지원 모델의 사용을 관리합니다. <a href="https://sjolt.ai/">SJolt 공식 사이트</a> 에서 모델을 살펴보고 Playground를 체험해 보세요.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
+<td><p>이 프로젝트를 후원해 주신 APIMart에 감사드립니다! APIMart는 AI 이미지·영상 생성에 특화된 저가 API 플랫폼입니다. GPT-Image-2는 장당 $0.0085부터(1달러당 115장 이상), Nano Banana 2는 장당 $0.012부터(1달러당 80장 이상) 제공하며 빠른 생성 속도와 장기적인 안정성을 갖추고 있습니다. 하나의 비동기 API로 이미지와 영상을 모두 처리하며, 작업을 제출해 ID를 받고 콜백으로 결과를 가져옵니다. 수만 장을 일괄 생성해도 타임아웃이 없고, 모델을 바꿔도 코드를 변경할 필요가 없습니다. 월 요금 없는 종량제 방식 — 이 <a href="https://go.apimart.ai/tw-stickman-video-director">가입 링크</a>를 통해 등록하고 바로 시작하세요.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>APIMart는 AI 이미지·영상 생성에 특화된 저가 API 플랫폼입니다. GPT-Image-2는 장당 $0.006부터, 1달러로 160장 이상 생성할 수 있습니다. 이미지와 영상을 하나의 비동기 API로 처리하며, 작업을 제출해 ID를 받고 폴링이나 콜백으로 결과를 가져옵니다. 수만 장을 일괄 생성해도 타임아웃 없이 처리하고, 모델을 바꿔도 코드를 변경할 필요가 없습니다. 월 요금 없이 사용량만큼 결제합니다. <a href="https://go.apimart.ai/tw-stickman-video-director">가입 링크</a> 에서 등록하고 시작하세요.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-sjolt"></a><a href="https://sjolt.ai/"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/sponsors/sjolt.png" alt="SJolt" width="64"><br><strong>SJolt</strong></a></td>
+<td><p>SJolt는 이미지·영상·음성 생성 모델을 하나의 API로 제공합니다. Playground에서 결과의 품질과 비용을 비교한 뒤 같은 요청 흐름을 프로젝트에 연결할 수 있어, 실험에서 개발로 넘어가는 과정이 간편합니다.</p><p>비동기 작업 조회와 사용량 기반 결제를 지원하며, 하나의 잔액으로 지원 모델의 사용을 관리합니다. <a href="https://sjolt.ai/">SJolt 공식 사이트</a> 에서 모델을 살펴보고 Playground를 체험해 보세요.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>

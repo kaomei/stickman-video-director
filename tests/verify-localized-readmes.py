@@ -525,13 +525,13 @@ for name in selected:
     assert f'#### {headings[active]}' in partner_block, (name, "localized partner heading")
     assert re.search(r'^#### [^\n]+ · \[[^\]]+ ↗\]\(https://telegram\.me/CrazyKaomei\)$', partner_block, re.M), (name, "project support links to personal Telegram")
     assert partner_block.count('<tr>') == 4 and len(re.findall(r'<td\b', partner_block)) == 8, name
-    assert partner_block.index('sponsor-deeptime') < partner_block.index('sponsor-sjolt') < partner_block.index('sponsor-apimart') < partner_block.index('sponsor-renoise'), name
-    assert re.findall(r'href="([^"]+)"', partner_block) == ['https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://sjolt.ai/', 'https://sjolt.ai/', 'https://go.apimart.ai/tw-stickman-video-director', 'https://go.apimart.ai/tw-stickman-video-director', 'https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom', 'https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom'], (name, "exact logo and CTA destinations")
+    assert partner_block.index('sponsor-deeptime') < partner_block.index('sponsor-apimart') < partner_block.index('sponsor-sjolt') < partner_block.index('sponsor-renoise'), name
+    assert re.findall(r'href="([^"]+)"', partner_block) == ['https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://go.apimart.ai/tw-stickman-video-director', 'https://go.apimart.ai/tw-stickman-video-director', 'https://sjolt.ai/', 'https://sjolt.ai/', 'https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom', 'https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom'], (name, "exact logo and CTA destinations")
     # GitHub rewrites relative images to its raw-file host, which failed to load
     # in the published README. Match the existing immutable CDN/Camo image path.
     partner_images = images(partner_block)
     assert len(partner_images) == 4, (name, "one image per API partner")
-    for url, asset in zip(partner_images, ("deeptime.png", "sjolt.png", "apimart.png", "renoise.png")):
+    for url, asset in zip(partner_images, ("deeptime.png", "apimart.png", "sjolt.png", "renoise.png")):
         assert re.fullmatch(re.escape(pinned) + r"[a-f0-9]{40}/assets/sponsors/" + re.escape(asset), url), (name, "commit-pinned partner image", url)
         assert (root / "assets/sponsors" / asset).is_file(), (name, asset)
     renoise_row = re.findall(r'<tr>(.*?)</tr>', partner_block, re.S)[3]
@@ -543,7 +543,8 @@ for name in selected:
     assert all(token not in renoise_copy for token in ("40", "24", "Seedance", "Kling", "Wan", "GPT Image")), (name, "superseded Renoise model-count and rollout claims removed")
     b5_second_images = [url for url in images(text) if url.endswith("/b5-character-explainer-crazymei.gif")]
     assert len(b5_second_images) == 1 and all(url.startswith(pinned) for url in b5_second_images), (name, "pin B5 second preview")
-    assert 'Thanks to' not in partner_block and '感谢' not in partner_block, name
+    apimart_row = re.findall(r'<tr>(.*?)</tr>', partner_block, re.S)[1]
+    assert all(token in apimart_row for token in ("GPT-Image-2", "0085", "115", "Nano Banana 2", "012", "80")), (name, "updated APIMart pricing and model coverage")
     assert text.index('<!-- project-sponsor:start -->') > text.index('<a id="creation-modes"></a>'), name
     assert text.index('<!-- project-sponsor:end -->') < text.index('<a id="quick-start"></a>'), name
     modes_before_partners = modes.split('<!-- project-sponsor:start -->', 1)[0]
