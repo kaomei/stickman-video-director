@@ -1,6 +1,6 @@
 # B6 (`@RicksClips3000`) & B8 (`@HeyHistorically`) Cross-Platform YouTube Replication Guide
 
-When an AI Agent on **Claude Code, Antigravity, OpenCode, or Codex** produces a new **B6 (Dynamic Meme)** or **B8 (Greek Mythology)** story via external still-image APIs (`SJolt` / Gemini `nano-banana-2.1` or `gpt-image-2`), use the empirically verified **2K Multi-Plane Stage + Stickman Puppet Rig Architecture** in [`scripts/b6_b8_youtube_stage_engine.py`](../scripts/b6_b8_youtube_stage_engine.py).
+When an AI Agent on **Claude Code, Antigravity, OpenCode, or Codex** produces a new **B6 (Dynamic Meme)** or **B8 (Greek Mythology)** story via external still-image APIs ([APIMart](recommended-api-providers.md) `scripts/apimart-image.mjs` / Gemini `nano-banana-2` / `nano-banana-2.1` or `gpt-image-2`), use the empirically verified **2K Multi-Plane Stage + Stickman Puppet Rig Architecture** in [`scripts/b6_b8_youtube_stage_engine.py`](../scripts/b6_b8_youtube_stage_engine.py).
 
 ---
 

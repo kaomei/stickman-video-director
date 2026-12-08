@@ -1,4 +1,4 @@
-// Offline unit tests for the optional SJolt adapter, cutout hygiene, and provider docs.
+// Offline unit tests for the APIMart adapter, cutout hygiene, and 2-sponsor (APIMart x DeepTime) provider docs.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -7,63 +7,82 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
-import { SJOLT_WEBSITE_URL, cutoutOuterBackground } from '../scripts/sjolt-image.mjs';
+import { APIMART_SIGNUP_URL, cutoutOuterBackground, resolveApimartModel } from '../scripts/apimart-image.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
-const SCRIPT = path.join(ROOT, 'scripts/sjolt-image.mjs');
+const SCRIPT = path.join(ROOT, 'scripts/apimart-image.mjs');
 
-test('SJolt adapter exposes canonical website URL and offline --help', () => {
-  assert.equal(SJOLT_WEBSITE_URL, 'https://sjolt.ai');
+test('APIMart adapter exposes canonical signup URL, pricing highlights, and offline --help', () => {
+  assert.equal(APIMART_SIGNUP_URL, 'https://go.apimart.ai/tw-stickman-video-director');
   const r = spawnSync(process.execPath, [SCRIPT, '--help'], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
-  assert.match(r.stdout, /https:\/\/sjolt\.ai/);
+  assert.match(r.stdout, /https:\/\/go\.apimart\.ai\/tw-stickman-video-director/);
   assert.match(r.stdout, /--allow-network/);
+  assert.match(r.stdout, /0\.012/);
+  assert.match(r.stdout, /0\.0085/);
 });
 
-test('SJolt adapter blocks network calls unless --allow-network is passed', () => {
+test('resolveApimartModel maps friendly aliases to exact APIMart model IDs and resolution casing', () => {
+  const nb2 = resolveApimartModel('nano-banana-2', '2k');
+  assert.equal(nb2.apiModel, 'gemini-3.1-flash-image-preview');
+  assert.equal(nb2.apiResolution, '2K');
+  assert.equal(nb2.maxRefs, 14);
+
+  const nb21 = resolveApimartModel('nano-banana-2.1', '1K');
+  assert.equal(nb21.apiModel, 'gemini-nano-banana-2.1-ext');
+  assert.equal(nb21.apiResolution, '1K');
+
+  const gpt2 = resolveApimartModel('gpt-image-2', '2K');
+  assert.equal(gpt2.apiModel, 'gpt-image-2');
+  assert.equal(gpt2.apiResolution, '2k');
+  assert.equal(gpt2.maxRefs, 15);
+
+  assert.throws(() => resolveApimartModel('unknown-model', '1K'), /Supported --model values/);
+  assert.throws(() => resolveApimartModel('nano-banana-2', '3K'), /Supported --size values/);
+});
+
+test('APIMart adapter blocks network calls unless --allow-network is passed', () => {
   const r = spawnSync(process.execPath, [SCRIPT, '--prompt', 'test', '--output', 'out.png'], {
     encoding: 'utf8',
-    env: { ...process.env, SJOLT_API_KEY: 'fixture-unused' },
+    env: { ...process.env, APIMART_API_KEY: 'fixture-unused' },
   });
   assert.notEqual(r.status, 0);
   assert.match(r.stderr, /Network disabled; require explicit --allow-network/);
 });
 
-test('SJolt adapter requires SJOLT_API_KEY in environment without printing secrets', () => {
+test('APIMart adapter requires APIMART_API_KEY in environment without printing secrets', () => {
   const env = { ...process.env };
-  delete env.SJOLT_API_KEY;
+  delete env.APIMART_API_KEY;
   const r = spawnSync(process.execPath, [SCRIPT, '--prompt', 'test', '--output', 'out.png', '--allow-network'], {
     encoding: 'utf8',
     env,
   });
   assert.notEqual(r.status, 0);
-  assert.match(r.stderr, /Set SJOLT_API_KEY in the environment/);
+  assert.match(r.stderr, /Set APIMART_API_KEY in the environment/);
 });
 
-test('SJolt adapter refuses to overwrite existing output or prior request receipt', t => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sjolt-receipt-guard-'));
+test('APIMart adapter refuses to overwrite existing output or prior request receipt', t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'apimart-receipt-guard-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   const out = path.join(dir, 'cel.png');
   fs.writeFileSync(`${out}.request.json`, '{"status":"submitted_or_unknown"}');
 
   const r = spawnSync(process.execPath, [SCRIPT, '--prompt', 'test', '--output', out, '--allow-network'], {
     encoding: 'utf8',
-    env: { ...process.env, SJOLT_API_KEY: 'fixture-unused' },
+    env: { ...process.env, APIMART_API_KEY: 'fixture-unused' },
   });
   assert.notEqual(r.status, 0);
   assert.match(r.stderr, /Output or prior request receipt exists/);
 });
 
 test('cutoutOuterBackground strips warm-cream outer ground while preserving pure-white stickman head', async t => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sjolt-cutout-test-'));
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'apimart-cutout-test-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
 
   const c = createCanvas(120, 120);
   const ctx = c.getContext('2d');
-  // Warm-cream studio background (#F5F2EB)
   ctx.fillStyle = '#F5F2EB';
   ctx.fillRect(0, 0, 120, 120);
-  // Closed black-outlined white stickman head in the center
   ctx.fillStyle = '#FFFFFF';
   ctx.strokeStyle = '#181210';
   ctx.lineWidth = 6;
@@ -87,11 +106,16 @@ test('cutoutOuterBackground strips warm-cream outer ground while preserving pure
   assert.ok(centerPixel[0] > 245 && centerPixel[1] > 245 && centerPixel[2] > 245);
 });
 
-test('recommended-api-providers and cross-platform docs preserve priority & contain zero local user paths or keys', () => {
+test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and DeepTime (A-Chinese models) with zero leaks', () => {
   const rec = fs.readFileSync(path.join(ROOT, 'references/recommended-api-providers.md'), 'utf8');
   const play = fs.readFileSync(path.join(ROOT, 'references/cross-platform-code-animation.md'), 'utf8');
   assert.match(rec, /explicit user choice → selected style contract → available configured route/);
-  assert.match(rec, /https:\/\/sjolt\.ai/);
+  assert.match(rec, /https:\/\/go\.apimart\.ai\/tw-stickman-video-director/);
+  assert.match(rec, /https:\/\/deeptimetoken\.com\/\?r=qXc3&utm_source=github&utm_medium=referral&utm_campaign=stickman_video_director_202612/);
+  assert.doesNotMatch(rec, /sjolt\.ai/i);
+  assert.match(rec, /gemini-omni-1\.2-flash/);
+  assert.match(rec, /Seedance/);
+  assert.match(rec, /MiniMax H3/);
   assert.match(rec, /B3 · Retro TV.*0` API calls/);
   assert.match(rec, /B7 · Pixel Theater.*0` API calls/);
   assert.match(rec, /B9 · Whiteboard Sketch.*0` API calls/);
@@ -130,7 +154,7 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
   }
 
   const crossPlatformScripts = [
-    'scripts/sjolt-image.mjs',
+    'scripts/apimart-image.mjs',
     'scripts/b-audio-mixer.mjs',
     'scripts/b-code-motion-kit.mjs',
     'scripts/b3_crt_engine.py',

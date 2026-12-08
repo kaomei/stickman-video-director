@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Optional one-shot SJolt image adapter + edge-floodfill cutout; no network calls during install/tests.
+// Optional one-shot APIMart async image adapter + edge-floodfill cutout; no network calls during install/tests.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -7,9 +7,22 @@ import { fileURLToPath } from 'node:url';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
 import sharp from 'sharp';
 
-// Centralized provider URL so an invite/UTM link can be swapped in one place later.
-export const SJOLT_WEBSITE_URL = 'https://sjolt.ai';
-const API_BASE = 'https://sjolt.ai/sjolt-ai/v1';
+export const APIMART_SIGNUP_URL = 'https://go.apimart.ai/tw-stickman-video-director';
+const API_BASE = 'https://api.apimart.ai/v1';
+
+const MODEL_ALIASES = {
+  'nano-banana-2': { apiModel: 'gemini-3.1-flash-image-preview', lowercaseRes: false, maxRefs: 14 },
+  'nano-banana-2-ext': { apiModel: 'gemini-3.1-flash-image-preview', lowercaseRes: false, maxRefs: 14 },
+  'gemini-3.1-flash-image-preview': { apiModel: 'gemini-3.1-flash-image-preview', lowercaseRes: false, maxRefs: 14 },
+  'nano-banana-2-official': { apiModel: 'gemini-3.1-flash-image-preview-official', lowercaseRes: false, maxRefs: 14 },
+  'gemini-3.1-flash-image-preview-official': { apiModel: 'gemini-3.1-flash-image-preview-official', lowercaseRes: false, maxRefs: 14 },
+  'nano-banana-2.1': { apiModel: 'gemini-nano-banana-2.1-ext', lowercaseRes: false, maxRefs: 14 },
+  'gemini-nano-banana-2.1-ext': { apiModel: 'gemini-nano-banana-2.1-ext', lowercaseRes: false, maxRefs: 14 },
+  'gemini-nano-banana-2.1': { apiModel: 'gemini-nano-banana-2.1', lowercaseRes: false, maxRefs: 14 },
+  'gpt-image-2': { apiModel: 'gpt-image-2', lowercaseRes: true, maxRefs: 15 },
+  'gpt-image-2-ext': { apiModel: 'gpt-image-2', lowercaseRes: true, maxRefs: 15 },
+  'gpt-image-2-official': { apiModel: 'gpt-image-2-official', lowercaseRes: true, maxRefs: 16 },
+};
 
 export async function cutoutOuterBackground(rawPngBuffer, outPath) {
   const img = await loadImage(rawPngBuffer);
@@ -102,17 +115,45 @@ export async function cutoutOuterBackground(rawPngBuffer, outPath) {
   return { w: tw, h: th };
 }
 
+export function resolveApimartModel(modelFlag = 'nano-banana-2', sizeFlag = '1K') {
+  const entry = MODEL_ALIASES[modelFlag];
+  if (!entry) {
+    throw new Error('Supported --model values: nano-banana-2, nano-banana-2.1, gpt-image-2');
+  }
+  const normalizedUpper = String(sizeFlag || '1K').toUpperCase();
+  if (!['1K', '2K', '4K'].includes(normalizedUpper)) {
+    throw new Error('Supported --size values: 1K, 2K, 4K');
+  }
+  return {
+    requestedModel: modelFlag,
+    apiModel: entry.apiModel,
+    apiResolution: entry.lowercaseRes ? normalizedUpper.toLowerCase() : normalizedUpper,
+    maxRefs: entry.maxRefs,
+  };
+}
+
 function printHelp() {
   console.log([
-    `SJolt One-Shot Image & Cutout Adapter (${SJOLT_WEBSITE_URL})`,
+    `APIMart One-Shot Async Image & Cutout Adapter (${APIMART_SIGNUP_URL})`,
     'Usage:',
-    '  node scripts/sjolt-image.mjs --prompt "..." --output out.png --allow-network \\',
+    '  node scripts/apimart-image.mjs --prompt "..." --output out.png --allow-network \\',
     '    [--prompt-file prompt.txt] [--reference ref.png ...] \\',
-    '    [--model nano-banana-2.1|gpt-image-2] [--aspect 16:9|9:16|1:1] [--size 1K|2K] [--cutout]',
+    '    [--model nano-banana-2|gpt-image-2|nano-banana-2.1] [--aspect 16:9|9:16|1:1] [--size 1K|2K|4K] [--cutout]',
     '',
-    'Environment: set SJOLT_API_KEY (never paste secret keys in chat).',
+    'Models & Pricing Highlights:',
+    '  - nano-banana-2 (default, $0.012/img, 80+ imgs/$1): fast 2D stickman & cel --reference style lock',
+    '  - gpt-image-2 ($0.0085/img, 115+ imgs/$1): ultra-low-cost props, typography plates & drafts',
+    '',
+    'Environment: set APIMART_API_KEY (never paste secret keys in chat).',
     'Safety: requires explicit --allow-network after user authorization; writes <output>.request.json with zero automatic paid retries.',
   ].join('\n'));
+}
+
+function encodeLocalReferenceDataUri(filePath) {
+  const ext = path.extname(filePath).toLowerCase();
+  const mime = ext === '.png' ? 'image/png' : (ext === '.webp' ? 'image/webp' : 'image/jpeg');
+  const b64 = fs.readFileSync(filePath).toString('base64');
+  return `data:${mime};base64,${b64}`;
 }
 
 async function runCli(args) {
@@ -123,9 +164,9 @@ async function runCli(args) {
   if (!args.includes('--allow-network')) {
     throw new Error('Network disabled; require explicit --allow-network after user authorization');
   }
-  const apiKey = process.env.SJOLT_API_KEY;
+  const apiKey = process.env.APIMART_API_KEY;
   if (!apiKey) {
-    throw new Error(`Set SJOLT_API_KEY in the environment (${SJOLT_WEBSITE_URL}); do not paste it in chat`);
+    throw new Error(`Set APIMART_API_KEY in the environment (${APIMART_SIGNUP_URL}); do not paste it in chat`);
   }
 
   const getVal = flag => {
@@ -150,23 +191,23 @@ async function runCli(args) {
   if (!prompt || !outArg) throw new Error('Required --prompt (or --prompt-file) and --output');
   if (!/\.png$/i.test(outArg)) throw new Error('Output path must end with .png');
 
-  const model = getVal('--model') || 'nano-banana-2.1';
-  if (!['nano-banana-2.1', 'gpt-image-2'].includes(model)) {
-    throw new Error('Supported --model values: nano-banana-2.1, gpt-image-2');
-  }
+  const resolvedModel = resolveApimartModel(getVal('--model') || 'nano-banana-2', getVal('--size') || '1K');
   const aspect = getVal('--aspect') || '1:1';
-  if (!/^\d+:\d+$/.test(aspect)) throw new Error('Invalid --aspect ratio (e.g. 16:9, 9:16, 1:1)');
-  const size = getVal('--size') || '1K';
-  if (!['1K', '2K', '4K'].includes(size)) throw new Error('Supported --size values: 1K, 2K, 4K');
+  if (!/^(?:auto|\d+:\d+)$/.test(aspect)) {
+    throw new Error('Invalid --aspect ratio (e.g. 16:9, 9:16, 1:1, or auto)');
+  }
   const cutout = args.includes('--cutout');
 
   const refs = getAll('--reference').map(r => {
     const resolved = path.resolve(r);
-    if (!/\.(png|jpe?g)$/i.test(resolved) || fs.statSync(resolved).size > 10 * 1024 * 1024) {
-      throw new Error('Each --reference must be an existing PNG/JPEG up to 10 MiB');
+    if (!/\.(png|jpe?g|webp)$/i.test(resolved) || fs.statSync(resolved).size > 20 * 1024 * 1024) {
+      throw new Error('Each --reference must be an existing PNG/JPEG/WEBP up to 20 MiB');
     }
     return resolved;
   });
+  if (refs.length > resolvedModel.maxRefs) {
+    throw new Error(`Model ${resolvedModel.requestedModel} supports at most ${resolvedModel.maxRefs} --reference images`);
+  }
 
   const output = path.resolve(outArg);
   const receipt = `${output}.request.json`;
@@ -176,10 +217,11 @@ async function runCli(args) {
 
   fs.mkdirSync(path.dirname(output), { recursive: true });
   const record = {
-    provider: 'sjolt',
-    model,
+    provider: 'apimart',
+    model: resolvedModel.requestedModel,
+    api_model: resolvedModel.apiModel,
     aspect,
-    size,
+    size: resolvedModel.apiResolution,
     cutout,
     reference_count: refs.length,
     requested_at: new Date().toISOString(),
@@ -189,68 +231,57 @@ async function runCli(args) {
   };
   fs.writeFileSync(receipt, JSON.stringify(record, null, 2), { flag: 'wx' });
 
-  const headers = { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' };
-  const uploadRef = async localPath => {
-    const contentType = /\.jpe?g$/i.test(localPath) ? 'image/jpeg' : 'image/png';
-    const r1 = await fetch(`${API_BASE}/files/upload`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({ content_type: contentType }),
-      signal: AbortSignal.timeout(45000),
-    });
-    if (!r1.ok) throw new Error(`Reference upload init HTTP ${r1.status}; response body omitted`);
-    const j1 = await r1.json();
-    if (!j1.data?.signed_url || !j1.data?.cdn_url) throw new Error('Malformed upload init response');
-    const r2 = await fetch(j1.data.signed_url, {
-      method: 'PUT',
-      headers: { 'Content-Type': contentType },
-      body: fs.readFileSync(localPath),
-      signal: AbortSignal.timeout(60000),
-    });
-    if (!r2.ok) throw new Error(`Reference upload PUT HTTP ${r2.status}`);
-    return j1.data.cdn_url;
+  const headers = {
+    Authorization: `Bearer ${apiKey}`,
+    'Content-Type': 'application/json',
   };
 
-  const endpoint = model === 'gpt-image-2'
-    ? (refs.length ? `${API_BASE}/openai/gpt-image-2/image-edit` : `${API_BASE}/openai/gpt-image-2/text-to-image`)
-    : (refs.length ? `${API_BASE}/google/nano-banana-2.1/image-edit` : `${API_BASE}/google/nano-banana-2.1/text-to-image`);
-
   try {
-    const refUrls = [];
-    for (const r of refs) refUrls.push(await uploadRef(r));
-    const input = { prompt, aspect_ratio: aspect, resolution: size };
-    if (refUrls.length) input.image_urls = refUrls;
+    const payload = {
+      model: resolvedModel.apiModel,
+      prompt,
+      size: aspect,
+      resolution: resolvedModel.apiResolution,
+      n: 1,
+    };
+    if (refs.length > 0) {
+      payload.image_urls = refs.map(encodeLocalReferenceDataUri);
+    }
 
-    const sub = await fetch(endpoint, {
+    const sub = await fetch(`${API_BASE}/images/generations`, {
       method: 'POST',
       headers,
-      body: JSON.stringify({ input }),
+      body: JSON.stringify(payload),
       signal: AbortSignal.timeout(60000),
     });
-    if (!sub.ok) throw new Error(`SJolt submit HTTP ${sub.status}; response body deliberately omitted`);
+    if (!sub.ok) throw new Error(`APIMart submit HTTP ${sub.status}; response body deliberately omitted`);
     const subJson = await sub.json();
-    const taskId = subJson.data?.task_id;
+    const dataNode = Array.isArray(subJson?.data) ? subJson.data[0] : subJson?.data;
+    const taskId = dataNode?.task_id || dataNode?.id;
     if (!taskId) throw new Error('No task_id returned; inspect provider history before retrying');
     record.task_id = String(taskId);
 
     let outUrl = null;
     for (let poll = 0; poll < 90; poll++) {
-      await new Promise(res => setTimeout(res, 2000));
-      const pr = await fetch(`${API_BASE}/tasks/${encodeURIComponent(taskId)}`, {
+      await new Promise(res => setTimeout(res, 2500));
+      const pr = await fetch(`${API_BASE}/tasks/${encodeURIComponent(taskId)}?language=en`, {
         headers: { Authorization: `Bearer ${apiKey}` },
         signal: AbortSignal.timeout(30000),
       });
       if (!pr.ok) continue;
       const pj = await pr.json();
-      if (pj.data?.status === 1 && pj.data?.output_urls?.[0]) {
-        outUrl = pj.data.output_urls[0];
-        break;
+      const task = pj?.data && !Array.isArray(pj.data) ? pj.data : pj;
+      if (task?.status === 'completed') {
+        const rawUrl = task?.result?.images?.[0]?.url;
+        outUrl = Array.isArray(rawUrl) ? rawUrl[0] : rawUrl;
+        if (typeof task?.cost === 'number') record.cost_usd = task.cost;
+        if (outUrl) break;
       }
-      if (pj.data?.status === 2) {
-        throw new Error('SJolt generation task reported failure; inspect provider history');
+      if (task?.status === 'failed' || task?.status === 'cancelled') {
+        throw new Error(`APIMart generation task ${task.status}; inspect provider history`);
       }
     }
-    if (!outUrl) throw new Error('SJolt task poll timed out; inspect task_id in receipt before retrying');
+    if (!outUrl) throw new Error('APIMart task poll timed out; inspect task_id in receipt before retrying');
 
     const dl = await fetch(outUrl, { signal: AbortSignal.timeout(60000) });
     if (!dl.ok) throw new Error(`Image download HTTP ${dl.status}`);
@@ -272,7 +303,7 @@ async function runCli(args) {
       height: dims.h,
       sha256: crypto.createHash('sha256').update(finalBytes).digest('hex'),
     });
-    console.log(JSON.stringify({ output, receipt, model, cutout, ...dims }));
+    console.log(JSON.stringify({ output, receipt, model: resolvedModel.requestedModel, cutout, ...dims }));
   } catch (err) {
     record.status = 'failed_or_unknown';
     record.error = err.message;
