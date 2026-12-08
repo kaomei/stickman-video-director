@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "title": "Why Do We Procrastinate?",
+  "style": "B1",
+  "ratio": "16:9",
+  "resolution": "1280x720",
+  "fps": 30,
+  "renderer": "render-local.mjs",
+  "voice": {
+    "engine": "Windows System.Speech",
+    "voice": "Microsoft Zira Desktop",
+    "sceneFiles": [
+      "audio\\scene-01.wav",
+      "audio\\scene-02.wav",
+      "audio\\scene-03.wav",
+      "audio\\scene-04.wav",
+      "audio\\scene-05.wav",
+      "audio\\scene-06.wav"
+    ],
+    "mixedMaster": "output/narration-and-sound.wav"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "start": 0,
+      "end": 6.463,
+      "narration": "You have important work due in two days. Suddenly, you're cleaning your desk.",
+      "narrationSeconds": 6.183,
+      "holdSeconds": 0.28,
+      "visual": "Near-white faint-grid workspace. A slender stickman sits at a laptop beside a bold DUE IN 2 DAYS note. The character abandons the keyboard to tidy the desk.",
+      "motionBeats": [
+        "deadline note stays in view",
+        "hands leave the keyboard",
+        "cloth sweeps across the desk"
+      ],
+      "captions": [
+        {
+          "start": 0.05,
+          "end": 2.8,
+          "text": "You have important work due in two days."
+        },
+        {
+          "start": 4.1,
+          "end": 6.103492,
+          "text": "Suddenly, you're cleaning your desk."
+        }
+      ],
+      "soundEvents": [
+        {
+          "start": 3.15,
+          "kind": "paper",
+          "gain": 0.32,
+          "sceneTime": 3.15
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "start": 6.463,
+      "end": 14.697,
+      "narration": "\"Just five minutes to check notifications.\" Two hours later, you're watching a video about how paper is made.",
+      "narrationSeconds": 7.953,
+      "holdSeconds": 0.28,
+      "visual": "Close phone notification and a five-minute promise; a hand-drawn clock advances to two hours. The phone screen becomes a clearly labeled paper-making video, shown as a simple pulp-to-sheet diagram.",
+      "motionBeats": [
+        "notification appears",
+        "clock hands jump forward",
+        "paper-making diagram builds from pulp to sheet"
+      ],
+      "captions": [
+        {
+          "start": 0.05,
+          "end": 2.65,
+          "text": "\"Just five minutes to check notifications.\""
+        },
+        {
+          "start": 4.25,
+          "end": 7.873197,
+          "text": "Two hours later, you're watching a video about how paper is made."
+        }
+      ],
+      "soundEvents": [
+        {
+          "start": 7.183492,
+          "kind": "ping",
+          "gain": 0.26,
+          "sceneTime": 0.72
+        },
+        {
+          "start": 10.913492000000002,
+          "kind": "paper",
+          "gain": 0.18,
+          "sceneTime": 4.45
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "start": 14.697,
+      "end": 21.66,
+      "narration": "Here's the secret: your brain runs away from what stresses you and runs toward whatever feels good right now.",
+      "narrationSeconds": 6.683,
+      "holdSeconds": 0.28,
+      "visual": "A large hand-drawn brain above the character. A tiny monster represents stressful work; a small bird represents immediate comfort. The character's gaze and reach shift between the two as the arrows reveal their pull.",
+      "motionBeats": [
+        "brain grows into view",
+        "arrows reveal the competing pulls",
+        "the monster recoils as the bird hops"
+      ],
+      "captions": [
+        {
+          "start": 0.05,
+          "end": 1.45,
+          "text": "Here's the secret:"
+        },
+        {
+          "start": 1.78,
+          "end": 4.75,
+          "text": "your brain runs away from what stresses you"
+        },
+        {
+          "start": 4.85,
+          "end": 6.603401,
+          "text": "and runs toward whatever feels good right now."
+        }
+      ],
+      "soundEvents": [
+        {
+          "start": 15.516689000000001,
+          "kind": "ping",
+          "gain": 0.12,
+          "sceneTime": 0.82
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "start": 21.66,
+      "end": 28.119,
+      "narration": "The fix? Start with just five minutes. Don't think about the rest.",
+      "narrationSeconds": 6.179,
+      "holdSeconds": 0.28,
+      "visual": "The character sets a simple desk timer to five minutes. A hand turns its dial, then the character leans toward the first small task.",
+      "motionBeats": [
+        "timer dial turns",
+        "five-minute mark highlights",
+        "first task card slides within reach"
+      ],
+      "captions": [
+        {
+          "start": 0.05,
+          "end": 0.95,
+          "text": "The fix?"
+        },
+        {
+          "start": 1.75,
+          "end": 4.2,
+          "text": "Start with just five minutes."
+        },
+        {
+          "start": 4.55,
+          "end": 6.09873,
+          "text": "Don't think about the rest."
+        }
+      ],
+      "soundEvents": [
+        {
+          "start": 24.21009,
+          "kind": "click",
+          "gain": 0.22,
+          "sceneTime": 2.55
+        }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "start": 28.119,
+      "end": 33.907,
+      "narration": "The hardest part is starting. After that, the work carries itself.",
+      "narrationSeconds": 5.509,
+      "holdSeconds": 0.28,
+      "visual": "The character types with focused whole-body movement while finished pages accumulate in a neat stack. The stack grows in stages, not as a static pile.",
+      "motionBeats": [
+        "hands begin typing",
+        "page completes and joins stack",
+        "character settles into a confident rhythm"
+      ],
+      "captions": [
+        {
+          "start": 0.05,
+          "end": 2.7,
+          "text": "The hardest part is starting."
+        },
+        {
+          "start": 3.05,
+          "end": 5.428526,
+          "text": "After that, the work carries itself."
+        }
+      ],
+      "soundEvents": [
+        {
+          "start": 29.31882,
+          "kind": "click",
+          "gain": 0.16,
+          "sceneTime": 1.2
+        },
+        {
+          "start": 30.31882,
+          "kind": "click",
+          "gain": 0.16,
+          "sceneTime": 2.2
+        },
+        {
+          "start": 31.31882,
+          "kind": "click",
+          "gain": 0.16,
+          "sceneTime": 3.2
+        },
+        {
+          "start": 32.16882,
+          "kind": "paper",
+          "gain": 0.19,
+          "sceneTime": 4.05
+        }
+      ]
+    },
+    {
+      "id": "scene-6",
+      "start": 33.907,
+      "end": 37.981,
+      "narration": "Try it today. Just five minutes.",
+      "narrationSeconds": 3.624,
+      "holdSeconds": 0.45,
+      "visual": "The character raises a hand beside a clear five-minute timer; the final handwritten phrase is JUST FIVE MINUTES.",
+      "motionBeats": [
+        "hand rises",
+        "timer settles on five",
+        "final phrase underlines once and holds"
+      ],
+      "captions": [
+        {
+          "start": 0.05,
+          "end": 1.15,
+          "text": "Try it today."
+        },
+        {
+          "start": 1.85,
+          "end": 3.544127,
+          "text": "Just five minutes."
+        }
+      ],
+      "soundEvents": [
+        {
+          "start": 36.107346,
+          "kind": "ping",
+          "gain": 0.12,
+          "sceneTime": 2.2
+        }
+      ]
+    }
+  ],
+  "soundPlan": {
+    "music_candidate": "bgm-getting-it-done",
+    "music_rights": "Bundled library CC BY 4.0; use only with exported attribution and an actual edit/synchronization notice.",
+    "generated_effects": [
+      "phone ping",
+      "paper/cloth brush",
+      "timer click",
+      "keyboard taps",
+      "ending ping"
+    ],
+    "timing": "Measured scene starts and sound spots are recorded in output/production-manifest.json.",
+    "mix_status": "Rendered locally; independent listening review remains pending."
+  },
+  "outputs": {
+    "final": "output/Why-Do-We-Procrastinate.mp4",
+    "preview": "output/preview-20s.mp4",
+    "captions": "output/captions.srt",
+    "contactSheet": "output/contact-sheet.png",
+    "renderReport": "output/render-report.json"
+  },
+  "review": {
+    "status": "pending_independent_visual_audio_review",
+    "sampleEquivalent": false,
+    "limitation": "Local vector rendering was used without an authorized image-generation provider; independent full-playback/listening review is unavailable in this run."
+  }
+}

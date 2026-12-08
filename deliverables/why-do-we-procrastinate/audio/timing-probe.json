@@ -1,0 +1,445 @@
+﻿[
+    {
+        "scene":  1,
+        "text":  "You have important work due in two days. Suddenly, you\u0027re cleaning your desk.",
+        "durationSeconds":  6.183,
+        "lastProgressSeconds":  6.868,
+        "progress":  [
+                         {
+                             "characterPosition":  0,
+                             "word":  "You",
+                             "audioSeconds":  0.137
+                         },
+                         {
+                             "characterPosition":  4,
+                             "word":  "have",
+                             "audioSeconds":  0.358
+                         },
+                         {
+                             "characterPosition":  9,
+                             "word":  "important",
+                             "audioSeconds":  0.64
+                         },
+                         {
+                             "characterPosition":  19,
+                             "word":  "work",
+                             "audioSeconds":  1.336
+                         },
+                         {
+                             "characterPosition":  24,
+                             "word":  "due",
+                             "audioSeconds":  1.735
+                         },
+                         {
+                             "characterPosition":  28,
+                             "word":  "in",
+                             "audioSeconds":  1.983
+                         },
+                         {
+                             "characterPosition":  31,
+                             "word":  "two",
+                             "audioSeconds":  2.183
+                         },
+                         {
+                             "characterPosition":  35,
+                             "word":  "days",
+                             "audioSeconds":  2.5
+                         },
+                         {
+                             "characterPosition":  41,
+                             "word":  "Suddenly",
+                             "audioSeconds":  4.298
+                         },
+                         {
+                             "characterPosition":  51,
+                             "word":  "you\u0027re",
+                             "audioSeconds":  5.683
+                         },
+                         {
+                             "characterPosition":  58,
+                             "word":  "cleaning",
+                             "audioSeconds":  6.034
+                         },
+                         {
+                             "characterPosition":  67,
+                             "word":  "your",
+                             "audioSeconds":  6.606
+                         },
+                         {
+                             "characterPosition":  72,
+                             "word":  "desk",
+                             "audioSeconds":  6.868
+                         }
+                     ]
+    },
+    {
+        "scene":  2,
+        "text":  "\"Just five minutes to check notifications.\" Two hours later, you\u0027re watching a video about how paper is made.",
+        "durationSeconds":  7.953,
+        "lastProgressSeconds":  9.445,
+        "progress":  [
+                         {
+                             "characterPosition":  1,
+                             "word":  "Just",
+                             "audioSeconds":  0.137
+                         },
+                         {
+                             "characterPosition":  6,
+                             "word":  "five",
+                             "audioSeconds":  0.544
+                         },
+                         {
+                             "characterPosition":  11,
+                             "word":  "minutes",
+                             "audioSeconds":  0.991
+                         },
+                         {
+                             "characterPosition":  19,
+                             "word":  "to",
+                             "audioSeconds":  1.48
+                         },
+                         {
+                             "characterPosition":  22,
+                             "word":  "check",
+                             "audioSeconds":  1.66
+                         },
+                         {
+                             "characterPosition":  28,
+                             "word":  "notifications",
+                             "audioSeconds":  2.087
+                         },
+                         {
+                             "characterPosition":  44,
+                             "word":  "Two",
+                             "audioSeconds":  4.615
+                         },
+                         {
+                             "characterPosition":  48,
+                             "word":  "hours",
+                             "audioSeconds":  4.884
+                         },
+                         {
+                             "characterPosition":  54,
+                             "word":  "later",
+                             "audioSeconds":  5.373
+                         },
+                         {
+                             "characterPosition":  61,
+                             "word":  "you\u0027re",
+                             "audioSeconds":  6.469
+                         },
+                         {
+                             "characterPosition":  68,
+                             "word":  "watching",
+                             "audioSeconds":  6.841
+                         },
+                         {
+                             "characterPosition":  77,
+                             "word":  "a",
+                             "audioSeconds":  7.392
+                         },
+                         {
+                             "characterPosition":  79,
+                             "word":  "video",
+                             "audioSeconds":  7.467
+                         },
+                         {
+                             "characterPosition":  85,
+                             "word":  "about",
+                             "audioSeconds":  8.046
+                         },
+                         {
+                             "characterPosition":  91,
+                             "word":  "how",
+                             "audioSeconds":  8.418
+                         },
+                         {
+                             "characterPosition":  95,
+                             "word":  "paper",
+                             "audioSeconds":  8.687
+                         },
+                         {
+                             "characterPosition":  101,
+                             "word":  "is",
+                             "audioSeconds":  9.238
+                         },
+                         {
+                             "characterPosition":  104,
+                             "word":  "made",
+                             "audioSeconds":  9.445
+                         }
+                     ]
+    },
+    {
+        "scene":  3,
+        "text":  "Here\u0027s the secret: your brain runs away from what stresses you and runs toward whatever feels good right now.",
+        "durationSeconds":  6.683,
+        "lastProgressSeconds":  7.819,
+        "progress":  [
+                         {
+                             "characterPosition":  0,
+                             "word":  "Here\u0027s",
+                             "audioSeconds":  0.137
+                         },
+                         {
+                             "characterPosition":  7,
+                             "word":  "the",
+                             "audioSeconds":  0.571
+                         },
+                         {
+                             "characterPosition":  11,
+                             "word":  "secret",
+                             "audioSeconds":  0.688
+                         },
+                         {
+                             "characterPosition":  19,
+                             "word":  "your",
+                             "audioSeconds":  1.984
+                         },
+                         {
+                             "characterPosition":  24,
+                             "word":  "brain",
+                             "audioSeconds":  2.252
+                         },
+                         {
+                             "characterPosition":  30,
+                             "word":  "runs",
+                             "audioSeconds":  2.734
+                         },
+                         {
+                             "characterPosition":  35,
+                             "word":  "away",
+                             "audioSeconds":  3.12
+                         },
+                         {
+                             "characterPosition":  40,
+                             "word":  "from",
+                             "audioSeconds":  3.485
+                         },
+                         {
+                             "characterPosition":  45,
+                             "word":  "what",
+                             "audioSeconds":  3.871
+                         },
+                         {
+                             "characterPosition":  50,
+                             "word":  "stresses",
+                             "audioSeconds":  4.092
+                         },
+                         {
+                             "characterPosition":  59,
+                             "word":  "you",
+                             "audioSeconds":  4.78
+                         },
+                         {
+                             "characterPosition":  63,
+                             "word":  "and",
+                             "audioSeconds":  5.035
+                         },
+                         {
+                             "characterPosition":  67,
+                             "word":  "runs",
+                             "audioSeconds":  5.256
+                         },
+                         {
+                             "characterPosition":  72,
+                             "word":  "toward",
+                             "audioSeconds":  5.69
+                         },
+                         {
+                             "characterPosition":  79,
+                             "word":  "whatever",
+                             "audioSeconds":  6.124
+                         },
+                         {
+                             "characterPosition":  88,
+                             "word":  "feels",
+                             "audioSeconds":  6.709
+                         },
+                         {
+                             "characterPosition":  94,
+                             "word":  "good",
+                             "audioSeconds":  7.185
+                         },
+                         {
+                             "characterPosition":  99,
+                             "word":  "right",
+                             "audioSeconds":  7.495
+                         },
+                         {
+                             "characterPosition":  105,
+                             "word":  "now",
+                             "audioSeconds":  7.819
+                         }
+                     ]
+    },
+    {
+        "scene":  4,
+        "text":  "The fix? Start with just five minutes. Don\u0027t think about the rest.",
+        "durationSeconds":  6.179,
+        "lastProgressSeconds":  6.868,
+        "progress":  [
+                         {
+                             "characterPosition":  0,
+                             "word":  "The",
+                             "audioSeconds":  0.137
+                         },
+                         {
+                             "characterPosition":  4,
+                             "word":  "fix",
+                             "audioSeconds":  0.261
+                         },
+                         {
+                             "characterPosition":  9,
+                             "word":  "Start",
+                             "audioSeconds":  2.121
+                         },
+                         {
+                             "characterPosition":  15,
+                             "word":  "with",
+                             "audioSeconds":  2.652
+                         },
+                         {
+                             "characterPosition":  20,
+                             "word":  "just",
+                             "audioSeconds":  2.858
+                         },
+                         {
+                             "characterPosition":  25,
+                             "word":  "five",
+                             "audioSeconds":  3.265
+                         },
+                         {
+                             "characterPosition":  30,
+                             "word":  "minutes",
+                             "audioSeconds":  3.713
+                         },
+                         {
+                             "characterPosition":  39,
+                             "word":  "Don\u0027t",
+                             "audioSeconds":  5.628
+                         },
+                         {
+                             "characterPosition":  45,
+                             "word":  "think",
+                             "audioSeconds":  5.973
+                         },
+                         {
+                             "characterPosition":  51,
+                             "word":  "about",
+                             "audioSeconds":  6.317
+                         },
+                         {
+                             "characterPosition":  57,
+                             "word":  "the",
+                             "audioSeconds":  6.689
+                         },
+                         {
+                             "characterPosition":  61,
+                             "word":  "rest",
+                             "audioSeconds":  6.868
+                         }
+                     ]
+    },
+    {
+        "scene":  5,
+        "text":  "The hardest part is starting. After that, the work carries itself.",
+        "durationSeconds":  5.509,
+        "lastProgressSeconds":  5.773,
+        "progress":  [
+                         {
+                             "characterPosition":  0,
+                             "word":  "The",
+                             "audioSeconds":  0.137
+                         },
+                         {
+                             "characterPosition":  4,
+                             "word":  "hardest",
+                             "audioSeconds":  0.289
+                         },
+                         {
+                             "characterPosition":  12,
+                             "word":  "part",
+                             "audioSeconds":  0.895
+                         },
+                         {
+                             "characterPosition":  17,
+                             "word":  "is",
+                             "audioSeconds":  1.301
+                         },
+                         {
+                             "characterPosition":  20,
+                             "word":  "starting",
+                             "audioSeconds":  1.474
+                         },
+                         {
+                             "characterPosition":  30,
+                             "word":  "After",
+                             "audioSeconds":  3.347
+                         },
+                         {
+                             "characterPosition":  36,
+                             "word":  "that",
+                             "audioSeconds":  3.733
+                         },
+                         {
+                             "characterPosition":  42,
+                             "word":  "the",
+                             "audioSeconds":  4.732
+                         },
+                         {
+                             "characterPosition":  46,
+                             "word":  "work",
+                             "audioSeconds":  4.87
+                         },
+                         {
+                             "characterPosition":  51,
+                             "word":  "carries",
+                             "audioSeconds":  5.249
+                         },
+                         {
+                             "characterPosition":  59,
+                             "word":  "itself",
+                             "audioSeconds":  5.773
+                         }
+                     ]
+    },
+    {
+        "scene":  6,
+        "text":  "Try it today. Just five minutes.",
+        "durationSeconds":  3.624,
+        "lastProgressSeconds":  3.217,
+        "progress":  [
+                         {
+                             "characterPosition":  0,
+                             "word":  "Try",
+                             "audioSeconds":  0.137
+                         },
+                         {
+                             "characterPosition":  4,
+                             "word":  "it",
+                             "audioSeconds":  0.509
+                         },
+                         {
+                             "characterPosition":  7,
+                             "word":  "today",
+                             "audioSeconds":  0.674
+                         },
+                         {
+                             "characterPosition":  14,
+                             "word":  "Just",
+                             "audioSeconds":  2.362
+                         },
+                         {
+                             "characterPosition":  19,
+                             "word":  "five",
+                             "audioSeconds":  2.769
+                         },
+                         {
+                             "characterPosition":  24,
+                             "word":  "minutes",
+                             "audioSeconds":  3.217
+                         }
+                     ]
+    }
+]

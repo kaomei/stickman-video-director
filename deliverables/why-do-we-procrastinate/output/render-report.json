@@ -1,0 +1,193 @@
+{
+  "title": "Why Do We Procrastinate?",
+  "style": "B1",
+  "ratio": "16:9",
+  "resolution": "1280x720",
+  "fps": 30,
+  "voice": "Microsoft Zira Desktop (Windows SAPI; local synthesis)",
+  "paidOrNetworkGeneration": false,
+  "sceneDurationsSeconds": [
+    {
+      "scene": 1,
+      "narrationSeconds": 6.183,
+      "holdSeconds": 0.28,
+      "totalSeconds": 6.463
+    },
+    {
+      "scene": 2,
+      "narrationSeconds": 7.953,
+      "holdSeconds": 0.28,
+      "totalSeconds": 8.233
+    },
+    {
+      "scene": 3,
+      "narrationSeconds": 6.683,
+      "holdSeconds": 0.28,
+      "totalSeconds": 6.963
+    },
+    {
+      "scene": 4,
+      "narrationSeconds": 6.179,
+      "holdSeconds": 0.28,
+      "totalSeconds": 6.459
+    },
+    {
+      "scene": 5,
+      "narrationSeconds": 5.509,
+      "holdSeconds": 0.28,
+      "totalSeconds": 5.789
+    },
+    {
+      "scene": 6,
+      "narrationSeconds": 3.624,
+      "holdSeconds": 0.45,
+      "totalSeconds": 4.074
+    }
+  ],
+  "outputDurationSeconds": 37.981,
+  "frameCount": 1140,
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 2.8,
+      "text": "You have important work due in two days."
+    },
+    {
+      "start": 4.1,
+      "end": 6.103492,
+      "text": "Suddenly, you're cleaning your desk."
+    },
+    {
+      "start": 6.513492,
+      "end": 9.113492,
+      "text": "\"Just five minutes to check notifications.\""
+    },
+    {
+      "start": 10.713492,
+      "end": 14.336689,
+      "text": "Two hours later, you're watching a video about how paper is made."
+    },
+    {
+      "start": 14.746689000000002,
+      "end": 16.146689000000002,
+      "text": "Here's the secret:"
+    },
+    {
+      "start": 16.476689,
+      "end": 19.446689,
+      "text": "your brain runs away from what stresses you"
+    },
+    {
+      "start": 19.546689,
+      "end": 21.30009,
+      "text": "and runs toward whatever feels good right now."
+    },
+    {
+      "start": 21.71009,
+      "end": 22.61009,
+      "text": "The fix?"
+    },
+    {
+      "start": 23.41009,
+      "end": 25.86009,
+      "text": "Start with just five minutes."
+    },
+    {
+      "start": 26.21009,
+      "end": 27.75882,
+      "text": "Don't think about the rest."
+    },
+    {
+      "start": 28.16882,
+      "end": 30.81882,
+      "text": "The hardest part is starting."
+    },
+    {
+      "start": 31.16882,
+      "end": 33.547346,
+      "text": "After that, the work carries itself."
+    },
+    {
+      "start": 33.957345999999994,
+      "end": 35.057345999999995,
+      "text": "Try it today."
+    },
+    {
+      "start": 35.757346,
+      "end": 37.451473,
+      "text": "Just five minutes."
+    }
+  ],
+  "music": {
+    "title": "Getting it Done",
+    "creator": "Kevin MacLeod",
+    "license": "CC BY 4.0",
+    "source": "Bundled verified library asset; trimmed/looped, mixed beneath voice, and faded at ending."
+  },
+  "sfx": [
+    {
+      "start": 3.15,
+      "kind": "paper",
+      "gain": 0.32,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 7.183492,
+      "kind": "ping",
+      "gain": 0.26,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 10.913492000000002,
+      "kind": "paper",
+      "gain": 0.18,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 15.516689000000001,
+      "kind": "ping",
+      "gain": 0.12,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 24.21009,
+      "kind": "click",
+      "gain": 0.22,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 29.31882,
+      "kind": "click",
+      "gain": 0.16,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 30.31882,
+      "kind": "click",
+      "gain": 0.16,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 31.31882,
+      "kind": "click",
+      "gain": 0.16,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 32.16882,
+      "kind": "paper",
+      "gain": 0.19,
+      "source": "Procedurally synthesized locally for this film."
+    },
+    {
+      "start": 36.107346,
+      "kind": "ping",
+      "gain": 0.12,
+      "source": "Procedurally synthesized locally for this film."
+    }
+  ],
+  "visualMethod": "Story-specific animated vector line art rendered locally with @napi-rs/canvas.",
+  "captionsMatchScript": true,
+  "captionTimingStatus": "Semantic phrase cues use measured scene durations and SAPI progress events; timing remains provisional because some SAPI event positions exceed the corresponding WAV duration and the finished mix has not received independent listening review.",
+  "reviewStatus": "Pending independent visual/audio review; technical export does not imply sample-equivalent acceptance."
+}
