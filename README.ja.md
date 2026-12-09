@@ -868,6 +868,8 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 🔔 **Xで [@AveryRunsAI](https://x.com/AveryRunsAI) をフォローして、最新のチュートリアル、動画制作フロー、自動化ツール、チャンネル成長のコツをチェック。**
 
+🧊 **2Dキャラクターではなく、3Dワールド・データ可視化・リポジトリ紹介映像が必要ですか？** 姉妹プロジェクト **[Explainer Video](https://github.com/kaomei/explainer-video)** もぜひご覧ください — API費用 `$0` で使える100種類の純コード `Three.js` & `WebGL` テンプレート（**[60fps ライブスタジオ ↗](https://kaomei.github.io/explainer-video/)**）。
+
 ## 📄 ライセンス
 
 [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE)で公開しています。無料での利用、改変、商用利用、再配布が可能です。本プロジェクトまたはその重要な部分を配布する際は、著作権表示とライセンス文を残してください。

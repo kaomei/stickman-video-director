@@ -868,6 +868,8 @@ Got a style idea or want to get featured? Join our [Telegram Community](https://
 
 🔔 **Follow [@AveryRunsAI](https://x.com/AveryRunsAI) on X for new tutorials, video workflows, automation tools, and channel growth tips.**
 
+🧊 **Need 3D worlds, data visualizations, or repo launch films instead of 2D characters?** Explore our sister project **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 pure-code `Three.js` & `WebGL` styles at `$0` API cost (**[Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)**).
+
 ## 📄 License
 
 Released under the [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Free to use, modify, distribute, and use commercially. Keep the original copyright and license notice when distributing the project or substantial portions of it.

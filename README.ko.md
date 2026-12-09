@@ -868,6 +868,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 🔔 **X에서 [@AveryRunsAI](https://x.com/AveryRunsAI)를 팔로우하고 최신 튜토리얼, 영상 제작 워크플로, 자동화 도구, 채널 성장 팁을 확인하세요.**
 
+🧊 **2D 캐릭터 대신 3D 월드, 데이터 시각화, 제품 런칭 영상이 필요하신가요?** 자매 오픈소스 프로젝트 **[Explainer Video](https://github.com/kaomei/explainer-video)**를 확인해 보세요 — API 비용 `$0`으로 렌더링하는 100가지 순수 코드 `Three.js` & `WebGL` 스타일(**[60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)**).
+
 ## 📄 라이선스
 
 [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE)로 공개합니다. 무료 사용, 수정, 상업적 이용, 재배포가 가능합니다. 프로젝트 또는 주요 부분을 배포할 때는 저작권 표시와 라이선스 고지를 유지해 주세요.

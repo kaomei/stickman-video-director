@@ -868,6 +868,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新教程、视频制作流程、自动化工具与频道增长技巧。**
 
+🧊 **需要三维空间、数据可视化或产品发布短片？** 欢迎体验姊妹开源项目 **[Explainer Video](https://github.com/kaomei/explainer-video)** —— 100 套纯代码 `Three.js` / `WebGL` 动态模板，`$0` API 成本本地渲染（**[60fps 在线画廊 ↗](https://kaomei.github.io/explainer-video/)**）。
+
 ## 📄 许可证
 
 本项目采用 [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE) 开源，允许免费使用、修改、商用和分发。分发本项目或其重要部分时，请保留原有版权和许可声明。

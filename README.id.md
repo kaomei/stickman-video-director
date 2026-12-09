@@ -868,6 +868,8 @@ Punya ide gaya atau ingin ditampilkan? Bergabunglah dengan [komunitas Telegram k
 
 🔔 **Ikuti [@AveryRunsAI](https://x.com/AveryRunsAI) di X untuk tutorial terbaru, alur produksi video, alat otomatisasi, dan tips pertumbuhan channel.**
 
+🧊 **Butuh dunia 3D, visualisasi data, atau video peluncuran produk alih-alih karakter 2D?** Jelajahi proyek saudara kami **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 gaya `Three.js` & `WebGL` murni berbasis kode dengan biaya API `$0` (**[Studio Live 60fps ↗](https://kaomei.github.io/explainer-video/)**).
+
 ## 📄 Lisensi
 
 Proyek ini dirilis dengan [lisensi MIT](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Anda boleh menggunakan, mengubah, mendistribusikan, dan memakainya secara komersial tanpa membayar Skill ini. Sertakan pemberitahuan hak cipta dan lisensi saat mendistribusikan proyek atau bagian pentingnya.

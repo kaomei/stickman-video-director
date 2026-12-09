@@ -868,6 +868,8 @@ Bir stil fikriniz mi var veya öne çıkmak mı istiyorsunuz? [Telegram toplulu�
 
 🔔 **Yeni eğitimler, video iş akışları, otomasyon araçları ve kanal büyütme ipuçları için X’te [@AveryRunsAI](https://x.com/AveryRunsAI) hesabını takip edin.**
 
+🧊 **2B karakterler yerine 3B dünyalara, veri görselleştirmeye veya ürün tanıtım videolarına mı ihtiyacınız var?** Kardeş projemiz **[Explainer Video](https://github.com/kaomei/explainer-video)**’yu keşfedin — `$0` API maliyetiyle çalışan 100 saf kodlu `Three.js` ve `WebGL` stili (**[60fps Canlı Stüdyo ↗](https://kaomei.github.io/explainer-video/)**).
+
 ## 📄 Lisans
 
 Proje [MIT Lisansı](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE) ile sunulur. Ücretsiz kullanabilir, değiştirebilir, dağıtabilir ve ticari amaçlarla yararlanabilirsiniz. Projeyi veya önemli bir bölümünü dağıtırken mevcut telif hakkı ve lisans bildirimini koruyun.

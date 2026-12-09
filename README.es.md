@@ -868,6 +868,8 @@ Estamos desarrollando activamente nuevos estilos para los nichos de YouTube sin 
 
 🔔 **Sigue a [@AveryRunsAI](https://x.com/AveryRunsAI) en X para nuevos tutoriales, flujos de trabajo de video, herramientas de automatización y consejos de crecimiento de canal.**
 
+🧊 **¿Necesitas mundos 3D, visualización de datos o videos de lanzamiento en lugar de personajes 2D?** Explora nuestro proyecto hermano **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 estilos `Three.js` y `WebGL` en código puro con `$0` en costos de API (**[Estudio en vivo a 60fps ↗](https://kaomei.github.io/explainer-video/)**).
+
 ## 📄 Licencia
 
 Publicado bajo la [licencia MIT](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Libre de usar, modificar, distribuir y usar comercialmente. Conserva el aviso original de copyright y licencia al distribuir el proyecto o partes sustanciales de él.

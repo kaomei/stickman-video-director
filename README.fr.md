@@ -868,6 +868,8 @@ Une idée de style ou envie d’être mis à l’honneur ? Rejoignez notre [comm
 
 🔔 **Suivez [@AveryRunsAI](https://x.com/AveryRunsAI) sur X pour les nouveaux tutoriels, des workflows vidéo, des outils d’automatisation et des conseils pour faire grandir votre chaîne.**
 
+🧊 **Besoin d’univers 3D, de dataviz ou de vidéos de lancement produit plutôt que de personnages 2D ?** Découvrez notre projet frère **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 styles `Three.js` et `WebGL` en pur code à `0 $` de coût d’API (**[Studio live 60fps ↗](https://kaomei.github.io/explainer-video/)**).
+
 ## 📄 Licence
 
 Ce projet est distribué sous [licence MIT](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Vous pouvez l’utiliser, le modifier, le distribuer et l’exploiter commercialement. Conservez la mention de droit d’auteur et la licence lorsque vous distribuez le projet ou une partie substantielle de celui-ci.
