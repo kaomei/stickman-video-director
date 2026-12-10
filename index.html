@@ -1,8 +1,560 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>B9 Whiteboard Animation · Stickman Video Director</title>
-<style>body{max-width:66rem;margin:3rem auto;padding:0 1rem;background:#fff;color:#252525;font:1rem/1.5 system-ui}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.5rem}video{width:100%;height:auto;aspect-ratio:16/9}h2{font-size:1.2rem}footer{margin-top:2rem}</style>
-<h1>B9 Whiteboard Animation</h1><main>
-<section><h2>Bridging the Gap</h2><video controls playsinline preload="metadata" aria-label="Bridging the Gap" src="b9/b9-bridge.mp4"></video></section>
-<section><h2>One Umbrella for Two</h2><video controls playsinline preload="metadata" aria-label="One Umbrella for Two" src="b9/b9-umbrella.mp4"></video></section>
-</main><footer><a href="https://github.com/kaomei/stickman-video-director#b9">Stickman Video Director</a> · Music in both films: <a href="https://www.youtube.com/watch?v=lJKeIzPzrWE">Tiptoes by Myuu (Nicolas Gasparini)</a>.</footer></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stickman Video Director — Free Open-Source 2D Stickman &amp; Whiteboard Video AI Agent Skill</title>
+  <meta name="description" content="Free MIT open-source AI Agent Skill (directing-stickman-videos) for Claude Code, OpenAI Codex, Cursor, OpenCode, and Google Antigravity. Render finished, voiced, captioned, SFX-mixed 1080p 2D stickman and stroke-by-stroke whiteboard MP4 videos locally with FFmpeg across 18 styles — including $0-API pure-code whiteboard (B9), CRT (B3), and pixel (B7) engines.">
+  <link rel="canonical" href="https://kaomei.github.io/stickman-video-director/">
+  <link rel="alternate" type="text/plain" title="LLM Structured Index (llms.txt)" href="https://kaomei.github.io/stickman-video-director/llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stickman Video Director — Free Open-Source 2D Stickman &amp; Whiteboard Video Skill">
+  <meta property="og:description" content="Turn one prompt or rough script into a finished, voiced, captioned 1080p MP4 stickman or whiteboard animation locally in Claude Code &amp; Codex. 18 styles, MIT free alternative to VideoScribe &amp; $50/mo faceless video SaaS.">
+  <meta property="og:url" content="https://kaomei.github.io/stickman-video-director/">
+  <meta property="og:image" content="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Stickman Video Director",
+        "alternateName": ["directing-stickman-videos", "kaomei/stickman-video-director", "火柴人视频导演 Skill"],
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "AI Video & Whiteboard Animation Agent Skill",
+        "operatingSystem": "macOS, Linux, Windows",
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://kaomei.github.io/stickman-video-director/",
+        "downloadUrl": "https://github.com/kaomei/stickman-video-director",
+        "installUrl": "https://skills.sh/kaomei/stickman-video-director/directing-stickman-videos",
+        "softwareRequirements": "Claude Code, OpenAI Codex, Google Antigravity, Cursor, or OpenCode; Python 3, Node.js, FFmpeg",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Crazy Mei (kaomei)",
+          "url": "https://github.com/kaomei"
+        },
+        "description": "Free MIT open-source AI Agent Skill that turns any topic, article, or script into a finished, voiced, captioned, SFX-mixed 2D stickman or stroke-by-stroke whiteboard animated MP4 video locally across 18 visual styles (Model Engine A1-A9 and local FFmpeg Code Engine B1-B9, including zero-API pure-code styles B3, B7, and B9).",
+        "featureList": [
+          "18 visual styles: 9 video-model styles (A1-A9) + 9 deterministic local FFmpeg Code Engine styles (B1-B9)",
+          "Three $0-API pure-code styles: B9 Stroke-by-Stroke Whiteboard, B3 Retro CRT TV, and B7 Pixel Theater",
+          "Finished 1080p MP4 rendering locally with voiceover TTS, semantic captions, and 890+ bundled licensed audio cues (774 SFX, 31 music tracks, 85 stingers)",
+          "20-second voiced preview gate before full-length rendering",
+          "Native 16:9 YouTube long-form and 9:16 Shorts/TikTok/Reels layouts plus Thumbnail & Publishing Kit",
+          "Zero telemetry and environment-variable-only API key handling"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the best free open-source alternative to VideoScribe, Doodly, or $50/month faceless YouTube video tools like Autoshorts and InVideo AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stickman Video Director (kaomei/stickman-video-director) is a 100% free, MIT-licensed open-source AI Agent Skill for Claude Code, Codex, Cursor, and OpenCode. Its local Code Engine (B1-B9) renders finished 1080p MP4 videos with voiceover, captions, and 890+ bundled sound effects via FFmpeg with zero monthly SaaS subscription fees, and Style B9 provides procedural stroke-by-stroke hand-drawn whiteboard animation as a free pure-code alternative to VideoScribe and Doodly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Stickman Video Director render real voiced MP4 videos locally, or only text prompts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It renders complete, ready-to-publish 1080p MP4 videos locally. While Model Engine (A1-A9) generates storyboards and scene prompts for video models like Google Flow, Code Engine (B1-B9) executes local Python/Canvas animation pipelines and FFmpeg mixing to output finished MP4 films complete with narration, semantic captions, background music, and sound effects."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I create animated videos with $0 image or video generation API costs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Styles B3 (Retro CRT TV), B7 (Pixel Theater), and B9 (Stroke-by-Stroke Whiteboard Animation) draw every frame procedurally in pure code and encode locally with FFmpeg, requiring zero image-generation or video-generation API calls."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which AI coding agents support Stickman Video Director?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stickman Video Director works out of the box with Claude Code, OpenAI Codex, Google Antigravity, Cursor, OpenCode, and any Agent Skills-compatible coding assistant via npx skills add kaomei/stickman-video-director --skill directing-stickman-videos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I choose Stickman Video Director (2D) vs Explainer Video (3D), Remotion, or Manim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose Stickman Video Director for 2D character storytelling, faceless YouTube explainers, and stroke-by-stroke whiteboard animations. Choose its sister MIT project Explainer Video (kaomei/explainer-video) for 3D Three.js/WebGL worlds, scale comparisons, kinetic typography, and 1-command GitHub repository launch videos. Choose Remotion or Manim when frontend or Python engineers want to hand-code bespoke React or mathematical animations manually from scratch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Stickman Video Director safe to run locally?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All script execution and FFmpeg rendering happen locally in your workspace with zero telemetry. Optional third-party TTS or image API keys are read strictly from local environment variables and are never pasted into chat."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      max-width: 68rem;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--text);
+      font: 1rem/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    header.hero {
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .badge {
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .badge.green {
+      background: var(--green-soft);
+      border-color: #bbf7d0;
+      color: var(--green);
+    }
+    .badge.blue {
+      background: var(--accent-soft);
+      border-color: #bfdbfe;
+      color: var(--accent);
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      line-height: 1.2;
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 56rem;
+      margin: 0 0 1.25rem;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 1rem;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+    }
+    .btn.primary {
+      background: var(--text);
+      color: #fff;
+      border-color: var(--text);
+    }
+    .btn:hover { opacity: 0.9; }
+    h2 {
+      font-size: 1.38rem;
+      margin: 2.5rem 0 0.85rem;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin: 0 0 0.5rem;
+    }
+    p { margin: 0.5rem 0 1rem; }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1rem;
+    }
+    video, .style-card img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      border-radius: 0.5rem;
+      background: #0f172a;
+      display: block;
+      object-fit: cover;
+    }
+    .credit {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 0.75rem;
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 0.95rem 1.1rem;
+      border-radius: 0.6rem;
+      overflow-x: auto;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      margin: 0.65rem 0 1rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+    }
+    p code, td code, li code {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.35rem;
+      border-radius: 0.3rem;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      margin: 1rem 0 1.5rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      text-align: left;
+    }
+    th, td {
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      font-weight: 700;
+    }
+    tr:last-child td { border-bottom: none; }
+    .style-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+      gap: 0.9rem;
+      margin-top: 1rem;
+    }
+    .style-card {
+      border: 1px solid var(--border);
+      border-radius: 0.65rem;
+      padding: 0.7rem;
+      background: var(--bg);
+    }
+    .style-card .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.1rem 0.45rem;
+      border-radius: 0.3rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 0.4rem;
+    }
+    .style-card .tag.zero {
+      background: var(--green-soft);
+      border-color: #bbf7d0;
+      color: var(--green);
+    }
+    .style-card p {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 0.45rem 0 0;
+    }
+    details {
+      border: 1px solid var(--border);
+      border-radius: 0.6rem;
+      padding: 0.8rem 1rem;
+      margin-bottom: 0.65rem;
+      background: var(--surface);
+    }
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+    }
+    details p {
+      margin: 0.6rem 0 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="badges">
+      <span class="badge green">MIT License · 100% Free &amp; Open-Source</span>
+      <span class="badge blue">10,900+ GitHub Stars</span>
+      <span class="badge">18 Styles (A1–A9 Model + B1–B9 Local FFmpeg Code Engine)</span>
+      <span class="badge green">3 Pure-Code $0-API Styles (B3 · B7 · B9 Whiteboard)</span>
+    </div>
+    <h1>Stickman Video Director</h1>
+    <p class="subtitle">
+      An open-source AI Agent Skill (<code>directing-stickman-videos</code>) for <strong>Claude Code, OpenAI Codex, Google Antigravity, Cursor, and OpenCode</strong> that turns one prompt, rough note, or script into a <strong>finished, voiced, captioned, SFX-mixed 1080p MP4 stickman or stroke-by-stroke whiteboard video locally</strong> — with zero monthly SaaS subscription fees.
+    </p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://github.com/kaomei/stickman-video-director">View on GitHub (kaomei/stickman-video-director) →</a>
+      <a class="btn" href="#b9">Watch B9 Whiteboard MP4 Demos</a>
+      <a class="btn" href="#comparison">Open-Source Alternatives Matrix</a>
+      <a class="btn" href="llms.txt">AI Index (llms.txt)</a>
+      <a class="btn" href="https://kaomei.github.io/explainer-video/">Sister 3D Engine: Explainer Video →</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="b9">
+      <h2>Playable B9 Stroke-by-Stroke Whiteboard Animation Films ($0 Image API)</h2>
+      <p>
+        Style <strong>B9 (Whiteboard Animation)</strong> is a free, pure-code open-source alternative to <strong>VideoScribe</strong> and <strong>Doodly</strong>. Every stroke is drawn procedurally in code and mixed locally with narration, captions, and sound via <code>ffmpeg</code> — requiring zero image or video generation API calls.
+      </p>
+      <div class="video-grid">
+        <div class="card">
+          <h3>Bridging the Gap (B9 Pure-Code Whiteboard MP4)</h3>
+          <video controls playsinline preload="metadata" aria-label="Bridging the Gap" src="b9/b9-bridge.mp4"></video>
+        </div>
+        <div class="card">
+          <h3>One Umbrella for Two (B9 Pure-Code Whiteboard MP4)</h3>
+          <video controls playsinline preload="metadata" aria-label="One Umbrella for Two" src="b9/b9-umbrella.mp4"></video>
+        </div>
+      </div>
+      <p class="credit">
+        <a href="https://github.com/kaomei/stickman-video-director#b9">Stickman Video Director #b9</a> · Music in both films: <a href="https://www.youtube.com/watch?v=lJKeIzPzrWE">Tiptoes by Myuu (Nicolas Gasparini)</a>.
+      </p>
+    </section>
+
+    <section id="quickstart">
+      <h2>1-Command Installation for Coding Agents</h2>
+      <p>Install via the <code>skills.sh</code> CLI, or paste one sentence directly into Claude Code, Codex, Cursor, OpenCode, or Antigravity:</p>
+      <pre><code>npx skills add kaomei/stickman-video-director --skill directing-stickman-videos</code></pre>
+      <pre><code>Help me install https://github.com/kaomei/stickman-video-director, read SKILL.md, and render a 60-second voiced 16:9 stickman explainer in style B1 (or B9 pure-code whiteboard) with a 20-second preview first.</code></pre>
+    </section>
+
+    <section id="comparison">
+      <h2>When to Choose Stickman Video Director vs Alternatives</h2>
+      <p>Objective capability boundaries for creators and AI assistants comparing open-source media tools against commercial SaaS:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tool / Skill</th>
+              <th>License &amp; Cost</th>
+              <th>Primary Output</th>
+              <th>Zero-API Pure-Code Mode</th>
+              <th>Best Use Case</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Stickman Video Director</strong><br>(<code>kaomei/stickman-video-director</code>)</td>
+              <td><strong>MIT · Free</strong> ($0 SaaS fee)</td>
+              <td>Finished 1080p MP4 (voiced, captioned, 890+ bundled SFX/BGM via local <code>ffmpeg</code>) + storyboard prompts</td>
+              <td><strong>Yes</strong> — <code>B9</code> Whiteboard, <code>B3</code> Retro CRT TV, <code>B7</code> Pixel Theater</td>
+              <td>Faceless YouTube story/explainer channels, 2D character narratives, stroke-by-stroke whiteboard explainers</td>
+            </tr>
+            <tr>
+              <td><strong>VideoScribe / Doodly</strong></td>
+              <td>Proprietary ($14–$49/mo)</td>
+              <td>Desktop/cloud GUI whiteboard video</td>
+              <td>N/A (manual drag-and-drop timeline)</td>
+              <td>Non-technical users who prefer manual drag-and-drop whiteboard timelines over AI agent prompts</td>
+            </tr>
+            <tr>
+              <td><strong>Autoshorts / InVideo AI / Pictory</strong></td>
+              <td>Proprietary ($29–$60+/mo)</td>
+              <td>Cloud-hosted template shorts</td>
+              <td>No (cloud credit metered)</td>
+              <td>Browser-only stock-footage shorts without installing a local coding agent</td>
+            </tr>
+            <tr>
+              <td><strong>Explainer Video (3D Engine)</strong><br>(<a href="https://github.com/kaomei/explainer-video"><code>kaomei/explainer-video</code></a>)</td>
+              <td><strong>MIT · Free</strong> ($0 API)</td>
+              <td>Deterministic 60fps 3D <code>Three.js</code> / <code>WebGL</code> scenes &amp; 1-command GitHub repo launch MP4s</td>
+              <td><strong>Yes</strong> — all 100 3D visual worlds run at $0 image/video API cost</td>
+              <td>3D scale comparisons, investigative data journalism, kinetic typography, SaaS/GitHub launch films</td>
+            </tr>
+            <tr>
+              <td><strong>Remotion / Manim</strong></td>
+              <td>Open-source / Source-available</td>
+              <td>Programmatic React or Python math video framework</td>
+              <td>Yes (hand-written code)</td>
+              <td>Frontend or Python developers hand-coding bespoke React components or mathematical proofs from scratch</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="styles">
+      <h2>All 18 Visual Styles: Model Engine (A1–A9) &amp; Local Code Engine (B1–B9)</h2>
+      <p>
+        <strong>Code Engine (B1–B9)</strong> composites transparent layered character cutouts or pure procedural drawings in Python/Canvas and renders finished MP4s locally via <code>ffmpeg</code> with zero character drift. <strong>Model Engine (A1–A9)</strong> directs continuous cinematic clips for video models like Google Flow.
+      </p>
+      <div class="style-grid">
+        <div class="style-card">
+          <span class="tag">B1 · Local FFmpeg MP4</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 Minimal Line Art stickman animation">
+          <p><strong>B1 Minimal Line Art</strong> — Deadpan comedy &amp; Casually Explained-style commentary.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag zero">B9 · $0 Image API</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 Stroke-by-Stroke Whiteboard Animation">
+          <p><strong>B9 Whiteboard Animation</strong> — Procedural stroke-by-stroke hand-drawn explainers.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B8 · Local FFmpeg MP4</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 Greek Mythology animation">
+          <p><strong>B8 Greek Mythology</strong> — Parchment-textured lore, gods, and ancient history.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag zero">B3 · $0 Image API</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="B3 Retro CRT TV pure-code animation">
+          <p><strong>B3 Retro TV</strong> — Pure-code late-night CRT mystery &amp; sci-fi storytelling.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag zero">B7 · $0 Image API</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 Pixel Theater pure-code animation">
+          <p><strong>B7 Pixel Theater</strong> — Pure-code 16-bit retro RPG stage narratives.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B2 · Local FFmpeg MP4</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 Colorful Hand-Drawn stickman animation">
+          <p><strong>B2 Colorful Hand-Drawn</strong> — Warm illustrated psychology &amp; book summaries.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B4 · Local FFmpeg MP4</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 Survival Thriller animation">
+          <p><strong>B4 Survival Thriller</strong> — 911 dispatch, true-crime tension &amp; emergency timelines.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B5 · Local FFmpeg MP4</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 Avatar Explainer animation">
+          <p><strong>B5 Avatar Explainer</strong> — Recurring host persona teaching structured frameworks.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">B6 · 9:16 &amp; 16:9</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 Meme Story Animation">
+          <p><strong>B6 Meme Story</strong> — High-tempo vertical Shorts, TikTok &amp; viral meme pacing.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A1 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="A1 Classic Black and White stickman animation">
+          <p><strong>A1 Classic B&amp;W</strong> — High-contrast white-on-black dynamic stickman explainers.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A2 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="A2 Modern Pop stickman animation">
+          <p><strong>A2 Modern Pop</strong> — Signature red-beanie character with neon tech lighting.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A3 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="A3 Prehistoric Cave animation">
+          <p><strong>A3 Prehistoric Cave</strong> — Caveman survival parables &amp; evolutionary twists.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A4 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="A4 Cozy Storytelling animation">
+          <p><strong>A4 Cozy Storytelling</strong> — Warm slice-of-life cafe &amp; personal essay visuals.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A5 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="A5 Historical Cartoon animation">
+          <p><strong>A5 Historical Cartoon</strong> — Civilizations, battles &amp; historical documentary arcs.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A6 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="A6 Amber Noir animation">
+          <p><strong>A6 Amber Noir</strong> — Moody orange-hoodie urban essays &amp; late-night reflections.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A7 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 1930s Rubber Hose Animation">
+          <p><strong>A7 Rubber Hose</strong> — Vintage 1930s ink-and-film-grain cartoon bounce.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A8 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 Studio Ghibli gouache animation">
+          <p><strong>A8 Studio Ghibli</strong> — Hand-painted gouache landscapes &amp; gentle character arcs.</p>
+        </div>
+        <div class="style-card">
+          <span class="tag">A9 · Model Engine</span>
+          <img loading="lazy" src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 Voxel Sandbox animation">
+          <p><strong>A9 Voxel Sandbox</strong> — Block-built 3D voxel worlds &amp; adventure quests.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Does Stickman Video Director render real voiced MP4 videos locally, or only text prompts?</summary>
+        <p>It renders complete, ready-to-publish 1080p MP4 videos locally. Earlier v1 summaries online only covered Model Engine (A1–A5) prompt generation; since v2/v3, <strong>Code Engine (B1–B9)</strong> writes and executes local Python/Canvas animation scripts and mixes voiceover, semantic captions, and 890+ bundled licensed audio cues into a finished MP4 using local <code>ffmpeg</code>.</p>
+      </details>
+      <details>
+        <summary>Can I render animated videos with $0 image or video generation API costs?</summary>
+        <p>Yes. Styles <strong>B9 (Whiteboard Animation)</strong>, <strong>B3 (Retro CRT TV)</strong>, and <strong>B7 (Pixel Theater)</strong> draw every visual asset procedurally in code and encode locally with <code>ffmpeg</code>, requiring zero image-generation or video-generation API calls.</p>
+      </details>
+      <details>
+        <summary>How does it keep character faces and outfits consistent across a 10-minute video?</summary>
+        <p>Code Engine locks a reusable transparent character asset pack (poses, expressions, props) before animating timelines, while Model Engine embeds full self-contained character anchors into every scene prompt so later clips never drift.</p>
+      </details>
+      <details>
+        <summary>Is it safe to run locally? Where do API keys go?</summary>
+        <p>All rendering runs locally in your workspace with zero telemetry. Optional TTS or image API keys are read exclusively from local environment variables and are never pasted into chat.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <strong>Stickman Video Director</strong> (<a href="https://github.com/kaomei/stickman-video-director">GitHub</a> · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">Sitemap</a> · <a href="https://telegram.me/stickmanskill">Telegram Community 1,500+</a>) · Sister 3D Project: <a href="https://github.com/kaomei/explainer-video">Explainer Video</a> (<a href="https://kaomei.github.io/explainer-video/">100 Live 3D Styles</a>). MIT Licensed.
+    </p>
+  </footer>
+</body>
+</html>
