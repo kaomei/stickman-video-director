@@ -870,6 +870,15 @@ Estamos desarrollando activamente nuevos estilos para los nichos de YouTube sin 
 
 🧊 **¿Necesitas mundos 3D, visualización de datos o videos de lanzamiento en lugar de personajes 2D?** Explora nuestro proyecto hermano **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 estilos `Three.js` y `WebGL` en código puro con `$0` en costos de API (**[Estudio en vivo a 60fps ↗](https://kaomei.github.io/explainer-video/)**).
 
+| Caso de uso / Alternativa open-source gratuita | Mejor opción | Por qué |
+| :--- | :--- | :--- |
+| Alternativa gratuita a SaaS de videos sin rostro de `$50/mes` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% gratis bajo MIT, 18 estilos 2D consistentes, vista previa narrada de 20s y 890+ efectos de sonido y pistas incluidos |
+| Alternativa open-source a software de pizarra blanca (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animación whiteboard trazo a trazo en código puro renderizada localmente con `ffmpeg` (`0` llamadas a API de imagen) |
+| Mundos 3D `Three.js` / `WebGL`, visualización de datos y videos de lanzamiento de repos | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Motor hermano MIT con 100 estilos 3D en código puro a `$0` de API ([Estudio 60fps en vivo ↗](https://kaomei.github.io/explainer-video/)) |
+| Programar animaciones React / matemáticas a mano desde cero | **Remotion / Manim** | Ideal cuando prefieres escribir cada escena manualmente en lugar de dirigir un Agent Skill |
+
+🔒 **Seguridad e índice IA**: Ejecución local con Python, Node.js y `ffmpeg` (cero telemetría); las claves de API se leen estrictamente desde variables de entorno (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` solo si se configuran). Resumen legible por IA: **[Resumen Web Oficial ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
+
 ## 📄 Licencia
 
 Publicado bajo la [licencia MIT](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Libre de usar, modificar, distribuir y usar comercialmente. Conserva el aviso original de copyright y licencia al distribuir el proyecto o partes sustanciales de él.

@@ -870,6 +870,15 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 🧊 **需要三维空间、数据可视化或产品发布短片？** 欢迎体验姊妹开源项目 **[Explainer Video](https://github.com/kaomei/explainer-video)** —— 100 套纯代码 `Three.js` / `WebGL` 动态模板，`$0` API 成本本地渲染（**[60fps 在线画廊 ↗](https://kaomei.github.io/explainer-video/)**）。
 
+| 创作场景 / 付费软件开源平替 | 推荐选择 | 核心原因 |
+| :--- | :--- | :--- |
+| 每月 `$50` 不露脸短视频 SaaS（`Autoshorts`、`InVideo AI`）的免费开源平替 | **本火柴人视频 Skill（`A` + `B`）** | MIT 免费开源，18 款稳定 2D 角色画风、20 秒有声样片确认门禁、内置 890+ 音效与配乐 |
+| 手绘白板动画软件（`VideoScribe`、`Doodly`）的免费开源平替 | **本火柴人视频 Skill（`B9` 白板）** | 纯代码逐笔手绘白板动画，本地 `ffmpeg` 直出高清 MP4（`0` 生图 API 调用） |
+| 3D `Three.js` / `WebGL` 数据视效与一行命令生成仓库发布大片 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | 姊妹 MIT 开源引擎，100 款纯代码 3D 模板、`$0` API 账单（[60fps 在线体验 ↗](https://kaomei.github.io/explainer-video/)） |
+| 程序员从零手写定制 React / 数学几何动画代码 | **Remotion / Manim** | 适合希望全程自行编写组件代码、而非用一句话驱动 Agent 出片的开发场景 |
+
+🔒 **安全边界与 AI 索引**：本地调用 Python、Node.js 与 `ffmpeg` 渲染（零遥测上报）；可选第三方密钥仅从本地环境变量读取（仅在配置后按需访问 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com`）。AI 检索摘要：**[官方静态概览页 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**。
+
 ## 📄 许可证
 
 本项目采用 [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE) 开源，允许免费使用、修改、商用和分发。分发本项目或其重要部分时，请保留原有版权和许可声明。

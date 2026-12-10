@@ -870,6 +870,15 @@ Une idée de style ou envie d’être mis à l’honneur ? Rejoignez notre [comm
 
 🧊 **Besoin d’univers 3D, de dataviz ou de vidéos de lancement produit plutôt que de personnages 2D ?** Découvrez notre projet frère **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 styles `Three.js` et `WebGL` en pur code à `0 $` de coût d’API (**[Studio live 60fps ↗](https://kaomei.github.io/explainer-video/)**).
 
+| Cas d’usage / Alternative open-source gratuite | Meilleur choix | Pourquoi |
+| :--- | :--- | :--- |
+| Alternative gratuite aux SaaS vidéo sans visage à `50 $/mois` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Licence MIT gratuite, 18 styles 2D cohérents, validation sur aperçu parlé de 20 s, 890+ SFX et musiques inclus |
+| Alternative open-source aux logiciels whiteboard (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animation tableau blanc tracée trait par trait en pur code et rendue localement via `ffmpeg` (`0` appel API image) |
+| Mondes 3D `Three.js` / `WebGL`, data-viz et vidéos de lancement GitHub | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Moteur frère MIT avec 100 styles 3D pur code à `0 $` d’API ([Studio 60fps en direct ↗](https://kaomei.github.io/explainer-video/)) |
+| Coder manuellement des vidéos React / mathématiques de zéro | **Remotion / Manim** | Idéal si vous préférez programmer chaque scène à la main plutôt que de piloter un Agent Skill |
+
+🔒 **Sécurité et index IA** : exécution locale via Python, Node.js et `ffmpeg` (zéro télémétrie) ; les clés API sont lues uniquement depuis les variables d’environnement (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` selon configuration). Résumé lisible par IA : **[Aperçu Web officiel ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
+
 ## 📄 Licence
 
 Ce projet est distribué sous [licence MIT](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Vous pouvez l’utiliser, le modifier, le distribuer et l’exploiter commercialement. Conservez la mention de droit d’auteur et la licence lorsque vous distribuez le projet ou une partie substantielle de celui-ci.

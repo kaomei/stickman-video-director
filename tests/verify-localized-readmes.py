@@ -168,6 +168,7 @@ shared_links = (
     "https://telegram.me/stickmanskill",
     "https://github.com/kaomei/explainer-video",
     "https://kaomei.github.io/explainer-video/",
+    "https://kaomei.github.io/stickman-video-director/",
     "https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom",
 )
 selected = sys.argv[1:] or sorted(expected_files)

@@ -870,6 +870,15 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 🧊 **2D 캐릭터 대신 3D 월드, 데이터 시각화, 제품 런칭 영상이 필요하신가요?** 자매 오픈소스 프로젝트 **[Explainer Video](https://github.com/kaomei/explainer-video)**를 확인해 보세요 — API 비용 `$0`으로 렌더링하는 100가지 순수 코드 `Three.js` & `WebGL` 스타일(**[60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)**).
 
+| 제작 목적 / 유료 툴 무료 오픈소스 대안 | 추천 선택 | 핵심 이유 |
+| :--- | :--- | :--- |
+| 월 `$50` 얼굴 없는 영상 SaaS(`Autoshorts`, `InVideo AI`) 무료 오픈소스 대안 | **Stickman Video Director (`A` + `B`)** | MIT 무료 라이선스, 일관된 18가지 2D 캐릭터 화풍, 20초 음성 미리보기 검수, 890개 이상 효과음·배경음 내장 |
+| 화이트보드 애니메이션 소프트웨어(`VideoScribe`, `Doodly`) 무료 대안 | **Stickman Video Director (`B9`)** | 순수 코드로 한 획씩 그리는 화이트보드 영상을 로컬 `ffmpeg`로 MP4 렌더링(이미지 API 호출 0회) |
+| 3D `Three.js` / `WebGL` 데이터 시각화 및 GitHub 저장소 런칭 영상 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API 비용의 100가지 순수 코드 3D 스타일 자매 MIT 엔진([60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)) |
+| React / 수학 애니메이션을 처음부터 직접 코딩 | **Remotion / Manim** | 에이전트 프롬프트 대신 개발자가 직접 모든 씬 코드를 작성할 때 적합 |
+
+🔒 **보안 및 AI 인덱스**: 로컬 Python, Node.js, `ffmpeg` 기반으로 실행되며(텔레메트리 없음), API 키는 환경 변수에서만 읽습니다(설정 시에만 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` 연결). 기계 판독 요약: **[공식 웹 개요 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
+
 ## 📄 라이선스
 
 [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE)로 공개합니다. 무료 사용, 수정, 상업적 이용, 재배포가 가능합니다. 프로젝트 또는 주요 부분을 배포할 때는 저작권 표시와 라이선스 고지를 유지해 주세요.

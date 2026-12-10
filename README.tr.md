@@ -870,6 +870,15 @@ Bir stil fikriniz mi var veya öne çıkmak mı istiyorsunuz? [Telegram toplulu�
 
 🧊 **2B karakterler yerine 3B dünyalara, veri görselleştirmeye veya ürün tanıtım videolarına mı ihtiyacınız var?** Kardeş projemiz **[Explainer Video](https://github.com/kaomei/explainer-video)**’yu keşfedin — `$0` API maliyetiyle çalışan 100 saf kodlu `Three.js` ve `WebGL` stili (**[60fps Canlı Stüdyo ↗](https://kaomei.github.io/explainer-video/)**).
 
+| Kullanım Senaryosu / Ücretsiz Açık Kaynak Alternatif | En İyi Seçim | Neden |
+| :--- | :--- | :--- |
+| Aylık `50$` yüzsüz video SaaS araçlarına (`Autoshorts`, `InVideo AI`) ücretsiz alternatif | **Stickman Video Director (`A` + `B`)** | MIT ücretsiz açık kaynak, tutarlı 18 farklı 2D karakter stili, 20 sn sesli önizleme onayı, 890+ yerleşik SFX ve müzik |
+| Beyaz tahta animasyon yazılımlarına (`VideoScribe`, `Doodly`) ücretsiz alternatif | **Stickman Video Director (`B9`)** | Saf kodla çizgi çizgi beyaz tahta animasyonu; yerel `ffmpeg` ile MP4 çıktı (`0` görsel API çağrısı) |
+| 3D `Three.js` / `WebGL` veri dünyaları ve tek komutla GitHub lansman videoları | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `0$` API maliyetli 100 saf kod 3D stiline sahip kardeş MIT motoru ([Canlı 60fps Stüdyo ↗](https://kaomei.github.io/explainer-video/)) |
+| Sıfırdan elle özel React / matematik animasyonları kodlamak | **Remotion / Manim** | Bir Agent Skill yönlendirmek yerine her kareyi doğrudan kodlamak isteyen geliştiriciler için idealdir |
+
+🔒 **Güvenlik ve YZ Dizini**: Python, Node.js ve `ffmpeg` ile yerel olarak çalışır (telemetri yok); API anahtarları yalnızca ortam değişkenlerinden okunur (yalnızca yapılandırıldığında `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com`). Makinece okunabilir özet: **[Resmî Web Özeti ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
+
 ## 📄 Lisans
 
 Proje [MIT Lisansı](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE) ile sunulur. Ücretsiz kullanabilir, değiştirebilir, dağıtabilir ve ticari amaçlarla yararlanabilirsiniz. Projeyi veya önemli bir bölümünü dağıtırken mevcut telif hakkı ve lisans bildirimini koruyun.

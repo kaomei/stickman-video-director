@@ -870,6 +870,15 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 🧊 **2Dキャラクターではなく、3Dワールド・データ可視化・リポジトリ紹介映像が必要ですか？** 姉妹プロジェクト **[Explainer Video](https://github.com/kaomei/explainer-video)** もぜひご覧ください — API費用 `$0` で使える100種類の純コード `Three.js` & `WebGL` テンプレート（**[60fps ライブスタジオ ↗](https://kaomei.github.io/explainer-video/)**）。
 
+| 用途・有料ツールの無料オープンソース代替 | おすすめの選択 | 理由 |
+| :--- | :--- | :--- |
+| 月額 `$50` の顔出しなし動画 SaaS（`Autoshorts`、`InVideo AI`）の無料代替 | **Stickman Video Director（`A` + `B`）** | MIT 無料公開、一貫した18種類の2D画風、20秒の音声付きプレビュー確認、890以上の効果音・BGM同梱 |
+| ホワイトボード動画ソフト（`VideoScribe`、`Doodly`）の無料代替 | **Stickman Video Director（`B9`）** | 純コードによる一筆ずつのホワイトボード描画をローカル `ffmpeg` で MP4 出力（画像 API 呼び出しゼロ） |
+| 3D `Three.js` / `WebGL` データ演出・GitHub リポジトリ紹介動画 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API コスト・100種の純コード 3D スタイルを備えた姉妹 MIT エンジン（[60fps ライブ体験 ↗](https://kaomei.github.io/explainer-video/)） |
+| React / 数式アニメーションを一から手動コーディング | **Remotion / Manim** | AI エージェントへの指示ではなく、全フレームを自分でコード記述したい開発者向け |
+
+🔒 **セキュリティと AI インデックス**：ローカルの Python・Node.js・`ffmpeg` で実行（テレメトリなし）。API キーは環境変数からのみ読み込まれます（設定時のみ `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` に接続）。機械可読サマリー：**[公式 Web 概要 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**。
+
 ## 📄 ライセンス
 
 [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE)で公開しています。無料での利用、改変、商用利用、再配布が可能です。本プロジェクトまたはその重要な部分を配布する際は、著作権表示とライセンス文を残してください。

@@ -870,6 +870,15 @@ Punya ide gaya atau ingin ditampilkan? Bergabunglah dengan [komunitas Telegram k
 
 🧊 **Butuh dunia 3D, visualisasi data, atau video peluncuran produk alih-alih karakter 2D?** Jelajahi proyek saudara kami **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 gaya `Three.js` & `WebGL` murni berbasis kode dengan biaya API `$0` (**[Studio Live 60fps ↗](https://kaomei.github.io/explainer-video/)**).
 
+| Skenario / Alternatif Open-Source Gratis | Pilihan Terbaik | Mengapa |
+| :--- | :--- | :--- |
+| Alternatif gratis untuk SaaS video tanpa wajah `$50/bulan` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Gratis berlisensi MIT, 18 gaya karakter 2D konsisten, pratinjau bersuara 20 detik, 890+ SFX & musik bawaan |
+| Alternatif open-source untuk software whiteboard (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animasi papan tulis goresan demi goresan murni kode yang dirender secara lokal lewat `ffmpeg` (`0` panggilan API gambar) |
+| Dunia 3D `Three.js` / `WebGL`, visualisasi data & video rilis repo GitHub | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Mesin saudara MIT dengan 100 gaya 3D murni kode seharga `$0` API ([Studio 60fps Langsung ↗](https://kaomei.github.io/explainer-video/)) |
+| Menulis animasi React / matematika manual dari nol | **Remotion / Manim** | Cocok bagi engineer yang ingin menulis seluruh kode komponen sendiri daripada memandu Agent Skill |
+
+🔒 **Keamanan & Indeks AI**: Berjalan secara lokal dengan Python, Node.js, dan `ffmpeg` (tanpa telemetri); kunci API hanya dibaca dari variabel lingkungan (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` bila dikonfigurasi). Ringkasan ramah AI: **[Ikhtisar Web Resmi ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
+
 ## 📄 Lisensi
 
 Proyek ini dirilis dengan [lisensi MIT](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Anda boleh menggunakan, mengubah, mendistribusikan, dan memakainya secara komersial tanpa membayar Skill ini. Sertakan pemberitahuan hak cipta dan lisensi saat mendistribusikan proyek atau bagian pentingnya.

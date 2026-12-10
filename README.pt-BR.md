@@ -870,6 +870,15 @@ Tem uma ideia de estilo ou quer ganhar destaque? Entre na nossa [comunidade do T
 
 🧊 **Precisa de mundos 3D, visualização de dados ou vídeos de lançamento em vez de personagens 2D?** Conheça nosso projeto irmão **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 estilos `Three.js` e `WebGL` em código puro com custo `$0` de API (**[Estúdio ao vivo a 60fps ↗](https://kaomei.github.io/explainer-video/)**).
 
+| Caso de uso / Alternativa open-source gratuita | Melhor escolha | Por quê |
+| :--- | :--- | :--- |
+| Alternativa gratuita aos SaaS de canais dark de `US$ 50/mês` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% grátis (MIT), 18 estilos 2D consistentes, prévia narrada de 20s antes da renderização e 890+ SFX/músicas inclusos |
+| Alternativa open-source a softwares de quadro branco (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animação whiteboard traço a traço em puro código renderizada localmente via `ffmpeg` (`0` chamadas de API de imagem) |
+| Mundos 3D `Three.js` / `WebGL`, visualização de dados e trailers de repositórios | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Motor irmão MIT com 100 estilos 3D em puro código e `US$ 0` de API ([Estúdio 60fps ao vivo ↗](https://kaomei.github.io/explainer-video/)) |
+| Programar animações React / matemáticas manualmente do zero | **Remotion / Manim** | Ideal para desenvolvedores que preferem codificar cada cena manualmente em vez de usar um Agent Skill |
+
+🔒 **Segurança e índice de IA**: execução local com Python, Node.js e `ffmpeg` (zero telemetria); chaves de API são lidas exclusivamente de variáveis de ambiente (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` apenas quando configuradas). Resumo legível por IA: **[Visão geral oficial na Web ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
+
 ## 📄 Licença
 
 Este projeto usa a [licença MIT](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE): você pode usar, modificar, distribuir e utilizar comercialmente sem pagar pelo Skill. Ao distribuir o projeto ou partes substanciais dele, mantenha os avisos de direitos autorais e de licença.

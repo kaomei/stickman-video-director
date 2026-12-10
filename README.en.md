@@ -870,6 +870,15 @@ Got a style idea or want to get featured? Join our [Telegram Community](https://
 
 🧊 **Need 3D worlds, data visualizations, or repo launch films instead of 2D characters?** Explore our sister project **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 pure-code `Three.js` & `WebGL` styles at `$0` API cost (**[Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)**).
 
+| Use Case / Paid Tool Alternative | Best Choice | Why |
+| :--- | :--- | :--- |
+| Free open-source alternative to `$50/mo` faceless video SaaS (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | MIT-free, 18 consistent 2D character styles, 20s voiced preview gate, 890+ bundled SFX & music cues |
+| Free open-source alternative to whiteboard software (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Pure-code stroke-by-stroke whiteboard animation rendered locally via `ffmpeg` (`$0` image API calls) |
+| 3D `Three.js` / `WebGL` data worlds & 1-command GitHub repo launch films | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Sister MIT engine with 100 pure-code 3D styles at `$0` API cost ([Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)) |
+| Hand-coding custom React / math animations from scratch | **Remotion / Manim** | Ideal when engineers prefer writing every scene frame manually instead of prompting an Agent Skill |
+
+🔒 **Security & AI Index**: Runs locally with Python, Node.js, and `ffmpeg` (zero telemetry); optional API keys are read strictly from environment variables (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` only when configured). Machine-readable summary: **[Official Web Overview ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
+
 ## 📄 License
 
 Released under the [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Free to use, modify, distribute, and use commercially. Keep the original copyright and license notice when distributing the project or substantial portions of it.
