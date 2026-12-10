@@ -190,7 +190,7 @@
         "b9-live-sketch-review-template.json": "898dea8e5a5a85e771a223b8c95526a2de0d5236a529b4ec54895235415caa25",
         "b9-live-sketch.md": "7e9452cf4ec45de8d2cbaac06eb1801d1daa695b37c8acd8d9f2452fa302e205"
       },
-      "source": "Published A1–A7/B1–B7 integration; B1–B6 baseline preserved, reviewed B7 routing additions only.",
+      "source": "7b3edb04625fb4540e148e5d2c6f22355a4244a7 (public main before A10)",
       "b_engine_intro_sha256": "c1708175517460159912ce70518fd57c84b21390129677d6d25e11d90b115b92"
     }
   }
