@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Stickman Video Director — Free Open-Source 2D Stickman &amp; Whiteboard Video AI Agent Skill</title>
-  <meta name="description" content="Free MIT open-source AI Agent Skill (directing-stickman-videos) for Claude Code, OpenAI Codex, Cursor, OpenCode, and Google Antigravity. Render finished, voiced, captioned, SFX-mixed 1080p 2D stickman and stroke-by-stroke whiteboard MP4 videos locally with FFmpeg across 18 styles — including $0-API pure-code whiteboard (B9), CRT (B3), and pixel (B7) engines.">
+  <meta name="description" content="Free MIT open-source AI Agent Skill (directing-stickman-videos) for Claude Code, OpenAI Codex, Cursor, OpenCode, and Google Antigravity. Render finished, voiced, captioned, SFX-mixed 1080p 2D stickman and stroke-by-stroke whiteboard MP4 videos locally with FFmpeg across 19 styles — including $0-API pure-code whiteboard (B9), CRT (B3), and pixel (B7) engines.">
   <link rel="canonical" href="https://kaomei.github.io/stickman-video-director/">
   <link rel="alternate" type="text/plain" title="LLM Structured Index (llms.txt)" href="https://kaomei.github.io/stickman-video-director/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Stickman Video Director — Free Open-Source 2D Stickman &amp; Whiteboard Video Skill">
-  <meta property="og:description" content="Turn one prompt or rough script into a finished, voiced, captioned 1080p MP4 stickman or whiteboard animation locally in Claude Code &amp; Codex. 18 styles, MIT free alternative to VideoScribe &amp; $50/mo faceless video SaaS.">
+  <meta property="og:description" content="Turn one prompt or rough script into a finished, voiced, captioned 1080p MP4 stickman or whiteboard animation locally in Claude Code &amp; Codex. 19 styles, MIT free alternative to VideoScribe &amp; $50/mo faceless video SaaS.">
   <meta property="og:url" content="https://kaomei.github.io/stickman-video-director/">
   <meta property="og:image" content="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif">
   <meta name="twitter:card" content="summary_large_image">
@@ -39,9 +39,9 @@
           "name": "Crazy Mei (kaomei)",
           "url": "https://github.com/kaomei"
         },
-        "description": "Free MIT open-source AI Agent Skill that turns any topic, article, or script into a finished, voiced, captioned, SFX-mixed 2D stickman or stroke-by-stroke whiteboard animated MP4 video locally across 18 visual styles (Model Engine A1-A9 and local FFmpeg Code Engine B1-B9, including zero-API pure-code styles B3, B7, and B9).",
+        "description": "Free MIT open-source AI Agent Skill that turns any topic, article, or script into a finished, voiced, captioned, SFX-mixed 2D stickman or stroke-by-stroke whiteboard animated MP4 video locally across 19 visual styles (Model Engine A1-A10 and local FFmpeg Code Engine B1-B9, including zero-API pure-code styles B3, B7, and B9).",
         "featureList": [
-          "18 visual styles: 9 video-model styles (A1-A9) + 9 deterministic local FFmpeg Code Engine styles (B1-B9)",
+          "19 visual styles: 10 video-model styles (A1-A10) + 9 deterministic local FFmpeg Code Engine styles (B1-B9)",
           "Three $0-API pure-code styles: B9 Stroke-by-Stroke Whiteboard, B3 Retro CRT TV, and B7 Pixel Theater",
           "Finished 1080p MP4 rendering locally with voiceover TTS, semantic captions, and 890+ bundled licensed audio cues (774 SFX, 31 music tracks, 85 stingers)",
           "20-second voiced preview gate before full-length rendering",
@@ -65,7 +65,7 @@
             "name": "Does Stickman Video Director render real voiced MP4 videos locally, or only text prompts?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It renders complete, ready-to-publish 1080p MP4 videos locally. While Model Engine (A1-A9) generates storyboards and scene prompts for video models like Google Flow, Code Engine (B1-B9) executes local Python/Canvas animation pipelines and FFmpeg mixing to output finished MP4 films complete with narration, semantic captions, background music, and sound effects."
+              "text": "It renders complete, ready-to-publish 1080p MP4 videos locally. While Model Engine (A1-A10) generates storyboards and scene prompts for video models like Google Flow, Code Engine (B1-B9) executes local Python/Canvas animation pipelines and FFmpeg mixing to output finished MP4 films complete with narration, semantic captions, background music, and sound effects."
             }
           },
           {
@@ -332,7 +332,7 @@
     <div class="badges">
       <span class="badge green">MIT License · 100% Free &amp; Open-Source</span>
       <span class="badge blue">10,900+ GitHub Stars</span>
-      <span class="badge">18 Styles (A1–A9 Model + B1–B9 Local FFmpeg Code Engine)</span>
+      <span class="badge">19 Styles (A1–A10 Model + B1–B9 Local FFmpeg Code Engine)</span>
       <span class="badge green">3 Pure-Code $0-API Styles (B3 · B7 · B9 Whiteboard)</span>
     </div>
     <h1>Stickman Video Director</h1>
@@ -367,6 +367,14 @@
       <p class="credit">
         <a href="https://github.com/kaomei/stickman-video-director#b9">Stickman Video Director #b9</a> · Music in both films: <a href="https://www.youtube.com/watch?v=lJKeIzPzrWE">Tiptoes by Myuu (Nicolas Gasparini)</a>.
       </p>
+    </section>
+
+    <section id="a10">
+      <h2>A10 Paper Stop Motion</h2>
+      <div class="video-grid">
+        <div class="card"><h3>He Hung Up the Rain Cloud</h3><video controls playsinline preload="metadata" aria-label="He Hung Up the Rain Cloud" src="a10/a10-paper-stop-motion-rain-cloud.mp4"></video></div>
+        <div class="card"><h3>The Letter That Flew</h3><video controls playsinline preload="metadata" aria-label="The Letter That Flew" src="a10/a10-paper-stop-motion-letter.mp4"></video></div>
+      </div>
     </section>
 
     <section id="quickstart">
@@ -432,9 +440,9 @@
     </section>
 
     <section id="styles">
-      <h2>All 18 Visual Styles: Model Engine (A1–A9) &amp; Local Code Engine (B1–B9)</h2>
+      <h2>All 19 Visual Styles: Model Engine (A1–A10) &amp; Local Code Engine (B1–B9)</h2>
       <p>
-        <strong>Code Engine (B1–B9)</strong> composites transparent layered character cutouts or pure procedural drawings in Python/Canvas and renders finished MP4s locally via <code>ffmpeg</code> with zero character drift. <strong>Model Engine (A1–A9)</strong> directs continuous cinematic clips for video models like Google Flow.
+        <strong>Code Engine (B1–B9)</strong> composites transparent layered character cutouts or pure procedural drawings in Python/Canvas and renders finished MP4s locally via <code>ffmpeg</code> with zero character drift. <strong>Model Engine (A1–A10)</strong> directs continuous cinematic clips for video models like Google Flow.
       </p>
       <div class="style-grid">
         <div class="style-card">
