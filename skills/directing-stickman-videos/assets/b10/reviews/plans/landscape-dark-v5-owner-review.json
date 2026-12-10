@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "reviewer": "Project owner",
+  "film": "Dark Night, 16:9, landscape-dark-v5",
+  "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+  "scope": {
+    "start": 0,
+    "end": 16
+  },
+  "playback_speed": 1,
+  "full_picture_playback": true,
+  "final_encoded_audio_listening": true,
+  "accepted": true
+}

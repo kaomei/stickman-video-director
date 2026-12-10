@@ -1,0 +1,16 @@
+{
+  "schema": "b-style-acceptance-index/1",
+  "style": "B10",
+  "ratio": "9:16",
+  "output_sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610",
+  "verdict": "pass",
+  "reports": [
+    {
+      "kind": "scene-storytelling",
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/dark-v20.json",
+        "sha256": "475e7219a1d759eae7e297e1456a32ac387d5ea274076493c9364a1b1ea6e07b"
+      }
+    }
+  ]
+}

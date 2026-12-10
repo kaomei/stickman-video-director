@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>
-Roteiro, locução, legendas e som · 19 estilos testados · Para Claude Code, Codex e mais
+Roteiro, locução, legendas e som · 20 estilos testados · Para Claude Code, Codex e mais
 
 💬 Uma mensagem → ✅ Aprove o roteiro e a prévia → 🎬 Vídeo pronto
 
@@ -138,7 +138,12 @@ Roteiro, locução, legendas e som · 19 estilos testados · Para Claude Code, C
 <a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Stop Motion de Papel" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Cotidiano</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Cotidiano" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -728,9 +733,33 @@ Veja uma ideia tomar forma enquanto é explicada. O estilo visual é inspirado n
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Em breve…
+### B10: Cotidiano
+
+Distrações e escolhas do cotidiano viram histórias curtas com consequências visíveis. Cenas noturnas escuras e espaços acolhedores oferecem dois climas, com ações dos personagens, legendas curtas e som conduzindo a narrativa. Sem narração por padrão. **Fica melhor no formato vertical.**
+
+- **Identidade visual**: Personagens arredondados, brancos e sem rosto em cenários 2D com profundidade. As cenas noturnas usam branco frio com um suave halo ciano; as cenas quentes combinam branco suave e luz quente discreta.
+- **Narrativa em movimento**: Gestos naturais de segurar, soltar e reagir deixam claras as relações de causa e efeito. Legendas curtas, divididas pelo sentido e com animação sutil visível, acompanham efeitos sincronizados, música de fundo e som ambiente.
+- **Ideal para**: Hábitos cotidianos, atenção, procrastinação, escolhas pessoais e histórias sobre suas consequências.
+
+<table width="100%">
+  <tr><th width="50%">Exemplo 1: Noite Escura</th><th width="50%">Exemplo 2: Cotidiano Acolhedor</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Exemplo 1: Noite Escura"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Exemplo 2: Cotidiano Acolhedor"></a></td>
+  </tr>
+  <tr><td align="center">Luz e sombra em tons frios · Narrativa pelas ações dos personagens · Música ambiente</td><td align="center">Cenários cotidianos em tons quentes · Animação sutil das legendas · Efeitos sincronizados</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Em breve…
 
 Novos estilos Code Engine e animações por código estão em preparação. [Dê uma estrela ao projeto](#road-to-10000-stars--creator-ecosystem) e acompanhe as próximas atualizações!
 
@@ -897,7 +926,7 @@ Tem uma ideia de estilo ou quer ganhar destaque? Entre na nossa [comunidade do T
 
 | Caso de uso / Alternativa open-source gratuita | Melhor escolha | Por quê |
 | :--- | :--- | :--- |
-| Alternativa gratuita aos SaaS de canais dark de `US$ 50/mês` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% grátis (MIT), 19 estilos 2D consistentes, prévia narrada de 20s antes da renderização e 890+ SFX/músicas inclusos |
+| Alternativa gratuita aos SaaS de canais dark de `US$ 50/mês` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% grátis (MIT), 20 estilos 2D consistentes, prévia narrada de 20s antes da renderização e 890+ SFX/músicas inclusos |
 | Alternativa open-source a softwares de quadro branco (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animação whiteboard traço a traço em puro código renderizada localmente via `ffmpeg` (`0` chamadas de API de imagem) |
 | Mundos 3D `Three.js` / `WebGL`, visualização de dados e trailers de repositórios | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Motor irmão MIT com 100 estilos 3D em puro código e `US$ 0` de API ([Estúdio 60fps ao vivo ↗](https://kaomei.github.io/explainer-video/)) |
 | Programar animações React / matemáticas manualmente do zero | **Remotion / Manim** | Ideal para desenvolvedores que preferem codificar cada cena manualmente em vez de usar um Agent Skill |

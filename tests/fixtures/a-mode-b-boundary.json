@@ -126,17 +126,22 @@
     },
     "published": {
       "files": {
-        "autopilot-production-qa.md": "5d2533399b6c1284aa34cec8a6e17dc8e66c4e19588bd8e9307ac784470cceda",
+        "autopilot-production-qa.md": "d774fbdf5f9f859c47ffb2be524a24e1643800375313b1074729e1b67d1670ad",
         "autopilot-runtime.md": "f5c5e3f0c2d68cbe88b191280b77bf6561c896c22cf48b51e58865969db0c187",
-        "autopilot-sound-system.md": "84a2a380512e446f4d45ecced8806b8aa707bc4b61a7dc4f4e5d8774a0523367",
-        "autopilot.md": "8475858772467f41d93025f8a549fa473e1129d93a79152300ecb91369ed06f9",
+        "autopilot-sound-system.md": "f2798fcc6feab5e6cd3d614d31cc0705db495ef21276356a1b5aff043e284fb2",
+        "autopilot.md": "3ed72176812a3d9e0f901d49efaf4878fc3303ad23ca3850d9849995c6bb899f",
         "b-audio-library.md": "4a3d57c0050e407feea93c2ab5f642f10b5cf954fd0f71ed6e26208db908dcdd",
-        "b-delivery-completeness.md": "ecef311ee8c21938be4bf2cee3cf5030ea8ed58c0dd8f598821d0ef1e0e7f0f5",
-        "b-style-installed-workflow.md": "6ca35d16083d9db542060ec6e70e0f6972233507d9e4abe02f008f2567e5e57b",
+        "b-delivery-completeness.md": "8b719814813e93cd586f5d567a63207c390453607f3b5776990be4df7edc3a8f",
+        "b-style-installed-workflow.md": "c248309ffa6c12ec9e2e8f7ff63ff612523a0e07490b7a17e4d217e64745635e",
         "b1-b2-b3-native-portrait.md": "b86c2e7a6fe892f262bbf72cd834d0cbe688bd78965e1580a61aed3ded9a7faa",
         "b1-b2-b3-reference-acceptance.md": "0882060a9fa4c61a4796f577cdedb05a5751dfedd9e71d16b5984ab82252ca04",
         "b1-minimal-handdrawn.md": "8ee93ea0819ee6db832575465be32eabb81b804480d6d0e1883364f03f7cab38",
         "b1-production-qa.md": "5f13c6a0512ea1e6e244bb505b58244e4c1bbd74f6655bdab024a4a5b9f800e6",
+        "b10-installed-workflow.md": "d14da68d88d10ed0c7ff2145b44adf580841a3b6674d40a523dd0baaed1c5622",
+        "b10-performance-direction.md": "45cf090c518a2fafdea57467431c7e362b5c4eb7aa52a5a3abcee95f559979e2",
+        "b10-scene-storytelling-acceptance.md": "cd301c612d4a128c78f0792451d677d32b35411cd035d0d9365eb033f7491529",
+        "b10-scene-storytelling-review-template.json": "9b77b12d652d1555dfc07e7634e811571fe8d548ac0416156e3028d7616a89d4",
+        "b10-scene-storytelling.md": "d1226a08e528be19a0312437628f55cd38e2ecd8a04871b4a6dbf92c59406bb9",
         "b2-colorful-handdrawn.md": "e8d2e557a82b7b0a1154d34f78228ecc47382f0ce3fca83121c4a1f71800fdc9",
         "b3-semantic-motion.md": "f083a8faf8bacc5e6584f000d3a40a0c74b8cd3b201f3a767b349971108be441",
         "b3-television.md": "89d023b316b556ecacd57153ac06349cefe5bc13f20245c1d84c378b0df18778",
@@ -190,7 +195,7 @@
         "b9-live-sketch-review-template.json": "898dea8e5a5a85e771a223b8c95526a2de0d5236a529b4ec54895235415caa25",
         "b9-live-sketch.md": "7e9452cf4ec45de8d2cbaac06eb1801d1daa695b37c8acd8d9f2452fa302e205"
       },
-      "source": "7b3edb04625fb4540e148e5d2c6f22355a4244a7 (public main before A10)",
+      "source": "B10 publication integrated over e03acb34a157d6ccca400150d985061c17502152 (A10 public main)",
       "b_engine_intro_sha256": "c1708175517460159912ce70518fd57c84b21390129677d6d25e11d90b115b92"
     }
   }

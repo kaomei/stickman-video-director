@@ -1,0 +1,338 @@
+{
+  "review_scope": "Actual encoded-frame inspection plus source-assisted anchors and encoded-audio measurement. No media/Skill/package changes; local-only.",
+  "normal_speed_full_visual_watch": false,
+  "final_encoded_audio_listened_in_full": false,
+  "release_ready": false,
+  "status": "partial_evidence_complete_sensory_gates_not_checked",
+  "confirmed_p0_p1_media_defects": [],
+  "process_blockers": [
+    {
+      "id": "WARM-QC-01",
+      "severity": "P1_process_not_media_defect",
+      "description": "Full 1x encoded visual viewing and final encoded-audio listening have not been performed. Sampled frames, metadata, source code, and cloud generic analysis cannot replace them.",
+      "minimal_action": "Complete and log the two sensory checks for both current SHA256 media; resolve actual defects only if found."
+    }
+  ],
+  "audio": {
+    "encoded_aac_sha256": "3ed237c763537c08896b170b3038bb47fb9b7e35e44d2375723f10f2eb4f8d4a",
+    "payload_identical_between_variants": true,
+    "input_i_lufs": -16.63,
+    "input_tp_dbtp": -3.29,
+    "input_lra": 7.9,
+    "measurement_log": "historical-project/work/b10-final-review-20261115/warm/warm-encoded-audio-measurements.log",
+    "listening_status": "not_checked",
+    "sync_status": "not_checked",
+    "scope_note": "Numbers characterize the actual encoded audio and support preserved-audio reuse. They do not prove pleasantness, sync, no masking, or a perceptual pass."
+  },
+  "external_analysis_crosscheck": {
+    "warm_v7_correction": "Renoise says the person picks up/holds a spoon. Actual encoded frames show both hands lifting a bowl; no spoon pickup is visible.",
+    "landscape_warm_v1_correction": "Renoise says phone goes under table/on lap. Actual encoded contact frames show phone rotated face-down onto tabletop to the left of bowl, remaining there.",
+    "camera_correction": "Generic analysis calls the camera fixed; actual frame sequence and source show a modest push-in around 2.8–3.5 s and pullback around 9.7–10.4 s.",
+    "duration_correction": "Portrait analysis says 15.6 s; actual container/probe is 16.0 s.",
+    "use_limit": "The cloud descriptions were used as orientation only; audio claims and coarse timestamps are not accepted as final sensory evidence."
+  },
+  "standards_read": [
+    "skills/directing-stickman-videos/references/b10-performance-direction.md",
+    "skills/directing-stickman-videos/references/b10-scene-storytelling-acceptance.md"
+  ],
+  "evidence_boundaries": [
+    "0.25-second whole-film sampled boards cover n=0..945, not every-frame full-speed perception.",
+    "High-risk contact crops cover 8.5–12.5 s at 0.1-second spacing plus exact adjacent/near-adjacent source frames around contact anchors.",
+    "Caption crops inspect exact input frame numbers around representative entrance/exit transitions and the ending.",
+    "Source timing assists localization only and does not establish whether a gesture feels natural at 1x.",
+    "No independent formal font cmap coverage tool was run; actual visible English glyphs were inspected and local font/OFL files hashed."
+  ],
+  "variants": [
+    {
+      "variant": "warm-v7",
+      "media": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+      "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "full_decode_returncode": 0,
+      "sensory_gates": [
+        {
+          "gate": "story_progress",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Hot meal and phone appear from first sampled frame; recurring swipes, changing head/torso, meal cooling, reach/touch, phone face-down, bowl lifted form a visible causal sequence.",
+            "time_ranges": [
+              "0.0–2.0 s opening and first swipe",
+              "2.0–8.5 s escalation/cooling",
+              "8.6–9.3 s hand checks bowl",
+              "9.7–10.5 s phone rotated to tabletop and hand releases",
+              "10.9–12.5 s hands return, grip and lift bowl",
+              "12.8–15.9833 s closing hold and text fades"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/overview-1.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/overview-2.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/overview-3.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/overview-4.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-exact.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/last-frame.png"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "character_contact",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "No definite dislocation, hand-detach or object teleport in inspected frames. Seated hip support and bent legs persist. Phone is held before placement, stays on tabletop after release, bowl separates from plate after hands have moved under/around it. Arms are action-dependent, not a perpetual raised default.",
+            "locomotion_inventory": "No walking/running/locomotion found in sampled 0–16 s; seated feet/support still require 1x review.",
+            "time_ranges": [
+              "8.5–12.5 s"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-1.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-2.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-3.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-4.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-exact.jpg"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "scene_native_layout",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Layered wallpaper, paneling, floor perspective, pendant, framed art, clock, window/curtains/night city, plant, crockery and cabinet support a clear bright person focal point. Landscape is a wider native arrangement with altered placements, not a stretched portrait.",
+            "time_ranges": [
+              "0.0–15.9833 s"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/overview-1.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/overview-2.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/overview-3.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/overview-4.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/last-frame.png"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "caption_language_motion",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Visible English text is complete, no glyph fallback/overflow found. Two-line splits The next one / can wait and The feed can wait / Your life can't preserve coherent clauses. Actual encoded crops show fade/scale entrance, subtle pulse, short exit and final 0.5-second fade. Perceived polish at 1x is not certified.",
+            "semantic_text": [
+              "Just one more.",
+              "Dinner won't wait.",
+              "And one more.",
+              "And another.",
+              "Now dinner is cold.",
+              "The next one / can wait.",
+              "The feed can wait. / Your life can't."
+            ],
+            "time_ranges": [
+              "2.0000–2.2000 s representative entrance",
+              "7.9000–8.0000 s exit",
+              "9.8000–10.0000 s representative two-line entrance",
+              "15.5000–15.9833 s final fade"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/caption-transitions.jpg",
+              "skills/directing-stickman-videos/assets/b10/warm-v7/source/animation/assets/fonts/OFL-Poppins.txt",
+              "skills/directing-stickman-videos/assets/b10/warm-v7/source/animation/assets/fonts/Poppins-Bold.ttf"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "audio_sync_mix",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Same encoded AAC in both variants. Measured final encoded payload has -16.63 LUFS, -3.29 dBTP, LRA 7.90. Source cue sheet includes music, repeated swipe Foley, bowl-touch/phone/table/grip/lift cues and closing fade; source presence and measurement do not verify hearing/sync.",
+            "time_ranges": [
+              "0.0–16.0 s measurement",
+              "8.87–9.09 s bowl-touch source cue",
+              "10.24–10.38 s phone/wood contact source cue",
+              "11.18–11.64 s grip/lift source cues"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/warm-encoded-audio-measurements.log",
+              "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-cues.json",
+              "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-sources.json"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "encoded_continuous_review",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Current SHA256, codec/resolution/duration and full ffmpeg decode completed. Actual last frame n=959 at 15.9833 s contains room/person/bowl/phone, no black-tail frame there; text fades before this frame. Full real-time visual and auditory review remain absent.",
+            "time_ranges": [
+              "0.0–16.0 s decode",
+              "15.9833 s last frame"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/media-probe-and-fonts.json",
+              "historical-project/work/b10-final-review-20261115/warm/contact-exact-and-decode.json",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/full-decode.log",
+              "historical-project/work/b10-final-review-20261115/warm/warm-v7/last-frame.png"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        }
+      ],
+      "concerns": [
+        {
+          "id": "WARM-P2-01",
+          "severity": "P2_optional_layout_caution",
+          "time_range": "9.80–approximately 10.15 s",
+          "observation": "During the two-line The next one / can wait entrance and camera pullback, the pendant shape briefly sits behind/between the text lines. Letters remain readable in inspected crops; this is not an established blocker.",
+          "evidence_path": "historical-project/work/b10-final-review-20261115/warm/warm-v7/caption-transitions.jpg",
+          "minimal_revision_if_confirmed_at_1x": "Move this two-line caption block slightly up or reserve a plain caption backplate during this cue only. Do not redesign scene or re-render without confirming the issue warrants a change."
+        }
+      ],
+      "keep_current_reason": "The selected-frame review confirms the agreed style, causal meal/phone choice, meaningful object transitions and existing caption motion; no definite P0/P1 media defect was found. Preserve current media and pending acceptance scope; missing sensory evidence is not a reason to regenerate."
+    },
+    {
+      "variant": "landscape-warm-v1",
+      "media": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/reference.mp4",
+      "sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+      "full_decode_returncode": 0,
+      "sensory_gates": [
+        {
+          "gate": "story_progress",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Hot meal and phone appear from first sampled frame; recurring swipes, changing head/torso, meal cooling, reach/touch, phone face-down, bowl lifted form a visible causal sequence.",
+            "time_ranges": [
+              "0.0–2.0 s opening and first swipe",
+              "2.0–8.5 s escalation/cooling",
+              "8.6–9.3 s hand checks bowl",
+              "9.7–10.5 s phone rotated to tabletop and hand releases",
+              "10.9–12.5 s hands return, grip and lift bowl",
+              "12.8–15.9833 s closing hold and text fades"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-1.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-2.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-3.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-4.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-exact.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/last-frame.png"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "character_contact",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "No definite dislocation, hand-detach or object teleport in inspected frames. Seated hip support and bent legs persist. Phone is held before placement, stays on tabletop after release, bowl separates from plate after hands have moved under/around it. Arms are action-dependent, not a perpetual raised default.",
+            "locomotion_inventory": "No walking/running/locomotion found in sampled 0–16 s; seated feet/support still require 1x review.",
+            "time_ranges": [
+              "8.5–12.5 s"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-1.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-2.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-3.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-4.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-exact.jpg"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "scene_native_layout",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Layered wallpaper, paneling, floor perspective, pendant, framed art, clock, window/curtains/night city, plant, crockery and cabinet support a clear bright person focal point. Landscape is a wider native arrangement with altered placements, not a stretched portrait.",
+            "time_ranges": [
+              "0.0–15.9833 s"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-1.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-2.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-3.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-4.jpg",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/last-frame.png"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "caption_language_motion",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Visible English text is complete, no glyph fallback/overflow found. Two-line splits The next one / can wait and The feed can wait / Your life can't preserve coherent clauses. Actual encoded crops show fade/scale entrance, subtle pulse, short exit and final 0.5-second fade. Perceived polish at 1x is not certified.",
+            "semantic_text": [
+              "Just one more.",
+              "Dinner won't wait.",
+              "And one more.",
+              "And another.",
+              "Now dinner is cold.",
+              "The next one / can wait.",
+              "The feed can wait. / Your life can't."
+            ],
+            "time_ranges": [
+              "2.0000–2.2000 s representative entrance",
+              "7.9000–8.0000 s exit",
+              "9.8000–10.0000 s representative two-line entrance",
+              "15.5000–15.9833 s final fade"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/caption-transitions.jpg",
+              "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source/animation/assets/fonts/OFL-Poppins.txt",
+              "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source/animation/assets/fonts/Poppins-Bold.ttf"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "audio_sync_mix",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Same encoded AAC in both variants. Measured final encoded payload has -16.63 LUFS, -3.29 dBTP, LRA 7.90. Source cue sheet includes music, repeated swipe Foley, bowl-touch/phone/table/grip/lift cues and closing fade; source presence and measurement do not verify hearing/sync.",
+            "time_ranges": [
+              "0.0–16.0 s measurement",
+              "8.87–9.09 s bowl-touch source cue",
+              "10.24–10.38 s phone/wood contact source cue",
+              "11.18–11.64 s grip/lift source cues"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/warm-encoded-audio-measurements.log",
+              "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-cues.json",
+              "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-sources.json"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        },
+        {
+          "gate": "encoded_continuous_review",
+          "status": "not_checked",
+          "partial_evidence": {
+            "observed": "Current SHA256, codec/resolution/duration and full ffmpeg decode completed. Actual last frame n=959 at 15.9833 s contains room/person/bowl/phone, no black-tail frame there; text fades before this frame. Full real-time visual and auditory review remain absent.",
+            "time_ranges": [
+              "0.0–16.0 s decode",
+              "15.9833 s last frame"
+            ],
+            "evidence_paths": [
+              "historical-project/work/b10-final-review-20261115/warm/media-probe-and-fonts.json",
+              "historical-project/work/b10-final-review-20261115/warm/contact-exact-and-decode.json",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/full-decode.log",
+              "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/last-frame.png"
+            ]
+          },
+          "reason_not_passed": "Mandatory continuous sensory review/remaining gate-specific verification has not been performed for this exact encoded file."
+        }
+      ],
+      "concerns": [
+        {
+          "id": "WARM-P2-02",
+          "severity": "P2_readability_risk_not_confirmed_defect",
+          "time_range": "0.0–8.5 s",
+          "observation": "Landscape person/phone/finger gestures occupy less screen width than portrait; subtle gestures may read weakly in a small README preview. Full-size sampled frames retain the causal actions.",
+          "evidence_path": "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/overview-2.jpg",
+          "minimal_revision_if_confirmed_at_1x": "Check intended full-width and README thumbnail presentation; retain user-approved geometry unless the exact small-display target loses the action. A local action insert is the minimum possible future change, not a required scope expansion."
+        }
+      ],
+      "keep_current_reason": "The selected-frame review confirms the agreed style, causal meal/phone choice, meaningful object transitions and existing caption motion; no definite P0/P1 media defect was found. Preserve current media and pending acceptance scope; missing sensory evidence is not a reason to regenerate."
+    }
+  ],
+  "written_at": "2026-11-15T03:38:32.684601+00:00"
+}

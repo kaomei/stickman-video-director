@@ -1,0 +1,222 @@
+{
+  "scope": "mechanical and sampled-frame checks only",
+  "video_sha256": "9edf5447cc1491c3928afc794e3e417affc7f14c41f263a92cf26089ffa7fa2b",
+  "decode_errors": 0,
+  "frames": 1080,
+  "duration_s": 18,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "audio_channels": 2,
+  "audio_sample_rate": 48000,
+  "caption_ink_bounds": [
+    {
+      "line": "Still waiting",
+      "range_s": [
+        0,
+        3.1
+      ],
+      "font_size_1080_px": 72,
+      "minimum_horizontal_margin_px": 307.5,
+      "ink_vertical_range_px": [
+        171.81,
+        300.84
+      ]
+    },
+    {
+      "line": "to feel ready?",
+      "range_s": [
+        0,
+        3.1
+      ],
+      "font_size_1080_px": 86,
+      "minimum_horizontal_margin_px": 201.5,
+      "ink_vertical_range_px": [
+        248.31,
+        446.32
+      ]
+    },
+    {
+      "line": "Start small.",
+      "range_s": [
+        3.1,
+        5.8
+      ],
+      "font_size_1080_px": 102,
+      "minimum_horizontal_margin_px": 192.5,
+      "ink_vertical_range_px": [
+        195.31,
+        402.84
+      ]
+    },
+    {
+      "line": "Give it",
+      "range_s": [
+        5.8,
+        10.0
+      ],
+      "font_size_1080_px": 72,
+      "minimum_horizontal_margin_px": 411.0,
+      "ink_vertical_range_px": [
+        175.31,
+        285.84
+      ]
+    },
+    {
+      "line": "a little care.",
+      "range_s": [
+        5.8,
+        10.0
+      ],
+      "font_size_1080_px": 96,
+      "minimum_horizontal_margin_px": 206.0,
+      "ink_vertical_range_px": [
+        263.31,
+        443.82
+      ]
+    },
+    {
+      "line": "Then give it",
+      "range_s": [
+        10.0,
+        14.1
+      ],
+      "font_size_1080_px": 72,
+      "minimum_horizontal_margin_px": 308.0,
+      "ink_vertical_range_px": [
+        161.81,
+        290.84
+      ]
+    },
+    {
+      "line": "time.",
+      "range_s": [
+        10.0,
+        14.1
+      ],
+      "font_size_1080_px": 128,
+      "minimum_horizontal_margin_px": 298.0,
+      "ink_vertical_range_px": [
+        236.81,
+        492.56
+      ]
+    },
+    {
+      "line": "You grow",
+      "range_s": [
+        14.1,
+        16.15
+      ],
+      "font_size_1080_px": 78,
+      "minimum_horizontal_margin_px": 333.0,
+      "ink_vertical_range_px": [
+        161.31,
+        291.34
+      ]
+    },
+    {
+      "line": "by starting.",
+      "range_s": [
+        14.1,
+        16.15
+      ],
+      "font_size_1080_px": 98,
+      "minimum_horizontal_margin_px": 204.0,
+      "ink_vertical_range_px": [
+        238.81,
+        466.82
+      ]
+    },
+    {
+      "line": "Not by",
+      "range_s": [
+        16.15,
+        18
+      ],
+      "font_size_1080_px": 72,
+      "minimum_horizontal_margin_px": 406.5,
+      "ink_vertical_range_px": [
+        163.81,
+        288.84
+      ]
+    },
+    {
+      "line": "waiting.",
+      "range_s": [
+        16.15,
+        18
+      ],
+      "font_size_1080_px": 120,
+      "minimum_horizontal_margin_px": 260.5,
+      "ink_vertical_range_px": [
+        267.81,
+        458.82
+      ]
+    }
+  ],
+  "time_passage": {
+    "range_s": [
+      10.55,
+      13.7
+    ],
+    "native_card_box": [
+      180,
+      262,
+      493,
+      336
+    ],
+    "font_size_1080_px": 92,
+    "previous_font_size_1080_px": 34,
+    "minimum_head_clearance_native_px": 9.416220131514379,
+    "ordered_days": [
+      1,
+      2,
+      3
+    ],
+    "finite_nights": 2
+  },
+  "bone_max_errors_native_px": {
+    "hip/shoulder": 8.526512829121202e-14,
+    "shoulder/elbow": 6.394884621840902e-14,
+    "elbow/hand": 6.394884621840902e-14,
+    "farshoulder/farelbow": 6.394884621840902e-14,
+    "farelbow/farhand": 6.394884621840902e-14,
+    "hip/knee": 1.2079226507921703e-13,
+    "knee/foot": 1.2789769243681803e-13,
+    "hip/farknee": 1.0658141036401503e-13,
+    "farknee/farfoot": 1.2789769243681803e-13
+  },
+  "contacts": {
+    "can_pickup": {
+      "time": 6.4,
+      "palm_anchor_error_native_px": 0.0
+    },
+    "can_set_down": {
+      "time": 9.75,
+      "palm_anchor_error_native_px": 0.0
+    },
+    "packet_set_down": {
+      "time": 5.65,
+      "palm_anchor_error_native_px": 0.0
+    }
+  },
+  "arm_branch_flip": false,
+  "near_foot_is_fixed_support": true,
+  "far_foot_steps_s": [
+    [
+      2.76,
+      3.35
+    ],
+    [
+      10.05,
+      10.48
+    ]
+  ],
+  "foot_sole_max_world_y": 827.0000000000001,
+  "toe_heel_pivot_max_error_native_px": 1.2710574864626038e-13,
+  "full_1x_sensory_review": "pending",
+  "final_audio_listening": "pending",
+  "release_status": "unpublished local preview"
+}

@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Send your AI agent one message — get back a finished stickman video.**<br>
-Script, voiceover, captions & sound · 19 battle-tested styles · For Claude Code, Codex & more
+Script, voiceover, captions & sound · 20 battle-tested styles · For Claude Code, Codex & more
 
 💬 One message → ✅ Approve script & preview → 🎬 Finished video
 
@@ -138,7 +138,12 @@ Script, voiceover, captions & sound · 19 battle-tested styles · For Claude Cod
 <a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Paper Stop Motion" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Slice of Life</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Slice of Life" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -728,9 +733,33 @@ Watch an idea take shape as it is explained. The visual style is inspired by You
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Coming soon…
+### B10: Slice of Life
+
+Everyday distractions and choices become small stories with visible consequences. Dark nighttime scenes and warm living spaces offer two moods, with character actions, short captions, and sound carrying the story. No narration by default. **Looks better in portrait.**
+
+- **Visual identity**: Rounded, solid-white faceless figures in layered 2D environments. Cool night scenes pair cold-white figures with a soft cyan glow; warm scenes use soft-white figures and restrained warm light.
+- **Story in motion**: Natural grips, releases, and reactions make cause and effect clear. Short semantic captions include subtle visible animation, while synchronized SFX, background music, and ambience support each story beat.
+- **Best for**: Everyday habits, attention, procrastination, personal choices, and stories about their consequences.
+
+<table width="100%">
+  <tr><th width="50%">Example 1: Dark Night</th><th width="50%">Example 2: Warm Everyday Life</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Example 1: Dark Night"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Example 2: Warm Everyday Life"></a></td>
+  </tr>
+  <tr><td align="center">Cool-toned lighting · Storytelling through character actions · Atmospheric music</td><td align="center">Warm everyday settings · Subtle caption animation · Synced SFX</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Coming soon…
 
 New Code Engine styles and procedural animations are in preparation. [Star the project](#road-to-10000-stars--creator-ecosystem) to follow future updates.
 
@@ -897,7 +926,7 @@ Got a style idea or want to get featured? Join our [Telegram Community](https://
 
 | Use Case / Paid Tool Alternative | Best Choice | Why |
 | :--- | :--- | :--- |
-| Free open-source alternative to `$50/mo` faceless video SaaS (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | MIT-free, 19 consistent 2D character styles, 20s voiced preview gate, 890+ bundled SFX & music cues |
+| Free open-source alternative to `$50/mo` faceless video SaaS (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | MIT-free, 20 consistent 2D character styles, 20s voiced preview gate, 890+ bundled SFX & music cues |
 | Free open-source alternative to whiteboard software (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Pure-code stroke-by-stroke whiteboard animation rendered locally via `ffmpeg` (`$0` image API calls) |
 | 3D `Three.js` / `WebGL` data worlds & 1-command GitHub repo launch films | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Sister MIT engine with 100 pure-code 3D styles at `$0` API cost ([Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)) |
 | Hand-coding custom React / math animations from scratch | **Remotion / Manim** | Ideal when engineers prefer writing every scene frame manually instead of prompting an Agent Skill |

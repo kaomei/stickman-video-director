@@ -1,0 +1,546 @@
+{
+  "timeline_sha256": "72da91ed492f2184be2490dddc6fc8db60a824c67a86151d2c7684d076948792",
+  "sample_rate": 48000,
+  "duration_seconds": 18.0,
+  "events": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "name": "original six-bar felt-piano and plucked score",
+      "layer": "music",
+      "material": "damped piano modes / soft string plucks / round bass",
+      "synchronization": "80 BPM; melodic rise with seed; space for water; D-major cadence at 15\u201318",
+      "synthesis_gain": 1.0,
+      "pan": 0.0,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 2.45,
+      "end_seconds": 2.87,
+      "name": "decision: seed packet shifts",
+      "layer": "Foley",
+      "material": "thin uncoated paper",
+      "synchronization": "gesture-aligned",
+      "synthesis_gain": 0.03,
+      "pan": 0.04,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 3.12,
+      "end_seconds": 3.84,
+      "name": "fingers open and pinch from paper seed packet",
+      "layer": "Foley",
+      "material": "thin uncoated paper",
+      "synchronization": "gesture-aligned",
+      "synthesis_gain": 0.055,
+      "pan": 0.04,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 4.32,
+      "end_seconds": 4.395,
+      "name": "one seed lands in loose soil",
+      "layer": "Foley",
+      "material": "small dry seed / granular soil",
+      "synchronization": "timeline seed_soil exact onset",
+      "synthesis_gain": 0.085,
+      "pan": 0.2,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 4.8,
+      "end_seconds": 5.1,
+      "name": "fingertip presses and releases soil",
+      "layer": "Foley",
+      "material": "dry soft soil",
+      "synchronization": "timeline soil_press exact onset",
+      "synthesis_gain": 0.036,
+      "pan": 0.2,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 5.65,
+      "end_seconds": 5.84,
+      "name": "seed packet rests on bench",
+      "layer": "Foley",
+      "material": "paper against wood",
+      "synchronization": "timeline packet_set_down exact onset",
+      "synthesis_gain": 0.04,
+      "pan": -0.08,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 6.4,
+      "end_seconds": 6.6,
+      "name": "hand grips watering-can handle",
+      "layer": "Foley",
+      "material": "painted thin metal / skin",
+      "synchronization": "timeline can_grip exact onset",
+      "synthesis_gain": 0.06,
+      "pan": -0.1,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 6.62,
+      "end_seconds": 6.79,
+      "name": "can base separates from wooden bench",
+      "layer": "Foley",
+      "material": "metal base / wood friction",
+      "synchronization": "timeline can_lift exact onset",
+      "synthesis_gain": 0.028,
+      "pan": -0.07,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 7.4,
+      "end_seconds": 8.92,
+      "name": "fine watering-can pour onto soil",
+      "layer": "Foley",
+      "material": "small continuous stream and droplets on porous soil; no heavy splash",
+      "synchronization": "water_on / water_off exact; dry direct flow ends at water_off",
+      "synthesis_gain": 0.092,
+      "pan": 0.17,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 9.75,
+      "end_seconds": 10.06,
+      "name": "watering can settles on bench",
+      "layer": "Foley",
+      "material": "thin painted metal on wood",
+      "synchronization": "timeline can_set_down exact onset",
+      "synthesis_gain": 0.105,
+      "pan": -0.1,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 10.05,
+      "end_seconds": 10.21,
+      "name": "fingers release can handle",
+      "layer": "Foley",
+      "material": "skin / painted metal",
+      "synchronization": "timeline can_release exact onset",
+      "synthesis_gain": 0.013,
+      "pan": -0.1,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 1.72,
+      "end_seconds": 2.015,
+      "name": "distant small morning bird phrase",
+      "layer": "ambience",
+      "material": "original sinusoidal bird-like chirp",
+      "synchronization": "offscreen background; not a visible-contact cue",
+      "synthesis_gain": 0.0037,
+      "pan": -0.42,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 11.52,
+      "end_seconds": 11.815,
+      "name": "distant small morning bird phrase",
+      "layer": "ambience",
+      "material": "original sinusoidal bird-like chirp",
+      "synchronization": "offscreen background; not a visible-contact cue",
+      "synthesis_gain": 0.0037,
+      "pan": 0.4,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 15.05,
+      "end_seconds": 15.345,
+      "name": "distant small morning bird phrase",
+      "layer": "ambience",
+      "material": "original sinusoidal bird-like chirp",
+      "synchronization": "offscreen background; not a visible-contact cue",
+      "synthesis_gain": 0.0037,
+      "pan": -0.3,
+      "source": "original procedural synthesis"
+    },
+    {
+      "start_seconds": 0,
+      "end_seconds": 18,
+      "name": "open-balcony morning air",
+      "layer": "ambience",
+      "material": "low filtered outdoor air; slow natural movement",
+      "synchronization": "continuous background, quiet across time passage",
+      "synthesis_gain": 0.0105,
+      "pan": 0.0,
+      "source": "original procedural synthesis"
+    }
+  ],
+  "music_notes": [
+    {
+      "at": 0.075,
+      "midi": 55,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 0.102,
+      "midi": 59,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 0.129,
+      "midi": 62,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 0.156,
+      "midi": 66,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 1.16,
+      "midi": 71,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 2.25,
+      "midi": 74,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 3.075,
+      "midi": 54,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "D/F#"
+    },
+    {
+      "at": 3.1020000000000003,
+      "midi": 57,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "D/F#"
+    },
+    {
+      "at": 3.129,
+      "midi": 62,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "D/F#"
+    },
+    {
+      "at": 3.156,
+      "midi": 66,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "D/F#"
+    },
+    {
+      "at": 4.16,
+      "midi": 69,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "D/F#"
+    },
+    {
+      "at": 5.25,
+      "midi": 74,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "D/F#"
+    },
+    {
+      "at": 6.075,
+      "midi": 55,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Em7"
+    },
+    {
+      "at": 6.102,
+      "midi": 59,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Em7"
+    },
+    {
+      "at": 6.1290000000000004,
+      "midi": 62,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Em7"
+    },
+    {
+      "at": 6.156000000000001,
+      "midi": 64,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Em7"
+    },
+    {
+      "at": 7.16,
+      "midi": 71,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "Em7"
+    },
+    {
+      "at": 8.25,
+      "midi": 74,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "Em7"
+    },
+    {
+      "at": 9.075,
+      "midi": 57,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Asus(add9)"
+    },
+    {
+      "at": 9.101999999999999,
+      "midi": 59,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Asus(add9)"
+    },
+    {
+      "at": 9.129,
+      "midi": 62,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Asus(add9)"
+    },
+    {
+      "at": 9.155999999999999,
+      "midi": 64,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Asus(add9)"
+    },
+    {
+      "at": 10.16,
+      "midi": 71,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "Asus(add9)"
+    },
+    {
+      "at": 11.25,
+      "midi": 74,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "Asus(add9)"
+    },
+    {
+      "at": 12.075,
+      "midi": 55,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 12.101999999999999,
+      "midi": 59,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 12.129,
+      "midi": 62,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 12.155999999999999,
+      "midi": 66,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 13.16,
+      "midi": 71,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 14.25,
+      "midi": 74,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "Gmaj7"
+    },
+    {
+      "at": 15.075,
+      "midi": 54,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "D(add9)"
+    },
+    {
+      "at": 15.101999999999999,
+      "midi": 57,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "D(add9)"
+    },
+    {
+      "at": 15.129,
+      "midi": 62,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "D(add9)"
+    },
+    {
+      "at": 15.155999999999999,
+      "midi": 64,
+      "duration": 2.8,
+      "instrument": "felt chord",
+      "chord": "D(add9)"
+    },
+    {
+      "at": 16.16,
+      "midi": 69,
+      "duration": 1.5,
+      "instrument": "answer pluck",
+      "chord": "D(add9)"
+    },
+    {
+      "at": 0.38,
+      "midi": 69,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 1.15,
+      "midi": 71,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 2.28,
+      "midi": 69,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 3.25,
+      "midi": 69,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 4.0,
+      "midi": 74,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 4.8,
+      "midi": 73,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 5.36,
+      "midi": 71,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 6.2,
+      "midi": 67,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 6.94,
+      "midi": 71,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 8.55,
+      "midi": 74,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 9.18,
+      "midi": 73,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 10.16,
+      "midi": 71,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 11.29,
+      "midi": 69,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 12.25,
+      "midi": 71,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 13.0,
+      "midi": 74,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 14.1,
+      "midi": 76,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 15.12,
+      "midi": 78,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 15.88,
+      "midi": 76,
+      "duration": 1.9,
+      "instrument": "felt melody"
+    },
+    {
+      "at": 16.62,
+      "midi": 74,
+      "duration": 1.379999999999999,
+      "instrument": "felt melody"
+    }
+  ],
+  "exact_contacts": {
+    "seed_release": 4.1,
+    "seed_soil": 4.32,
+    "soil_press": 4.8,
+    "packet_set_down": 5.65,
+    "can_grip": 6.4,
+    "can_lift": 6.62,
+    "water_on": 7.4,
+    "water_off": 8.92,
+    "can_set_down": 9.75,
+    "can_release": 10.05
+  },
+  "review_state": "rendered_not_sensory_checked"
+}

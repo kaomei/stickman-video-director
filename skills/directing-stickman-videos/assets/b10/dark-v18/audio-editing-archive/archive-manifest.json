@@ -1,0 +1,92 @@
+{
+  "schema": "b10-original-audio-archive/1",
+  "unchanged_originals": true,
+  "legacy_cli_reexecution_complete": false,
+  "note": "Original editing inputs retained; preserve current V18 AAC for replay. Legacy commands have historical sibling dependencies. These 17s stems are not separately approved new 16s mixes.",
+  "files": [
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/music.wav",
+      "sha256": "9142fef5db3f47e614793f6dae62ebae49c8b10efd672ba3e6e782118fba0578",
+      "bytes": 4896102,
+      "original": "historical-project/outputs/two-room-inspiring-v15/audio/music.wav"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+      "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab",
+      "bytes": 4896102,
+      "original": "historical-project/outputs/two-room-inspiring-v15/audio/effects.wav"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/ambience.wav",
+      "sha256": "cfe9328da32c5dc24ea3b3aaffb6249d3748b408bed68535a763a5bb6dc0d8d0",
+      "bytes": 4896102,
+      "original": "historical-project/outputs/two-room-inspiring-v15/audio/ambience.wav"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/work/v16-build/mix.wav",
+      "sha256": "17ed205006f46d6ca042ab04419855173ac68615ce73d551486515b0c520239e",
+      "bytes": 4608102,
+      "original": "historical-project/work/v16-build/mix.wav"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-cut-v16/trim_at_16.py",
+      "sha256": "c04a872558d9d8b6adc4c859df4a691784943492f09d875e32da23126d3a220d",
+      "bytes": 2466,
+      "original": "historical-project/outputs/two-room-cut-v16/trim_at_16.py"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-audio-v14/make_audio.py",
+      "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5",
+      "bytes": 13844,
+      "original": "historical-project/outputs/two-room-audio-v14/make_audio.py"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-audio-v14/audio-cues.json",
+      "sha256": "028a4c419fe3ed17743e2e02d8e073a1125768ebcda556f5b21c81a8841f1483",
+      "bytes": 9467,
+      "original": "historical-project/outputs/two-room-audio-v14/audio-cues.json"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-audio-v14/audio-sources.json",
+      "sha256": "016941ab49b6d9924806ab1a9c7ee1aed1c7e5655f704c2e904a970ca703faec",
+      "bytes": 1472,
+      "original": "historical-project/outputs/two-room-audio-v14/audio-sources.json"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-audio-v14/audio-contract.json",
+      "sha256": "9f1b2f56d0a6de033b807a65c8e8d41455fcbb3d881ce2429c7ef2afd1cfaf79",
+      "bytes": 866,
+      "original": "historical-project/outputs/two-room-audio-v14/audio-contract.json"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/finish_video.py",
+      "sha256": "0590fcdd4dc4436d9c02b776f841d5378ae99db9079be598d220ce01e09e18b5",
+      "bytes": 3563,
+      "original": "historical-project/outputs/two-room-inspiring-v15/finish_video.py"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio_base_v14.py",
+      "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5",
+      "bytes": 13844,
+      "original": "historical-project/outputs/two-room-inspiring-v15/audio_base_v14.py"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio-cues.json",
+      "sha256": "085541a55ad0fcc5aee3d3539b9e3cd2d1bf8a9964fcdec43b5247873d00a0a2",
+      "bytes": 9584,
+      "original": "historical-project/outputs/two-room-inspiring-v15/audio-cues.json"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio-sources.json",
+      "sha256": "671ecb0a3aa211f3779f83675d3cf3cb981026f348b3fa251c1bf199f81a0bdb",
+      "bytes": 1783,
+      "original": "historical-project/outputs/two-room-inspiring-v15/audio-sources.json"
+    },
+    {
+      "file": "dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio-contract.json",
+      "sha256": "0c55fba599d83a0e840eda8cc74c77c6e1f1c3c57d24a0814e9a5619f5d7cfa4",
+      "bytes": 899,
+      "original": "historical-project/outputs/two-room-inspiring-v15/audio-contract.json"
+    }
+  ]
+}

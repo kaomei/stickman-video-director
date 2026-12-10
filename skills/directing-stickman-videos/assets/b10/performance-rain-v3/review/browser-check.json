@@ -1,0 +1,18 @@
+{
+  "url": "http://127.0.0.1:8495/?revision=rain-walk-v3#01-rain",
+  "errors": [],
+  "failed_assets": [],
+  "scope": "Correct new asset, complete muted playback and desktop/mobile layout; no sensory acceptance",
+  "media": {
+    "src": "http://127.0.0.1:8495/walk-v3/01-rain/preview.mp4",
+    "width": 1080,
+    "height": 1920,
+    "duration": 10,
+    "error": null,
+    "ended": true,
+    "muted": true
+  },
+  "desktop_no_horizontal_overflow": true,
+  "mobile_no_horizontal_overflow": true,
+  "verdict": "functional_pass"
+}

@@ -26,7 +26,7 @@ assert "**every B style**" in common and "A does not inherit it" in common
 
 # Protect the explicit quality subjects and the non-shortcut boundaries.
 for heading in (
-    "Plan from meaning and actual narration",
+    "Plan from meaning and the selected timeline",
     "First 30 seconds: picture, sound and copy together",
     "Meaningful motion, not filler",
     "Clear screenshots and content-matched graphics",

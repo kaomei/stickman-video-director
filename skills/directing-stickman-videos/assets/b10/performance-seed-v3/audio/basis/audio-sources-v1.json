@@ -1,0 +1,117 @@
+{
+  "project_title": "先种下，再等待",
+  "version": "original-local-audio-v1",
+  "created_date": "2026-11-15",
+  "voice_over": false,
+  "external_generation": false,
+  "uploads": false,
+  "third_party_recordings_used": false,
+  "external_network_used": false,
+  "synthesis_software": [
+    "Python",
+    "NumPy",
+    "SciPy"
+  ],
+  "synthesis_source": {
+    "path": "source/make_audio.py",
+    "sha256": "6e03fd6b5052080293a229805f5f3bf3e21f3a0b3e788f25be278558b4bfd372",
+    "deterministic_seed": 202611150918
+  },
+  "timeline": {
+    "path": "timeline.json",
+    "sha256": "72da91ed492f2184be2490dddc6fc8db60a824c67a86151d2c7684d076948792"
+  },
+  "score": {
+    "type": "new original procedural composition",
+    "tempo_bpm": 80,
+    "key": "D major with Gmaj7 opening; suspended dominant; D(add9) resolution",
+    "harmony": [
+      "Gmaj7",
+      "D/F#",
+      "Em7",
+      "Asus(add9)",
+      "Gmaj7",
+      "D(add9)"
+    ],
+    "instruments": [
+      "warm damped modal piano",
+      "soft harmonic plucked strings",
+      "round sine bass"
+    ],
+    "melody": "authored MIDI notes and onset times in audio/cue-manifest.json",
+    "external_melody_or_score_copied": false
+  },
+  "foley": {
+    "type": "original filtered-noise and resonant-mode synthesis",
+    "materials": [
+      "paper seed packet",
+      "small dry seed",
+      "soft soil",
+      "painted thin-metal watering can",
+      "wooden bench",
+      "fine water stream"
+    ],
+    "timing": "derived directly from timeline.json contacts",
+    "no_caption_clicks": true
+  },
+  "ambience": {
+    "type": "original procedural outdoor air and quiet bird-like chirps",
+    "perspective": "small open balcony; distant birds; no voice or traffic"
+  },
+  "rights": {
+    "third_party_audio_license_required": false,
+    "required_external_attribution": [],
+    "basis": "Every waveform and the composition are newly synthesized in this project; no downloaded or bundled sound recording is used.",
+    "limitation": "This is source provenance, not a Content ID or copyright-clearance guarantee. No platform clearance is claimed."
+  },
+  "measurement_path": "audio/measurements.json",
+  "cue_path": "audio/cue-manifest.json",
+  "final_listening": "not_checked",
+  "files": {
+    "ambience.wav": {
+      "sha256": "cd65d278ea7aed7091122c00395809d0c50fe8b4cc840766876e1cb0304fa84d",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -31.18427276611328
+    },
+    "effects.wav": {
+      "sha256": "558086cec3f3409243c3f3f162bc6d4313f927321f1493365cdd9ba5fa958c08",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -7.839133262634277
+    },
+    "mix-premaster.wav": {
+      "sha256": "553a2a3c46e2bea8b79d68e248f820aee2d702dbcedc6eca8f75d6a2170fd269",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -14.013906478881836
+    },
+    "mix.wav": {
+      "sha256": "7794c969b4efffb0f5e80bf6b0f208084f0ff68f57b554413afa5a6bb22b3920",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -2.83390736579895
+    },
+    "music.wav": {
+      "sha256": "4cddd017b5f58bf5a51a021029ac1aff0a2f1a881b3253d490627710804e3805",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -2.8879170417785645
+    }
+  }
+}

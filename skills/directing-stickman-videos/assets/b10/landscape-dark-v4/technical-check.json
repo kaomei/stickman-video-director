@@ -1,0 +1,38 @@
+{
+  "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+  "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+  "width": 1920,
+  "height": 1080,
+  "fps": "60/1",
+  "frames": 960,
+  "duration": 16.0,
+  "full_decode": "pass",
+  "aac_payload_unchanged": true,
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "user_approval": "approved_visual_sample_replacement",
+  "encoded_listening": "not_checked",
+  "full_normal_speed_visual_review": "not_checked",
+  "encoded_frame_times": [
+    0.7,
+    6.6,
+    7.15,
+    7.6,
+    8.15,
+    8.7,
+    9.2,
+    12.3,
+    15.6
+  ],
+  "composition": "Larger window, night-to-dawn-to-rising-sun transition aligned with morning HUD; character/actions/captions and original AAC retained.",
+  "warm_sample_unchanged": true,
+  "browser_ui_playback": {
+    "duration": 16,
+    "ended": true,
+    "playbackRate": 1,
+    "readyState": 4,
+    "error": null,
+    "scope": "normal-speed playback reached end; beginning and end observed, detailed transition inspected from encoded frames; not a full listening signoff"
+  },
+  "user_acceptance_evidence": "review/user-acceptance.json"
+}

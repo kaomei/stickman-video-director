@@ -1,0 +1,222 @@
+{
+  "reviewed_at": "2026-11-15T03:41:01.867017+00:00",
+  "source_mp4": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+  "source_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+  "scope": "Observed actual decoded frame samples and seven adjacent native join frames. Not a full1x visual review or final-audio listening pass.",
+  "frames": [
+    {
+      "frame": 747,
+      "time_s": 12.45,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-747-12.4500s.png"
+    },
+    {
+      "frame": 748,
+      "time_s": 12.466666666666667,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-748-12.4667s.png"
+    },
+    {
+      "frame": 749,
+      "time_s": 12.483333333333333,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-749-12.4833s.png"
+    },
+    {
+      "frame": 750,
+      "time_s": 12.5,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-750-12.5000s.png"
+    },
+    {
+      "frame": 751,
+      "time_s": 12.516666666666667,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-751-12.5167s.png"
+    },
+    {
+      "frame": 752,
+      "time_s": 12.533333333333333,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-752-12.5333s.png"
+    },
+    {
+      "frame": 753,
+      "time_s": 12.55,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-753-12.5500s.png"
+    },
+    {
+      "frame": 822,
+      "time_s": 13.7,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-822-13.7000s.png"
+    },
+    {
+      "frame": 834,
+      "time_s": 13.9,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-834-13.9000s.png"
+    },
+    {
+      "frame": 852,
+      "time_s": 14.2,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-852-14.2000s.png"
+    },
+    {
+      "frame": 870,
+      "time_s": 14.5,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-870-14.5000s.png"
+    },
+    {
+      "frame": 930,
+      "time_s": 15.5,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-930-15.5000s.png"
+    },
+    {
+      "frame": 959,
+      "time_s": 15.983333333333333,
+      "path": "historical-project/work/b10-final-review-20261115/dark/revision/frame-959-15.9833s.png"
+    }
+  ],
+  "observations": [
+    {
+      "interval_s": [
+        13.7,
+        13.9
+      ],
+      "finding": "At13.70s the old HUD remains in its exit phase and no closing text is shown; at13.90s HUD is cleared and closing fade has not yet become visible, consistent with its start. No duplicate old three-line text is visible."
+    },
+    {
+      "interval_s": [
+        14.2,
+        15.983333
+      ],
+      "finding": "All four examined frames show exactly two complete semantic lines: A better tomorrow begins / with one small choice tonight. First line plus with are white; one small choice tonight. is gold. No missing characters, awkward phrase split, cropping or third line is visible. Caption is in the sky and does not cover the character."
+    },
+    {
+      "interval_s": [
+        12.45,
+        12.55
+      ],
+      "finding": "Seven consecutive native frames747–753 span the copy-prefix/reencoded-tail join. Character head, phone/hand relation, roof/shelf/wall edges and framing progress continuously in these samples. No sudden camera offset, joint flip, brightness step or duplicated pose jump is apparent from the strip. Normal-speed smoothness remains unchecked."
+    },
+    {
+      "interval_s": [
+        15.983333,
+        16.0
+      ],
+      "finding": "Native frame959 retains the complete caption and scene; no black last frame or partially cut word."
+    }
+  ],
+  "encoded_glyph_measurement": {
+    "method": "Threshold white/gold high-luminance glyph interiors in encoded raster y300..559. Bounding boxes exclude low-opacity shadow/bloom and are measured pixel bounds, not source-font estimates. No reference-based minimum margin threshold is imposed. Within a line, small vertical gaps for descenders are merged; row islands are not counted as separate text lines.",
+    "frames": [
+      {
+        "frame": 852,
+        "time_s": 14.2,
+        "visible_high_luminance_text_line_count": 2,
+        "glyph_boxes": [
+          {
+            "bbox_xyxy": [
+              175,
+              370,
+              906,
+              426
+            ],
+            "left_margin_px": 175,
+            "right_margin_px": 174
+          },
+          {
+            "bbox_xyxy": [
+              103,
+              450,
+              958,
+              508
+            ],
+            "left_margin_px": 103,
+            "right_margin_px": 122
+          }
+        ]
+      },
+      {
+        "frame": 870,
+        "time_s": 14.5,
+        "visible_high_luminance_text_line_count": 2,
+        "glyph_boxes": [
+          {
+            "bbox_xyxy": [
+              175,
+              365,
+              906,
+              421
+            ],
+            "left_margin_px": 175,
+            "right_margin_px": 174
+          },
+          {
+            "bbox_xyxy": [
+              103,
+              446,
+              958,
+              504
+            ],
+            "left_margin_px": 103,
+            "right_margin_px": 122
+          }
+        ]
+      },
+      {
+        "frame": 930,
+        "time_s": 15.5,
+        "visible_high_luminance_text_line_count": 2,
+        "glyph_boxes": [
+          {
+            "bbox_xyxy": [
+              175,
+              365,
+              906,
+              421
+            ],
+            "left_margin_px": 175,
+            "right_margin_px": 174
+          },
+          {
+            "bbox_xyxy": [
+              103,
+              446,
+              958,
+              504
+            ],
+            "left_margin_px": 103,
+            "right_margin_px": 122
+          }
+        ]
+      },
+      {
+        "frame": 959,
+        "time_s": 15.983333333333333,
+        "visible_high_luminance_text_line_count": 2,
+        "glyph_boxes": [
+          {
+            "bbox_xyxy": [
+              175,
+              365,
+              906,
+              421
+            ],
+            "left_margin_px": 175,
+            "right_margin_px": 174
+          },
+          {
+            "bbox_xyxy": [
+              103,
+              446,
+              958,
+              504
+            ],
+            "left_margin_px": 103,
+            "right_margin_px": 122
+          }
+        ]
+      }
+    ]
+  },
+  "local_caption_correction_verdict": "confirmed_corrected_in_examined_encoded_frames",
+  "full_caption_gate": "not_checked_actual1x_motion_and_all_events",
+  "full_encoded_continuous_review": "not_checked_full1x",
+  "audio_verdict": "not_checked_not_listened",
+  "verification_note": "Root revision-verification.json reports960frames,16s, unchanged decoded prefix750frames and identicalAAC; those technical preservation checks were not duplicated as part of this visual check.",
+  "candidate_packet_changed_by_this_reviewer": false
+}

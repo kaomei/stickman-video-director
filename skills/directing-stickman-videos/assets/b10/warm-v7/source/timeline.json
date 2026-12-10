@@ -1,0 +1,327 @@
+{
+  "title": "Just one more.",
+  "duration_seconds": 16,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "basis": "Observed local reference contact sheets: early short captions; clock/data change with actions; consequences precede closing maxim. New story uses dinner instead of comparison bedrooms.",
+  "character": "V3 soft-white material and V2 seated proportions; fixed pelvis/feet, two-segment arms",
+  "environment_base": "historical-project/outputs/warm-dinner-test-v4",
+  "language": "English on-screen text, continuing the reference and current scene; no narration",
+  "audio": "No voice-over. Original music, synchronized Foley, low room ambience; all local synthesis.",
+  "beats": [
+    {
+      "start": 0,
+      "end": 2,
+      "name": "Cold open",
+      "visual": "Already looking at phone while hot dinner steams; phone feed moves and a free hand begins scrolling",
+      "text": "Just one more.",
+      "motion_events": [
+        "small head notice",
+        "phone screen scroll"
+      ],
+      "reason": "Immediate conflict between endless feed and waiting meal"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "name": "One rule",
+      "visual": "Warmth indicator and clock establish that dinner cools as time passes; gaze briefly shifts toward soup then back",
+      "text": "Dinner won't wait.",
+      "motion_events": [
+        "warmth gauge active",
+        "clock 19:00"
+      ],
+      "reason": "Readable physical stakes on mute"
+    },
+    {
+      "start": 4,
+      "end": 9.35,
+      "name": "Escalate three times",
+      "visual": "Three swipes at 4.10,5.85,7.60; clock advances 19:05,19:20,19:45; steam fades as warmth drains",
+      "text": [
+        "And one more.",
+        "And another.",
+        "Now dinner is cold."
+      ],
+      "motion_events": [
+        "thumb/finger scroll",
+        "screen content follows finger",
+        "clock accelerates per swipe",
+        "warmth drains",
+        "steam gradually disappears"
+      ],
+      "reason": "Each repeated action has a larger visible cost",
+      "text_note": "Cold caption begins only after temperature has fallen to room temperature, not before the third swipe."
+    },
+    {
+      "start": 9.35,
+      "end": 12.8,
+      "name": "Pattern break",
+      "visual": "Free hand touches bowl; short still reaction, then decisively turns phone face down and takes bowl with both hands",
+      "text": "The next one can wait.",
+      "motion_events": [
+        "touch bowl and notice",
+        "phone turn and landing",
+        "release only after table contact",
+        "two-handed bowl contact"
+      ],
+      "reason": "Character chooses to stop the loop; no unrelated twist"
+    },
+    {
+      "start": 12.8,
+      "end": 16,
+      "name": "Closing beat",
+      "visual": "Bowl lifts into hands, phone remains face down; restrained quote fades over the visible room in final .5 second",
+      "text": [
+        "The feed can wait.",
+        "Your life can't."
+      ],
+      "motion_events": [
+        "settled pose",
+        "text fades only; no black tail"
+      ],
+      "reason": "Related takeaway with about three seconds to read"
+    }
+  ],
+  "caption_events": [
+    {
+      "start": 0,
+      "end": 2.0,
+      "lines": [
+        [
+          "Just ",
+          "one more."
+        ]
+      ],
+      "emphasis": "one more.",
+      "color": "gold"
+    },
+    {
+      "start": 2.0,
+      "end": 3.8,
+      "lines": [
+        [
+          "Dinner ",
+          "won't wait."
+        ]
+      ],
+      "emphasis": "won't wait.",
+      "color": "gold"
+    },
+    {
+      "start": 3.8,
+      "end": 5.55,
+      "lines": [
+        [
+          "And ",
+          "one more."
+        ]
+      ],
+      "emphasis": "one more.",
+      "color": "gold"
+    },
+    {
+      "start": 5.55,
+      "end": 8.0,
+      "lines": [
+        [
+          "And ",
+          "another."
+        ]
+      ],
+      "emphasis": "another.",
+      "color": "gold"
+    },
+    {
+      "start": 8.0,
+      "end": 9.8,
+      "lines": [
+        [
+          "Now dinner is ",
+          "cold."
+        ]
+      ],
+      "emphasis": "cold.",
+      "color": "red"
+    },
+    {
+      "start": 9.8,
+      "end": 12.8,
+      "lines": [
+        [
+          "The next one",
+          ""
+        ],
+        [
+          "can ",
+          "wait."
+        ]
+      ],
+      "emphasis": "wait.",
+      "color": "green"
+    },
+    {
+      "start": 12.8,
+      "end": 16,
+      "lines": [
+        [
+          "The feed can wait.",
+          ""
+        ],
+        [
+          "Your life ",
+          "can't."
+        ]
+      ],
+      "emphasis": "can't.",
+      "color": "gold"
+    }
+  ],
+  "swipe_events": [
+    {
+      "start": 0.5,
+      "end": 0.94,
+      "kind": "opening small feed move",
+      "target_minutes": 0,
+      "temperature_c": 72
+    },
+    {
+      "start": 4.1,
+      "end": 4.62,
+      "kind": "escalation 1",
+      "target_minutes": 5,
+      "temperature_c": 58
+    },
+    {
+      "start": 5.85,
+      "end": 6.43,
+      "kind": "escalation 2",
+      "target_minutes": 20,
+      "temperature_c": 38
+    },
+    {
+      "start": 7.6,
+      "end": 8.2,
+      "kind": "escalation 3",
+      "target_minutes": 45,
+      "temperature_c": 21
+    }
+  ],
+  "closing_fade": {
+    "start": 15.5,
+    "end": 16,
+    "scope": "caption and data overlays only; room stays visible"
+  },
+  "hook_candidates": [
+    {
+      "text": "Just one more.",
+      "mechanism": "recognizable excuse plus visibly steaming meal",
+      "fit": "Strong; instantly enacted by the first swipe; selected"
+    },
+    {
+      "text": "Dinner won't wait.",
+      "mechanism": "physical time cost",
+      "fit": "Clear rule; use as second caption"
+    },
+    {
+      "text": "Your food is getting cold.",
+      "mechanism": "immediate stakes",
+      "fit": "Prematurely reveals result; hold for payoff"
+    },
+    {
+      "text": "How long is one more?",
+      "mechanism": "time gap",
+      "fit": "Usable but slower to read"
+    },
+    {
+      "text": "Still scrolling?",
+      "mechanism": "direct recognition",
+      "fit": "Too generic; not selected"
+    }
+  ],
+  "checks": [
+    "Captions split by meaning, not word count; full phrases remain intact",
+    "Each of three escalation swipes causes a screen, clock and warmth change",
+    "Phone hand stays on shared grip until contact, then releases",
+    "Bowl is cold after escalation; steam never returns",
+    "Seated torso and arms retain fixed lengths; feet planted",
+    "16 seconds, uniform 60fps; no black tail",
+    "No narration; 48kHz stereo music/effects/ambience are separate and aligned",
+    "Foley onset and motion overlays use the same sync_cues",
+    "No full-screen flashes or camera shake; restrained local motion accents"
+  ],
+  "revision": "V6: sound and image rhythm, preserving V5 narrative, set, material and contact sequence",
+  "sync_cues": {
+    "swipes": [
+      {
+        "start": 0.5,
+        "end": 0.94,
+        "kind": "opening small feed move",
+        "target_minutes": 0,
+        "temperature_c": 72,
+        "accent": 0.72
+      },
+      {
+        "start": 4.1,
+        "end": 4.62,
+        "kind": "escalation 1",
+        "target_minutes": 5,
+        "temperature_c": 58,
+        "accent": 4.36
+      },
+      {
+        "start": 5.85,
+        "end": 6.43,
+        "kind": "escalation 2",
+        "target_minutes": 20,
+        "temperature_c": 38,
+        "accent": 6.14
+      },
+      {
+        "start": 7.6,
+        "end": 8.2,
+        "kind": "escalation 3",
+        "target_minutes": 45,
+        "temperature_c": 21,
+        "accent": 7.9
+      }
+    ],
+    "notice": {
+      "start": 8.6,
+      "contact": 8.87,
+      "end": 9.6
+    },
+    "phone": {
+      "start": 9.6,
+      "contact": 10.24,
+      "released": 10.5
+    },
+    "bowl": {
+      "contact": 11.18,
+      "lift": 11.38,
+      "settled": 12.28
+    },
+    "caption_hits": [
+      0,
+      2.0,
+      3.8,
+      5.55,
+      8.0,
+      9.8,
+      12.8
+    ],
+    "music": {
+      "bpm": 137.14285714285714,
+      "bar_seconds": 1.75,
+      "first_bar": 0.6,
+      "rhythm_drop": 8.2,
+      "return": 10.6,
+      "resolve": 12.8,
+      "fade_start": 15.35,
+      "end": 16
+    }
+  }
+}

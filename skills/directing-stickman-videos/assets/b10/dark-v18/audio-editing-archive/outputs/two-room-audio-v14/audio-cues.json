@@ -1,0 +1,308 @@
+{
+  "duration_seconds": 16.2,
+  "sample_rate": 48000,
+  "samples": 777600,
+  "picture": "historical-project/outputs/two-room-smooth-v13/one-more-video-9x16-v13.mp4",
+  "score": {
+    "bpm": 120,
+    "key": "G major",
+    "bars": 8,
+    "composition": "Original"
+  },
+  "cues": [
+    {
+      "start": 0,
+      "end": 16.2,
+      "name": "background music",
+      "material_or_source": "Original 120 BPM G-major muted keys, wood plucks, bass and brushes",
+      "priority": "background",
+      "sync": "rhythmic",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 0,
+      "end": 16.2,
+      "name": "bedroom room tone",
+      "material_or_source": "Low filtered indoor air, no recorded location samples",
+      "priority": "background",
+      "sync": "background",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 0.12,
+      "end": 0.205,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 0.64,
+      "end": 0.734,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 1.0,
+      "end": 1.31,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 1.6,
+      "end": 2.15,
+      "name": "charging connector and confirmation",
+      "material_or_source": "Dry plastic click and original soft two-note UI tone",
+      "priority": "foreground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 1.8,
+      "end": 2.17,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 2.67,
+      "end": 2.773,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 3.12,
+      "end": 3.205,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 3.4,
+      "end": 3.88,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 4.15,
+      "end": 4.244,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 4.65,
+      "end": 4.753,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 5.15,
+      "end": 5.69,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 5.35,
+      "end": 5.435,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 5.85,
+      "end": 5.944,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 6.36,
+      "end": 6.463,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 6.82,
+      "end": 6.905,
+      "name": "finger swipe",
+      "material_or_source": "Close soft fingertip friction on glass",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 6.98,
+      "end": 7.53,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 7.64,
+      "end": 7.96,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 7.74,
+      "end": 8.0,
+      "name": "phone lands on quilt",
+      "material_or_source": "Small padded low thud, cotton compression",
+      "priority": "foreground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 8.06,
+      "end": 8.12,
+      "name": "screen turns off",
+      "material_or_source": "Quiet editorial dry tick",
+      "priority": "background",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 9.1,
+      "end": 11.15,
+      "name": "incoming phone call",
+      "material_or_source": "Original four-note mobile ringtone and muffled 8 Hz vibration on quilt",
+      "priority": "foreground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 10.0,
+      "end": 10.64,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 10.62,
+      "end": 11.06,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 11.15,
+      "end": 11.63,
+      "name": "missed-call notification",
+      "material_or_source": "Soft descending two-note UI motif",
+      "priority": "foreground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 11.18,
+      "end": 11.3,
+      "name": "hand touches phone",
+      "material_or_source": "Soft skin and fabric contact",
+      "priority": "midground",
+      "sync": "frame-locked",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 11.23,
+      "end": 11.58,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    },
+    {
+      "start": 12.16,
+      "end": 12.61,
+      "name": "quilt and clothing rustle",
+      "material_or_source": "Soft cotton, close perspective",
+      "priority": "background",
+      "sync": "loose sync",
+      "provenance": "Original local procedural synthesis"
+    }
+  ],
+  "mastering": {
+    "type": "Linear gain, no limiter",
+    "gain_db": 9.25,
+    "premaster_measurement": {
+      "input_i": "-25.25",
+      "input_tp": "-13.83",
+      "input_lra": "4.80",
+      "input_thresh": "-36.20",
+      "output_i": "-16.41",
+      "output_tp": "-5.34",
+      "output_lra": "4.30",
+      "output_thresh": "-27.13",
+      "normalization_type": "dynamic",
+      "target_offset": "0.41"
+    },
+    "master_measurement": {
+      "input_i": "-16.00",
+      "input_tp": "-4.58",
+      "input_lra": "4.80",
+      "input_thresh": "-26.95",
+      "output_i": "-16.41",
+      "output_tp": "-5.34",
+      "output_lra": "4.30",
+      "output_thresh": "-27.13",
+      "normalization_type": "dynamic",
+      "target_offset": "0.41"
+    },
+    "encoded_measurement": {
+      "input_i": "-16.01",
+      "input_tp": "-4.58",
+      "input_lra": "4.80",
+      "input_thresh": "-26.96",
+      "output_i": "-16.40",
+      "output_tp": "-5.34",
+      "output_lra": "4.30",
+      "output_thresh": "-27.12",
+      "normalization_type": "dynamic",
+      "target_offset": "0.40"
+    }
+  },
+  "provenance": "All musical notes, rhythms, noise textures and effects synthesized locally by this script. No sampled third-party recordings, branded tones or copied reference melody.",
+  "stems": "Post-gain stems sum to master, within 24-bit dither/quantization noise."
+}

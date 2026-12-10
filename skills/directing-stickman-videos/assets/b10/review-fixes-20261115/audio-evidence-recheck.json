@@ -1,0 +1,620 @@
+{
+  "schema": "b10-audio-targeted-recheck/1",
+  "checked_at": "2026-11-15T07:00:59.055484+00:00",
+  "scope": "Reuse existing actual-final-AAC measurements and timing audits; current byte fingerprint checks only.",
+  "audio_contract": {
+    "context": "Local B10 16-second social-video reference previews; no publication.",
+    "foreground_hierarchy": "No narration. Preserve approved music, story Foley and room tone; warm phone landing is a planned foreground turn.",
+    "deliverable": "Audit reports only; original final MP4, AAC, masters and stems remain untouched.",
+    "target_spec": "Existing project heuristic, not a new platform LUFS requirement; retained measurements are reused.",
+    "monitoring": "No direct acoustic/phone/headphone listening performed; no playback-as-listening claim.",
+    "source_risk": "Relative level, timbre, perceptual masking, hidden contacts and soft-contact onset require actual listening/visible contact evidence."
+  },
+  "source_evidence": [
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-measurements.json",
+      "sha256": "83a4b41f465b3028c4d6a6065c0be6d94bbae330037bb62f1114a1fa8cc73de9"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/warm-sync-audit.json",
+      "sha256": "fca75b92fc94927d6d2ec69f7a23e1419bc89c4faedbc747ad0acdf5fcd31551"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/dark-sync-audit.json",
+      "sha256": "275a30fc0b74ce56bc8e48b08bed5a4e6bca85cbb291f674f371fed1af00eaea"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.json",
+      "sha256": "55881ec1d978b93d479c7dea89599abd171e10c3ecb19a2da141572309ceb013"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/warm-model-audio-analysis.json",
+      "sha256": "d753d4f6dd2c8730728c2408968f9e399f2ae4fc0bdfe9cd4cf0b840ebf7f1f6"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/dark-model-audio-analysis.json",
+      "sha256": "02d3e1978a49dac7d0f48c61805fa1a9895f593919aa85b153997fab5b4890fc"
+    }
+  ],
+  "fingerprint_bindings": [
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/music.wav",
+      "exists": true,
+      "actual_sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+      "claims": [
+        {
+          "scope": "warm-sync-audit.source_files",
+          "expected_sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+      "exists": true,
+      "actual_sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+      "claims": [
+        {
+          "scope": "warm-sync-audit.source_files",
+          "expected_sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/ambience.wav",
+      "exists": true,
+      "actual_sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+      "claims": [
+        {
+          "scope": "warm-sync-audit.source_files",
+          "expected_sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/mix-unmastered.wav",
+      "exists": true,
+      "actual_sha256": "fd633dcf46b87635d776d7b1f1095d9bc9361c2fa1759ece54c8f66269ed37f8",
+      "claims": [
+        {
+          "scope": "warm-sync-audit.additional_sources",
+          "expected_sha256": "fd633dcf46b87635d776d7b1f1095d9bc9361c2fa1759ece54c8f66269ed37f8",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio.wav",
+      "exists": true,
+      "actual_sha256": "cad681466748591a2cb6be3783644ad74638be3dfa72eb815bb2c74f9b5aea59",
+      "claims": [
+        {
+          "scope": "warm-sync-audit.additional_sources",
+          "expected_sha256": "cad681466748591a2cb6be3783644ad74638be3dfa72eb815bb2c74f9b5aea59",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+      "exists": true,
+      "actual_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "claims": [
+        {
+          "scope": "warm-sync-audit.current_media",
+          "expected_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "matches": true
+        },
+        {
+          "scope": "retained_final_aac_measurements",
+          "expected_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/reference.mp4",
+      "exists": true,
+      "actual_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+      "claims": [
+        {
+          "scope": "warm-sync-audit.current_media",
+          "expected_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+          "matches": true
+        },
+        {
+          "scope": "retained_final_aac_measurements",
+          "expected_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/reference.mp4",
+      "exists": true,
+      "actual_sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.files",
+          "expected_sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+          "matches": true
+        },
+        {
+          "scope": "retained_final_aac_measurements",
+          "expected_sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+      "exists": true,
+      "actual_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.files",
+          "expected_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+          "matches": true
+        },
+        {
+          "scope": "retained_final_aac_measurements",
+          "expected_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+      "exists": true,
+      "actual_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.files",
+          "expected_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/music.wav",
+      "exists": true,
+      "actual_sha256": "9142fef5db3f47e614793f6dae62ebae49c8b10efd672ba3e6e782118fba0578",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "9142fef5db3f47e614793f6dae62ebae49c8b10efd672ba3e6e782118fba0578",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+      "exists": true,
+      "actual_sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/ambience.wav",
+      "exists": true,
+      "actual_sha256": "cfe9328da32c5dc24ea3b3aaffb6249d3748b408bed68535a763a5bb6dc0d8d0",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "cfe9328da32c5dc24ea3b3aaffb6249d3748b408bed68535a763a5bb6dc0d8d0",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/work/v16-build/mix.wav",
+      "exists": true,
+      "actual_sha256": "17ed205006f46d6ca042ab04419855173ac68615ce73d551486515b0c520239e",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "17ed205006f46d6ca042ab04419855173ac68615ce73d551486515b0c520239e",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio-cues.json",
+      "exists": true,
+      "actual_sha256": "085541a55ad0fcc5aee3d3539b9e3cd2d1bf8a9964fcdec43b5247873d00a0a2",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "085541a55ad0fcc5aee3d3539b9e3cd2d1bf8a9964fcdec43b5247873d00a0a2",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio-sources.json",
+      "exists": true,
+      "actual_sha256": "671ecb0a3aa211f3779f83675d3cf3cb981026f348b3fa251c1bf199f81a0bdb",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "671ecb0a3aa211f3779f83675d3cf3cb981026f348b3fa251c1bf199f81a0bdb",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/finish_video.py",
+      "exists": true,
+      "actual_sha256": "0590fcdd4dc4436d9c02b776f841d5378ae99db9079be598d220ce01e09e18b5",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "0590fcdd4dc4436d9c02b776f841d5378ae99db9079be598d220ce01e09e18b5",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-cut-v16/trim_at_16.py",
+      "exists": true,
+      "actual_sha256": "c04a872558d9d8b6adc4c859df4a691784943492f09d875e32da23126d3a220d",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "c04a872558d9d8b6adc4c859df4a691784943492f09d875e32da23126d3a220d",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-audio-v14/make_audio.py",
+      "exists": true,
+      "actual_sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/source/animation/timeline.json",
+      "exists": true,
+      "actual_sha256": "cff66103ea86480e6790b7cdc3346c8b605a928a0e72a3351c5e0729a66503b2",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "cff66103ea86480e6790b7cdc3346c8b605a928a0e72a3351c5e0729a66503b2",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/source/README.md",
+      "exists": true,
+      "actual_sha256": "4bba591db1ec9e4b06b638ba7ad09223f9cdc611da11d24c2acda1933d301eba",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "4bba591db1ec9e4b06b638ba7ad09223f9cdc611da11d24c2acda1933d301eba",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/timeline.json",
+      "exists": true,
+      "actual_sha256": "b4dd6d1256386c02fc90dd48c3916881f56b8f67243f090f9a52d77446f26ac9",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "b4dd6d1256386c02fc90dd48c3916881f56b8f67243f090f9a52d77446f26ac9",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/README.md",
+      "exists": true,
+      "actual_sha256": "8a5dff70f195f5d0168e74bd08a118ec77ffe2c2568463e9bfa9c3e029ef6d99",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.inputs",
+          "expected_sha256": "8a5dff70f195f5d0168e74bd08a118ec77ffe2c2568463e9bfa9c3e029ef6d99",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/measurements.json",
+      "exists": true,
+      "actual_sha256": "18ac3d5123450bddf620b62c48475638cac5d83b551c9ac4b9b3e3b93f620287",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "18ac3d5123450bddf620b62c48475638cac5d83b551c9ac4b9b3e3b93f620287",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/frame-manifest.json",
+      "exists": true,
+      "actual_sha256": "2eb9ba10cb85299791944b23a79176a1eb8a8cd44e183059de95c591881b6322",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "2eb9ba10cb85299791944b23a79176a1eb8a8cd44e183059de95c591881b6322",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/event-energy.png",
+      "exists": true,
+      "actual_sha256": "6c25973446aadee04e6cc45f9c5d3f4b660bd2dc81301752316b8f8473d2e599",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "6c25973446aadee04e6cc45f9c5d3f4b660bd2dc81301752316b8f8473d2e599",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-incoming-board.jpg",
+      "exists": true,
+      "actual_sha256": "0e59cd778bb3b0731dedc97ede377c0eb3ac4efc45ae84be42935d9d3b59402c",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "0e59cd778bb3b0731dedc97ede377c0eb3ac4efc45ae84be42935d9d3b59402c",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-missed-board.jpg",
+      "exists": true,
+      "actual_sha256": "e76cc4acffbba6e1fc80851f9988f51dd8d7b782e52e419f63b4198ac5ccfa03",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "e76cc4acffbba6e1fc80851f9988f51dd8d7b782e52e419f63b4198ac5ccfa03",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-screen-off-board.jpg",
+      "exists": true,
+      "actual_sha256": "fb4c6ece5ce4aac5d911c2e8546c49fdffd5636aa70d74e73b9efb08b9661893",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "fb4c6ece5ce4aac5d911c2e8546c49fdffd5636aa70d74e73b9efb08b9661893",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-incoming-board.jpg",
+      "exists": true,
+      "actual_sha256": "4a4a21f59cdd17e93d1b5bf9b14e033f36f18bef9f178645b0a84110aa775960",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "4a4a21f59cdd17e93d1b5bf9b14e033f36f18bef9f178645b0a84110aa775960",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-missed-board.jpg",
+      "exists": true,
+      "actual_sha256": "389a70ef0835c0bb6c7f630807122b9578f4f41ac68e5c57710bd450f87b2de6",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "389a70ef0835c0bb6c7f630807122b9578f4f41ac68e5c57710bd450f87b2de6",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-screen-off-board.jpg",
+      "exists": true,
+      "actual_sha256": "b59d08f1d7d42430e78c5e923b5833622599ffcd78bd1430fa77aa2b8231daef",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "b59d08f1d7d42430e78c5e923b5833622599ffcd78bd1430fa77aa2b8231daef",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/plug-consecutive-board.jpg",
+      "exists": true,
+      "actual_sha256": "695b3130efbb1ea2cbf7e24c6ed0d40daf6c8a685510521f3f353d4f9bfbd0c0",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "695b3130efbb1ea2cbf7e24c6ed0d40daf6c8a685510521f3f353d4f9bfbd0c0",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/drop-consecutive-board.jpg",
+      "exists": true,
+      "actual_sha256": "ca9e89876b95ac2cab498f407cc285cfdcd12f09ff346180f3b073a5bf619cdd",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "ca9e89876b95ac2cab498f407cc285cfdcd12f09ff346180f3b073a5bf619cdd",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/contact-consecutive-board.jpg",
+      "exists": true,
+      "actual_sha256": "258beb7e35fab8671c02a5bfba67ee9e9f2360967b0d811062f014bc50046e83",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "258beb7e35fab8671c02a5bfba67ee9e9f2360967b0d811062f014bc50046e83",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/plug-consecutive-board.jpg",
+      "exists": true,
+      "actual_sha256": "073c3c0f390e2f348bdedbe354ce37bbb38a1dec9d182e02e3d0bf1eb8c4b830",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "073c3c0f390e2f348bdedbe354ce37bbb38a1dec9d182e02e3d0bf1eb8c4b830",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/drop-consecutive-board.jpg",
+      "exists": true,
+      "actual_sha256": "8f3c987e241b5af937a267c340d5b856c6319856639157a7db48764de33bd6ab",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "8f3c987e241b5af937a267c340d5b856c6319856639157a7db48764de33bd6ab",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/contact-consecutive-board.jpg",
+      "exists": true,
+      "actual_sha256": "9dfc50f78bc739896869f3b1c763f63c048a4d43d113c2d1e9099e104d616ab6",
+      "claims": [
+        {
+          "scope": "dark-sync-audit.evidence",
+          "expected_sha256": "9dfc50f78bc739896869f3b1c763f63c048a4d43d113c2d1e9099e104d616ab6",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v19/reference.mp4",
+      "exists": true,
+      "actual_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+      "claims": [
+        {
+          "scope": "current_dark_v19_to_retained_caption_revision",
+          "expected_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+          "matches": true
+        }
+      ]
+    }
+  ],
+  "binding_summary": {
+    "unique_files": 39,
+    "claims": 43,
+    "failed_claims": 0
+  },
+  "retained_warm_phone_result": {
+    "visual_contact_interval_s": [
+      10.2,
+      10.3
+    ],
+    "source_effect_peak_s": 10.2418125,
+    "final_aac_local_sample_peak_dbfs": -3.992611527007279,
+    "samples_abs_ge_0_999": 0,
+    "master_to_aac_best_lag_samples": 0,
+    "interpretation": "No established gross sync shift, clipped samples or omitted contact layer. Foreground contrast is intentional, but whether it feels too sharp/loud/late remains unjudged."
+  },
+  "retained_dark_event_results": [
+    {
+      "name": "charging connector and confirmation",
+      "window_s": [
+        1.6,
+        2.15
+      ],
+      "residual_vs_fx_correlation": 0.9999656776878053,
+      "best_lag_ms": 0.0
+    },
+    {
+      "name": "phone lands on quilt",
+      "window_s": [
+        7.74,
+        8.0
+      ],
+      "residual_vs_fx_correlation": 0.9999828929081924,
+      "best_lag_ms": 0.0
+    },
+    {
+      "name": "screen turns off",
+      "window_s": [
+        8.06,
+        8.12
+      ],
+      "residual_vs_fx_correlation": 0.9989990284981312,
+      "best_lag_ms": 0.0
+    },
+    {
+      "name": "incoming phone call",
+      "window_s": [
+        9.1,
+        11.15
+      ],
+      "residual_vs_fx_correlation": 0.9999729835858848,
+      "best_lag_ms": 0.0
+    },
+    {
+      "name": "missed-call notification",
+      "window_s": [
+        11.15,
+        11.63
+      ],
+      "residual_vs_fx_correlation": 0.9999951572973312,
+      "best_lag_ms": 0.0
+    },
+    {
+      "name": "hand touches phone",
+      "window_s": [
+        11.18,
+        11.3
+      ],
+      "residual_vs_fx_correlation": 0.9999978958095046,
+      "best_lag_ms": 0.0
+    }
+  ],
+  "confirmed_audio_defects_requiring_repair": [],
+  "recommendation": "Preserve both current mixes. No evidenced audio repair is necessary. If a picture repair moves a physical contact, recheck only its changed interval against the retained AAC before deciding whether to move the corresponding source Foley.",
+  "sensory_listening_status": "not_checked",
+  "remaining_specific_listening_questions": [
+    "Warm phone landing at about 10.24s: foreground impact timbre/level and naturalness; no numeric rule can settle this.",
+    "Dark about 8.06s quiet screen-off tick: audibility on actual playback device.",
+    "Dark about 11.15–11.30s missed-call cue and hand touch: masking and naturalness.",
+    "Both final encoded endings: cadence, tails and balance at normal playback speed."
+  ],
+  "operations": {
+    "hashing_only": true,
+    "new_full_loudness_pass": false,
+    "new_full_audio_analysis": false,
+    "new_decode": false,
+    "audio_generation": false,
+    "media_mutations": [],
+    "uploads": [],
+    "publication": false
+  }
+}

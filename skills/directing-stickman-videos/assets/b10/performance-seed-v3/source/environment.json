@@ -1,0 +1,10 @@
+{
+  "python": "3.9.6",
+  "python_packages": {
+    "numpy": "2.0.2",
+    "Pillow": "11.3.0",
+    "scipy": "1.13.1"
+  },
+  "ffmpeg": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "network_or_generation_calls": false
+}

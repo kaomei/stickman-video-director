@@ -145,7 +145,7 @@ if args.scope == 'published':
     assert hashlib.sha256('\n'.join(b_intro).encode()).hexdigest() == expected['b_engine_intro_sha256'], 'B scope boundary changed: engine introduction'
     assert re.search(r'references/b8[-/.]', entry), 'Published B8 route is missing'
     assert 'references/b9-live-sketch.md' in entry, 'Published B9 route is missing'
-    assert not re.search(r'references/b10[-/.]', entry), 'Unreleased B10 route leaked'
+    assert 'references/b10-installed-workflow.md' in entry, 'Published B10 route is missing'
 else:
     guide = read('getting-started.md')
     welcome = guide.split('### 欢迎使用火柴人视频 Skill\n', 1)[1].split('### Adapt instead of replaying the README', 1)[0]

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "reviewer": "Project owner",
+  "film": "Dark Night, 9:16, dark-v20",
+  "output_sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610",
+  "scope": {
+    "start": 0,
+    "end": 16
+  },
+  "playback_speed": 1,
+  "full_picture_playback": true,
+  "final_encoded_audio_listening": true,
+  "accepted": true
+}

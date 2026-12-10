@@ -1,0 +1,429 @@
+{
+  "scope": "Read-only objective sync audit; no remix, no new loudness pass, no audio listening claims.",
+  "audio_decoding": "FFmpeg decode actual AAC and original PCM to in-memory 48kHz stereo float, no media written.",
+  "source_files": [
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/music.wav",
+      "sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+      "manifest_sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+      "manifest_hash_matches": true,
+      "samples": 768000,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+      "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+      "manifest_sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+      "manifest_hash_matches": true,
+      "samples": 768000,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/ambience.wav",
+      "sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+      "manifest_sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+      "manifest_hash_matches": true,
+      "samples": 768000,
+      "sample_rate": 48000,
+      "channels": 2
+    }
+  ],
+  "additional_sources": [
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/mix-unmastered.wav",
+      "sha256": "fd633dcf46b87635d776d7b1f1095d9bc9361c2fa1759ece54c8f66269ed37f8"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio.wav",
+      "sha256": "cad681466748591a2cb6be3783644ad74638be3dfa72eb815bb2c74f9b5aea59"
+    }
+  ],
+  "current_media": [
+    {
+      "variant": "warm-v7",
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+      "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "decoded_samples": 768000
+    },
+    {
+      "variant": "landscape-warm-v1",
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/reference.mp4",
+      "sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+      "decoded_samples": 768000
+    }
+  ],
+  "decoded_aac_payload_outputs_identical": true,
+  "stem_validation": {
+    "shapes": {
+      "music": [
+        768000,
+        2
+      ],
+      "effects": [
+        768000,
+        2
+      ],
+      "ambience": [
+        768000,
+        2
+      ],
+      "mix-unmastered": [
+        768000,
+        2
+      ],
+      "master": [
+        768000,
+        2
+      ]
+    },
+    "premix_vs_sum_peak_abs_difference": 2.384185791015625e-07,
+    "premix_vs_sum_residual_rms_dbfs": -139.52821814064237
+  },
+  "master_to_aac_lag_checks": [
+    {
+      "label": "opening swipe",
+      "window_s": [
+        0.3,
+        1.3
+      ],
+      "aac_vs_original_master_best_lag_samples": 0,
+      "best_lag_ms": 0.0,
+      "zero_lag_waveform_correlation": 0.9998450915130054
+    },
+    {
+      "label": "second escalation swipe",
+      "window_s": [
+        5.65,
+        6.65
+      ],
+      "aac_vs_original_master_best_lag_samples": 0,
+      "best_lag_ms": 0.0,
+      "zero_lag_waveform_correlation": 0.9998585332958382
+    },
+    {
+      "label": "cold bowl touch",
+      "window_s": [
+        8.78,
+        9.2
+      ],
+      "aac_vs_original_master_best_lag_samples": 0,
+      "best_lag_ms": 0.0,
+      "zero_lag_waveform_correlation": 0.9999583199563301
+    },
+    {
+      "label": "phone contact",
+      "window_s": [
+        10.15,
+        10.45
+      ],
+      "aac_vs_original_master_best_lag_samples": 0,
+      "best_lag_ms": 0.0,
+      "zero_lag_waveform_correlation": 0.9999913857844647
+    },
+    {
+      "label": "bowl grip and lift",
+      "window_s": [
+        11.1,
+        11.75
+      ],
+      "aac_vs_original_master_best_lag_samples": 0,
+      "best_lag_ms": 0.0,
+      "zero_lag_waveform_correlation": 0.9999948566076942
+    },
+    {
+      "label": "closing",
+      "window_s": [
+        14.3,
+        15.4
+      ],
+      "aac_vs_original_master_best_lag_samples": 0,
+      "best_lag_ms": 0.0,
+      "zero_lag_waveform_correlation": 0.9999856514002343
+    }
+  ],
+  "events": [
+    {
+      "name": "fingertip swipe",
+      "planned_window_s": [
+        0.5,
+        0.94
+      ],
+      "measured_window_s": [
+        0.5,
+        0.94
+      ],
+      "effects_stem_local_peak_time_s": 0.70025,
+      "effects_10percent_peak_threshold_after_window_start_ms": 53.39583333333333,
+      "aac_local_sample_peak_dbfs": -3.9687020842738536,
+      "effects_to_music_plus_ambience_rms_db": -7.161468254615265,
+      "effects_to_background_band_energy_db": {
+        "150-1000Hz": -14.87032203286578,
+        "1000-5000Hz": 5.140231653460335,
+        "5000-12000Hz": 21.428579292174113
+      },
+      "fitted_premix_to_aac_gain_db": 9.837195459306907,
+      "aac_vs_scaled_premix_correlation": 0.999820576112527,
+      "aac_minus_background_vs_effects_correlation": 0.9989198539615157,
+      "aac_scaled_premix_model_residual_db_relative_to_aac": -34.451287054371214,
+      "aac_local_clip_samples_abs_ge_0_999": 0
+    },
+    {
+      "name": "fingertip swipe",
+      "planned_window_s": [
+        4.1,
+        4.62
+      ],
+      "measured_window_s": [
+        4.1,
+        4.62
+      ],
+      "effects_stem_local_peak_time_s": 4.383291666666667,
+      "effects_10percent_peak_threshold_after_window_start_ms": 68.75,
+      "aac_local_sample_peak_dbfs": -4.457803289676264,
+      "effects_to_music_plus_ambience_rms_db": -7.012300295895778,
+      "effects_to_background_band_energy_db": {
+        "150-1000Hz": -14.597755333558453,
+        "1000-5000Hz": 9.234176042315541,
+        "5000-12000Hz": 18.248997134447677
+      },
+      "fitted_premix_to_aac_gain_db": 9.623943305263362,
+      "aac_vs_scaled_premix_correlation": 0.999854955245518,
+      "aac_minus_background_vs_effects_correlation": 0.9991297721402826,
+      "aac_scaled_premix_model_residual_db_relative_to_aac": -35.374994743061585,
+      "aac_local_clip_samples_abs_ge_0_999": 0
+    },
+    {
+      "name": "fingertip swipe",
+      "planned_window_s": [
+        5.85,
+        6.43
+      ],
+      "measured_window_s": [
+        5.85,
+        6.43
+      ],
+      "effects_stem_local_peak_time_s": 6.191333333333333,
+      "effects_10percent_peak_threshold_after_window_start_ms": 70.9375,
+      "aac_local_sample_peak_dbfs": -4.878662730175829,
+      "effects_to_music_plus_ambience_rms_db": -6.2787497627003095,
+      "effects_to_background_band_energy_db": {
+        "150-1000Hz": -13.455516083240395,
+        "1000-5000Hz": 10.027829285314446,
+        "5000-12000Hz": 18.886217114598473
+      },
+      "fitted_premix_to_aac_gain_db": 9.464229306130012,
+      "aac_vs_scaled_premix_correlation": 0.9998325343242422,
+      "aac_minus_background_vs_effects_correlation": 0.9991236456750776,
+      "aac_scaled_premix_model_residual_db_relative_to_aac": -34.75080564308681,
+      "aac_local_clip_samples_abs_ge_0_999": 0
+    },
+    {
+      "name": "fingertip swipe",
+      "planned_window_s": [
+        7.6,
+        8.2
+      ],
+      "measured_window_s": [
+        7.6,
+        8.2
+      ],
+      "effects_stem_local_peak_time_s": 7.966520833333333,
+      "effects_10percent_peak_threshold_after_window_start_ms": 68.72916666666666,
+      "aac_local_sample_peak_dbfs": -4.598352682322347,
+      "effects_to_music_plus_ambience_rms_db": -3.8427973296280755,
+      "effects_to_background_band_energy_db": {
+        "150-1000Hz": -7.703711868857642,
+        "1000-5000Hz": 10.144792433615866,
+        "5000-12000Hz": 22.21491438029719
+      },
+      "fitted_premix_to_aac_gain_db": 9.335693300213388,
+      "aac_vs_scaled_premix_correlation": 0.9998130736245244,
+      "aac_minus_background_vs_effects_correlation": 0.9993534090782454,
+      "aac_scaled_premix_model_residual_db_relative_to_aac": -34.27340011744149,
+      "aac_local_clip_samples_abs_ge_0_999": 0
+    },
+    {
+      "name": "fingers touch cold bowl",
+      "planned_window_s": [
+        8.87,
+        9.09
+      ],
+      "measured_window_s": [
+        8.87,
+        9.09
+      ],
+      "effects_stem_local_peak_time_s": 8.871062499999999,
+      "effects_10percent_peak_threshold_after_window_start_ms": 0.2708333333333333,
+      "aac_local_sample_peak_dbfs": -20.911396092831506,
+      "effects_to_music_plus_ambience_rms_db": 22.729843310548556,
+      "effects_to_background_band_energy_db": {
+        "150-1000Hz": 17.513515273239793,
+        "1000-5000Hz": 32.1432431050517,
+        "5000-12000Hz": 18.17403720113497
+      },
+      "fitted_premix_to_aac_gain_db": 9.365994083002027,
+      "aac_vs_scaled_premix_correlation": 0.999962650114838,
+      "aac_minus_background_vs_effects_correlation": 0.9999623963655603,
+      "aac_scaled_premix_model_residual_db_relative_to_aac": -41.26688843986684,
+      "aac_local_clip_samples_abs_ge_0_999": 0
+    },
+    {
+      "name": "phone lands face-down",
+      "planned_window_s": [
+        10.24,
+        10.38
+      ],
+      "measured_window_s": [
+        10.24,
+        10.38
+      ],
+      "effects_stem_local_peak_time_s": 10.2418125,
+      "effects_10percent_peak_threshold_after_window_start_ms": 0.375,
+      "aac_local_sample_peak_dbfs": -3.992611527007279,
+      "effects_to_music_plus_ambience_rms_db": 34.677303760000946,
+      "effects_to_background_band_energy_db": {
+        "150-1000Hz": 33.78134645903464,
+        "1000-5000Hz": 33.24633296375045,
+        "5000-12000Hz": 40.84851158528626
+      },
+      "fitted_premix_to_aac_gain_db": 13.070177610371676,
+      "aac_vs_scaled_premix_correlation": 0.9999868104503383,
+      "aac_minus_background_vs_effects_correlation": 0.999986821363775,
+      "aac_scaled_premix_model_residual_db_relative_to_aac": -45.78742900982667,
+      "aac_local_clip_samples_abs_ge_0_999": 0
+    },
+    {
+      "name": "two hands grip bowl",
+      "planned_window_s": [
+        11.18,
+        11.4
+      ],
+      "measured_window_s": [
+        11.18,
+        11.4
+      ],
+      "effects_stem_local_peak_time_s": 11.3813125,
+      "effects_10percent_peak_threshold_after_window_start_ms": 0.3125,
+      "aac_local_sample_peak_dbfs": -15.043271358921487,
+      "effects_to_music_plus_ambience_rms_db": -0.34466393932127304,
+      "effects_to_background_band_energy_db": {
+        "150-1000Hz": -3.1971937518328786,
+        "1000-5000Hz": 23.80884256161672,
+        "5000-12000Hz": -0.8436564023182291
+      },
+      "fitted_premix_to_aac_gain_db": 12.567296353122604,
+      "aac_vs_scaled_premix_correlation": 0.9999123151330458,
+      "aac_minus_background_vs_effects_correlation": 0.9998198806993647,
+      "aac_scaled_premix_model_residual_db_relative_to_aac": -37.56064397927203,
+      "aac_local_clip_samples_abs_ge_0_999": 0
+    },
+    {
+      "name": "bowl lifts from plate",
+      "planned_window_s": [
+        11.38,
+        11.64
+      ],
+      "measured_window_s": [
+        11.38,
+        11.600000000000001
+      ],
+      "effects_stem_local_peak_time_s": 11.3813125,
+      "effects_10percent_peak_threshold_after_window_start_ms": 0.25,
+      "aac_local_sample_peak_dbfs": -5.260894143003158,
+      "effects_to_music_plus_ambience_rms_db": -15.34562288384956,
+      "effects_to_background_band_energy_db": {
+        "150-1000Hz": -15.85784933080178,
+        "1000-5000Hz": 4.34542424891374,
+        "5000-12000Hz": 18.74335385092848
+      },
+      "fitted_premix_to_aac_gain_db": 12.29857690482679,
+      "aac_vs_scaled_premix_correlation": 0.9999845899375078,
+      "aac_minus_background_vs_effects_correlation": 0.9995395585606475,
+      "aac_scaled_premix_model_residual_db_relative_to_aac": -45.11168950690754,
+      "aac_local_clip_samples_abs_ge_0_999": 0
+    }
+  ],
+  "actual_visual_evidence": {
+    "portrait_contact_board": "historical-project/work/b10-final-review-20261115/warm/warm-v7/contact-exact.jpg",
+    "landscape_contact_board": "historical-project/work/b10-final-review-20261115/warm/landscape-warm-v1/contact-exact.jpg",
+    "manifest": "historical-project/work/b10-final-review-20261115/warm/contact-exact-and-decode.json",
+    "frame_times": "Frame n/60 from exact current files; prior audit covers 8.5–12.5 s at 0.1 s plus selected adjacent contact anchors."
+  },
+  "perceptual_audio_check": "not_checked",
+  "confirmed_fix_required_defects": [],
+  "nonoverlapping_contact_subwindows": [
+    {
+      "segment": "grip early segment, excludes lift cue",
+      "window_s": [
+        11.18,
+        11.32
+      ],
+      "effects_bus_peak_time_s": 11.180958333333333,
+      "effects_to_background_rms_db": -2.72210031440923,
+      "final_local_sample_peak_dbfs": -15.043271358921487,
+      "final_clipped_sample_count": 0
+    },
+    {
+      "segment": "lift early segment, before next music entry",
+      "window_s": [
+        11.38,
+        11.46
+      ],
+      "effects_bus_peak_time_s": 11.3813125,
+      "effects_to_background_rms_db": 7.3723402769402195,
+      "final_local_sample_peak_dbfs": -15.503784759797812,
+      "final_clipped_sample_count": 0
+    },
+    {
+      "segment": "phone contact transient",
+      "window_s": [
+        10.24,
+        10.32
+      ],
+      "effects_bus_peak_time_s": 10.2418125,
+      "effects_to_background_rms_db": 37.08557885522376,
+      "final_local_sample_peak_dbfs": -3.992611527007279,
+      "final_clipped_sample_count": 0
+    }
+  ],
+  "method_notes": [
+    "Event energy is for the existing whole effects bus, not an independently isolated single Foley sound; windows can contain deliberate editorial/cloth/tick layers.",
+    "A negative full-band FX/background ratio is not evidence of perceptual masking. Band ratios and waveform recovery constrain missing-layer hypotheses only.",
+    "AAC-to-master zero lag proves no added export shift/drift in tested windows, not an automatically exact audio-to-picture sync pass.",
+    "Do not infer audible/pass from expected cue entries, waveform existence, energy, or correlation."
+  ],
+  "visual_anchor_bindings": [
+    {
+      "event": "fingers touch cold bowl",
+      "actual_frame_observation": "Approach/contact motion in portrait and landscape exact frames n530–534, 8.8333–8.9000 s. Small simplified hand/prop contact is not precise enough to certify onset to one frame.",
+      "effects_bus_peak_time_s": 8.8711,
+      "assessment": "Signal peak falls inside observed interaction interval; no coarse misalignment established."
+    },
+    {
+      "event": "phone lands face-down",
+      "actual_frame_observation": "Phone already flat close to/on tabletop at n612=10.2000 s; n614–618=10.2333–10.3000 s confirm table position, followed by release/withdrawal at n630=10.5000 s.",
+      "effects_bus_peak_time_s": 10.2418,
+      "assessment": "Signal transient occurs in the placement interval (about 42 ms after the already-flat sampled frame); not a demonstrated sync defect. Need normal-speed listening for whether contact feels late."
+    },
+    {
+      "event": "two hands grip bowl",
+      "actual_frame_observation": "Hands arrive/support bowl in exact frames n668–672=11.1333–11.2000 s, before any clear lifted state.",
+      "effects_bus_peak_time_s": 11.180958333333333,
+      "assessment": "Early grip transient is distinct from later lift cue; do not use full 11.18–11.40 s peak, which includes the 11.38 s lift."
+    },
+    {
+      "event": "bowl lifts from plate",
+      "actual_frame_observation": "n682–684=11.3667–11.4000 s shows start/support state; n737=12.2833 s shows bowl visibly lifted. Movement starts subtly and the existing sampled images do not establish a precise first-pixel separation frame.",
+      "effects_bus_peak_time_s": 11.3813125,
+      "assessment": "Audio transient near source lift start, not at settled hold. No demonstrated gross contradiction; frame-perfect sync remains not_checked."
+    }
+  ],
+  "recommendation": "Preserve both existing audio tracks; no objective defect justifies a remix/shift. Complete actual encoded listening before declaring sensory sync/audibility/harshness passed.",
+  "audit_completed_at": "2026-11-15T04:50:26.079661+00:00",
+  "skills_used": [
+    "historical-tooling/audio-mixing-mastering/SKILL.md",
+    "historical-tooling/sound-design-foley/SKILL.md"
+  ]
+}

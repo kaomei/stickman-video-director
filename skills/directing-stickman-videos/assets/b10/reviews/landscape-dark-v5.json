@@ -1,0 +1,2156 @@
+{
+  "schema": "b10-native-review/1",
+  "template_only": false,
+  "status": "ready_for_user_review",
+  "style": "B10",
+  "variant": "dark_cool",
+  "ratio": "16:9",
+  "language": "en",
+  "scope": {
+    "start": 0,
+    "end": 16
+  },
+  "output": {
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+    "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "duration": 16,
+    "width": 1920,
+    "height": 1080
+  },
+  "reference": {
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+    "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "id": "landscape-dark-v5",
+    "ratio": "16:9",
+    "reference_format_status": "owner_accepted_native_reference",
+    "study": {
+      "method": "Timecoded final frames, native project timing, and owner original-speed review of the bundled reference.",
+      "ranges": [
+        {
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "The phone charges overnight while its owner loses sleep and misses a call."
+        }
+      ],
+      "observations": [
+        {
+          "start": 0,
+          "end": 16,
+          "observation": "A wide bedroom window, bed and seated silhouette share the horizontal composition."
+        }
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "The phone charges overnight while its owner loses sleep and misses a call."
+        }
+      ]
+    }
+  },
+  "native_layout": {
+    "logical_canvas": [
+      960,
+      540
+    ],
+    "method": "A wide bedroom window, bed and seated silhouette share the horizontal composition.",
+    "safe_areas": [
+      {
+        "id": "narrative-and-information",
+        "x": 0,
+        "y": 0,
+        "width": 960,
+        "height": 184
+      }
+    ],
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "A wide bedroom window, bed and seated silhouette share the horizontal composition."
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "story_progress",
+      "verdict": "pass",
+      "findings": [
+        "The phone charges overnight while its owner loses sleep and misses a call."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "The phone charges overnight while its owner loses sleep and misses a call."
+        }
+      ]
+    },
+    {
+      "id": "character_contact",
+      "verdict": "pass",
+      "findings": [
+        "Hand touches the phone after the call. The phone returns to hand."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Hand touches the phone after the call. The phone returns to hand."
+        }
+      ]
+    },
+    {
+      "id": "scene_native_layout",
+      "verdict": "pass",
+      "findings": [
+        "A wide bedroom window, bed and seated silhouette share the horizontal composition."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "A wide bedroom window, bed and seated silhouette share the horizontal composition."
+        }
+      ]
+    },
+    {
+      "id": "caption_language_motion",
+      "verdict": "pass",
+      "findings": [
+        "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        }
+      ]
+    },
+    {
+      "id": "audio_sync_mix",
+      "verdict": "pass",
+      "findings": [
+        "Final encoded mix measures -15.8 LUFS integrated and -4.6 dBTP; the AAC payload matches the retained original."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Final encoded mix measures -15.8 LUFS integrated and -4.6 dBTP; the AAC payload matches the retained original."
+        }
+      ]
+    },
+    {
+      "id": "encoded_continuous_review",
+      "verdict": "pass",
+      "findings": [
+        "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-owner-review.json",
+          "sha256": "1c807178dc34f6e7fd73225e8600ea7c20e53c74bb4a0f753a6de4226cebad88",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+        }
+      ]
+    }
+  ],
+  "semantic_beats": [
+    {
+      "id": "beat-1",
+      "start": 0,
+      "end": 1.6,
+      "trigger": "Nighttime scrolling",
+      "action": "Finger swipes above the bed while the cable is loose.",
+      "consequence": "The phone stays in use.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-1"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "ambience-2",
+        "sfx-3",
+        "sfx-4",
+        "sfx-5"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 1.6,
+          "speed": 1,
+          "observation": "Finger swipes above the bed while the cable is loose. The phone stays in use."
+        }
+      ]
+    },
+    {
+      "id": "beat-2",
+      "start": 1.6,
+      "end": 3.65,
+      "trigger": "The connector reaches the port",
+      "action": "The hand seats the plug and the charge indicator responds.",
+      "consequence": "Charging allows the scrolling to continue.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-2"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "ambience-2",
+        "sfx-6",
+        "sfx-7",
+        "sfx-8",
+        "sfx-9",
+        "sfx-10"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 1.6,
+          "end": 3.65,
+          "speed": 1,
+          "observation": "The hand seats the plug and the charge indicator responds. Charging allows the scrolling to continue."
+        }
+      ]
+    },
+    {
+      "id": "beat-3",
+      "start": 3.65,
+      "end": 9.1,
+      "trigger": "The character keeps scrolling",
+      "action": "Clock and battery advance; the phone slips from the hand onto the quilt.",
+      "consequence": "The character falls asleep while the phone stays nearby.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-3",
+        "caption-4",
+        "caption-5"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "ambience-2",
+        "sfx-10",
+        "sfx-11",
+        "sfx-12",
+        "sfx-13",
+        "sfx-14",
+        "sfx-15",
+        "sfx-16",
+        "sfx-17",
+        "sfx-18",
+        "sfx-19",
+        "sfx-20",
+        "sfx-21"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 3.65,
+          "end": 9.1,
+          "speed": 1,
+          "observation": "Clock and battery advance; the phone slips from the hand onto the quilt. The character falls asleep while the phone stays nearby."
+        }
+      ]
+    },
+    {
+      "id": "beat-4",
+      "start": 9.1,
+      "end": 13.65,
+      "trigger": "The morning call lights the phone",
+      "action": "The character wakes and reaches after the ringing has stopped.",
+      "consequence": "The handset displays a missed call.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-6",
+        "caption-7"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "ambience-2",
+        "sfx-22",
+        "sfx-23",
+        "sfx-24",
+        "sfx-25",
+        "sfx-26",
+        "sfx-27",
+        "sfx-28"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 9.1,
+          "end": 13.65,
+          "speed": 1,
+          "observation": "The character wakes and reaches after the ringing has stopped. The handset displays a missed call."
+        }
+      ]
+    },
+    {
+      "id": "beat-5",
+      "start": 13.65,
+      "end": 16,
+      "trigger": "The phone is back in hand",
+      "action": "The tired seated silhouette holds as the closing words enter.",
+      "consequence": "The small nighttime choice is tied to the missed morning call.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-8"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "ambience-2"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 13.65,
+          "end": 16,
+          "speed": 1,
+          "observation": "The tired seated silhouette holds as the closing words enter. The small nighttime choice is tied to the missed morning call."
+        }
+      ]
+    }
+  ],
+  "contact_review": {
+    "status": "pass",
+    "observation": "Hand touches the phone after the call. The phone returns to hand.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "Hand touches the phone after the call. The phone returns to hand."
+      }
+    ]
+  },
+  "contacts": [
+    {
+      "id": "swipe-2",
+      "start": 0.12,
+      "end": 0.205,
+      "contact_time": 0.16249999999999998,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0.12,
+          "end": 0.205,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-3",
+      "start": 0.64,
+      "end": 0.734,
+      "contact_time": 0.687,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0.64,
+          "end": 0.734,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-7",
+      "start": 2.67,
+      "end": 2.773,
+      "contact_time": 2.7215,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 2.67,
+          "end": 2.773,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-8",
+      "start": 3.12,
+      "end": 3.205,
+      "contact_time": 3.1625,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 3.12,
+          "end": 3.205,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-10",
+      "start": 4.15,
+      "end": 4.244,
+      "contact_time": 4.197,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 4.15,
+          "end": 4.244,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-11",
+      "start": 4.65,
+      "end": 4.753,
+      "contact_time": 4.7015,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 4.65,
+          "end": 4.753,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-13",
+      "start": 5.35,
+      "end": 5.435,
+      "contact_time": 5.3925,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 5.35,
+          "end": 5.435,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-14",
+      "start": 5.85,
+      "end": 5.944,
+      "contact_time": 5.897,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 5.85,
+          "end": 5.944,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-15",
+      "start": 6.36,
+      "end": 6.463,
+      "contact_time": 6.4115,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 6.36,
+          "end": 6.463,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-16",
+      "start": 6.82,
+      "end": 6.905,
+      "contact_time": 6.862500000000001,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 6.82,
+          "end": 6.905,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "start": 0.9,
+      "end": 2.38,
+      "contact_time": 1.6333333333333333,
+      "actor_object": "Free hand, connector and phone port",
+      "before": "Loose cable approaches the port.",
+      "contact": "The connector seats at the bottom of the phone.",
+      "after": "The charge mark appears and the hand withdraws.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0.9,
+          "end": 2.38,
+          "speed": 1,
+          "observation": "The connector seats at the bottom of the phone. The charge mark appears and the hand withdraws."
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "start": 7.4,
+      "end": 8.06,
+      "contact_time": 7.74,
+      "actor_object": "Hand, handset and quilt",
+      "before": "Grip relaxes.",
+      "contact": "Handset lands on the quilt.",
+      "after": "Screen darkens.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 7.4,
+          "end": 8.06,
+          "speed": 1,
+          "observation": "Handset lands on the quilt. Screen darkens."
+        }
+      ]
+    },
+    {
+      "id": "retrieve",
+      "start": 10.62,
+      "end": 11.94,
+      "contact_time": 11.18,
+      "actor_object": "Hand and resting phone",
+      "before": "The character reaches across the bed.",
+      "contact": "Hand touches the phone after the call.",
+      "after": "The phone returns to hand.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 10.62,
+          "end": 11.94,
+          "speed": 1,
+          "observation": "Hand touches the phone after the call. The phone returns to hand."
+        }
+      ]
+    }
+  ],
+  "camera_review": {
+    "status": "pass",
+    "observation": "A wide bedroom window, bed and seated silhouette share the horizontal composition.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "A wide bedroom window, bed and seated silhouette share the horizontal composition."
+      }
+    ],
+    "shots": [
+      {
+        "id": "continuous-room",
+        "start": 0,
+        "end": 16,
+        "framing": "A wide bedroom window, bed and seated silhouette share the horizontal composition.",
+        "motivation": "Keep the changing room and the consequence of the repeated gesture in view.",
+        "readable_detail": "Hand touches the phone after the call. The phone returns to hand.",
+        "contact_continuity": "The object and hands remain in the same room across the gesture.",
+        "contact_ids": [
+          "swipe-2",
+          "swipe-3",
+          "swipe-7",
+          "swipe-8",
+          "swipe-10",
+          "swipe-11",
+          "swipe-13",
+          "swipe-14",
+          "swipe-15",
+          "swipe-16",
+          "charge",
+          "drop",
+          "retrieve"
+        ],
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 0,
+            "end": 16,
+            "speed": 1,
+            "observation": "A wide bedroom window, bed and seated silhouette share the horizontal composition."
+          }
+        ]
+      }
+    ]
+  },
+  "performance_review": {
+    "status": "pass",
+    "observation": "The phone charges overnight while its owner loses sleep and misses a call.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The phone charges overnight while its owner loses sleep and misses a call."
+      }
+    ],
+    "events": [
+      {
+        "id": "acting-1",
+        "start": 0,
+        "end": 1.6,
+        "preparation": "Nighttime scrolling",
+        "action": "Finger swipes above the bed while the cable is loose.",
+        "consequence": "The phone stays in use.",
+        "recovery": "The free hand starts reaching toward the cable.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 0,
+            "end": 1.6,
+            "speed": 1,
+            "observation": "Finger swipes above the bed while the cable is loose. The free hand starts reaching toward the cable."
+          }
+        ]
+      },
+      {
+        "id": "acting-2",
+        "start": 1.6,
+        "end": 3.65,
+        "preparation": "The connector reaches the port",
+        "action": "The hand seats the plug and the charge indicator responds.",
+        "consequence": "Charging allows the scrolling to continue.",
+        "recovery": "The free hand withdraws.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 1.6,
+            "end": 3.65,
+            "speed": 1,
+            "observation": "The hand seats the plug and the charge indicator responds. The free hand withdraws."
+          }
+        ]
+      },
+      {
+        "id": "acting-3",
+        "start": 3.65,
+        "end": 9.1,
+        "preparation": "The character keeps scrolling",
+        "action": "Clock and battery advance; the phone slips from the hand onto the quilt.",
+        "consequence": "The character falls asleep while the phone stays nearby.",
+        "recovery": "The hand retreats and the screen goes dark.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 3.65,
+            "end": 9.1,
+            "speed": 1,
+            "observation": "Clock and battery advance; the phone slips from the hand onto the quilt. The hand retreats and the screen goes dark."
+          }
+        ]
+      },
+      {
+        "id": "acting-4",
+        "start": 9.1,
+        "end": 13.65,
+        "preparation": "The morning call lights the phone",
+        "action": "The character wakes and reaches after the ringing has stopped.",
+        "consequence": "The handset displays a missed call.",
+        "recovery": "The head and shoulders settle into a tired pose.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 9.1,
+            "end": 13.65,
+            "speed": 1,
+            "observation": "The character wakes and reaches after the ringing has stopped. The head and shoulders settle into a tired pose."
+          }
+        ]
+      },
+      {
+        "id": "acting-5",
+        "start": 13.65,
+        "end": 16,
+        "preparation": "The phone is back in hand",
+        "action": "The tired seated silhouette holds as the closing words enter.",
+        "consequence": "The small nighttime choice is tied to the missed morning call.",
+        "recovery": "The pose holds through the end.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 13.65,
+            "end": 16,
+            "speed": 1,
+            "observation": "The tired seated silhouette holds as the closing words enter. The pose holds through the end."
+          }
+        ]
+      }
+    ]
+  },
+  "locomotion_review": {
+    "status": "not_applicable",
+    "reason": "The figure lies or sits on the bed.",
+    "observation": "The figure lies or sits on the bed.",
+    "segments": [],
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The figure lies or sits on the bed."
+      }
+    ]
+  },
+  "captions": {
+    "maximum_lines": 2,
+    "semantic_break_review": "pass",
+    "glyph_review": "pass",
+    "font_sources": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/source/animation/assets/fonts/Poppins-Bold.ttf",
+        "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "id": "poppins",
+        "source": "Poppins Bold, bundled OFL font",
+        "license_evidence": {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/source/animation/assets/fonts/OFL-Poppins.txt",
+          "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
+        }
+      }
+    ],
+    "motion_evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+      }
+    ],
+    "events": [
+      {
+        "id": "caption-1",
+        "start": 0,
+        "end": 1.55,
+        "text": "Last one.",
+        "purpose": "On-screen narrative: Last one.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 0,
+            "end": 0.24
+          },
+          "settle": {
+            "start": 0.24,
+            "end": 1.42
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 0,
+              "end": 1.55,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“Last one.” occupies 93 × 17 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 269,
+            "y": 24,
+            "width": 93,
+            "height": 17
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 0,
+              "end": 1.55,
+              "speed": 1,
+              "observation": "“Last one.” occupies 93 × 17 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-2",
+        "start": 1.62,
+        "end": 3.5,
+        "text": "Just charging.",
+        "purpose": "On-screen narrative: Just charging.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 1.62,
+            "end": 1.86
+          },
+          "settle": {
+            "start": 1.86,
+            "end": 3.37
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 1.62,
+              "end": 3.5,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“Just charging.” occupies 154 × 23 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 239,
+            "y": 22,
+            "width": 154,
+            "height": 23
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 1.62,
+              "end": 3.5,
+              "speed": 1,
+              "observation": "“Just charging.” occupies 154 × 23 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-3",
+        "start": 3.65,
+        "end": 5.28,
+        "text": "One more.",
+        "purpose": "On-screen narrative: One more.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 3.65,
+            "end": 3.89
+          },
+          "settle": {
+            "start": 3.89,
+            "end": 5.15
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 3.65,
+              "end": 5.28,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“One more.” occupies 107 × 16 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 266,
+            "y": 25,
+            "width": 107,
+            "height": 16
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 3.65,
+              "end": 5.28,
+              "speed": 1,
+              "observation": "“One more.” occupies 107 × 16 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-4",
+        "start": 5.4,
+        "end": 7.51,
+        "text": "Still scrolling.",
+        "purpose": "On-screen narrative: Still scrolling.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 5.4,
+            "end": 5.64
+          },
+          "settle": {
+            "start": 5.64,
+            "end": 7.38
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 5.4,
+              "end": 7.51,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“Still scrolling.” occupies 143 × 24 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 245,
+            "y": 22,
+            "width": 143,
+            "height": 24
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 5.4,
+              "end": 7.51,
+              "speed": 1,
+              "observation": "“Still scrolling.” occupies 143 × 24 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-5",
+        "start": 7.88,
+        "end": 8.96,
+        "text": "Zzz...",
+        "purpose": "On-screen narrative: Zzz...",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 7.88,
+            "end": 8.12
+          },
+          "settle": {
+            "start": 8.12,
+            "end": 8.83
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 7.88,
+              "end": 8.96,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“Zzz...” occupies 49 × 16 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 295,
+            "y": 25,
+            "width": 49,
+            "height": 16
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 7.88,
+              "end": 8.96,
+              "speed": 1,
+              "observation": "“Zzz...” occupies 49 × 16 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-6",
+        "start": 9.1,
+        "end": 11.12,
+        "text": "7:30 AM. The call.",
+        "purpose": "On-screen narrative: 7:30 AM. The call.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 9.1,
+            "end": 9.34
+          },
+          "settle": {
+            "start": 9.34,
+            "end": 10.99
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 9.1,
+              "end": 11.12,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“7:30 AM. The call.” occupies 179 × 19 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 227,
+            "y": 24,
+            "width": 179,
+            "height": 19
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 9.1,
+              "end": 11.12,
+              "speed": 1,
+              "observation": "“7:30 AM. The call.” occupies 179 × 19 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-7",
+        "start": 11.3,
+        "end": 13.6,
+        "text": "Missed call.",
+        "purpose": "On-screen narrative: Missed call.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 11.3,
+            "end": 11.54
+          },
+          "settle": {
+            "start": 11.54,
+            "end": 13.47
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 11.3,
+              "end": 13.6,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“Missed call.” occupies 123 × 19 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 259,
+            "y": 24,
+            "width": 123,
+            "height": 19
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 11.3,
+              "end": 13.6,
+              "speed": 1,
+              "observation": "“Missed call.” occupies 123 × 19 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-8",
+        "start": 13.9,
+        "end": 16,
+        "text": "A better tomorrow begins with one small\nchoice tonight.",
+        "purpose": "On-screen narrative: A better tomorrow begins with one small choice tonight.",
+        "language": "en",
+        "rendered_line_count": 2,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Closing fade and settle over the visible room.",
+          "entry": {
+            "start": 13.9,
+            "end": 14.22
+          },
+          "settle": {
+            "start": 14.22,
+            "end": 15.935
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 13.9,
+              "end": 16,
+              "speed": 1,
+              "observation": "Closing fade and settle over the visible room."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“A better tomorrow begins with one small choice tonight.” occupies 361 × 42 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 137,
+            "y": 29,
+            "width": 361,
+            "height": 42
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+              "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+              "start": 13.9,
+              "end": 16,
+              "speed": 1,
+              "observation": "“A better tomorrow begins with one small choice tonight.” occupies 361 × 42 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+            }
+          ]
+        }
+      }
+    ],
+    "readability_review": {
+      "status": "pass",
+      "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible.",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        }
+      ],
+      "viewport": {
+        "width": 640,
+        "height": 360
+      }
+    }
+  },
+  "time_passage_review": {
+    "status": "pass",
+    "observation": "Night changes to morning as the clock advances and the phone charges.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "Night changes to morning as the clock advances and the phone charges."
+      }
+    ],
+    "segments": [
+      {
+        "id": "displayed-time",
+        "start": 0,
+        "end": 13.65,
+        "verdict": "pass",
+        "states": [
+          {
+            "at": 0.5,
+            "bounds": {
+              "x": 267,
+              "y": 64,
+              "width": 100,
+              "height": 8
+            },
+            "text": "23:00",
+            "unit": "hours:minutes"
+          },
+          {
+            "at": 4.55,
+            "bounds": {
+              "x": 267,
+              "y": 64,
+              "width": 104,
+              "height": 8
+            },
+            "text": "23:05",
+            "unit": "hours:minutes"
+          },
+          {
+            "at": 6.2,
+            "bounds": {
+              "x": 267,
+              "y": 64,
+              "width": 103,
+              "height": 8
+            },
+            "text": "02:30",
+            "unit": "hours:minutes"
+          },
+          {
+            "at": 9.8,
+            "bounds": {
+              "x": 267,
+              "y": 64,
+              "width": 107,
+              "height": 8
+            },
+            "text": "07:30",
+            "unit": "hours:minutes"
+          }
+        ],
+        "viewport": {
+          "width": 640,
+          "height": 360
+        },
+        "legibility": "High-contrast digits over dark badges.",
+        "environment_correlation": "Night changes to morning as the clock advances and the phone charges.",
+        "consequence_correlation": "The phone charges overnight while its owner loses sleep and misses a call.",
+        "overlap_review": "Information is below the primary captions and above the main gesture.",
+        "transition": {
+          "start": 3.35,
+          "end": 3.53,
+          "observation": "Night changes to morning as the clock advances and the phone charges."
+        },
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 0,
+            "end": 13.65,
+            "speed": 1,
+            "observation": "Night changes to morning as the clock advances and the phone charges."
+          }
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "voice_over": false,
+    "cues": [
+      {
+        "component": "music",
+        "id": "music-1",
+        "start": 0,
+        "end": 16,
+        "verdict": "pass",
+        "observation": "background music at 0–16 s in the original music arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 0,
+            "end": 16,
+            "speed": 1,
+            "observation": "background music at 0–16 s in the original music arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "ambience-2",
+        "start": 0,
+        "end": 16,
+        "verdict": "pass",
+        "observation": "bedroom room tone at 0–16 s in the original ambience arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 0,
+            "end": 16,
+            "speed": 1,
+            "observation": "bedroom room tone at 0–16 s in the original ambience arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-3",
+        "start": 0.12,
+        "end": 0.205,
+        "verdict": "pass",
+        "observation": "finger swipe at 0.12–0.205 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 0.12,
+            "end": 0.205,
+            "speed": 1,
+            "observation": "finger swipe at 0.12–0.205 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-4",
+        "start": 0.64,
+        "end": 0.734,
+        "verdict": "pass",
+        "observation": "finger swipe at 0.64–0.734 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 0.64,
+            "end": 0.734,
+            "speed": 1,
+            "observation": "finger swipe at 0.64–0.734 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-5",
+        "start": 1.0,
+        "end": 1.31,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 1–1.31 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 1.0,
+            "end": 1.31,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 1–1.31 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-6",
+        "start": 1.6,
+        "end": 2.15,
+        "verdict": "pass",
+        "observation": "charging connector and confirmation at 1.6–2.15 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 1.6,
+            "end": 2.15,
+            "speed": 1,
+            "observation": "charging connector and confirmation at 1.6–2.15 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-7",
+        "start": 1.8,
+        "end": 2.17,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 1.8–2.17 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 1.8,
+            "end": 2.17,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 1.8–2.17 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-8",
+        "start": 2.67,
+        "end": 2.773,
+        "verdict": "pass",
+        "observation": "finger swipe at 2.67–2.773 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 2.67,
+            "end": 2.773,
+            "speed": 1,
+            "observation": "finger swipe at 2.67–2.773 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-9",
+        "start": 3.12,
+        "end": 3.205,
+        "verdict": "pass",
+        "observation": "finger swipe at 3.12–3.205 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 3.12,
+            "end": 3.205,
+            "speed": 1,
+            "observation": "finger swipe at 3.12–3.205 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-10",
+        "start": 3.4,
+        "end": 3.88,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 3.4–3.88 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 3.4,
+            "end": 3.88,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 3.4–3.88 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-11",
+        "start": 4.15,
+        "end": 4.244,
+        "verdict": "pass",
+        "observation": "finger swipe at 4.15–4.244 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 4.15,
+            "end": 4.244,
+            "speed": 1,
+            "observation": "finger swipe at 4.15–4.244 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-12",
+        "start": 4.65,
+        "end": 4.753,
+        "verdict": "pass",
+        "observation": "finger swipe at 4.65–4.753 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 4.65,
+            "end": 4.753,
+            "speed": 1,
+            "observation": "finger swipe at 4.65–4.753 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-13",
+        "start": 5.15,
+        "end": 5.69,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 5.15–5.69 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 5.15,
+            "end": 5.69,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 5.15–5.69 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-14",
+        "start": 5.35,
+        "end": 5.435,
+        "verdict": "pass",
+        "observation": "finger swipe at 5.35–5.435 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 5.35,
+            "end": 5.435,
+            "speed": 1,
+            "observation": "finger swipe at 5.35–5.435 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-15",
+        "start": 5.85,
+        "end": 5.944,
+        "verdict": "pass",
+        "observation": "finger swipe at 5.85–5.944 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 5.85,
+            "end": 5.944,
+            "speed": 1,
+            "observation": "finger swipe at 5.85–5.944 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-16",
+        "start": 6.36,
+        "end": 6.463,
+        "verdict": "pass",
+        "observation": "finger swipe at 6.36–6.463 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 6.36,
+            "end": 6.463,
+            "speed": 1,
+            "observation": "finger swipe at 6.36–6.463 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-17",
+        "start": 6.82,
+        "end": 6.905,
+        "verdict": "pass",
+        "observation": "finger swipe at 6.82–6.905 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 6.82,
+            "end": 6.905,
+            "speed": 1,
+            "observation": "finger swipe at 6.82–6.905 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-18",
+        "start": 6.98,
+        "end": 7.53,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 6.98–7.53 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 6.98,
+            "end": 7.53,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 6.98–7.53 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-19",
+        "start": 7.64,
+        "end": 7.96,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 7.64–7.96 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 7.64,
+            "end": 7.96,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 7.64–7.96 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-20",
+        "start": 7.74,
+        "end": 8.0,
+        "verdict": "pass",
+        "observation": "phone lands on quilt at 7.74–8 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 7.74,
+            "end": 8.0,
+            "speed": 1,
+            "observation": "phone lands on quilt at 7.74–8 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-21",
+        "start": 8.06,
+        "end": 8.12,
+        "verdict": "pass",
+        "observation": "screen turns off at 8.06–8.12 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 8.06,
+            "end": 8.12,
+            "speed": 1,
+            "observation": "screen turns off at 8.06–8.12 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-22",
+        "start": 9.1,
+        "end": 11.15,
+        "verdict": "pass",
+        "observation": "incoming phone call at 9.1–11.15 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 9.1,
+            "end": 11.15,
+            "speed": 1,
+            "observation": "incoming phone call at 9.1–11.15 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-23",
+        "start": 10.0,
+        "end": 10.64,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 10–10.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 10.0,
+            "end": 10.64,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 10–10.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-24",
+        "start": 10.62,
+        "end": 11.06,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 10.62–11.06 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 10.62,
+            "end": 11.06,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 10.62–11.06 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-25",
+        "start": 11.15,
+        "end": 11.63,
+        "verdict": "pass",
+        "observation": "missed-call notification at 11.15–11.63 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 11.15,
+            "end": 11.63,
+            "speed": 1,
+            "observation": "missed-call notification at 11.15–11.63 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-26",
+        "start": 11.18,
+        "end": 11.3,
+        "verdict": "pass",
+        "observation": "hand touches phone at 11.18–11.3 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 11.18,
+            "end": 11.3,
+            "speed": 1,
+            "observation": "hand touches phone at 11.18–11.3 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-27",
+        "start": 11.23,
+        "end": 11.58,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 11.23–11.58 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 11.23,
+            "end": 11.58,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 11.23–11.58 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-28",
+        "start": 12.16,
+        "end": 12.61,
+        "verdict": "pass",
+        "observation": "quilt and clothing rustle at 12.16–12.61 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+            "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+            "start": 12.16,
+            "end": 12.61,
+            "speed": 1,
+            "observation": "quilt and clothing rustle at 12.16–12.61 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      }
+    ],
+    "ambience_review": {
+      "status": "pass",
+      "observation": "Continuous low room tone under the gestures and music.",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Continuous low room tone under the gestures and music."
+        }
+      ],
+      "cue_ids": [
+        "ambience-2"
+      ]
+    },
+    "preservation_review": {
+      "status": "pass",
+      "observation": "Final encoded mix measures -15.8 LUFS integrated and -4.6 dBTP; the AAC payload matches the retained original.",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Final encoded mix measures -15.8 LUFS integrated and -4.6 dBTP; the AAC payload matches the retained original."
+        }
+      ]
+    },
+    "preserved_audio_fingerprints": [
+      {
+        "source": {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/source/audio.m4a",
+          "sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d"
+        },
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "method": "encoded_audio_payload_sha256",
+        "source_audio_sha256": "2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+        "output_audio_sha256": "2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+        "verdict": "pass",
+        "observation": "Final encoded mix measures -15.8 LUFS integrated and -4.6 dBTP; the AAC payload matches the retained original."
+      }
+    ],
+    "stems_review": {
+      "status": "not_applicable",
+      "observation": "The unchanged original AAC is preserved; historical editable dark stems belong to the longer original arrangement.",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+          "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "The unchanged original AAC is preserved; historical editable dark stems belong to the longer original arrangement."
+        }
+      ],
+      "mode": "preserved_original_mix",
+      "reason": "The unchanged original AAC is preserved; historical editable dark stems belong to the longer original arrangement."
+    },
+    "aligned_stems": [],
+    "measurements": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-measurements.json",
+        "sha256": "bea23c071fb4b689e45cc0d3688f7acc588d5c0388169dc988458148b50964d4",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "source": "final_encoded_output",
+        "method": "FFmpeg EBU R128 on decoded final AAC",
+        "observation": "Final encoded mix measures -15.8 LUFS integrated and -4.6 dBTP; the AAC payload matches the retained original.",
+        "values": {
+          "integrated_lufs": -15.8,
+          "true_peak_dbtp": -4.6
+        }
+      }
+    ]
+  },
+  "playback": {
+    "status": "pass",
+    "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "normal_speed": true,
+    "method": "Owner watched the entire final film at 1×.",
+    "reviewer": "Project owner",
+    "source": "final_encoded_output",
+    "ranges": [
+      {
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      }
+    ],
+    "observations": [
+      {
+        "start": 0,
+        "end": 16,
+        "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      }
+    ],
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-owner-review.json",
+        "sha256": "1c807178dc34f6e7fd73225e8600ea7c20e53c74bb4a0f753a6de4226cebad88",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      }
+    ]
+  },
+  "listening": {
+    "status": "pass",
+    "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "normal_speed": true,
+    "method": "Owner listened to the entire final encoded soundtrack at 1×.",
+    "reviewer": "Project owner",
+    "source": "final_encoded_output",
+    "ranges": [
+      {
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      }
+    ],
+    "observations": [
+      {
+        "start": 0,
+        "end": 16,
+        "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      }
+    ],
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-owner-review.json",
+        "sha256": "1c807178dc34f6e7fd73225e8600ea7c20e53c74bb4a0f753a6de4226cebad88",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      }
+    ]
+  },
+  "user_acceptance": {
+    "status": "approved",
+    "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "quote": "接受这四版",
+    "scope": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-owner-review.json",
+        "sha256": "1c807178dc34f6e7fd73225e8600ea7c20e53c74bb4a0f753a6de4226cebad88",
+        "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      }
+    ]
+  },
+  "issues": [],
+  "blocking_items": []
+}

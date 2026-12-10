@@ -1,0 +1,11 @@
+{
+  "source_files_changed": [
+    "animation/landscape.py"
+  ],
+  "source_files_added": [],
+  "actor_action_captions_source_preserved": true,
+  "audio_m4a_sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+  "audio_source_exact_match": true,
+  "V3_mp4_unchanged": true,
+  "formal_packet_status": "Accepted V4 is current local dark landscape; V3 retained unchanged as history; no publication"
+}

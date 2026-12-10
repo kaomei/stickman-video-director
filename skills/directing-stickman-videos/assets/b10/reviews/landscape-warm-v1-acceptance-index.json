@@ -1,0 +1,16 @@
+{
+  "schema": "b-style-acceptance-index/1",
+  "style": "B10",
+  "ratio": "16:9",
+  "output_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+  "verdict": "pass",
+  "reports": [
+    {
+      "kind": "scene-storytelling",
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-warm-v1.json",
+        "sha256": "120dae1712f4d4884a83ab462f5307eb0ae11321820e5cc9a0806588dc424ea5"
+      }
+    }
+  ]
+}

@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
-대본·내레이션·자막·사운드까지 한 번에 · 검증된 19가지 스타일 · Claude Code, Codex 등 지원
+대본·내레이션·자막·사운드까지 한 번에 · 검증된 20가지 스타일 · Claude Code, Codex 등 지원
 
 💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상
 
@@ -138,7 +138,12 @@
 <a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 종이 스톱모션" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>일상풍</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 일상풍" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -728,9 +733,33 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: 곧 공개…
+### B10: 일상풍
+
+일상의 산만함과 미루기, 선택을 결과가 눈에 보이는 짧은 이야기로 풀어냅니다. 어두운 밤 풍경과 따뜻한 생활 공간이라는 두 분위기에서 인물 동작, 짧은 자막, 소리로 이야기를 전개합니다. 기본적으로 내레이션은 넣지 않습니다. **세로 화면에서 더 돋보입니다**.
+
+- **화면 질감**: 깊이감 있는 2D 생활 공간에 둥글고 흰색으로 채워진 얼굴 없는 인물을 배치합니다. 차가운 밤 장면은 차가운 흰색과 은은한 청록빛을, 따뜻한 장면은 부드러운 흰색과 절제된 따뜻한 빛을 사용합니다.
+- **이야기 표현**: 자연스러운 잡기, 내려놓기, 반응으로 원인과 결과를 전달합니다. 짧은 자막은 의미 단위로 바뀌며 눈에 보이는 미세 애니메이션을 담고, 동기화된 효과음과 배경 음악, 환경음이 장면의 흐름을 돕습니다.
+- **적합한 콘텐츠**: 생활 습관, 주의력, 미루기, 개인의 선택과 그 결과를 다루는 짧은 이야기.
+
+<table width="100%">
+  <tr><th width="50%">샘플 1: 어두운 밤</th><th width="50%">샘플 2: 따뜻한 일상</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="샘플 1: 어두운 밤"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="샘플 2: 따뜻한 일상"></a></td>
+  </tr>
+  <tr><td align="center">차가운 색감의 빛과 그림자 · 인물 동작으로 전하는 이야기 · 분위기 음악</td><td align="center">따뜻한 일상 공간 · 은은한 자막 애니메이션 · 동기화 효과음</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: 곧 공개…
 
 새로운 Code Engine 스타일과 코드 애니메이션을 준비하고 있습니다. [프로젝트에 Star를 누르고](#road-to-10000-stars--creator-ecosystem) 앞으로의 업데이트를 확인해 주세요!
 
@@ -897,7 +926,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 | 제작 목적 / 유료 툴 무료 오픈소스 대안 | 추천 선택 | 핵심 이유 |
 | :--- | :--- | :--- |
-| 월 `$50` 얼굴 없는 영상 SaaS(`Autoshorts`, `InVideo AI`) 무료 오픈소스 대안 | **Stickman Video Director (`A` + `B`)** | MIT 무료 라이선스, 일관된 19가지 2D 캐릭터 화풍, 20초 음성 미리보기 검수, 890개 이상 효과음·배경음 내장 |
+| 월 `$50` 얼굴 없는 영상 SaaS(`Autoshorts`, `InVideo AI`) 무료 오픈소스 대안 | **Stickman Video Director (`A` + `B`)** | MIT 무료 라이선스, 일관된 20가지 2D 캐릭터 화풍, 20초 음성 미리보기 검수, 890개 이상 효과음·배경음 내장 |
 | 화이트보드 애니메이션 소프트웨어(`VideoScribe`, `Doodly`) 무료 대안 | **Stickman Video Director (`B9`)** | 순수 코드로 한 획씩 그리는 화이트보드 영상을 로컬 `ffmpeg`로 MP4 렌더링(이미지 API 호출 0회) |
 | 3D `Three.js` / `WebGL` 데이터 시각화 및 GitHub 저장소 런칭 영상 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API 비용의 100가지 순수 코드 3D 스타일 자매 MIT 엔진([60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)) |
 | React / 수학 애니메이션을 처음부터 직접 코딩 | **Remotion / Manim** | 에이전트 프롬프트 대신 개발자가 직접 모든 씬 코드를 작성할 때 적합 |

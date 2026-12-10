@@ -1,0 +1,414 @@
+{
+  "schema": "b10-reference-index/1",
+  "style": "B10",
+  "display_name": "生活哲思风",
+  "english_name": "Slice-of-Life",
+  "local_only": false,
+  "publication_authorized": true,
+  "variants_equal": true,
+  "references": [
+    {
+      "id": "dark-v20",
+      "file": "dark-v20/reference.mp4",
+      "sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610",
+      "variant": "dark_cool",
+      "ratio": "9:16",
+      "duration": 16.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "60/1",
+      "audio": {
+        "codec": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "voice_over": false,
+        "music": true,
+        "effects": true,
+        "ambience": true,
+        "source_folder": "dark-v20/source",
+        "reused_original": true,
+        "new_listening_status": "not_checked"
+      },
+      "source": "dark-v20/source",
+      "approval": {
+        "status": "approved",
+        "scope": "The project owner watched and listened to the complete final Dark Night, 9:16, dark-v20 at original speed and accepted this version.",
+        "output_sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610"
+      },
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/dark-v20.json",
+        "sha256": "475e7219a1d759eae7e297e1456a32ac387d5ea274076493c9364a1b1ea6e07b"
+      },
+      "revision_of": {
+        "id": "dark-v19",
+        "sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+        "scope": "Visible hand-held plug approach/insertion at opening; first 250 frames encoded, remaining 710 frames and original AAC retained."
+      },
+      "user_approval": "Full final film accepted on 2026-12-10."
+    },
+    {
+      "id": "warm-v7",
+      "file": "warm-v7/reference.mp4",
+      "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "variant": "warm_life",
+      "ratio": "9:16",
+      "duration": 16.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "60/1",
+      "audio": {
+        "codec": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "voice_over": false,
+        "music": true,
+        "effects": true,
+        "ambience": true,
+        "source_folder": "warm-v7/source",
+        "reused_original": true,
+        "new_listening_status": "not_checked"
+      },
+      "source": "warm-v7/source",
+      "approval": {
+        "status": "approved",
+        "scope": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version.",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507"
+      },
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/warm-v7.json",
+        "sha256": "e8d7cf5154793d25963fd5eb69137b27202517aada3c4e84974396925af3504b"
+      },
+      "user_approval": "Full final film accepted on 2026-12-10."
+    }
+  ],
+  "native_landscape": {
+    "status": "accepted",
+    "references": [
+      {
+        "id": "landscape-dark-v5",
+        "file": "landscape-dark-v5/reference.mp4",
+        "source": "landscape-dark-v5/source",
+        "ratio": "16:9",
+        "width": 1920,
+        "height": 1080,
+        "duration": 16.0,
+        "fps": "60/1",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+        "portrait_source": "dark-v20",
+        "original_aac_payload_preserved": true,
+        "user_approval": "Full final film accepted on 2026-12-10.",
+        "review": {
+          "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-dark-v5.json",
+          "sha256": "b1be8497147104de5f1564414711fc325837351a831b0a2f18ef30e527fcabff"
+        },
+        "approval": {
+          "status": "approved",
+          "scope": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version.",
+          "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d"
+        },
+        "original_portrait_source": "dark-v18",
+        "portrait_source_relationship": "V5 retains V4 native layout; shares V20 contact-source repair; its landscape closing text remains independent.",
+        "revision_of": {
+          "id": "landscape-dark-v4",
+          "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+          "scope": "Visible hand-held plug approach/insertion at opening; first 250 frames encoded, remaining 710 frames and original AAC retained."
+        }
+      },
+      {
+        "id": "landscape-warm-v1",
+        "file": "landscape-warm-v1/reference.mp4",
+        "source": "landscape-warm-v1/source",
+        "ratio": "16:9",
+        "width": 1920,
+        "height": 1080,
+        "duration": 16.0,
+        "fps": "60/1",
+        "sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+        "portrait_source": "warm-v7",
+        "original_aac_payload_preserved": true,
+        "user_approval": "Full final film accepted on 2026-12-10.",
+        "review": {
+          "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-warm-v1.json",
+          "sha256": "120dae1712f4d4884a83ab462f5307eb0ae11321820e5cc9a0806588dc424ea5"
+        },
+        "approval": {
+          "status": "approved",
+          "scope": "The project owner watched and listened to the complete final Warm Everyday Life, 16:9, landscape-warm-v1 at original speed and accepted this version.",
+          "output_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649"
+        }
+      }
+    ],
+    "note": "Both native landscape films were accepted in their current versions.",
+    "rejected_references": [
+      {
+        "id": "landscape-dark-v1",
+        "file": "landscape-dark-v1/reference.mp4",
+        "source": "landscape-dark-v1/source",
+        "ratio": "16:9",
+        "width": 1920,
+        "height": 1080,
+        "duration": 16.0,
+        "fps": "60/1",
+        "sha256": "75ff9fa8fb2a29652fea037995900437fe92249f455f539eccef6fe8e604e410",
+        "portrait_source": "dark-v18",
+        "original_aac_payload_preserved": true,
+        "user_approval": "rejected",
+        "review": {
+          "full_decode": "pass",
+          "encoded_4fps_contact_sheets": "inspected",
+          "full_normal_speed_playback": "not_checked",
+          "final_encoded_listening": "not_checked",
+          "browser_ui_playback": "played_to_16s_end_without_media_error"
+        },
+        "user_feedback": "Too cluttered; character no longer focal; right room unnecessary"
+      }
+    ],
+    "superseded_references": [
+      {
+        "id": "landscape-dark-v2",
+        "file": "landscape-dark-v2/reference.mp4",
+        "source": "landscape-dark-v2/source",
+        "ratio": "16:9",
+        "width": 1920,
+        "height": 1080,
+        "duration": 16.0,
+        "fps": "60/1",
+        "sha256": "d7994cab6f3b2c1f63fa8ece257a9ff8d21928db8eb89d4e08ab1587b61ff740",
+        "portrait_source": "dark-v18",
+        "original_aac_payload_preserved": true,
+        "user_approval": "revision_requested",
+        "review": {
+          "full_decode": "pass",
+          "encoded_4fps_contact_sheets": "inspected",
+          "full_normal_speed_playback": "not_checked",
+          "final_encoded_listening": "not_checked",
+          "browser_ui_playback": "played_to_16s_end_without_media_error"
+        },
+        "user_feedback": "Background too plain; enrich materials and lighting while preserving the close bedroom composition"
+      },
+      {
+        "id": "landscape-dark-v3",
+        "file": "landscape-dark-v3/reference.mp4",
+        "source": "landscape-dark-v3/source",
+        "ratio": "16:9",
+        "width": 1920,
+        "height": 1080,
+        "duration": 16.0,
+        "fps": "60/1",
+        "sha256": "ad52a8659c41e8683cad7cca1a7cd28747429e4c7e8f44e7a7b048ce8ed10d1d",
+        "portrait_source": "dark-v18",
+        "original_aac_payload_preserved": true,
+        "user_approval": "superseded_by_approved_v4",
+        "review": {
+          "full_decode": "pass",
+          "encoded_4fps_contact_sheets": "inspected",
+          "full_normal_speed_playback": "not_checked",
+          "final_encoded_listening": "not_checked",
+          "browser_ui_playback": "played_to_16s_end_without_media_error"
+        },
+        "user_feedback": "Enlarge outdoor view and show night-to-sunrise; V4 subsequently accepted."
+      }
+    ]
+  },
+  "rights": {
+    "basis": "Project-local procedural visual/audio sources archived with provenance; fonts retain SIL OFL. This record is not a platform clearance/Content ID guarantee.",
+    "voice_over_default": false
+  },
+  "preservation": {
+    "reference_media_replaced": true,
+    "global_install_changed": false,
+    "github_changed": false,
+    "replacement_scope": "Current dark portrait V19→V20 and landscape V4→V5: opening plug contact repair only; V19 two-line closing and V4 native framing retained. All earlier media/audio retained. V4 top source aspect_ratio corrected to 16:9 without changing its media."
+  },
+  "supplemental_motion_references": [
+    {
+      "id": "performance-rain-v3",
+      "file": "performance-rain-v3/reference.mp4",
+      "sha256": "b3e8346509753a5caeb668b09d0235d40ce015dbbab8fab9cbe2026f1a9b3ee2",
+      "source": "performance-rain-v3/source",
+      "ratio": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "duration": 10.0,
+      "fps": "60/1",
+      "purpose": "Approved performance/contact/causal acting and continuous gait method; not a fixed palette or story recipe",
+      "approval": {
+        "schema": "b10-user-acceptance/1",
+        "status": "approved",
+        "quote": "这版可以了",
+        "output_sha256": "b3e8346509753a5caeb668b09d0235d40ce015dbbab8fab9cbe2026f1a9b3ee2",
+        "scope": "Rain V3 revised whole-body performance/contact/storytelling and gait visual acceptance only; not other scenes, full primary four six-gate review, final encoded listening or publication approval",
+        "publication_authorized": false,
+        "recorded_at": "2026-11-15T03:10:22.468809+00:00",
+        "evidence": "performance-rain-v3/review/user-acceptance.json",
+        "evidence_sha256": "bf021032684865dd1f4599e4932bc097cbd084875bfa2a29d7f5f5158ed4e404"
+      },
+      "audio": {
+        "reused_original": true,
+        "aligned_stems": "performance-rain-v3/01-rain/stems",
+        "final_encoded_listening": "not_checked"
+      },
+      "full_six_gate_review": "not_checked"
+    },
+    {
+      "id": "performance-seed-v3",
+      "file": "performance-seed-v3/reference.mp4",
+      "sha256": "9edf5447cc1491c3928afc794e3e417affc7f14c41f263a92cf26089ffa7fa2b",
+      "source": "performance-seed-v3/source",
+      "ratio": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "duration": 18.0,
+      "fps": "60/1",
+      "purpose": "Confirmed whole-body causal performance, motivated shots, prominent animated semantic text and large intuitive time passage; independent new-story design required",
+      "approval": {
+        "schema": "b10-user-acceptance/1",
+        "status": "approved",
+        "quote": "这版可以了，把这次人物动作、镜头节奏、字幕和时间流逝要放大直观的标准都写进 B10 Skill，更新本地待发布包，暂时不发布。",
+        "output_sha256": "9edf5447cc1491c3928afc794e3e417affc7f14c41f263a92cf26089ffa7fa2b",
+        "recorded_at": "2026-11-15T06:32:11.342666+00:00",
+        "scope": "Seed V3 visual performance, camera rhythm, prominent semantic captions and large intuitive time passage accepted; not a blanket six-gate pass for other films, not final encoded listening, not publication authorization",
+        "publication_authorized": false,
+        "normal_speed_independent_review": "not_certified",
+        "final_encoded_listening": "not_certified",
+        "evidence": "performance-seed-v3/review/user-acceptance.json",
+        "evidence_sha256": "3bf5fd4f18db9afa7cbe05325ea7f9ec081db4eeaba383b3759ef6d20812ee7d"
+      },
+      "audio": {
+        "reused_original": true,
+        "aligned_stems": "performance-seed-v3/audio",
+        "final_encoded_listening": "not_certified"
+      },
+      "full_six_gate_review": "not_certified"
+    }
+  ],
+  "historical_references": [
+    {
+      "id": "dark-v18",
+      "file": "dark-v18/reference.mp4",
+      "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "variant": "dark_cool",
+      "ratio": "9:16",
+      "duration": 16.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "60/1",
+      "audio": {
+        "codec": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "voice_over": false,
+        "music": true,
+        "effects": true,
+        "ambience": true,
+        "source_folder": "dark-v18/source",
+        "reused_original": true,
+        "new_listening_status": "not_checked"
+      },
+      "source": "dark-v18/source",
+      "approval": {
+        "status": "style_feedback_recorded",
+        "quote": "我觉得不错，你觉得这个风格适合和你现在这个归到一起么",
+        "scope": "V18 portrait style feedback; not blanket approval for new stories or other ratios"
+      },
+      "review": {
+        "historical_technical_report": "dark-v18/source/validation.json",
+        "current_six_gate_report_status": "not_checked",
+        "full_normal_speed_playback": "not_checked",
+        "final_encoded_listening": "not_checked"
+      }
+    },
+    {
+      "id": "dark-v19",
+      "file": "dark-v19/reference.mp4",
+      "sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+      "variant": "dark_cool",
+      "ratio": "9:16",
+      "duration": 16.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "60/1",
+      "audio": {
+        "codec": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "voice_over": false,
+        "music": true,
+        "effects": true,
+        "ambience": true,
+        "source_folder": "dark-v19/source",
+        "reused_original": true,
+        "new_listening_status": "not_checked"
+      },
+      "source": "dark-v19/source",
+      "approval": {
+        "status": "pending",
+        "scope": "V19 closing caption revision and full film not yet independently accepted; historical V18 style feedback remains in historical_references"
+      },
+      "review": {
+        "historical_technical_report": "dark-v19/revision-verification.json",
+        "current_six_gate_report_status": "partially_evidenced_not_passed",
+        "full_normal_speed_playback": "not_checked",
+        "final_encoded_listening": "not_checked"
+      },
+      "revision_of": {
+        "id": "dark-v18",
+        "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+        "scope": "Closing subtitle line breaks/positions only; original retained byte-for-byte"
+      },
+      "historical_reason": "Retained exact pre-contact-repair output; original approval scope preserved."
+    },
+    {
+      "id": "landscape-dark-v4",
+      "file": "landscape-dark-v4/reference.mp4",
+      "source": "landscape-dark-v4/source",
+      "ratio": "16:9",
+      "width": 1920,
+      "height": 1080,
+      "duration": 16.0,
+      "fps": "60/1",
+      "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+      "portrait_source": "dark-v19",
+      "original_aac_payload_preserved": true,
+      "user_approval": "approved",
+      "review": {
+        "full_decode": "pass",
+        "encoded_frame_times": [
+          0.7,
+          6.6,
+          7.15,
+          7.6,
+          8.15,
+          8.7,
+          9.2,
+          12.3,
+          15.6
+        ],
+        "encoded_transition_frames": "inspected",
+        "full_normal_speed_playback": "not_checked",
+        "final_encoded_listening": "not_checked",
+        "browser_ui_playback": "1x playback reached 16s without media error; not full sensory signoff"
+      },
+      "approval": {
+        "schema": "b10-user-acceptance/1",
+        "status": "approved",
+        "quote": "可以的，替换吧",
+        "output_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+        "scope": "Dark landscape V4 visual sample replacement only; not full six-gate/listening or publication approval",
+        "publication_authorized": false,
+        "recorded_at": "2026-11-14T13:27:19.484666+00:00",
+        "evidence": "landscape-dark-v4/review/user-acceptance.json",
+        "evidence_sha256": "5dec5e7ccdcd4a0747f689e47c72303ad0ab37b4864718c3052564a09b99fae5"
+      },
+      "original_portrait_source": "dark-v18",
+      "portrait_source_relationship": "Current paired portrait reference is V19; actual V4 derivation remains original V18. Only the portrait closing caption changed; this landscape was not regenerated.",
+      "historical_reason": "Retained exact pre-contact-repair output; original approval scope preserved."
+    }
+  ],
+  "review_update": {
+    "recorded_at": "2026-12-10",
+    "full_normal_speed_playback": "pass",
+    "final_encoded_listening": "pass",
+    "scope": "Four current final films. Archived versions retain their historical review scope."
+  }
+}

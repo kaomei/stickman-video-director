@@ -1,0 +1,146 @@
+{
+  "status": "local_WAV_technical_checks_only",
+  "all_tracks_48khz_stereo_18seconds": true,
+  "finite": true,
+  "no_sample_clipping": true,
+  "mix_first_last_sample": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.897508608940483e-35,
+      -8.337167137008966e-36
+    ]
+  ],
+  "stereo_correlation": 0.9834547261968799,
+  "maximum_stem_sum_error": 5.948822945356369e-08,
+  "cue_onsets": [
+    {
+      "cue": "seed_soil",
+      "timeline_seconds": 4.32,
+      "measured_first_nonzero_effect_sample_seconds": 4.320020833333333,
+      "offset_ms": 0.020833,
+      "method": "effects WAV first absolute sample above 1e-7 after verified quiet pre-window; no sensory claim"
+    },
+    {
+      "cue": "soil_press",
+      "timeline_seconds": 4.8,
+      "measured_first_nonzero_effect_sample_seconds": 4.800583333333333,
+      "offset_ms": 0.583333,
+      "method": "effects WAV first absolute sample above 1e-7 after verified quiet pre-window; no sensory claim"
+    },
+    {
+      "cue": "packet_set_down",
+      "timeline_seconds": 5.65,
+      "measured_first_nonzero_effect_sample_seconds": 5.6500208333333335,
+      "offset_ms": 0.020833,
+      "method": "effects WAV first absolute sample above 1e-7 after verified quiet pre-window; no sensory claim"
+    },
+    {
+      "cue": "can_grip",
+      "timeline_seconds": 6.4,
+      "measured_first_nonzero_effect_sample_seconds": 6.4000208333333335,
+      "offset_ms": 0.020833,
+      "method": "effects WAV first absolute sample above 1e-7 after verified quiet pre-window; no sensory claim"
+    },
+    {
+      "cue": "water_on",
+      "timeline_seconds": 7.4,
+      "measured_first_nonzero_effect_sample_seconds": 7.4000208333333335,
+      "offset_ms": 0.020833,
+      "method": "effects WAV first absolute sample above 1e-7 after verified quiet pre-window; no sensory claim"
+    },
+    {
+      "cue": "can_set_down",
+      "timeline_seconds": 9.75,
+      "measured_first_nonzero_effect_sample_seconds": 9.750020833333334,
+      "offset_ms": 0.020833,
+      "method": "effects WAV first absolute sample above 1e-7 after verified quiet pre-window; no sensory claim"
+    }
+  ],
+  "local_window_measurements": [
+    {
+      "name": "paper",
+      "window_seconds": [
+        3.12,
+        3.84
+      ],
+      "rms_dbfs": {
+        "music": -15.704800808183428,
+        "effects": -30.018735885855527,
+        "ambience": -46.9272404248555,
+        "mix": -15.551135298754637
+      }
+    },
+    {
+      "name": "seed_soil",
+      "window_seconds": [
+        4.32,
+        4.395
+      ],
+      "rms_dbfs": {
+        "music": -22.682078671294907,
+        "effects": -37.37588599319819,
+        "ambience": -47.94821575814258,
+        "mix": -22.498784518529277
+      }
+    },
+    {
+      "name": "soil_press",
+      "window_seconds": [
+        4.8,
+        5.1
+      ],
+      "rms_dbfs": {
+        "music": -20.302005817953518,
+        "effects": -34.08504203328982,
+        "ambience": -48.22547317658692,
+        "mix": -20.131962558394726
+      }
+    },
+    {
+      "name": "can_grip",
+      "window_seconds": [
+        6.4,
+        6.6
+      ],
+      "rms_dbfs": {
+        "music": -18.359539799305637,
+        "effects": -39.095414364644434,
+        "ambience": -47.14921073940087,
+        "mix": -18.29699546936473
+      }
+    },
+    {
+      "name": "water",
+      "window_seconds": [
+        7.4,
+        8.92
+      ],
+      "rms_dbfs": {
+        "music": -26.81996897836068,
+        "effects": -22.316225631624533,
+        "ambience": -45.45728898741511,
+        "mix": -21.019872736763006
+      }
+    },
+    {
+      "name": "can_set_down",
+      "window_seconds": [
+        9.75,
+        10.06
+      ],
+      "rms_dbfs": {
+        "music": -25.57652831698354,
+        "effects": -31.947283420294895,
+        "ambience": -45.54005197821724,
+        "mix": -24.7652289824125
+      }
+    }
+  ],
+  "source_hash_valid": true,
+  "all_wav_hashes_valid": true,
+  "water_direct_signal": "7.40\u20138.92 seconds; short early reflections may extend by at most 83 ms",
+  "interpretation": "RMS/peak/onset measurements do not prove perceived audibility, timbre quality or final encoded synchronization. Final encoded listening and normal-speed picture review remain not_checked."
+}

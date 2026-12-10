@@ -1,0 +1,29 @@
+{
+  "schema": "b10-pcm-source-audit/1",
+  "method": "Read PCM and compare arrays only; no media created, changed or listened.",
+  "results": {
+    "two-room-inspiring-v15": {
+      "sample_rate": 48000,
+      "frames": 816000,
+      "channels": 2,
+      "stem_sum_max_abs_lsb24": 3.0,
+      "stem_sum_rms_lsb24": 0.6049990884776799,
+      "meaning": "Quantized separately; exact byte equality is not required for separate-original editability."
+    },
+    "warm-dinner-story-v7": {
+      "sample_rate": 48000,
+      "frames": 768000,
+      "channels": 2,
+      "stem_sum_max_abs_lsb24": 2.0,
+      "stem_sum_rms_lsb24": 0.8856843957970205,
+      "meaning": "Quantized separately; exact byte equality is not required for separate-original editability."
+    },
+    "v16_original_pcm_matches_trim_recipe": {
+      "frames": 768000,
+      "channels": 2,
+      "max_error_lsb24": 0.9959421157836914,
+      "ramp_seconds": 0.02,
+      "status": "matches within one 24-bit PCM quantization step"
+    }
+  }
+}

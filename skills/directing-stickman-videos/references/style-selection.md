@@ -45,3 +45,4 @@
 | B7 | Pixel Theater | 像素剧场风 | Pixel characters act in game-inspired settings. | 像素角色在游戏化场景里行动，让剧情随动作推进。 | Life choices, game-inspired fables, dark comedy | 人生选择、游戏化寓言、黑色幽默 |
 | B8 | Greek Mythology | 希腊神话风 | Hand-painted mythic settings, warm golden light, and expressive 2D characters. | 手绘质感的神话场景、暖金光影和表情鲜明的二维角色。 | Greek myths, legends, fables about power and fate | 希腊神话、传奇故事、权力与命运寓言 |
 | B9 | Whiteboard Animation | 白板图解风 | Fine black pen strokes draw, label and edit a growing diagram on a white canvas. | 白底细黑线逐笔画出人物、箭头和文字，通过拖动与改字讲清关系。 | Psychology, everyday habits, processes and comparisons | 心理知识、日常习惯、流程与对比讲解 |
+| B10 | Slice of Life | 生活哲思风 | White figures act out everyday choices in a cool night scene or a warm interior. | 白色人物在冷色夜景或暖光房间里演出一个日常选择及其后果。 | Phone habits, missed opportunities, small daily decisions | 刷手机、错过时机、日常选择 |

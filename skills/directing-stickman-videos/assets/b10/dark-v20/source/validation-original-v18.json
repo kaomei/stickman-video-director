@@ -1,0 +1,87 @@
+{
+  "version": 18,
+  "validated_at": "2026-11-11T11:17:20.144545+00:00",
+  "video": "one-more-video-9x16-v18.mp4",
+  "duration_seconds": 16.0,
+  "frames": 960,
+  "fps": "60/1",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "uniform_cadence": true,
+  "final_frame_time": 15.983333,
+  "no_black_tail": true,
+  "final_frame_mean_brightness": 60.17548723636831,
+  "character_material": {
+    "core": "cool white",
+    "halo": "more visible soft pale cyan",
+    "head_core_rgb_samples": {
+      "0.250": [
+        230.0,
+        249.29,
+        248.36
+      ],
+      "3.900": [
+        230.0,
+        249.6,
+        247.79
+      ],
+      "5.700": [
+        230.0,
+        249.0,
+        249.0
+      ],
+      "11.300": [
+        237.0,
+        249.0,
+        243.0
+      ],
+      "12.300": [
+        237.0,
+        249.0,
+        243.0
+      ],
+      "15.983": [
+        237.0,
+        249.0,
+        243.0
+      ]
+    },
+    "ending_dim": "Visible body protected; phone and quilt remain in front",
+    "core_brightness": "V17 unchanged",
+    "halo_blur_radii_in_actor_units": [
+      10,
+      4
+    ],
+    "halo_opacities_at_night": [
+      0.16,
+      0.38
+    ],
+    "daylight_halo_multiplier": 0.7
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration_seconds": "16.000000",
+    "unchanged_v17_aac_payload": true,
+    "payload_hash": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a"
+  },
+  "unchanged_functions": {
+    "story.py": true,
+    "portrait.py": true,
+    "poses.py": true,
+    "scene_assets.py": true,
+    "drawing.py": true,
+    "locomotion.py": true,
+    "scenery.py": true,
+    "exterior.py": true,
+    "house.py": true,
+    "pacing.py": true,
+    "render.py:typography": true
+  },
+  "visual_qc": "Inspected encoded 12-frame contact sheet and full-size character crops at 0.25, 5.7, 11.4 and 15.9 seconds: more visible softly feathered cyan halo; clean white body contour; phone and blanket coverage retained; fully visible ending.",
+  "user_approval": "Pending user playback review",
+  "source_rebuild": "Editable Python source, font, unchanged AAC audio, requirements and local rebuild script included."
+}

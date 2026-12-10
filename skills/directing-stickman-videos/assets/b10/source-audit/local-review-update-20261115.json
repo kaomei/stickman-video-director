@@ -1,0 +1,133 @@
+{
+  "schema": "b10-local-review-update/1",
+  "recorded_at": "2026-11-15T04:56:02.578694+00:00",
+  "active_dark_portrait": {
+    "id": "dark-v19",
+    "sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+    "original": {
+      "id": "dark-v18",
+      "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "retained": true
+    }
+  },
+  "new_generations": 0,
+  "new_audio_mix": false,
+  "actual_global_written": false,
+  "published": false,
+  "full_normal_speed_playback": "not_checked",
+  "final_encoded_listening": "not_checked",
+  "evidence": [
+    {
+      "file": "review-evidence-20261115/README.md",
+      "sha256": "799bc7ab721e1f4dc036d0864624231677c0e42c40ac1a2cfc77401b3fdd89b9"
+    },
+    {
+      "file": "review-evidence-20261115/audio-measurements.json",
+      "sha256": "83a4b41f465b3028c4d6a6065c0be6d94bbae330037bb62f1114a1fa8cc73de9"
+    },
+    {
+      "file": "review-evidence-20261115/audio-provenance.json",
+      "sha256": "55881ec1d978b93d479c7dea89599abd171e10c3ecb19a2da141572309ceb013"
+    },
+    {
+      "file": "review-evidence-20261115/audio-provenance.md",
+      "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+    },
+    {
+      "file": "review-evidence-20261115/caption-ending-board.jpg",
+      "sha256": "b7fa516cec50e7273a44e1b5a5e038504f7a2a490ddf11b2280abc6ee6fc040d"
+    },
+    {
+      "file": "review-evidence-20261115/caption-join-board.jpg",
+      "sha256": "8305b00632c6850a9d268637c04b754e26c80e756536e1726984d68fe4205812"
+    },
+    {
+      "file": "review-evidence-20261115/caption-revision-review.json",
+      "sha256": "c3ca854bb4027cd841b1924162c68cb4bd76172520d995408098a0f68557d566"
+    },
+    {
+      "file": "review-evidence-20261115/caption-revision-review.md",
+      "sha256": "936322d256d2f138bb74313e3b530af11447c6b18f2377c65f01ccbe345b3cc3"
+    },
+    {
+      "file": "review-evidence-20261115/caption-revision-verification.json",
+      "sha256": "f74d4a00dd0e057b715529e5f5f3bfc6d89b3a3a63c96537e212c54ecfa24654"
+    },
+    {
+      "file": "review-evidence-20261115/dark-model-audio-analysis.json",
+      "sha256": "02d3e1978a49dac7d0f48c61805fa1a9895f593919aa85b153997fab5b4890fc"
+    },
+    {
+      "file": "review-evidence-20261115/dark-picture-review.json",
+      "sha256": "0f1ed661ccca8d4bce5bddd5bce82df71178b22372aef01737e9207da9bf3db7"
+    },
+    {
+      "file": "review-evidence-20261115/dark-picture-review.md",
+      "sha256": "aec2f3377b5dbfeaf6d53d52f23c19da862a305f38e0547fb5a53045f4a29b9a"
+    },
+    {
+      "file": "review-evidence-20261115/dark-sync-audit.json",
+      "sha256": "275a30fc0b74ce56bc8e48b08bed5a4e6bca85cbb291f674f371fed1af00eaea"
+    },
+    {
+      "file": "review-evidence-20261115/dark-sync-audit.md",
+      "sha256": "40bf414c176afa512ec620c8dace8af2a3f54c7b4853f65587686f6d4519b097"
+    },
+    {
+      "file": "review-evidence-20261115/dark-v18-model-av-analysis.json",
+      "sha256": "1333b45d50eb3734e133669bbc54bd936079b683cfe6f5daea13f73c472ba674"
+    },
+    {
+      "file": "review-evidence-20261115/encoded-continuity.json",
+      "sha256": "f177e04fe1a94a17cdb8ca91e0f735a45fa9bf727ff8fd80d0257d48d413d4ec"
+    },
+    {
+      "file": "review-evidence-20261115/encoded-continuity.md",
+      "sha256": "d8af3df996aa1c8ba8cd4884441ad1fe141f48239c9c8239e6a32f784bbd24d3"
+    },
+    {
+      "file": "review-evidence-20261115/landscape-dark-v4-model-av-analysis.json",
+      "sha256": "bf8154c12e35cc97d87be2fb2a1a22c8e2ea36ea756182cb6191d675e75d2802"
+    },
+    {
+      "file": "review-evidence-20261115/landscape-warm-v1-model-av-analysis.json",
+      "sha256": "4bff25fce0e5fef9dd9f4c92400a9e7149bf3d38fa98ce342481bdc9dbfaa642"
+    },
+    {
+      "file": "review-evidence-20261115/reference-comparison.json",
+      "sha256": "6a423caa3ec66e7123093554ee7eb1cc86b02f97f0f760c661b4afc239ef9dee"
+    },
+    {
+      "file": "review-evidence-20261115/reference-comparison.md",
+      "sha256": "841362600b1b2f8e3e520ac0370e8896cc4259d2f1d14073c9384fd5c25b307d"
+    },
+    {
+      "file": "review-evidence-20261115/review-capability.md",
+      "sha256": "2a9597649e8bf54b0ab23abb590ce67cc134ea21485cb00f3ce3fc0547247b50"
+    },
+    {
+      "file": "review-evidence-20261115/warm-model-audio-analysis.json",
+      "sha256": "d753d4f6dd2c8730728c2408968f9e399f2ae4fc0bdfe9cd4cf0b840ebf7f1f6"
+    },
+    {
+      "file": "review-evidence-20261115/warm-picture-review.json",
+      "sha256": "40cc5cbdd84c9f1258e2645a29398ccc0d45f6835b288681af98e1fd61732af9"
+    },
+    {
+      "file": "review-evidence-20261115/warm-picture-review.md",
+      "sha256": "49cf6a2395c006c5da46b4faa9187173ac97f421e1fec607ef5c64e127ecc884"
+    },
+    {
+      "file": "review-evidence-20261115/warm-sync-audit.json",
+      "sha256": "fca75b92fc94927d6d2ec69f7a23e1419bc89c4faedbc747ad0acdf5fcd31551"
+    },
+    {
+      "file": "review-evidence-20261115/warm-sync-audit.md",
+      "sha256": "2112cfa77db195889278000753684107e6384e52e82f4abd142a4488b49cf1b0"
+    },
+    {
+      "file": "review-evidence-20261115/warm-v7-model-av-analysis.json",
+      "sha256": "26e7666d9636a808e5a3f4d6a8cede1dbeacc5ff88e10e50705608a2e09ddfbc"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_video": "historical-project/outputs/B10-先种下再等待-V2-20261115/B10-先种下再等待-V2-竖屏预览.mp4",
+  "current_video": "historical-project/outputs/B10-先种下再等待-V3-20261115/B10-先种下再等待-V3-竖屏预览.mp4",
+  "current_video_sha256": "9edf5447cc1491c3928afc794e3e417affc7f14c41f263a92cf26089ffa7fa2b",
+  "unchanged_audio_evidence": {
+    "AAC_packet_payload": {
+      "sha256": "62e2eac729a5bf4772bd6a46c2f27c2a30c978601f8b3c38840c69fe5978d4bd",
+      "same_as_V2": true
+    },
+    "decoded_PCM": {
+      "sha256": "f8bb15849e0ad59c46de710f96834f5f98fce8d70005d75158632ea03c4b251c",
+      "same_as_V2": true
+    }
+  },
+  "scope": "AAC packets and decoded PCM are identical to V2; copied earlier measurement reports retain their original scope; no new listening claim"
+}

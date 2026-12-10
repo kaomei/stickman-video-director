@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "reviewer": "Project owner",
+  "film": "Warm Everyday Life, 9:16, warm-v7",
+  "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+  "scope": {
+    "start": 0,
+    "end": 16
+  },
+  "playback_speed": 1,
+  "full_picture_playback": true,
+  "final_encoded_audio_listening": true,
+  "accepted": true
+}

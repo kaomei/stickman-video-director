@@ -1,0 +1,162 @@
+{
+  "project_title": "先种下，再等待",
+  "version": "V2-local-motion-foley-patch",
+  "created_date": "2026-11-15",
+  "voice_over": false,
+  "external_generation": false,
+  "uploads": false,
+  "third_party_recordings_used": false,
+  "external_network_used": false,
+  "synthesis_software": [
+    "Python",
+    "NumPy",
+    "SciPy"
+  ],
+  "synthesis_source": {
+    "path": "source/make_audio.py",
+    "sha256": "ec9ff60ff7a06e271cc9721faf2964ccac18470f2d69b1b329faf6ed82a6b0ec",
+    "deterministic_seed": 202611150935,
+    "type": "additive local patch, no music recomposition"
+  },
+  "timeline": {
+    "path": "audio/basis/timeline-v1.json",
+    "sha256": "72da91ed492f2184be2490dddc6fc8db60a824c67a86151d2c7684d076948792"
+  },
+  "score": {
+    "type": "new original procedural composition",
+    "tempo_bpm": 80,
+    "key": "D major with Gmaj7 opening; suspended dominant; D(add9) resolution",
+    "harmony": [
+      "Gmaj7",
+      "D/F#",
+      "Em7",
+      "Asus(add9)",
+      "Gmaj7",
+      "D(add9)"
+    ],
+    "instruments": [
+      "warm damped modal piano",
+      "soft harmonic plucked strings",
+      "round sine bass"
+    ],
+    "melody": "authored MIDI notes and onset times in audio/cue-manifest.json",
+    "external_melody_or_score_copied": false
+  },
+  "foley": {
+    "type": "original filtered-noise and resonant-mode synthesis",
+    "materials": [
+      "paper seed packet",
+      "small dry seed",
+      "soft soil",
+      "painted thin-metal watering can",
+      "wooden bench",
+      "fine water stream"
+    ],
+    "timing": "derived directly from timeline.json contacts",
+    "no_caption_clicks": true
+  },
+  "ambience": {
+    "type": "original procedural outdoor air and quiet bird-like chirps",
+    "perspective": "small open balcony; distant birds; no voice or traffic"
+  },
+  "rights": {
+    "third_party_audio_license_required": false,
+    "required_external_attribution": [],
+    "basis": "Every waveform and the composition are newly synthesized in this project; no downloaded or bundled sound recording is used. V2 additions are newly synthesized from filtered noise and sinusoidal modes, with no external recordings.",
+    "limitation": "This is source provenance, not a Content ID or copyright-clearance guarantee. No platform clearance is claimed."
+  },
+  "measurement_path": "audio/measurements.json",
+  "cue_path": "audio/cue-manifest.json",
+  "final_listening": "not_checked",
+  "files": {
+    "music.wav": {
+      "sha256": "4cddd017b5f58bf5a51a021029ac1aff0a2f1a881b3253d490627710804e3805",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -2.8879170417785645
+    },
+    "effects.wav": {
+      "sha256": "4ccf78d06bdeaeb872615b28c89dd9e467b16020bdfb8d6bb70316eaf475aa19",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -7.839133262634277
+    },
+    "ambience.wav": {
+      "sha256": "cd65d278ea7aed7091122c00395809d0c50fe8b4cc840766876e1cb0304fa84d",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -31.18427276611328
+    },
+    "effects-v2-additions.wav": {
+      "sha256": "4a60b1c3c8968c0734e37d6a083dc3f1b3e613f82978302fb46e2831a05ffd51",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -23.01744842529297
+    },
+    "mix.wav": {
+      "sha256": "a21df1fb8e1aa29701fcec95df0c526b726730b0fa67aef3e07d3e518389a9f8",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -2.83390736579895
+    }
+  },
+  "original_synthesis_source": {
+    "path": "source/make_audio.py",
+    "sha256": "6e03fd6b5052080293a229805f5f3bf3e21f3a0b3e788f25be278558b4bfd372",
+    "deterministic_seed": 202611150918,
+    "archived_path": "audio/basis/make_audio_v1.py"
+  },
+  "v2_changes": [
+    {
+      "name": "small forward step lands",
+      "start_seconds": 3.35,
+      "duration_seconds": 0.18,
+      "material": "soft foot contact on terracotta balcony tile",
+      "gain": 0.115,
+      "pan": -0.17,
+      "narrative": "farfoot swings from 2.76s; landing at 3.35s"
+    },
+    {
+      "name": "small return step lands",
+      "start_seconds": 10.48,
+      "duration_seconds": 0.17,
+      "material": "soft foot contact on terracotta balcony tile",
+      "gain": 0.1,
+      "pan": -0.2,
+      "narrative": "return step begins 10.05s; landing at 10.48s"
+    },
+    {
+      "name": "fingertip gently touches live leaf",
+      "start_seconds": 14.65,
+      "duration_seconds": 0.19,
+      "material": "soft fresh-leaf and skin friction, not dry crunch",
+      "gain": 0.046,
+      "pan": 0.2,
+      "narrative": "touch at 14.65s, release at 15.12s; no invented release click"
+    }
+  ],
+  "immutable_v1_audio_hashes": {
+    "music.wav": "4cddd017b5f58bf5a51a021029ac1aff0a2f1a881b3253d490627710804e3805",
+    "ambience.wav": "cd65d278ea7aed7091122c00395809d0c50fe8b4cc840766876e1cb0304fa84d",
+    "effects-v1.wav": "558086cec3f3409243c3f3f162bc6d4313f927321f1493365cdd9ba5fa958c08",
+    "mix-v1.wav": "7794c969b4efffb0f5e80bf6b0f208084f0ff68f57b554413afa5a6bb22b3920"
+  },
+  "retained_v1_events": "All existing score, ambience and Foley timing/content retained; add only three new motion events.",
+  "verification_path": "audio/verification.json",
+  "change_summary_path": "audio/change-summary.md"
+}

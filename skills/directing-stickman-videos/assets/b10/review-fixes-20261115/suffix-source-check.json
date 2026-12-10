@@ -1,0 +1,22 @@
+[
+  {
+    "time_s": 2.38,
+    "portrait_pixels_equal": true,
+    "landscape_pixels_equal": true
+  },
+  {
+    "time_s": 2.4,
+    "portrait_pixels_equal": true,
+    "landscape_pixels_equal": true
+  },
+  {
+    "time_s": 3.0,
+    "portrait_pixels_equal": true,
+    "landscape_pixels_equal": true
+  },
+  {
+    "time_s": 4.15,
+    "portrait_pixels_equal": true,
+    "landscape_pixels_equal": true
+  }
+]

@@ -1,0 +1,198 @@
+{
+  "id": "warm-v7",
+  "material_id": 597937,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"version\":\"v1\",\"mode\":\"standalone\",\"target\":\"video\",\"source\":{\"reference\":\"material:597937\",\"type\":\"video\",\"mimeType\":\"video/mp4\"},\"analysis\":{\"summary\":\"极简2D矢量动画风格的公益宣传片。一个白色简笔火柴人坐在餐桌前看手机，桌上的热汤逐渐变凉，时间快速流逝，最终放下手机面对冷汤。\",\"durationSeconds\":15.6,\"aspectRatio\":\"9:16\",\"composition\":\"居中全景构图，火柴人坐在餐桌左侧，餐桌、窗户、吊灯及时间温度指示牌位于中景与背景。\",\"facePresence\":\"absent\",\"timeline\":[{\"start\":0,\"end\":2,\"visual\":\"19:00，汤冒着热气（72°C），火柴人低头滑动发光的手机。\",\"action\":\"火柴人手指在手机上滑动浏览。\",\"camera\":\"固定全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"轻快的电子合成器旋律及滑动手机音效\"},{\"start\":2,\"end\":4,\"visual\":\"顶部文字变化，时间推进到19:04，温度降至59°C，热气变少。\",\"action\":\"火柴人持续单手拿着手机滑动浏览。\",\"camera\":\"固定全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"背景音乐持续，伴随时钟滴答声\"},{\"start\":4,\"end\":6,\"visual\":\"时间跳跃至19:20，温度显示38°C，热气基本消失。\",\"action\":\"火柴人保持姿势继续看手机。\",\"camera\":\"固定全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"背景音乐音调变低，时钟滴答声明显\"},{\"start\":6,\"end\":8.5,\"visual\":\"时间变为19:45，温度降至21°C，汤已完全变冷没有热气。\",\"action\":\"火柴人继续盯着手机屏幕。\",\"camera\":\"固定全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"音乐短暂停顿并转为低沉\"},{\"start\":8.5,\"end\":11,\"visual\":\"火柴人将手机放到餐桌上，拿起勺子准备喝汤。\",\"action\":\"火柴人放下手机，左手拿起勺子伸向碗中。\",\"camera\":\"固定全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"手机放在木桌上的轻微磕碰声\"},{\"start\":11,\"end\":15.6,\"visual\":\"火柴人坐在冷汤前陷入沉思，顶部浮现呼吁放下手机的标语。\",\"action\":\"火柴人手持勺子保持停顿姿势。\",\"camera\":\"固定全景镜头缓慢淡出\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"舒缓但略带反思感的温和吉他尾音\"}],\"onScreenText\":[{\"start\":0,\"end\":2,\"text\":\"Just one more.\",\"position\":\"画面上方\"},{\"start\":2,\"end\":4,\"text\":\"Dinner won't wait.\",\"position\":\"画面上方\"},{\"start\":4,\"end\":6,\"text\":\"And one more.\",\"position\":\"画面上方\"},{\"start\":6,\"end\":8,\"text\":\"And another.\",\"position\":\"画面上方\"},{\"start\":8,\"end\":10,\"text\":\"Now dinner is cold.\",\"position\":\"画面上方\"},{\"start\":10,\"end\":12,\"text\":\"The next one can wait.\",\"position\":\"画面上方\"},{\"start\":12,\"end\":15.6,\"text\":\"The feed can wait. Your life can't.\",\"position\":\"画面上方\"},{\"start\":0,\"end\":2,\"text\":\"19:00 | 72°C\",\"position\":\"顶部居中指示牌\"},{\"start\":4,\"end\":5,\"text\":\"19:04 | 59°C\",\"position\":\"顶部居中指示牌\"},{\"start\":5,\"end\":6,\"text\":\"19:05 | 58°C\",\"position\":\"顶部居中指示牌\"},{\"start\":6,\"end\":8,\"text\":\"19:20 | 38°C\",\"position\":\"顶部居中指示牌\"},{\"start\":8,\"end\":15.6,\"text\":\"19:45 | 21°C\",\"position\":\"顶部居中指示牌\"}],\"style\":{\"description\":\"极简2D矢量扁平插画动画，线条干净，米黄色温馨室内色调与夜晚深蓝色窗景形成对比，固定镜头，节奏平缓带有警示寓意。\",\"palette\":[\"#D7C4A5\",\"#FFFFFF\",\"#1F2B42\",\"#8B5A2B\",\"#4A6B82\"]},\"subjects\":[{\"id\":\"subject_1\",\"type\":\"火柴人角色\",\"description\":\"纯白色无面部细节的2D扁平线稿火柴人，身体细长，坐在木椅上。\"},{\"id\":\"subject_2\",\"type\":\"餐桌与食物\",\"description\":\"木质餐桌，摆放着一碗冒热气的汤、一块面包和水杯，热气随时间减少。\"}],\"audio\":{\"speakers\":[],\"dialogue\":\"\",\"music\":\"轻柔低缓的合成器电子乐，伴随着时钟滴答声和舒缓吉他尾音。\",\"effects\":\"刷手机的微弱音效和物体放置声。\"}},\"prompt\":\"2D极简扁平矢量插画风格动画，9:16坚屏。一个纯白色的火柴人正坐在温馨复古的木质餐桌前，窗外是深蓝色夜景。桌上有一碗冒着白烟的热汤。天花板下方浮现数字显示屏，显示时间从'19:00'逐渐流逝至'19:45'，温度从'72°C'逐渐降到'21°C'。火柴人起初低头单手滑动发光的智能手机，随着汤上的热气完全消失，火柴人停顿并缓缓将手机放在桌上，左手拿起汤匙面对已经冷掉的晚餐。固定机位全景构图，色调温暖柔和，画面上方带有简洁现代字体的英文标语。\",\"slots\":[],\"warnings\":[\"Exact video duration is unknown; durationSeconds is an analysis estimate.\"]}"
+      }
+    ],
+    "structuredContent": {
+      "version": "v1",
+      "mode": "standalone",
+      "target": "video",
+      "source": {
+        "reference": "material:597937",
+        "type": "video",
+        "mimeType": "video/mp4"
+      },
+      "analysis": {
+        "summary": "极简2D矢量动画风格的公益宣传片。一个白色简笔火柴人坐在餐桌前看手机，桌上的热汤逐渐变凉，时间快速流逝，最终放下手机面对冷汤。",
+        "durationSeconds": 15.6,
+        "aspectRatio": "9:16",
+        "composition": "居中全景构图，火柴人坐在餐桌左侧，餐桌、窗户、吊灯及时间温度指示牌位于中景与背景。",
+        "facePresence": "absent",
+        "timeline": [
+          {
+            "start": 0,
+            "end": 2,
+            "visual": "19:00，汤冒着热气（72°C），火柴人低头滑动发光的手机。",
+            "action": "火柴人手指在手机上滑动浏览。",
+            "camera": "固定全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "轻快的电子合成器旋律及滑动手机音效"
+          },
+          {
+            "start": 2,
+            "end": 4,
+            "visual": "顶部文字变化，时间推进到19:04，温度降至59°C，热气变少。",
+            "action": "火柴人持续单手拿着手机滑动浏览。",
+            "camera": "固定全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "背景音乐持续，伴随时钟滴答声"
+          },
+          {
+            "start": 4,
+            "end": 6,
+            "visual": "时间跳跃至19:20，温度显示38°C，热气基本消失。",
+            "action": "火柴人保持姿势继续看手机。",
+            "camera": "固定全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "背景音乐音调变低，时钟滴答声明显"
+          },
+          {
+            "start": 6,
+            "end": 8.5,
+            "visual": "时间变为19:45，温度降至21°C，汤已完全变冷没有热气。",
+            "action": "火柴人继续盯着手机屏幕。",
+            "camera": "固定全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "音乐短暂停顿并转为低沉"
+          },
+          {
+            "start": 8.5,
+            "end": 11,
+            "visual": "火柴人将手机放到餐桌上，拿起勺子准备喝汤。",
+            "action": "火柴人放下手机，左手拿起勺子伸向碗中。",
+            "camera": "固定全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "手机放在木桌上的轻微磕碰声"
+          },
+          {
+            "start": 11,
+            "end": 15.6,
+            "visual": "火柴人坐在冷汤前陷入沉思，顶部浮现呼吁放下手机的标语。",
+            "action": "火柴人手持勺子保持停顿姿势。",
+            "camera": "固定全景镜头缓慢淡出",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "舒缓但略带反思感的温和吉他尾音"
+          }
+        ],
+        "onScreenText": [
+          {
+            "start": 0,
+            "end": 2,
+            "text": "Just one more.",
+            "position": "画面上方"
+          },
+          {
+            "start": 2,
+            "end": 4,
+            "text": "Dinner won't wait.",
+            "position": "画面上方"
+          },
+          {
+            "start": 4,
+            "end": 6,
+            "text": "And one more.",
+            "position": "画面上方"
+          },
+          {
+            "start": 6,
+            "end": 8,
+            "text": "And another.",
+            "position": "画面上方"
+          },
+          {
+            "start": 8,
+            "end": 10,
+            "text": "Now dinner is cold.",
+            "position": "画面上方"
+          },
+          {
+            "start": 10,
+            "end": 12,
+            "text": "The next one can wait.",
+            "position": "画面上方"
+          },
+          {
+            "start": 12,
+            "end": 15.6,
+            "text": "The feed can wait. Your life can't.",
+            "position": "画面上方"
+          },
+          {
+            "start": 0,
+            "end": 2,
+            "text": "19:00 | 72°C",
+            "position": "顶部居中指示牌"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "text": "19:04 | 59°C",
+            "position": "顶部居中指示牌"
+          },
+          {
+            "start": 5,
+            "end": 6,
+            "text": "19:05 | 58°C",
+            "position": "顶部居中指示牌"
+          },
+          {
+            "start": 6,
+            "end": 8,
+            "text": "19:20 | 38°C",
+            "position": "顶部居中指示牌"
+          },
+          {
+            "start": 8,
+            "end": 15.6,
+            "text": "19:45 | 21°C",
+            "position": "顶部居中指示牌"
+          }
+        ],
+        "style": {
+          "description": "极简2D矢量扁平插画动画，线条干净，米黄色温馨室内色调与夜晚深蓝色窗景形成对比，固定镜头，节奏平缓带有警示寓意。",
+          "palette": [
+            "#D7C4A5",
+            "#FFFFFF",
+            "#1F2B42",
+            "#8B5A2B",
+            "#4A6B82"
+          ]
+        },
+        "subjects": [
+          {
+            "id": "subject_1",
+            "type": "火柴人角色",
+            "description": "纯白色无面部细节的2D扁平线稿火柴人，身体细长，坐在木椅上。"
+          },
+          {
+            "id": "subject_2",
+            "type": "餐桌与食物",
+            "description": "木质餐桌，摆放着一碗冒热气的汤、一块面包和水杯，热气随时间减少。"
+          }
+        ],
+        "audio": {
+          "speakers": [],
+          "dialogue": "",
+          "music": "轻柔低缓的合成器电子乐，伴随着时钟滴答声和舒缓吉他尾音。",
+          "effects": "刷手机的微弱音效和物体放置声。"
+        }
+      },
+      "prompt": "2D极简扁平矢量插画风格动画，9:16坚屏。一个纯白色的火柴人正坐在温馨复古的木质餐桌前，窗外是深蓝色夜景。桌上有一碗冒着白烟的热汤。天花板下方浮现数字显示屏，显示时间从'19:00'逐渐流逝至'19:45'，温度从'72°C'逐渐降到'21°C'。火柴人起初低头单手滑动发光的智能手机，随着汤上的热气完全消失，火柴人停顿并缓缓将手机放在桌上，左手拿起汤匙面对已经冷掉的晚餐。固定机位全景构图，色调温暖柔和，画面上方带有简洁现代字体的英文标语。",
+      "slots": [],
+      "warnings": [
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ]
+    }
+  }
+}

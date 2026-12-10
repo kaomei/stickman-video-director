@@ -1,0 +1,16 @@
+{
+  "schema": "b-style-acceptance-index/1",
+  "style": "B10",
+  "ratio": "16:9",
+  "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+  "verdict": "pass",
+  "reports": [
+    {
+      "kind": "scene-storytelling",
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-dark-v5.json",
+        "sha256": "b1be8497147104de5f1564414711fc325837351a831b0a2f18ef30e527fcabff"
+      }
+    }
+  ]
+}

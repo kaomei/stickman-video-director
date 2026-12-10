@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "style": "B10",
+  "ratio": "16:9",
+  "delivery_classification": "final_delivery",
+  "output": {
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+    "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "duration": 16,
+    "width": 1920,
+    "height": 1080
+  },
+  "reference": {
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+    "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "study_observations": "A wide bedroom window, bed and seated silhouette share the horizontal composition. The phone charges overnight while its owner loses sleep and misses a call."
+  },
+  "approved_script": {
+    "file": "skills/directing-stickman-videos/assets/b10/dark-v20/source/animation/script.txt",
+    "sha256": "a71cde7dea28472396ec5cd15182df42e4039cfdccd879c3bfcbb8355b167afb"
+  },
+  "reviewer": {
+    "id": "Project owner",
+    "inspected_at": "2026-12-10",
+    "actual_picture_playback": true,
+    "actual_encoded_audio_listening": true
+  },
+  "full_scope_review": {
+    "verdict": "pass",
+    "ranges": [
+      {
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version."
+      }
+    ]
+  },
+  "components": {
+    "captions": {
+      "plan": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-captions.json",
+        "sha256": "02cda2e4a861139057d46ca851746fb0ef398fc0f60dd37a552ea74561472ef1"
+      },
+      "verdict": "pass",
+      "all_planned_items_checked": true,
+      "rendered_in_candidate": true,
+      "items": [
+        {
+          "id": "caption-1",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“Last one.” occupies 93 × 17 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-2",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“Just charging.” occupies 154 × 23 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-3",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“One more.” occupies 107 × 16 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-4",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“Still scrolling.” occupies 143 × 24 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-5",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“Zzz...” occupies 49 × 16 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-6",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“7:30 AM. The call.” occupies 179 × 19 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-7",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“Missed call.” occupies 123 × 19 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-8",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“A better tomorrow begins with one small choice tonight.” occupies 361 × 42 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        }
+      ],
+      "encoded_review": {
+        "verdict": "pass",
+        "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+      }
+    },
+    "sfx": {
+      "plan": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-sfx.json",
+        "sha256": "d3082c6e9520f3f86ae113f9adbdbd75895928a6701933fa0b6fb2fe91b25e0e"
+      },
+      "verdict": "pass",
+      "all_planned_items_checked": true,
+      "rendered_in_candidate": true,
+      "items": [
+        {
+          "id": "ambience-2",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "bedroom room tone at 0–16 s in the original ambience arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-3",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 0.12–0.205 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-4",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 0.64–0.734 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-5",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 1–1.31 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-6",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "charging connector and confirmation at 1.6–2.15 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-7",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 1.8–2.17 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-8",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 2.67–2.773 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-9",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 3.12–3.205 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-10",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 3.4–3.88 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-11",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 4.15–4.244 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-12",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 4.65–4.753 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-13",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 5.15–5.69 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-14",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 5.35–5.435 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-15",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 5.85–5.944 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-16",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 6.36–6.463 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-17",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "finger swipe at 6.82–6.905 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-18",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 6.98–7.53 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-19",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 7.64–7.96 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-20",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "phone lands on quilt at 7.74–8 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-21",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "screen turns off at 8.06–8.12 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-22",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "incoming phone call at 9.1–11.15 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-23",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 10–10.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-24",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 10.62–11.06 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-25",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "missed-call notification at 11.15–11.63 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-26",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "hand touches phone at 11.18–11.3 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-27",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 11.23–11.58 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-28",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "quilt and clothing rustle at 12.16–12.61 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        }
+      ],
+      "encoded_review": {
+        "verdict": "pass",
+        "observation": "The retained soundtrack fingerprint agrees with the encoded film. The project owner listened to and accepted the final mix."
+      }
+    },
+    "music": {
+      "plan": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-music.json",
+        "sha256": "be33f9f58a2af91a8734d42774b4ba93d2175f939e7fd913ac7bd7b40cd8b956"
+      },
+      "verdict": "pass",
+      "all_planned_items_checked": true,
+      "rendered_in_candidate": true,
+      "items": [
+        {
+          "id": "music-1",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "background music at 0–16 s in the original music arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        }
+      ],
+      "encoded_review": {
+        "verdict": "pass",
+        "observation": "The retained soundtrack fingerprint agrees with the encoded film. The project owner listened to and accepted the final mix."
+      },
+      "intentional_silence": []
+    }
+  },
+  "style_specific_acceptance": {
+    "style": "B10",
+    "ratio": "16:9",
+    "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "verdict": "pass",
+    "evidence": {
+      "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-dark-v5-acceptance-index.json",
+      "sha256": "fd4fdd49e24cb46fb02433f7bfee2361399fca23276ca38f7cb5dff7ba97f274"
+    }
+  },
+  "unresolved_issues": []
+}

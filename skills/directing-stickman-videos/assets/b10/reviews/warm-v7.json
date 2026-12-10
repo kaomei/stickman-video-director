@@ -1,0 +1,1968 @@
+{
+  "schema": "b10-native-review/1",
+  "template_only": false,
+  "status": "ready_for_user_review",
+  "style": "B10",
+  "variant": "warm_life",
+  "ratio": "9:16",
+  "language": "en",
+  "scope": {
+    "start": 0,
+    "end": 16
+  },
+  "output": {
+    "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+    "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+    "duration": 16,
+    "width": 1080,
+    "height": 1920
+  },
+  "reference": {
+    "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+    "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+    "id": "warm-v7",
+    "ratio": "9:16",
+    "reference_format_status": "owner_accepted_native_reference",
+    "study": {
+      "method": "Timecoded final frames, native project timing, and owner original-speed review of the bundled reference.",
+      "ranges": [
+        {
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "With each swipe the clock advances and the meal cools; the character finally puts down the phone and picks up the bowl."
+        }
+      ],
+      "observations": [
+        {
+          "start": 0,
+          "end": 16,
+          "observation": "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl."
+        }
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "With each swipe the clock advances and the meal cools; the character finally puts down the phone and picks up the bowl."
+        }
+      ]
+    }
+  },
+  "native_layout": {
+    "logical_canvas": [
+      540,
+      960
+    ],
+    "method": "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl.",
+    "safe_areas": [
+      {
+        "id": "narrative-and-information",
+        "x": 0,
+        "y": 0,
+        "width": 540,
+        "height": 326
+      }
+    ],
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+        "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl."
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "story_progress",
+      "verdict": "pass",
+      "findings": [
+        "With each swipe the clock advances and the meal cools; the character finally puts down the phone and picks up the bowl."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "With each swipe the clock advances and the meal cools; the character finally puts down the phone and picks up the bowl."
+        }
+      ]
+    },
+    {
+      "id": "character_contact",
+      "verdict": "pass",
+      "findings": [
+        "Bowl begins rising off its support. Both hands hold it above the plate."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Bowl begins rising off its support. Both hands hold it above the plate."
+        }
+      ]
+    },
+    {
+      "id": "scene_native_layout",
+      "verdict": "pass",
+      "findings": [
+        "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl."
+        }
+      ]
+    },
+    {
+      "id": "caption_language_motion",
+      "verdict": "pass",
+      "findings": [
+        "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+        }
+      ]
+    },
+    {
+      "id": "audio_sync_mix",
+      "verdict": "pass",
+      "findings": [
+        "Final encoded mix measures -16.0 LUFS integrated and -3.3 dBTP; the AAC payload matches the retained original."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Final encoded mix measures -16.0 LUFS integrated and -3.3 dBTP; the AAC payload matches the retained original."
+        }
+      ]
+    },
+    {
+      "id": "encoded_continuous_review",
+      "verdict": "pass",
+      "findings": [
+        "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+      ],
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/warm-v7-owner-review.json",
+          "sha256": "09e36c664966d52d38a05ed7e09d1f389ec9b57f2a1351990de29c1ce928bfa1",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+        }
+      ]
+    }
+  ],
+  "semantic_beats": [
+    {
+      "id": "beat-1",
+      "start": 0,
+      "end": 2,
+      "trigger": "Dinner arrives hot",
+      "action": "The free hand scrolls while steam rises.",
+      "consequence": "Attention stays on the feed.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-1"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "sfx-2",
+        "sfx-3",
+        "ambience-26"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 2,
+          "speed": 1,
+          "observation": "The free hand scrolls while steam rises. Attention stays on the feed."
+        }
+      ]
+    },
+    {
+      "id": "beat-2",
+      "start": 2,
+      "end": 4,
+      "trigger": "The bowl is still waiting",
+      "action": "The gaze briefly shifts while clock and temperature establish the starting state.",
+      "consequence": "The character turns back to the phone.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-2",
+        "caption-3"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "sfx-4",
+        "sfx-5",
+        "sfx-6",
+        "ambience-26"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 2,
+          "end": 4,
+          "speed": 1,
+          "observation": "The gaze briefly shifts while clock and temperature establish the starting state. The character turns back to the phone."
+        }
+      ]
+    },
+    {
+      "id": "beat-3",
+      "start": 4,
+      "end": 9.35,
+      "trigger": "The feed offers another item",
+      "action": "Three swipes advance the clock and reduce the meal temperature.",
+      "consequence": "Steam fades and fingers check the cold bowl.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-3",
+        "caption-4",
+        "caption-5"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "sfx-6",
+        "sfx-7",
+        "sfx-8",
+        "sfx-9",
+        "sfx-10",
+        "sfx-11",
+        "sfx-12",
+        "sfx-13",
+        "sfx-14",
+        "sfx-15",
+        "sfx-16",
+        "sfx-17",
+        "sfx-18",
+        "ambience-26"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 4,
+          "end": 9.35,
+          "speed": 1,
+          "observation": "Three swipes advance the clock and reduce the meal temperature. Steam fades and fingers check the cold bowl."
+        }
+      ]
+    },
+    {
+      "id": "beat-4",
+      "start": 9.35,
+      "end": 12.8,
+      "trigger": "The character notices the cold meal",
+      "action": "The phone goes face down and both hands take the bowl.",
+      "consequence": "The bowl lifts clear of the plate.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-5",
+        "caption-6"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "sfx-19",
+        "sfx-20",
+        "sfx-21",
+        "sfx-22",
+        "sfx-23",
+        "sfx-24",
+        "sfx-25",
+        "ambience-26"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 9.35,
+          "end": 12.8,
+          "speed": 1,
+          "observation": "The phone goes face down and both hands take the bowl. The bowl lifts clear of the plate."
+        }
+      ]
+    },
+    {
+      "id": "beat-5",
+      "start": 12.8,
+      "end": 16,
+      "trigger": "The meal has taken priority",
+      "action": "The figure holds the bowl beside the resting phone.",
+      "consequence": "The closing phrase links this choice back to the feed.",
+      "verdict": "pass",
+      "caption_ids": [
+        "caption-7"
+      ],
+      "audio_cue_ids": [
+        "music-1",
+        "ambience-26"
+      ],
+      "picture_progress_evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 12.8,
+          "end": 16,
+          "speed": 1,
+          "observation": "The figure holds the bowl beside the resting phone. The closing phrase links this choice back to the feed."
+        }
+      ]
+    }
+  ],
+  "contact_review": {
+    "status": "pass",
+    "observation": "Bowl begins rising off its support. Both hands hold it above the plate.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+        "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "Bowl begins rising off its support. Both hands hold it above the plate."
+      }
+    ]
+  },
+  "contacts": [
+    {
+      "id": "swipe-1",
+      "start": 0.5,
+      "end": 0.94,
+      "contact_time": 0.72,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0.5,
+          "end": 0.94,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-6",
+      "start": 4.1,
+      "end": 4.62,
+      "contact_time": 4.359999999999999,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 4.1,
+          "end": 4.62,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-10",
+      "start": 5.85,
+      "end": 6.43,
+      "contact_time": 6.14,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 5.85,
+          "end": 6.43,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "swipe-13",
+      "start": 7.6,
+      "end": 8.2,
+      "contact_time": 7.8999999999999995,
+      "actor_object": "Finger and phone screen",
+      "before": "The other hand supports the phone.",
+      "contact": "The finger moves across the screen.",
+      "after": "The finger retracts from the gesture.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 7.6,
+          "end": 8.2,
+          "speed": 1,
+          "observation": "The finger moves across the screen. The finger retracts from the gesture."
+        }
+      ]
+    },
+    {
+      "id": "temperature",
+      "start": 8.63,
+      "end": 9.35,
+      "contact_time": 8.87,
+      "actor_object": "Fingertips and bowl",
+      "before": "Free hand reaches out.",
+      "contact": "Fingers touch the cooling bowl.",
+      "after": "The gesture pauses.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 8.63,
+          "end": 9.35,
+          "speed": 1,
+          "observation": "Fingers touch the cooling bowl. The gesture pauses."
+        }
+      ]
+    },
+    {
+      "id": "phone-down",
+      "start": 9.6,
+      "end": 10.5,
+      "contact_time": 10.24,
+      "actor_object": "Hand, phone and tabletop",
+      "before": "Phone turns in hand.",
+      "contact": "Phone contacts the table face down.",
+      "after": "Hand leaves the phone.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 9.6,
+          "end": 10.5,
+          "speed": 1,
+          "observation": "Phone contacts the table face down. Hand leaves the phone."
+        }
+      ]
+    },
+    {
+      "id": "grip",
+      "start": 10.65,
+      "end": 11.38,
+      "contact_time": 11.18,
+      "actor_object": "Two hands and bowl",
+      "before": "Both hands approach.",
+      "contact": "Both hands support the bowl.",
+      "after": "The grip holds for the lift.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 10.65,
+          "end": 11.38,
+          "speed": 1,
+          "observation": "Both hands support the bowl. The grip holds for the lift."
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "start": 11.36,
+      "end": 12.8,
+      "contact_time": 11.38,
+      "actor_object": "Hands, bowl and plate",
+      "before": "Grip is set.",
+      "contact": "Bowl begins rising off its support.",
+      "after": "Both hands hold it above the plate.",
+      "verdict": "pass",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 11.36,
+          "end": 12.8,
+          "speed": 1,
+          "observation": "Bowl begins rising off its support. Both hands hold it above the plate."
+        }
+      ]
+    }
+  ],
+  "camera_review": {
+    "status": "pass",
+    "observation": "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+        "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl."
+      }
+    ],
+    "shots": [
+      {
+        "id": "continuous-room",
+        "start": 0,
+        "end": 16,
+        "framing": "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl.",
+        "motivation": "Keep the changing room and the consequence of the repeated gesture in view.",
+        "readable_detail": "Bowl begins rising off its support. Both hands hold it above the plate.",
+        "contact_continuity": "The object and hands remain in the same room across the gesture.",
+        "contact_ids": [
+          "swipe-1",
+          "swipe-6",
+          "swipe-10",
+          "swipe-13",
+          "temperature",
+          "phone-down",
+          "grip",
+          "lift"
+        ],
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 0,
+            "end": 16,
+            "speed": 1,
+            "observation": "High captions and time/temperature badges sit above the seated figure, phone and steaming bowl."
+          }
+        ]
+      }
+    ]
+  },
+  "performance_review": {
+    "status": "pass",
+    "observation": "With each swipe the clock advances and the meal cools; the character finally puts down the phone and picks up the bowl.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+        "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "With each swipe the clock advances and the meal cools; the character finally puts down the phone and picks up the bowl."
+      }
+    ],
+    "events": [
+      {
+        "id": "acting-1",
+        "start": 0,
+        "end": 2,
+        "preparation": "Dinner arrives hot",
+        "action": "The free hand scrolls while steam rises.",
+        "consequence": "Attention stays on the feed.",
+        "recovery": "The hand returns from the first swipe.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 0,
+            "end": 2,
+            "speed": 1,
+            "observation": "The free hand scrolls while steam rises. The hand returns from the first swipe."
+          }
+        ]
+      },
+      {
+        "id": "acting-2",
+        "start": 2,
+        "end": 4,
+        "preparation": "The bowl is still waiting",
+        "action": "The gaze briefly shifts while clock and temperature establish the starting state.",
+        "consequence": "The character turns back to the phone.",
+        "recovery": "The phone stays supported in the main hand.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 2,
+            "end": 4,
+            "speed": 1,
+            "observation": "The gaze briefly shifts while clock and temperature establish the starting state. The phone stays supported in the main hand."
+          }
+        ]
+      },
+      {
+        "id": "acting-3",
+        "start": 4,
+        "end": 9.35,
+        "preparation": "The feed offers another item",
+        "action": "Three swipes advance the clock and reduce the meal temperature.",
+        "consequence": "Steam fades and fingers check the cold bowl.",
+        "recovery": "The gesture pauses at the bowl.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 4,
+            "end": 9.35,
+            "speed": 1,
+            "observation": "Three swipes advance the clock and reduce the meal temperature. The gesture pauses at the bowl."
+          }
+        ]
+      },
+      {
+        "id": "acting-4",
+        "start": 9.35,
+        "end": 12.8,
+        "preparation": "The character notices the cold meal",
+        "action": "The phone goes face down and both hands take the bowl.",
+        "consequence": "The bowl lifts clear of the plate.",
+        "recovery": "Hands settle into the supporting grip.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 9.35,
+            "end": 12.8,
+            "speed": 1,
+            "observation": "The phone goes face down and both hands take the bowl. Hands settle into the supporting grip."
+          }
+        ]
+      },
+      {
+        "id": "acting-5",
+        "start": 12.8,
+        "end": 16,
+        "preparation": "The meal has taken priority",
+        "action": "The figure holds the bowl beside the resting phone.",
+        "consequence": "The closing phrase links this choice back to the feed.",
+        "recovery": "The room remains visible through the closing fade.",
+        "verdict": "pass",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 12.8,
+            "end": 16,
+            "speed": 1,
+            "observation": "The figure holds the bowl beside the resting phone. The room remains visible through the closing fade."
+          }
+        ]
+      }
+    ]
+  },
+  "locomotion_review": {
+    "status": "not_applicable",
+    "reason": "The figure remains seated at the table.",
+    "observation": "The figure remains seated at the table.",
+    "segments": [],
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+        "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The figure remains seated at the table."
+      }
+    ]
+  },
+  "captions": {
+    "maximum_lines": 2,
+    "semantic_break_review": "pass",
+    "glyph_review": "pass",
+    "font_sources": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/animation/assets/fonts/Poppins-Bold.ttf",
+        "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "id": "poppins",
+        "source": "Poppins Bold, bundled OFL font",
+        "license_evidence": {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/animation/assets/fonts/OFL-Poppins.txt",
+          "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
+        }
+      }
+    ],
+    "motion_evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+        "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+      }
+    ],
+    "events": [
+      {
+        "id": "caption-1",
+        "start": 0,
+        "end": 2.0,
+        "text": "Just one more.",
+        "purpose": "On-screen narrative: Just one more.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 0,
+            "end": 0.19
+          },
+          "settle": {
+            "start": 0.19,
+            "end": 1.935
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 0,
+              "end": 2.0,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“Just one more.” occupies 220 × 21 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 70,
+            "y": 76,
+            "width": 220,
+            "height": 21
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 0,
+              "end": 2.0,
+              "speed": 1,
+              "observation": "“Just one more.” occupies 220 × 21 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-2",
+        "start": 2.0,
+        "end": 3.8,
+        "text": "Dinner won't wait.",
+        "purpose": "On-screen narrative: Dinner won't wait.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 2.0,
+            "end": 2.19
+          },
+          "settle": {
+            "start": 2.19,
+            "end": 3.735
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 2.0,
+              "end": 3.8,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“Dinner won't wait.” occupies 263 × 24 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 49,
+            "y": 73,
+            "width": 263,
+            "height": 24
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 2.0,
+              "end": 3.8,
+              "speed": 1,
+              "observation": "“Dinner won't wait.” occupies 263 × 24 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-3",
+        "start": 3.8,
+        "end": 5.55,
+        "text": "And one more.",
+        "purpose": "On-screen narrative: And one more.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 3.8,
+            "end": 3.99
+          },
+          "settle": {
+            "start": 3.99,
+            "end": 5.485
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 3.8,
+              "end": 5.55,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“And one more.” occupies 217 × 22 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 72,
+            "y": 75,
+            "width": 217,
+            "height": 22
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 3.8,
+              "end": 5.55,
+              "speed": 1,
+              "observation": "“And one more.” occupies 217 × 22 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-4",
+        "start": 5.55,
+        "end": 8.0,
+        "text": "And another.",
+        "purpose": "On-screen narrative: And another.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 5.55,
+            "end": 5.74
+          },
+          "settle": {
+            "start": 5.74,
+            "end": 7.935
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 5.55,
+              "end": 8.0,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“And another.” occupies 195 × 22 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 83,
+            "y": 75,
+            "width": 195,
+            "height": 22
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 5.55,
+              "end": 8.0,
+              "speed": 1,
+              "observation": "“And another.” occupies 195 × 22 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-5",
+        "start": 8.0,
+        "end": 9.8,
+        "text": "Now dinner is cold.",
+        "purpose": "On-screen narrative: Now dinner is cold.",
+        "language": "en",
+        "rendered_line_count": 1,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 8.0,
+            "end": 8.19
+          },
+          "settle": {
+            "start": 8.19,
+            "end": 9.735
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 8.0,
+              "end": 9.8,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“Now dinner is cold.” occupies 278 × 25 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 42,
+            "y": 73,
+            "width": 278,
+            "height": 25
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 8.0,
+              "end": 9.8,
+              "speed": 1,
+              "observation": "“Now dinner is cold.” occupies 278 × 25 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-6",
+        "start": 9.8,
+        "end": 12.8,
+        "text": "The next one\ncan wait.",
+        "purpose": "On-screen narrative: The next one can wait.",
+        "language": "en",
+        "rendered_line_count": 2,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Short entrance followed by a stable reading interval before the next phrase.",
+          "entry": {
+            "start": 9.8,
+            "end": 9.99
+          },
+          "settle": {
+            "start": 9.99,
+            "end": 12.735
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 9.8,
+              "end": 12.8,
+              "speed": 1,
+              "observation": "Short entrance followed by a stable reading interval before the next phrase."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“The next one can wait.” occupies 189 × 55 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 86,
+            "y": 66,
+            "width": 189,
+            "height": 55
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 9.8,
+              "end": 12.8,
+              "speed": 1,
+              "observation": "“The next one can wait.” occupies 189 × 55 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+            }
+          ]
+        }
+      },
+      {
+        "id": "caption-7",
+        "start": 12.8,
+        "end": 16,
+        "text": "The feed can wait.\nYour life can't.",
+        "purpose": "On-screen narrative: The feed can wait. Your life can't.",
+        "language": "en",
+        "rendered_line_count": 2,
+        "font_ids": [
+          "poppins"
+        ],
+        "motion": {
+          "verdict": "pass",
+          "observation": "Closing fade and settle over the visible room.",
+          "entry": {
+            "start": 12.8,
+            "end": 12.99
+          },
+          "settle": {
+            "start": 12.99,
+            "end": 15.5
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 12.8,
+              "end": 16,
+              "speed": 1,
+              "observation": "Closing fade and settle over the visible room."
+            }
+          ]
+        },
+        "readability": {
+          "verdict": "pass",
+          "observation": "“The feed can wait. Your life can't.” occupies 271 × 57 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable.",
+          "hierarchy": "Primary narrative caption above the scene action and numeric labels.",
+          "bounds": {
+            "x": 45,
+            "y": 64,
+            "width": 271,
+            "height": 57
+          },
+          "evidence": [
+            {
+              "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+              "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+              "start": 12.8,
+              "end": 16,
+              "speed": 1,
+              "observation": "“The feed can wait. Your life can't.” occupies 271 × 57 pixels in the 360 × 640 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+            }
+          ]
+        }
+      }
+    ],
+    "readability_review": {
+      "status": "pass",
+      "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable.",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible. The lamp approaches the space between lines on the 9.8 s caption; both lines remain recognizable."
+        }
+      ],
+      "viewport": {
+        "width": 360,
+        "height": 640
+      }
+    }
+  },
+  "time_passage_review": {
+    "status": "pass",
+    "observation": "Successive swipes advance the clock and reduce the temperature from 72 °C to 21 °C; steam dwindles until the bowl is cold.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+        "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "Successive swipes advance the clock and reduce the temperature from 72 °C to 21 °C; steam dwindles until the bowl is cold."
+      }
+    ],
+    "segments": [
+      {
+        "id": "displayed-time",
+        "start": 0,
+        "end": 12.6,
+        "verdict": "pass",
+        "states": [
+          {
+            "at": 0.5,
+            "bounds": {
+              "x": 120,
+              "y": 143,
+              "width": 116,
+              "height": 12
+            },
+            "text": "19:00 / 72 °C",
+            "unit": "hours:minutes and degrees Celsius"
+          },
+          {
+            "at": 4.8,
+            "bounds": {
+              "x": 120,
+              "y": 143,
+              "width": 118,
+              "height": 12
+            },
+            "text": "19:05 / 58 °C",
+            "unit": "hours:minutes and degrees Celsius"
+          },
+          {
+            "at": 6.6,
+            "bounds": {
+              "x": 120,
+              "y": 143,
+              "width": 117,
+              "height": 12
+            },
+            "text": "19:20 / 38 °C",
+            "unit": "hours:minutes and degrees Celsius"
+          },
+          {
+            "at": 8.6,
+            "bounds": {
+              "x": 119,
+              "y": 143,
+              "width": 116,
+              "height": 12
+            },
+            "text": "19:45 / 21 °C",
+            "unit": "hours:minutes and degrees Celsius"
+          }
+        ],
+        "viewport": {
+          "width": 360,
+          "height": 640
+        },
+        "legibility": "High-contrast digits over dark badges.",
+        "environment_correlation": "Successive swipes advance the clock and reduce the temperature from 72 °C to 21 °C; steam dwindles until the bowl is cold.",
+        "consequence_correlation": "With each swipe the clock advances and the meal cools; the character finally puts down the phone and picks up the bowl.",
+        "overlap_review": "Information is below the primary captions and above the main gesture.",
+        "transition": {
+          "start": 4.1,
+          "end": 4.62,
+          "observation": "Successive swipes advance the clock and reduce the temperature from 72 °C to 21 °C; steam dwindles until the bowl is cold."
+        },
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 0,
+            "end": 12.6,
+            "speed": 1,
+            "observation": "Successive swipes advance the clock and reduce the temperature from 72 °C to 21 °C; steam dwindles until the bowl is cold."
+          }
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "voice_over": false,
+    "cues": [
+      {
+        "component": "music",
+        "id": "music-1",
+        "start": 0,
+        "end": 16,
+        "verdict": "pass",
+        "observation": "original background score at 0–16 s in the original music arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 0,
+            "end": 16,
+            "speed": 1,
+            "observation": "original background score at 0–16 s in the original music arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-2",
+        "start": 0.5,
+        "end": 0.94,
+        "verdict": "pass",
+        "observation": "fingertip swipe at 0.5–0.94 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 0.5,
+            "end": 0.94,
+            "speed": 1,
+            "observation": "fingertip swipe at 0.5–0.94 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-3",
+        "start": 0.72,
+        "end": 1.0,
+        "verdict": "pass",
+        "observation": "swipe motion-mark accent at 0.72–1 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 0.72,
+            "end": 1.0,
+            "speed": 1,
+            "observation": "swipe motion-mark accent at 0.72–1 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-4",
+        "start": 2.0,
+        "end": 2.22,
+        "verdict": "pass",
+        "observation": "caption entrance at 2–2.22 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 2.0,
+            "end": 2.22,
+            "speed": 1,
+            "observation": "caption entrance at 2–2.22 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-5",
+        "start": 2.8,
+        "end": 3.25,
+        "verdict": "pass",
+        "observation": "camera push air at 2.8–3.25 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 2.8,
+            "end": 3.25,
+            "speed": 1,
+            "observation": "camera push air at 2.8–3.25 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-6",
+        "start": 3.8,
+        "end": 4.02,
+        "verdict": "pass",
+        "observation": "caption entrance at 3.8–4.02 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 3.8,
+            "end": 4.02,
+            "speed": 1,
+            "observation": "caption entrance at 3.8–4.02 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-7",
+        "start": 4.1,
+        "end": 4.62,
+        "verdict": "pass",
+        "observation": "fingertip swipe at 4.1–4.62 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 4.1,
+            "end": 4.62,
+            "speed": 1,
+            "observation": "fingertip swipe at 4.1–4.62 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-8",
+        "start": 4.19,
+        "end": 4.62,
+        "verdict": "pass",
+        "observation": "time passage ticks at 4.19–4.62 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 4.19,
+            "end": 4.62,
+            "speed": 1,
+            "observation": "time passage ticks at 4.19–4.62 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-9",
+        "start": 4.36,
+        "end": 4.64,
+        "verdict": "pass",
+        "observation": "swipe motion-mark accent at 4.36–4.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 4.36,
+            "end": 4.64,
+            "speed": 1,
+            "observation": "swipe motion-mark accent at 4.36–4.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-10",
+        "start": 5.55,
+        "end": 5.77,
+        "verdict": "pass",
+        "observation": "caption entrance at 5.55–5.77 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 5.55,
+            "end": 5.77,
+            "speed": 1,
+            "observation": "caption entrance at 5.55–5.77 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-11",
+        "start": 5.85,
+        "end": 6.43,
+        "verdict": "pass",
+        "observation": "fingertip swipe at 5.85–6.43 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 5.85,
+            "end": 6.43,
+            "speed": 1,
+            "observation": "fingertip swipe at 5.85–6.43 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-12",
+        "start": 5.94,
+        "end": 6.43,
+        "verdict": "pass",
+        "observation": "time passage ticks at 5.94–6.43 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 5.94,
+            "end": 6.43,
+            "speed": 1,
+            "observation": "time passage ticks at 5.94–6.43 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-13",
+        "start": 6.14,
+        "end": 6.42,
+        "verdict": "pass",
+        "observation": "swipe motion-mark accent at 6.14–6.42 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 6.14,
+            "end": 6.42,
+            "speed": 1,
+            "observation": "swipe motion-mark accent at 6.14–6.42 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-14",
+        "start": 7.6,
+        "end": 8.2,
+        "verdict": "pass",
+        "observation": "fingertip swipe at 7.6–8.2 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 7.6,
+            "end": 8.2,
+            "speed": 1,
+            "observation": "fingertip swipe at 7.6–8.2 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-15",
+        "start": 7.69,
+        "end": 8.2,
+        "verdict": "pass",
+        "observation": "time passage ticks at 7.69–8.2 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 7.69,
+            "end": 8.2,
+            "speed": 1,
+            "observation": "time passage ticks at 7.69–8.2 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-16",
+        "start": 7.9,
+        "end": 8.18,
+        "verdict": "pass",
+        "observation": "swipe motion-mark accent at 7.9–8.18 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 7.9,
+            "end": 8.18,
+            "speed": 1,
+            "observation": "swipe motion-mark accent at 7.9–8.18 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-17",
+        "start": 8.0,
+        "end": 8.52,
+        "verdict": "pass",
+        "observation": "cold meal consequence at 8–8.52 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 8.0,
+            "end": 8.52,
+            "speed": 1,
+            "observation": "cold meal consequence at 8–8.52 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-18",
+        "start": 8.87,
+        "end": 9.09,
+        "verdict": "pass",
+        "observation": "fingers touch cold bowl at 8.87–9.09 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 8.87,
+            "end": 9.09,
+            "speed": 1,
+            "observation": "fingers touch cold bowl at 8.87–9.09 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-19",
+        "start": 9.6,
+        "end": 10.12,
+        "verdict": "pass",
+        "observation": "sleeve and body movement at 9.6–10.12 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 9.6,
+            "end": 10.12,
+            "speed": 1,
+            "observation": "sleeve and body movement at 9.6–10.12 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-20",
+        "start": 9.8,
+        "end": 10.02,
+        "verdict": "pass",
+        "observation": "caption entrance at 9.8–10.02 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 9.8,
+            "end": 10.02,
+            "speed": 1,
+            "observation": "caption entrance at 9.8–10.02 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-21",
+        "start": 10.24,
+        "end": 10.38,
+        "verdict": "pass",
+        "observation": "phone lands face-down at 10.24–10.38 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 10.24,
+            "end": 10.38,
+            "speed": 1,
+            "observation": "phone lands face-down at 10.24–10.38 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-22",
+        "start": 10.56,
+        "end": 11.06,
+        "verdict": "pass",
+        "observation": "sleeve and body movement at 10.56–11.06 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 10.56,
+            "end": 11.06,
+            "speed": 1,
+            "observation": "sleeve and body movement at 10.56–11.06 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-23",
+        "start": 11.18,
+        "end": 11.4,
+        "verdict": "pass",
+        "observation": "two hands grip bowl at 11.18–11.4 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 11.18,
+            "end": 11.4,
+            "speed": 1,
+            "observation": "two hands grip bowl at 11.18–11.4 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-24",
+        "start": 11.38,
+        "end": 11.93,
+        "verdict": "pass",
+        "observation": "sleeve and body movement at 11.38–11.93 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 11.38,
+            "end": 11.93,
+            "speed": 1,
+            "observation": "sleeve and body movement at 11.38–11.93 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "sfx-25",
+        "start": 11.38,
+        "end": 11.64,
+        "verdict": "pass",
+        "observation": "bowl lifts from plate at 11.38–11.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 11.38,
+            "end": 11.64,
+            "speed": 1,
+            "observation": "bowl lifts from plate at 11.38–11.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      },
+      {
+        "component": "sfx",
+        "id": "ambience-26",
+        "start": 0,
+        "end": 16,
+        "verdict": "pass",
+        "observation": "dining room ambience at 0–16 s in the original ambience arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix.",
+        "evidence": [
+          {
+            "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+            "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+            "start": 0,
+            "end": 16,
+            "speed": 1,
+            "observation": "dining room ambience at 0–16 s in the original ambience arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+          }
+        ]
+      }
+    ],
+    "ambience_review": {
+      "status": "pass",
+      "observation": "Continuous low room tone under the gestures and music.",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Continuous low room tone under the gestures and music."
+        }
+      ],
+      "cue_ids": [
+        "ambience-26"
+      ]
+    },
+    "preservation_review": {
+      "status": "pass",
+      "observation": "Final encoded mix measures -16.0 LUFS integrated and -3.3 dBTP; the AAC payload matches the retained original.",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "Final encoded mix measures -16.0 LUFS integrated and -3.3 dBTP; the AAC payload matches the retained original."
+        }
+      ]
+    },
+    "preserved_audio_fingerprints": [
+      {
+        "source": {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source/audio.m4a",
+          "sha256": "ea6677a85175517bd7633daf794294d4d1ededcf402559709c91238a3578a673"
+        },
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "method": "encoded_audio_payload_sha256",
+        "source_audio_sha256": "3ed237c763537c08896b170b3038bb47fb9b7e35e44d2375723f10f2eb4f8d4a",
+        "output_audio_sha256": "3ed237c763537c08896b170b3038bb47fb9b7e35e44d2375723f10f2eb4f8d4a",
+        "verdict": "pass",
+        "observation": "Final encoded mix measures -16.0 LUFS integrated and -3.3 dBTP; the AAC payload matches the retained original."
+      }
+    ],
+    "stems_review": {
+      "status": "pass",
+      "observation": "The original music, effects and room stems each span the complete sixteen-second film.",
+      "evidence": [
+        {
+          "file": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+          "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+          "start": 0,
+          "end": 16,
+          "speed": 1,
+          "observation": "The original music, effects and room stems each span the complete sixteen-second film."
+        }
+      ]
+    },
+    "aligned_stems": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/music.wav",
+        "sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+        "role": "music",
+        "start": 0,
+        "end": 16,
+        "sample_rate": 48000
+      },
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+        "role": "sfx",
+        "start": 0,
+        "end": 16,
+        "sample_rate": 48000
+      },
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/ambience.wav",
+        "sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+        "role": "ambience",
+        "start": 0,
+        "end": 16,
+        "sample_rate": 48000
+      }
+    ],
+    "measurements": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/warm-v7-measurements.json",
+        "sha256": "60b8028af924209e54699209b6d07f125fb268c668bc720585de10b00c2a6029",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "source": "final_encoded_output",
+        "method": "FFmpeg EBU R128 on decoded final AAC",
+        "observation": "Final encoded mix measures -16.0 LUFS integrated and -3.3 dBTP; the AAC payload matches the retained original.",
+        "values": {
+          "integrated_lufs": -16.0,
+          "true_peak_dbtp": -3.3
+        }
+      }
+    ]
+  },
+  "playback": {
+    "status": "pass",
+    "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+    "normal_speed": true,
+    "method": "Owner watched the entire final film at 1×.",
+    "reviewer": "Project owner",
+    "source": "final_encoded_output",
+    "ranges": [
+      {
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+      }
+    ],
+    "observations": [
+      {
+        "start": 0,
+        "end": 16,
+        "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+      }
+    ],
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/warm-v7-owner-review.json",
+        "sha256": "09e36c664966d52d38a05ed7e09d1f389ec9b57f2a1351990de29c1ce928bfa1",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+      }
+    ]
+  },
+  "listening": {
+    "status": "pass",
+    "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+    "normal_speed": true,
+    "method": "Owner listened to the entire final encoded soundtrack at 1×.",
+    "reviewer": "Project owner",
+    "source": "final_encoded_output",
+    "ranges": [
+      {
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+      }
+    ],
+    "observations": [
+      {
+        "start": 0,
+        "end": 16,
+        "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+      }
+    ],
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/warm-v7-owner-review.json",
+        "sha256": "09e36c664966d52d38a05ed7e09d1f389ec9b57f2a1351990de29c1ce928bfa1",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+      }
+    ]
+  },
+  "user_acceptance": {
+    "status": "approved",
+    "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+    "quote": "接受这四版",
+    "scope": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version.",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/warm-v7-owner-review.json",
+        "sha256": "09e36c664966d52d38a05ed7e09d1f389ec9b57f2a1351990de29c1ce928bfa1",
+        "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version."
+      }
+    ]
+  },
+  "issues": [],
+  "blocking_items": []
+}

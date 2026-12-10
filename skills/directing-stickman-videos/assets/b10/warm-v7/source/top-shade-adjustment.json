@@ -1,0 +1,29 @@
+{
+  "status": "applied_to_full_video",
+  "base_version": "warm-dinner-story-v6",
+  "change": "Reduce and warm the screen-space top gradient; preserve set, exterior, captions and all timing",
+  "previous": {
+    "height_logical_units": 286,
+    "peak_alpha": 171,
+    "rgb": [
+      12,
+      22,
+      30
+    ],
+    "falloff_power": 0.55
+  },
+  "preview": {
+    "height_logical_units": 220,
+    "peak_alpha": 90,
+    "rgb": [
+      45,
+      39,
+      29
+    ],
+    "falloff_power": 1.15
+  },
+  "video_rendered": true,
+  "delivered_v6_unchanged": true,
+  "approval": "User: 可以的",
+  "revision": "warm-dinner-story-v7"
+}

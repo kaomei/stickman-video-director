@@ -1,0 +1,333 @@
+{
+  "reviewed_at": "2026-11-15T03:36:19.115022+00:00",
+  "reviewer": "Codex / b10_dark_films_review subagent",
+  "scope": "Local-only visual evidence review. No candidate source, media, pending archive or remote publication was changed. No generation or paid calls by this subagent.",
+  "standards": [
+    "skills/directing-stickman-videos/references/b10-scene-storytelling-acceptance.md",
+    "skills/directing-stickman-videos/references/b10-performance-direction.md"
+  ],
+  "source_files": {
+    "dark-v18": {
+      "file": "skills/directing-stickman-videos/assets/b10/dark-v18/reference.mp4",
+      "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "bytes": 5110841,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "60/1",
+          "duration": "16.000000",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "duration": "16.000000",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "duration": "16.000000"
+    },
+    "landscape-dark-v4": {
+      "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+      "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+      "bytes": 4707585,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "60/1",
+          "duration": "16.000000",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "r_frame_rate": "0/0",
+          "duration": "16.000000",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "duration": "16.000000"
+    }
+  },
+  "method": {
+    "overview": "32 decoded native frames per film at n=0,30,...930, covering 0.0–15.5 seconds; two 4x4 boards per film viewed.",
+    "high_risk_context": "Exact-seek 0.1-second contact contexts and ending contexts; see local PNG filenames and boards. Exact-seek timestamps may quantize to the native 1/60-second grid.",
+    "native_consecutive": "Each film: plug n90–111 (1.50–1.85s), release n441–471 (7.35–7.85s), pickup n663–681 (11.05–11.35s); all six consecutive boards viewed.",
+    "endpoint": "Native frame959 at15.983333s extracted and viewed for both files.",
+    "full_normal_speed_visual_review": "not_checked",
+    "final_encoded_full_audio_listening": "not_checked",
+    "source_analysis": "Source timeline/render logic used only for locating events and minimum repair; it is not sensory proof.",
+    "renoise_analysis": "Read parent-provided pure analyze_media responses under sibling renoise/. Used as corroborating external descriptions only. They approximate durations/times and call cameras fixed despite actual changing framing; guessed sounds and actions are not adopted as definitive evidence or a full1x/listening pass."
+  },
+  "findings": [
+    {
+      "id": "DARK-CAP-01",
+      "severity": "required_correction",
+      "status": "fail_current_rule",
+      "variants": [
+        "dark-v18"
+      ],
+      "gate": "caption_language_motion",
+      "time_range_seconds": [
+        13.9,
+        16.0
+      ],
+      "direct_observation": "At 14.20–15.80s detail samples and native frame 959 (15.983333s), the closing text is rendered as three lines: A better tomorrow / begins with one small / choice tonight. Current B10 acceptance and performance direction impose at most two lines. No user exception to this line cap was found in supplied scope.",
+      "evidence": [
+        "historical-project/work/b10-final-review-20261115/dark/dark-v18/ending-detail-board.jpg",
+        "historical-project/work/b10-final-review-20261115/dark/dark-v18/final-frame-959.png"
+      ],
+      "source_locator": "skills/directing-stickman-videos/assets/b10/dark-v18/source/animation/render.py:48 and :63",
+      "recommendation": "Preserve approved V18 original. Create a separate local corrected candidate with two lines: A better tomorrow begins / with one small choice tonight. Keep original font size, colors, entry timing, scene and original AAC mix. Recompute only the affected final interval, verify exact join/frame count and re-review final encoded file. Do not count this suggestion as a corrected asset."
+    },
+    {
+      "id": "DARK-ACT-02",
+      "severity": "needs_review",
+      "status": "partial_evidence",
+      "variants": [
+        "dark-v18",
+        "landscape-dark-v4"
+      ],
+      "gate": "character_contact",
+      "time_range_seconds": [
+        1.5,
+        1.85
+      ],
+      "direct_observation": "Native consecutive frames show the phone lowering toward the quilt, followed by a cable fading into view between wall socket and phone with a click label. The relevant hand is mostly occluded by the quilt. A connector moving in a visible hand into the phone port is not legible in these frames. Cable, click and later rising charge communicate the result, while the insertion action is largely implied. This is a staging weakness for the stronger current visible-causality requirement, not evidence that the sampled pickup/drop is broken.",
+      "evidence": [
+        "historical-project/work/b10-final-review-20261115/dark/dark-v18/plug-consecutive-board.jpg",
+        "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/plug-consecutive-board.jpg"
+      ],
+      "recommendation": "At normal speed assess whether this reads clearly enough against the selected reference. If revision is needed, show the already wall-connected cable with a free end, a reachable hand-to-phone-port insertion, then the charge feedback. Keep changes local and preserve approved audio unless an actual contact cue moves."
+    },
+    {
+      "id": "DARK-FOCUS-03",
+      "severity": "needs_review",
+      "status": "screen_scale_check_pending",
+      "variants": [
+        "dark-v18"
+      ],
+      "gate": "scene_native_layout",
+      "time_range_seconds": [
+        13.8,
+        16.0
+      ],
+      "direct_observation": "The portrait pullout reveals roof, exterior foreground and the adjacent room. The glowing character remains distinguishable, but occupies a small proportion of the frame, especially at the closing pullout. The full-resolution final frame supports this spatial observation; a contact sheet alone cannot establish perceived loss of focus at a realistic phone playback size.",
+      "evidence": [
+        "historical-project/work/b10-final-review-20261115/dark/dark-v18/ending-detail-board.jpg",
+        "historical-project/work/b10-final-review-20261115/dark/dark-v18/final-frame-959.png"
+      ],
+      "recommendation": "Check the existing ending at actual phone display size alongside the selected reference. Keep the approved original. Do not introduce a numerical character-size threshold or require an unsolicited redesign without this comparison."
+    }
+  ],
+  "positive_limited_observations": [
+    {
+      "scope": "both; sampled encoded frames only",
+      "time_range_seconds": [
+        0,
+        15.983333
+      ],
+      "observation": "The sampled story chain is readable: late-night scrolling, charge connection feedback, clock/battery and body-pose changes, phone release and sleep, incoming call, delayed reach/pickup after the call ends, tired slouch and closing theme. Scene changes include real body/prop pose changes; the visible sequence is not only changing HUD text."
+    },
+    {
+      "scope": "both; 31 consecutive native frames each",
+      "time_range_seconds": [
+        7.35,
+        7.85
+      ],
+      "observation": "Phone rotates and settles onto the quilt; the hand withdraws under it. No obvious phone ownership jump or hand detachment was seen within this examined interval. Cable remains tied to phone position. This does not certify normal-speed weight or all contact frames outside the interval."
+    },
+    {
+      "scope": "both; 19 consecutive native frames each plus 0.1s context",
+      "time_range_seconds": [
+        10.7,
+        12.1
+      ],
+      "observation": "The character rises with a hand bracing on the mattress; the reaching hand meets the phone and then lifts it. The phone UI turns from incoming green to missed red before lift. No obvious joint flip or teleport was seen in the examined contact interval. No gait segment appears in the samples; source also describes bedbound reclining/sitting, but a complete normal-speed watch is still needed for a formal no-locomotion verdict."
+    },
+    {
+      "scope": "landscape-dark-v4; sampled encoded frames",
+      "time_range_seconds": [
+        0,
+        15.983333
+      ],
+      "observation": "The widescreen bedroom uses a large window for night-to-morning sky change. Wallpaper, curtain, bed and lamp provide layered material without a redundant right-side room. The luminous figure reads as the primary action focus in the examined frames."
+    },
+    {
+      "scope": "both; final native frame959 at 15.983333s",
+      "time_range_seconds": [
+        15.983333,
+        16.0
+      ],
+      "observation": "The final native frame is a visible scene with complete closing text, not a black tail or truncated partial caption. This is an endpoint observation, not a full continuous review."
+    }
+  ],
+  "gate_verdicts": {
+    "dark-v18": {
+      "story_progress": "not_checked_full_1x",
+      "character_contact": "needs_review_full_1x_and_insertion_staging",
+      "scene_native_layout": "needs_review_actual_playback_size_reference_comparison",
+      "caption_language_motion": "fail_three_line_closing",
+      "audio_sync_mix": "not_checked_final_encoded_listening",
+      "encoded_continuous_review": "not_checked_full_1x"
+    },
+    "landscape-dark-v4": {
+      "story_progress": "not_checked_full_1x",
+      "character_contact": "needs_review_full_1x_and_insertion_staging",
+      "scene_native_layout": "not_checked_full_1x_reference_comparison",
+      "caption_language_motion": "not_checked_actual_1x_motion",
+      "audio_sync_mix": "not_checked_final_encoded_listening",
+      "encoded_continuous_review": "not_checked_full_1x"
+    }
+  },
+  "font_record": {
+    "file": "skills/directing-stickman-videos/assets/b10/dark-v18/source/animation/assets/fonts/Poppins-Bold.ttf",
+    "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+    "license_file": "skills/directing-stickman-videos/assets/b10/dark-v18/source/animation/assets/fonts/OFL-Poppins.txt",
+    "license_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+    "note": "Observed English glyphs render in inspected frames. No universal-language font coverage certification performed."
+  },
+  "minimum_repair": {
+    "file": "skills/directing-stickman-videos/assets/b10/dark-v18/source/animation/render.py",
+    "lines": [
+      48,
+      63
+    ],
+    "two_line_spans": [
+      [
+        [
+          "A better tomorrow begins",
+          "WHITE"
+        ]
+      ],
+      [
+        [
+          "with ",
+          "WHITE"
+        ],
+        [
+          "one small choice tonight.",
+          "GOLD"
+        ]
+      ]
+    ],
+    "canonical_y": [
+      196.5,
+      237.5
+    ],
+    "font_canonical_size": 28,
+    "timing_seconds": [
+      13.9,
+      16.0
+    ],
+    "affected_render_interval_seconds": [
+      13.65,
+      16.0
+    ],
+    "affected_native_frame_indices": [
+      819,
+      959
+    ],
+    "affected_frame_count": 141,
+    "measurements": "historical-project/work/b10-final-review-20261115/dark/caption-repair-measurements.json",
+    "join_warning": "13.65s may not be an IDR boundary. Do not blindly concatenate copy-mode streams and assume exact duration. Preserve original AAC stream by copy; validate 960 frames and endpoint, affected frames, source hash and audio payload after a real repair."
+  },
+  "evidence_files": [
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/contact-consecutive-board.jpg",
+      "sha256": "258beb7e35fab8671c02a5bfba67ee9e9f2360967b0d811062f014bc50046e83"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/drop-consecutive-board.jpg",
+      "sha256": "ca9e89876b95ac2cab498f407cc285cfdcd12f09ff346180f3b073a5bf619cdd"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/drop-detail-board.jpg",
+      "sha256": "f00473a36a450fe11e97d24cb56c4bd9e9946e06c4b4ac8fc86032e14f627cb5"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/ending-detail-board.jpg",
+      "sha256": "153fce731e97bcebc04f8dfb64157e89865620d634816c0cc017968c41c9d34b"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/pickup-detail-board.jpg",
+      "sha256": "1da37cb26a1d80a2ab0f6f8f1f634449ec2ec58b2c6e8e70ec0a1d623b569d02"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/plug-consecutive-board.jpg",
+      "sha256": "695b3130efbb1ea2cbf7e24c6ed0d40daf6c8a685510521f3f353d4f9bfbd0c0"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/plug-detail-board.jpg",
+      "sha256": "90934009522169a2972d5ca038edb650d76556ae40865fb4788a1d05bed33a93"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/overview-1.jpg",
+      "sha256": "fe4b3a0133a3b483d2112a74931be179020868b6e46fd6fa266214404247f33f"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/overview-2.jpg",
+      "sha256": "87371eac4b72b5261e4038ea660dd051c9072e424d109f0002eaa008e5aec3cb"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/final-frame-959.png",
+      "sha256": "c9aa4db2c02a21580cc9042b806092acc769ee96a3798cbae226aaedf151bf84"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/contact-consecutive-board.jpg",
+      "sha256": "9dfc50f78bc739896869f3b1c763f63c048a4d43d113c2d1e9099e104d616ab6"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/drop-consecutive-board.jpg",
+      "sha256": "8f3c987e241b5af937a267c340d5b856c6319856639157a7db48764de33bd6ab"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/drop-detail-board.jpg",
+      "sha256": "c743426c2a0cb4c893b6be5103bf6ec1fe417c4941ee6762ed339a16e4de6215"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/ending-detail-board.jpg",
+      "sha256": "f75514a3f666dd9bcd8f3341ef2af6fb40f42e4fd78da11ab584b3db9eacc435"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/pickup-detail-board.jpg",
+      "sha256": "6ffa2d0f03cf8d36174f05b0ef755685a0d1fb5605cb6b3cae68fd1133a9527a"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/plug-consecutive-board.jpg",
+      "sha256": "073c3c0f390e2f348bdedbe354ce37bbb38a1dec9d182e02e3d0bf1eb8c4b830"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/plug-detail-board.jpg",
+      "sha256": "4b9a038a80148ccd540e475b8a1905a857aef44720b317b22f0f94cd400edf5e"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/overview-1.jpg",
+      "sha256": "78dd40a31afccc7e9e3e573cd7fb97ab025b4f4c9973c32b75439b970e7eb115"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/overview-2.jpg",
+      "sha256": "08d2286b176e58725561f44e04045ce83d5c33d5e02d3b780d27d9e123b07324"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/final-frame-959.png",
+      "sha256": "4396e67615eb4159cf9540680d3423c58215524bbf64608485605cae677da203"
+    }
+  ],
+  "next_step": "Root may make a separate local caption repair. Current files remain preserved. Full normal-speed visual/performance, actual playback-size reference comparison, and final encoded listening evidence remain outstanding; do not mark these six gates all passed or declare ready for publication."
+}

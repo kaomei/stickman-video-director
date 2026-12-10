@@ -1,0 +1,14 @@
+{
+  "font": {
+    "family": "Poppins",
+    "file": "source/common/assets/fonts/Poppins-Bold.ttf",
+    "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+    "license": "SIL Open Font License 1.1",
+    "license_file": "source/common/assets/fonts/OFL-Poppins.txt"
+  },
+  "artwork": "Authored locally in source/scene.py; no external image assets",
+  "animation_base": "Approved local B10 performance helpers, reused without modification",
+  "audio": "Original local synthesized score, effects and ambience; see audio-sources.json",
+  "revision": "V3: enlarged three-day calendar and finite sun/night/moon/dawn changes only. All authored body/camera/contact timing retained from V2; exact original encoded audio reused.",
+  "reference_analysis": "Historical source-study path retained in review/historical-asset-provenance.json; that external project is not a replay dependency."
+}

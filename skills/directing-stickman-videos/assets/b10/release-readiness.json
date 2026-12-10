@@ -1,0 +1,97 @@
+{
+  "schema": "b10-release-readiness/1",
+  "style": "B10",
+  "status": "ready",
+  "publication_authorized_now": true,
+  "reference_index": {
+    "file": "skills/directing-stickman-videos/assets/b10/reference-index.json",
+    "sha256": "3841593fc5c5f3ba6d334503a63da185a6a723c4fe358ce7b579b0111ea03c1c"
+  },
+  "references": [
+    {
+      "id": "dark-v20",
+      "output_sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610",
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/dark-v20.json",
+        "sha256": "475e7219a1d759eae7e297e1456a32ac387d5ea274076493c9364a1b1ea6e07b"
+      },
+      "common_completeness": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/dark-v20-completeness.json",
+        "sha256": "efbbabf10505e405ce641d620febe40ce1e859cc105abad0559e52585e89ee48"
+      },
+      "full_normal_speed_playback": "pass",
+      "final_encoded_listening": "pass",
+      "requires_user_acceptance": true,
+      "user_acceptance": "approved",
+      "user_acceptance_scope": "The project owner watched and listened to the complete final Dark Night, 9:16, dark-v20 at original speed and accepted this version.",
+      "user_acceptance_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/dark-v20-owner-review.json",
+        "sha256": "18e7b3aaa63d76927dc92ee21a1122ef2b8acfb561d48e6781971ea3bd62597b"
+      }
+    },
+    {
+      "id": "warm-v7",
+      "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/warm-v7.json",
+        "sha256": "e8d7cf5154793d25963fd5eb69137b27202517aada3c4e84974396925af3504b"
+      },
+      "common_completeness": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/warm-v7-completeness.json",
+        "sha256": "39b6f72c19aebe101e2930c80c35591e44ceed2c5210850c1b3e3e3ac2113ac2"
+      },
+      "full_normal_speed_playback": "pass",
+      "final_encoded_listening": "pass",
+      "requires_user_acceptance": true,
+      "user_acceptance": "approved",
+      "user_acceptance_scope": "The project owner watched and listened to the complete final Warm Everyday Life, 9:16, warm-v7 at original speed and accepted this version.",
+      "user_acceptance_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/warm-v7-owner-review.json",
+        "sha256": "09e36c664966d52d38a05ed7e09d1f389ec9b57f2a1351990de29c1ce928bfa1"
+      }
+    },
+    {
+      "id": "landscape-dark-v5",
+      "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-dark-v5.json",
+        "sha256": "b1be8497147104de5f1564414711fc325837351a831b0a2f18ef30e527fcabff"
+      },
+      "common_completeness": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-dark-v5-completeness.json",
+        "sha256": "4adf9cc92c961170ffc93446e87dbe0452ad0195ec4a37a85e3e0de2180b7a81"
+      },
+      "full_normal_speed_playback": "pass",
+      "final_encoded_listening": "pass",
+      "requires_user_acceptance": true,
+      "user_acceptance": "approved",
+      "user_acceptance_scope": "The project owner watched and listened to the complete final Dark Night, 16:9, landscape-dark-v5 at original speed and accepted this version.",
+      "user_acceptance_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-dark-v5-owner-review.json",
+        "sha256": "1c807178dc34f6e7fd73225e8600ea7c20e53c74bb4a0f753a6de4226cebad88"
+      }
+    },
+    {
+      "id": "landscape-warm-v1",
+      "output_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-warm-v1.json",
+        "sha256": "120dae1712f4d4884a83ab462f5307eb0ae11321820e5cc9a0806588dc424ea5"
+      },
+      "common_completeness": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-warm-v1-completeness.json",
+        "sha256": "30f8e932cc38e8c58f5a39902766a6d8769db82c686e659b57e42adb6cced687"
+      },
+      "full_normal_speed_playback": "pass",
+      "final_encoded_listening": "pass",
+      "requires_user_acceptance": true,
+      "user_acceptance": "approved",
+      "user_acceptance_scope": "The project owner watched and listened to the complete final Warm Everyday Life, 16:9, landscape-warm-v1 at original speed and accepted this version.",
+      "user_acceptance_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-warm-v1-owner-review.json",
+        "sha256": "336d8b539b84f5d9eeb07a8baed857b8875d90756698a539fb591ed53f6fd9ea"
+      }
+    }
+  ],
+  "blocking_items": []
+}

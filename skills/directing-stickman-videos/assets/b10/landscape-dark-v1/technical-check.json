@@ -1,0 +1,16 @@
+{
+  "file": "historical-project/outputs/B10生活剧场风横屏样片/深色夜景/深色夜景-16x9.mp4",
+  "sha256": "75ff9fa8fb2a29652fea037995900437fe92249f455f539eccef6fe8e604e410",
+  "width": 1920,
+  "height": 1080,
+  "fps": "60/1",
+  "frames": "960",
+  "duration": 16.0,
+  "audio_codec": "aac",
+  "audio_rate": "48000",
+  "audio_channels": 2,
+  "aac_payload_matches_portrait": true,
+  "full_decode": "pass",
+  "user_approval": "pending",
+  "final_encoded_listening": "not_performed"
+}

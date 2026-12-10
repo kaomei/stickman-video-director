@@ -1,0 +1,148 @@
+{
+  "id": 597936,
+  "res": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"version\":\"v1\",\"mode\":\"standalone\",\"target\":\"audio\",\"source\":{\"reference\":\"material:597936\",\"type\":\"video\",\"mimeType\":\"video/mp4\"},\"analysis\":{\"summary\":\"一段展示火柴人在床上通宵玩手机导致早上错过重要来电的2D扁平动画，配有轻快的背景音乐和手机振动音效。\",\"durationSeconds\":15,\"aspectRatio\":\"9:16\",\"composition\":\"横截面室内透视构图，画面上半部分为夜空及时间电量UI，下半部分为卧室截面。\",\"facePresence\":\"absent\",\"timeline\":[{\"start\":0,\"end\":2.1,\"visual\":\"夜晚房间，火柴人躺在床上玩手机，电量1%至5%\",\"action\":\"火柴人将手机插上充电线继续躺着浏览\",\"camera\":\"固定全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"轻快柔和的电子合成器背景音乐，伴随按键提示音\"},{\"start\":2.1,\"end\":7.5,\"visual\":\"时间从23:05推移至06:59，电量从18%上升至91%\",\"action\":\"火柴人持续在床上翻身滑动手机屏幕直至天亮睡着\",\"camera\":\"固定全景镜头，窗外天色渐亮\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"持续轻快的背景音乐\"},{\"start\":7.5,\"end\":10.5,\"visual\":\"时间跳至07:30，电量100%，手机来电震动\",\"action\":\"手机在床头剧烈震动发出BZZZ声\",\"camera\":\"固定全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"经典iPhone马林巴琴来电铃声与持续手机马达震动声\"},{\"start\":10.5,\"end\":15,\"visual\":\"时间变为07:32，显示未接来电，火柴人惊慌坐起看手机\",\"action\":\"火柴人猛然惊醒坐起，拿起手机愣住\",\"camera\":\"镜头缓慢平滑拉远\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"来电停止，背景音乐减弱，沉闷的提示音\"}],\"onScreenText\":[{\"start\":0,\"end\":1.5,\"text\":\"Last one.\",\"position\":\"画面上方中央\"},{\"start\":1.5,\"end\":3.5,\"text\":\"Just charging.\",\"position\":\"画面上方中央\"},{\"start\":3.5,\"end\":5,\"text\":\"One more.\",\"position\":\"画面上方中央\"},{\"start\":5,\"end\":7.5,\"text\":\"Still scrolling.\",\"position\":\"画面上方中央\"},{\"start\":7.5,\"end\":8.5,\"text\":\"Zzz...\",\"position\":\"画面上方中央\"},{\"start\":8.5,\"end\":10.5,\"text\":\"7:30 AM. The call.\",\"position\":\"画面上方中央\"},{\"start\":10.5,\"end\":13.5,\"text\":\"Missed call.\",\"position\":\"画面上方中央\"},{\"start\":13.5,\"end\":15,\"text\":\"A better tomorrow begins with one small choice tonight.\",\"position\":\"画面上方中央\"}],\"style\":{\"description\":\"极简2D扁平矢量插画风格，暗色调夜间氛围过渡至清晨，节奏轻快带有警示寓意。\",\"palette\":[\"#1B2232\",\"#242F40\",\"#FFFFFF\",\"#ECA82C\"]},\"subjects\":[{\"id\":\"subject_1\",\"type\":\"火柴人角色\",\"description\":\"纯白色简笔画火柴人，通宵躺在床上看手机。\"}],\"audio\":{\"speakers\":[],\"dialogue\":\"\",\"music\":\"一段轻松、节奏平稳的Lo-Fi电子合成小品音轨。\",\"effects\":\"手机充电插入提示音、清脆点击音、电话振动嗡嗡声及马林巴琴来电铃声。\"}},\"prompt\":\"一段轻快且富有叙事节奏的现代动画背景音乐。开头是柔和的Lo-Fi氛围电音与清脆节拍，中段（约7秒处）突兀切入清脆响亮的手机马林巴琴铃声与急促逼真的手机震动嗡嗡声（BZZZ），随后铃声戛然而止，留下微弱的失落感合成器尾音。\",\"slots\":[],\"warnings\":[\"输入为视频，目标为音频，已忽略视觉生成指令并聚焦于音频音效生成提示词。\",\"Exact video duration is unknown; durationSeconds is an analysis estimate.\"]}"
+      }
+    ],
+    "structuredContent": {
+      "version": "v1",
+      "mode": "standalone",
+      "target": "audio",
+      "source": {
+        "reference": "material:597936",
+        "type": "video",
+        "mimeType": "video/mp4"
+      },
+      "analysis": {
+        "summary": "一段展示火柴人在床上通宵玩手机导致早上错过重要来电的2D扁平动画，配有轻快的背景音乐和手机振动音效。",
+        "durationSeconds": 15,
+        "aspectRatio": "9:16",
+        "composition": "横截面室内透视构图，画面上半部分为夜空及时间电量UI，下半部分为卧室截面。",
+        "facePresence": "absent",
+        "timeline": [
+          {
+            "start": 0,
+            "end": 2.1,
+            "visual": "夜晚房间，火柴人躺在床上玩手机，电量1%至5%",
+            "action": "火柴人将手机插上充电线继续躺着浏览",
+            "camera": "固定全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "轻快柔和的电子合成器背景音乐，伴随按键提示音"
+          },
+          {
+            "start": 2.1,
+            "end": 7.5,
+            "visual": "时间从23:05推移至06:59，电量从18%上升至91%",
+            "action": "火柴人持续在床上翻身滑动手机屏幕直至天亮睡着",
+            "camera": "固定全景镜头，窗外天色渐亮",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "持续轻快的背景音乐"
+          },
+          {
+            "start": 7.5,
+            "end": 10.5,
+            "visual": "时间跳至07:30，电量100%，手机来电震动",
+            "action": "手机在床头剧烈震动发出BZZZ声",
+            "camera": "固定全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "经典iPhone马林巴琴来电铃声与持续手机马达震动声"
+          },
+          {
+            "start": 10.5,
+            "end": 15,
+            "visual": "时间变为07:32，显示未接来电，火柴人惊慌坐起看手机",
+            "action": "火柴人猛然惊醒坐起，拿起手机愣住",
+            "camera": "镜头缓慢平滑拉远",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "来电停止，背景音乐减弱，沉闷的提示音"
+          }
+        ],
+        "onScreenText": [
+          {
+            "start": 0,
+            "end": 1.5,
+            "text": "Last one.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 1.5,
+            "end": 3.5,
+            "text": "Just charging.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 3.5,
+            "end": 5,
+            "text": "One more.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 5,
+            "end": 7.5,
+            "text": "Still scrolling.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 7.5,
+            "end": 8.5,
+            "text": "Zzz...",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 8.5,
+            "end": 10.5,
+            "text": "7:30 AM. The call.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 10.5,
+            "end": 13.5,
+            "text": "Missed call.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 13.5,
+            "end": 15,
+            "text": "A better tomorrow begins with one small choice tonight.",
+            "position": "画面上方中央"
+          }
+        ],
+        "style": {
+          "description": "极简2D扁平矢量插画风格，暗色调夜间氛围过渡至清晨，节奏轻快带有警示寓意。",
+          "palette": [
+            "#1B2232",
+            "#242F40",
+            "#FFFFFF",
+            "#ECA82C"
+          ]
+        },
+        "subjects": [
+          {
+            "id": "subject_1",
+            "type": "火柴人角色",
+            "description": "纯白色简笔画火柴人，通宵躺在床上看手机。"
+          }
+        ],
+        "audio": {
+          "speakers": [],
+          "dialogue": "",
+          "music": "一段轻松、节奏平稳的Lo-Fi电子合成小品音轨。",
+          "effects": "手机充电插入提示音、清脆点击音、电话振动嗡嗡声及马林巴琴来电铃声。"
+        }
+      },
+      "prompt": "一段轻快且富有叙事节奏的现代动画背景音乐。开头是柔和的Lo-Fi氛围电音与清脆节拍，中段（约7秒处）突兀切入清脆响亮的手机马林巴琴铃声与急促逼真的手机震动嗡嗡声（BZZZ），随后铃声戛然而止，留下微弱的失落感合成器尾音。",
+      "slots": [],
+      "warnings": [
+        "输入为视频，目标为音频，已忽略视觉生成指令并聚焦于音频音效生成提示词。",
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ]
+    }
+  }
+}

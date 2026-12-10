@@ -1,0 +1,62 @@
+{
+  "verified_at": "2026-11-14T13:17:02.575300+00:00",
+  "file": "historical-project/outputs/B10生活剧场风横屏样片/深色夜景-V4窗外昼夜/深色夜景-横屏V4.mp4",
+  "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+  "bytes": 4707585,
+  "duration": "16.000000",
+  "streams": [
+    {
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "60/1",
+      "duration": "16.000000",
+      "nb_frames": "960"
+    },
+    {
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "avg_frame_rate": "0/0",
+      "duration": "16.000000",
+      "sample_rate": "48000",
+      "channels": 2,
+      "nb_frames": "751"
+    }
+  ],
+  "aac_payload_sha256": "bbfb95eb5692aa138598362137c79c7333ad25be449be69bbd936fa06c2cea22",
+  "V3_aac_payload_sha256": "bbfb95eb5692aa138598362137c79c7333ad25be449be69bbd936fa06c2cea22",
+  "aac_payload_exact_match": true,
+  "full_video_decode": {
+    "success": true,
+    "errors": "",
+    "all_960_frames_decoded": true
+  },
+  "actual_encoded_frame_review_times": [
+    0.7,
+    6.6,
+    7.15,
+    7.6,
+    8.15,
+    8.7,
+    9.2,
+    12.3,
+    15.6
+  ],
+  "browser_playback": {
+    "duration": 16,
+    "ended": true,
+    "playbackRate": 1,
+    "readyState": 4,
+    "error": null,
+    "scope": "normal-speed playback reached end; beginning and end observed, detailed transition inspected from encoded frames; not a full listening signoff"
+  },
+  "user_visual_acceptance": {
+    "status": "approved",
+    "quote": "可以的，替换吧",
+    "scope": "Current dark native 16:9 V4 sample replacement; no release authorization",
+    "output_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+    "recorded_at": "2026-11-14T13:27:19.484666+00:00"
+  },
+  "final_listening_signoff": "not repeated: original compressed AAC payload exactly retained; user-review candidate only"
+}

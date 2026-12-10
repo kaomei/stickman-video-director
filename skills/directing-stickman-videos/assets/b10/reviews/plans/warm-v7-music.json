@@ -1,0 +1,24 @@
+{
+  "component": "music",
+  "style": "B10",
+  "ratio": "9:16",
+  "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+  "items": [
+    {
+      "id": "music-1",
+      "start": 0,
+      "end": 16,
+      "purpose": "original background score — Muted keys, wood plucks, bass and brushes; arrangement follows the scene",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/music.wav",
+        "sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    }
+  ]
+}

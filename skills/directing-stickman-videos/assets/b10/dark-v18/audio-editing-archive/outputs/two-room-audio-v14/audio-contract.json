@@ -1,0 +1,15 @@
+{
+  "context": "16.2-second animated social short, 9:16, 60 fps",
+  "hierarchy": "Story SFX foreground at charging, quilt contact and incoming/missed call; playful score under actions; no speech",
+  "target": {
+    "integrated_lufs": -16,
+    "tolerance_lu": 1,
+    "max_true_peak_dbtp": -2,
+    "basis": "Conservative project heuristic, not a platform mandate"
+  },
+  "format": "48 kHz stereo PCM master and aligned music/effects/ambience stems; AAC 256k MP4 preview",
+  "monitoring": "Local analysis available; no acoustic monitoring or headphone/phone listening available to the agent",
+  "source": "Original code-synthesized music and sounds; no stock recordings or reference audio sampled",
+  "picture": "Copy V13 H264 stream without re-encoding",
+  "accessibility": "Visual click, BZZZ and missed-call captions retained. Optional sound-caption SRT sidecar."
+}

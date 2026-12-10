@@ -1,0 +1,55 @@
+{
+  "version": 6,
+  "voice_over": false,
+  "audio_assets": [
+    {
+      "file": "audio/music.wav",
+      "role": "Original background score",
+      "source_type": "Original local procedural synthesis",
+      "source_code": "make_audio.py",
+      "notes": "Locally synthesized muted keys, wood plucks, bass and brushes. Existing project V14/V15 timbre vocabulary reused; new V6 arrangement.",
+      "source_url": null,
+      "third_party_audio_samples": false,
+      "sample_attribution_required": false,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "bits": 24,
+      "duration_seconds": 16,
+      "sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33"
+    },
+    {
+      "file": "audio/effects.wav",
+      "role": "Foley and editorial accents",
+      "source_type": "Original local procedural synthesis",
+      "source_code": "make_audio.py",
+      "notes": "Locally synthesized glass friction, dry wood/plastic contact, ceramic resonances, cotton movement, clock-like ticks and filtered air.",
+      "source_url": null,
+      "third_party_audio_samples": false,
+      "sample_attribution_required": false,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "bits": 24,
+      "duration_seconds": 16,
+      "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+    },
+    {
+      "file": "audio/ambience.wav",
+      "role": "Room tone",
+      "source_type": "Original local procedural synthesis",
+      "source_code": "make_audio.py",
+      "notes": "Locally synthesized filtered indoor noise, no recorded location audio.",
+      "source_url": null,
+      "third_party_audio_samples": false,
+      "sample_attribution_required": false,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "bits": 24,
+      "duration_seconds": 16,
+      "sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e"
+    }
+  ],
+  "external_audio_samples": [],
+  "reference_audio_sampled": false,
+  "paid_generation": false,
+  "notes": "Source and sample provenance only; does not claim exclusive copyright or platform clearance. Font licenses are bundled separately in animation/assets/fonts."
+}

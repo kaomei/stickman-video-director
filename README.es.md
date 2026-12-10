@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Manda un mensaje a tu agente de IA y recibe un video de stickman terminado.**<br>
-Guion, voz en off, subtítulos y sonido · 19 estilos probados · Para Claude Code, Codex y más
+Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Code, Codex y más
 
 💬 Un mensaje → ✅ Aprueba el guion y la vista previa → 🎬 Video terminado
 
@@ -138,7 +138,12 @@ Guion, voz en off, subtítulos y sonido · 19 estilos probados · Para Claude Co
 <a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Animación en papel fotograma a fotograma" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Escenas de la vida cotidiana</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Escenas de la vida cotidiana" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -728,9 +733,32 @@ Mira cómo una idea toma forma mientras se explica. El estilo visual está inspi
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Próximamente…
+### B10: Escenas de la vida cotidiana
+
+Una persona sigue mirando el móvil mientras se enfría la cena o pasa la noche en vela. El gesto, los subtítulos breves y el sonido cuentan la historia. Por defecto no lleva narración.
+
+- **Estética**: Figuras blancas de rasgos sencillos en un entorno ilustrado. Puedes elegir entre una escena nocturna de tonos fríos y un interior de luz cálida.
+- **Ideal para**: Hábitos cotidianos, distracciones y pequeñas decisiones con consecuencias visibles.
+
+<table width="100%">
+  <tr><th width="50%">Ejemplo 1: Noche en vela</th><th width="50%">Ejemplo 2: La cena se enfría</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Ejemplo 1: Noche en vela"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Ejemplo 2: La cena se enfría"></a></td>
+  </tr>
+  <tr><td align="center">Luz fría · Acciones que cuentan la historia · Música ambiental</td><td align="center">Escena cálida · Subtítulos animados · Efectos sincronizados</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Próximamente…
 
 Nuevos estilos de Code Engine y animaciones procedurales están en preparación. [Dale una estrella al proyecto](#road-to-10000-stars--creator-ecosystem) para seguir las próximas actualizaciones.
 
@@ -897,7 +925,7 @@ Estamos desarrollando activamente nuevos estilos para los nichos de YouTube sin 
 
 | Caso de uso / Alternativa open-source gratuita | Mejor opción | Por qué |
 | :--- | :--- | :--- |
-| Alternativa gratuita a SaaS de videos sin rostro de `$50/mes` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% gratis bajo MIT, 19 estilos 2D consistentes, vista previa narrada de 20s y 890+ efectos de sonido y pistas incluidos |
+| Alternativa gratuita a SaaS de videos sin rostro de `$50/mes` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% gratis bajo MIT, 20 estilos 2D consistentes, vista previa narrada de 20s y 890+ efectos de sonido y pistas incluidos |
 | Alternativa open-source a software de pizarra blanca (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animación whiteboard trazo a trazo en código puro renderizada localmente con `ffmpeg` (`0` llamadas a API de imagen) |
 | Mundos 3D `Three.js` / `WebGL`, visualización de datos y videos de lanzamiento de repos | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Motor hermano MIT con 100 estilos 3D en código puro a `$0` de API ([Estudio 60fps en vivo ↗](https://kaomei.github.io/explainer-video/)) |
 | Programar animaciones React / matemáticas a mano desde cero | **Remotion / Manim** | Ideal cuando prefieres escribir cada escena manualmente en lugar de dirigir un Agent Skill |
