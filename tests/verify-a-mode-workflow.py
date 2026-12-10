@@ -117,7 +117,11 @@ require(a8_guide, ('原始素材验收', '身体连接', '穿模与接触', '多
                    '成片验收'), 'A8 acceptance')
 for filename in ('coastal-courier-style.jpg', 'mountain-workshop-style.jpg'):
     assert f'../assets/a8/{filename}' in a8_guide and (skill / 'assets/a8' / filename).is_file()
-assert not re.search(r'references/a10[-/.]', entry), 'Unreleased A10 route leaked'
+if args.scope == 'published':
+    assert '(references/a10-paper-stop-motion.md)' in entry, 'A10 production route missing'
+    assert (skill / 'scripts/a10-prompt-preflight.py').is_file(), 'A10 prompt preflight missing'
+else:
+    assert not re.search(r'references/a10[-/.]', entry), 'A10 route outside its release scope'
 if args.scope == 'a':
     assert 'references/a9-voxel-sandbox.md' not in entry, 'A9 route leaked into the A1–A8 baseline'
 else:
@@ -140,7 +144,8 @@ if args.scope == 'published':
     assert len(b_intro) == 2, 'B must have both chat introductions'
     assert hashlib.sha256('\n'.join(b_intro).encode()).hexdigest() == expected['b_engine_intro_sha256'], 'B scope boundary changed: engine introduction'
     assert re.search(r'references/b8[-/.]', entry), 'Published B8 route is missing'
-    assert not re.search(r'references/b(?:9|10)[-/.]', entry), 'Unreleased B styles leaked'
+    assert 'references/b9-live-sketch.md' in entry, 'Published B9 route is missing'
+    assert not re.search(r'references/b10[-/.]', entry), 'Unreleased B10 route leaked'
 else:
     guide = read('getting-started.md')
     welcome = guide.split('### 欢迎使用火柴人视频 Skill\n', 1)[1].split('### Adapt instead of replaying the README', 1)[0]

@@ -10,7 +10,7 @@
 ![MIT Lisansı](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>
-Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 18 stil · Claude Code, Codex ve dahası
+Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 19 stil · Claude Code, Codex ve dahası
 
 💬 Tek mesaj → ✅ Senaryoyu ve önizlemeyi onaylayın → 🎬 Hazır video
 
@@ -130,6 +130,15 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 18 stil · Claude Code, 
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Kâğıt Stop Motion</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Kâğıt Stop Motion" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ Küp kafalı bir çöp adam bloklardan oluşan dünyada koşar, zıplar ve düze
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Voksel Sandbox · Örnek 1: Çatıdaki Yel Değirmeni" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voksel Sandbox · Örnek 2: Mantar Korusunda Işıklar Yanıyor" width="360"></a> |
 | Gün batımında çatılar · Krank kolu çiçeklere su taşıyor | Parlayan mantar korusu · Enerji bloğu yolu aydınlatıyor |
+
+---
+
+<a id="a10"></a>
+
+### A10: Kâğıt Stop Motion
+
+Yuvarlak kafalı bir çöp adam, kat kat kesilmiş kâğıttan yapılmış minyatür bir sahnede hareket eder. Kâğıdın katlanması, sekmesi ve açılması, elle pozlanan stop motion ritmini taşır. Bir nesnenin değişimi ve karakterin tepkisi, küçük ve eğlenceli bir sürprizi anlatır.
+
+- **Görsel özellikler**: Fildişi renkli yuvarlak kâğıt kafa ve ince, kömür rengi kâğıt uzuvlar. Kâğıt lifleri, kesik kenarlar ve katmanların gölgeleri görünür.
+- **Uygun içerikler**: Gündelik masallar, diyalogsuz kısa filmler, nesnelerle etkileşimden doğan küçük komediler ve sürprizli hikâyeler.
+
+| Örnek 1: Yağmur Bulutunu Astı | Örnek 2: Uçan Mektup |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Kâğıt Stop Motion · Örnek 1: Yağmur Bulutunu Astı"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Kâğıt Stop Motion · Örnek 2: Uçan Mektup"></a> |
+| Sıcak tonlu iç mekân · Bulut solmuş çiçekleri suluyor | Karlı kâğıt köy · Zarf katlanıp kuşa dönüşüyor |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ Bir stil fikriniz mi var veya öne çıkmak mı istiyorsunuz? [Telegram toplulu�
 
 | Kullanım Senaryosu / Ücretsiz Açık Kaynak Alternatif | En İyi Seçim | Neden |
 | :--- | :--- | :--- |
-| Aylık `50$` yüzsüz video SaaS araçlarına (`Autoshorts`, `InVideo AI`) ücretsiz alternatif | **Stickman Video Director (`A` + `B`)** | MIT ücretsiz açık kaynak, tutarlı 18 farklı 2D karakter stili, 20 sn sesli önizleme onayı, 890+ yerleşik SFX ve müzik |
+| Aylık `50$` yüzsüz video SaaS araçlarına (`Autoshorts`, `InVideo AI`) ücretsiz alternatif | **Stickman Video Director (`A` + `B`)** | MIT ücretsiz açık kaynak, tutarlı 19 farklı 2D karakter stili, 20 sn sesli önizleme onayı, 890+ yerleşik SFX ve müzik |
 | Beyaz tahta animasyon yazılımlarına (`VideoScribe`, `Doodly`) ücretsiz alternatif | **Stickman Video Director (`B9`)** | Saf kodla çizgi çizgi beyaz tahta animasyonu; yerel `ffmpeg` ile MP4 çıktı (`0` görsel API çağrısı) |
 | 3D `Three.js` / `WebGL` veri dünyaları ve tek komutla GitHub lansman videoları | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `0$` API maliyetli 100 saf kod 3D stiline sahip kardeş MIT motoru ([Canlı 60fps Stüdyo ↗](https://kaomei.github.io/explainer-video/)) |
 | Sıfırdan elle özel React / matematik animasyonları kodlamak | **Remotion / Manim** | Bir Agent Skill yönlendirmek yerine her kareyi doğrudan kodlamak isteyen geliştiriciler için idealdir |

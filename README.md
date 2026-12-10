@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Send your AI agent one message — get back a finished stickman video.**<br>
-Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Code, Codex & more
+Script, voiceover, captions & sound · 19 battle-tested styles · For Claude Code, Codex & more
 
 💬 One message → ✅ Approve script & preview → 🎬 Finished video
 
@@ -130,6 +130,15 @@ Script, voiceover, captions & sound · 18 battle-tested styles · For Claude Cod
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Paper Stop Motion</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Paper Stop Motion" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ A cube-headed stick figure runs, jumps and operates mechanisms in a world built 
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Voxel Sandbox · Example 1: The Rooftop Windmill" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox · Example 2: Lighting the Mushroom Grove" width="360"></a> |
 | Sunset rooftops · A hand crank brings water to the flowerbed | Glowing mushroom grove · Power block and a trail of light |
+
+---
+
+<a id="a10"></a>
+
+### A10: Paper Stop Motion
+
+A round-headed stick figure moves through a miniature theater built from layers of cut paper. Each fold, bounce, and unfurl has the rhythm of hand-posed stop motion. A prop changes shape, the character reacts, and a small surprise plays out on screen.
+
+- **The look**: An ivory paper head and thin charcoal paper limbs, with visible fibers, cut edges, and shadows between layers.
+- **Made for**: Everyday fables, dialogue-free shorts, and playful twists driven by what a character does with a prop.
+
+| Example 1: He Hung Up the Rain Cloud | Example 2: The Letter That Flew |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Paper Stop Motion · Example 1: He Hung Up the Rain Cloud"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Paper Stop Motion · Example 2: The Letter That Flew"></a> |
+| Warm paper interior · A cloud waters wilted flowers | Snowy paper village · An envelope folds into a bird |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ Got a style idea or want to get featured? Join our [Telegram Community](https://
 
 | Use Case / Paid Tool Alternative | Best Choice | Why |
 | :--- | :--- | :--- |
-| Free open-source alternative to `$50/mo` faceless video SaaS (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | MIT-free, 18 consistent 2D character styles, 20s voiced preview gate, 890+ bundled SFX & music cues |
+| Free open-source alternative to `$50/mo` faceless video SaaS (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | MIT-free, 19 consistent 2D character styles, 20s voiced preview gate, 890+ bundled SFX & music cues |
 | Free open-source alternative to whiteboard software (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Pure-code stroke-by-stroke whiteboard animation rendered locally via `ffmpeg` (`$0` image API calls) |
 | 3D `Three.js` / `WebGL` data worlds & 1-command GitHub repo launch films | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Sister MIT engine with 100 pure-code 3D styles at `$0` API cost ([Live 60fps Studio ↗](https://kaomei.github.io/explainer-video/)) |
 | Hand-coding custom React / math animations from scratch | **Remotion / Manim** | Ideal when engineers prefer writing every scene frame manually instead of prompting an Agent Skill |

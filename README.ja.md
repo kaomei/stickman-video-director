@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>
-台本・音声・字幕・効果音までおまかせ · 実戦検証済みの18画風 · Claude Code・Codex 対応
+台本・音声・字幕・効果音までおまかせ · 実戦検証済みの19画風 · Claude Code・Codex 対応
 
 💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画
 
@@ -130,6 +130,15 @@
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>ペーパーストップモーション風</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · ペーパーストップモーション風" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ A1、A2、A3…の順に追加し、各画風に対応するアニメーショ�
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · ボクセルサンドボックス風 · サンプル 1：屋上の風車" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · ボクセルサンドボックス風 · サンプル 2：キノコの森に灯をともす" width="360"></a> |
 | 夕暮れの屋上 · ハンドルを回して花壇に水を送る | 光るキノコの森 · エネルギーブロックで道を照らす |
+
+---
+
+<a id="a10"></a>
+
+### A10：ペーパーストップモーション風
+
+丸い頭の棒人間が、切り紙を重ねて作ったミニチュアの舞台で動きます。紙が折れたり、弾んだり、開いたりするたびに、手で一コマずつ動かしたようなリズムが生まれます。道具の変化と人物の反応が、小さな驚きを伝えます。
+
+- **映像の特徴**：アイボリーの紙でできた丸い頭と、チャコール色の細い紙の手足。紙の繊維や切り口、重なりに落ちる影が見えます。
+- **向いている題材**：日常を描く小さな童話、セリフのない短編、道具とのやり取りから生まれる小さなコメディや意外な展開。
+
+| サンプル 1：雨雲を干してみた | サンプル 2：雪の夜に飛んだ手紙 |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · ペーパーストップモーション風 · サンプル 1：雨雲を干してみた"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · ペーパーストップモーション風 · サンプル 2：雪の夜に飛んだ手紙"></a> |
+| 暖色の室内 · 雨雲がしおれた花に水をやる | 雪の紙の村 · 封筒が折れて鳥になる |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 | 用途・有料ツールの無料オープンソース代替 | おすすめの選択 | 理由 |
 | :--- | :--- | :--- |
-| 月額 `$50` の顔出しなし動画 SaaS（`Autoshorts`、`InVideo AI`）の無料代替 | **Stickman Video Director（`A` + `B`）** | MIT 無料公開、一貫した18種類の2D画風、20秒の音声付きプレビュー確認、890以上の効果音・BGM同梱 |
+| 月額 `$50` の顔出しなし動画 SaaS（`Autoshorts`、`InVideo AI`）の無料代替 | **Stickman Video Director（`A` + `B`）** | MIT 無料公開、一貫した19種類の2D画風、20秒の音声付きプレビュー確認、890以上の効果音・BGM同梱 |
 | ホワイトボード動画ソフト（`VideoScribe`、`Doodly`）の無料代替 | **Stickman Video Director（`B9`）** | 純コードによる一筆ずつのホワイトボード描画をローカル `ffmpeg` で MP4 出力（画像 API 呼び出しゼロ） |
 | 3D `Three.js` / `WebGL` データ演出・GitHub リポジトリ紹介動画 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API コスト・100種の純コード 3D スタイルを備えた姉妹 MIT エンジン（[60fps ライブ体験 ↗](https://kaomei.github.io/explainer-video/)） |
 | React / 数式アニメーションを一から手動コーディング | **Remotion / Manim** | AI エージェントへの指示ではなく、全フレームを自分でコード記述したい開発者向け |

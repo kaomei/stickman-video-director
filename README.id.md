@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>
-Naskah, voiceover, subtitle & suara · 18 gaya teruji · Untuk Claude Code, Codex & lainnya
+Naskah, voiceover, subtitle & suara · 19 gaya teruji · Untuk Claude Code, Codex & lainnya
 
 💬 Satu pesan → ✅ Setujui naskah & pratinjau → 🎬 Video jadi
 
@@ -130,6 +130,15 @@ Naskah, voiceover, subtitle & suara · 18 gaya teruji · Untuk Claude Code, Code
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Stop Motion Kertas</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Stop Motion Kertas" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ Tokoh berkepala kubus berlari, melompat, dan mengoperasikan mekanisme di dunia y
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Dunia Sandbox Voxel · Contoh 1: Kincir Angin di Atap" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Dunia Sandbox Voxel · Contoh 2: Menyalakan Lampu di Hutan Jamur" width="360"></a> |
 | Atap saat senja · Engkol mengalirkan air ke petak bunga | Hutan jamur bercahaya · Blok energi menerangi jalan |
+
+---
+
+<a id="a10"></a>
+
+### A10: Stop Motion Kertas
+
+Tokoh berkepala bulat bergerak di panggung mini yang tersusun dari lapisan potongan kertas. Lipatan, pantulan, dan gerak membuka mengikuti ritme stop motion yang diatur dengan tangan. Perubahan pada benda dan reaksi tokoh menghadirkan kejutan kecil yang jenaka.
+
+- **Ciri visual**: Kepala bundar dari kertas gading dan lengan serta kaki dari potongan kertas arang yang tipis. Serat, tepi potongan, dan bayangan antarlapisan terlihat jelas.
+- **Cocok untuk**: Dongeng sehari-hari, film pendek tanpa dialog, serta komedi dan kejutan cerita yang muncul saat tokoh menggunakan benda.
+
+| Contoh 1: Dia Menjemur Awan Hujan | Contoh 2: Surat yang Terbang |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Stop Motion Kertas · Contoh 1: Dia Menjemur Awan Hujan"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Stop Motion Kertas · Contoh 2: Surat yang Terbang"></a> |
+| Interior kertas bernuansa hangat · Awan menyirami bunga layu | Desa kertas bersalju · Amplop terlipat menjadi burung |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ Punya ide gaya atau ingin ditampilkan? Bergabunglah dengan [komunitas Telegram k
 
 | Skenario / Alternatif Open-Source Gratis | Pilihan Terbaik | Mengapa |
 | :--- | :--- | :--- |
-| Alternatif gratis untuk SaaS video tanpa wajah `$50/bulan` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Gratis berlisensi MIT, 18 gaya karakter 2D konsisten, pratinjau bersuara 20 detik, 890+ SFX & musik bawaan |
+| Alternatif gratis untuk SaaS video tanpa wajah `$50/bulan` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Gratis berlisensi MIT, 19 gaya karakter 2D konsisten, pratinjau bersuara 20 detik, 890+ SFX & musik bawaan |
 | Alternatif open-source untuk software whiteboard (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animasi papan tulis goresan demi goresan murni kode yang dirender secara lokal lewat `ffmpeg` (`0` panggilan API gambar) |
 | Dunia 3D `Three.js` / `WebGL`, visualisasi data & video rilis repo GitHub | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Mesin saudara MIT dengan 100 gaya 3D murni kode seharga `$0` API ([Studio 60fps Langsung ↗](https://kaomei.github.io/explainer-video/)) |
 | Menulis animasi React / matematika manual dari nol | **Remotion / Manim** | Cocok bagi engineer yang ingin menulis seluruh kode komponen sendiri daripada memandu Agent Skill |
