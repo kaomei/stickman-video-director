@@ -10,7 +10,7 @@
 ![Licence MIT](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Un seul message à votre agent IA — et votre vidéo de bonshommes bâtons est prête.**<br>
-Script, voix off, sous-titres et son · 18 styles éprouvés · Pour Claude Code, Codex et plus
+Script, voix off, sous-titres et son · 19 styles éprouvés · Pour Claude Code, Codex et plus
 
 💬 Un message → ✅ Validez le script et l’aperçu → 🎬 Vidéo terminée
 
@@ -130,6 +130,15 @@ Script, voix off, sous-titres et son · 18 styles éprouvés · Pour Claude Code
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Animation image par image en papier</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Animation image par image en papier" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ Un bonhomme à tête cubique court, saute et actionne des mécanismes dans un mo
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Bac à sable voxel · Exemple 1 : Le moulin sur le toit" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Bac à sable voxel · Exemple 2 : Lumière dans le bois aux champignons" width="360"></a> |
 | Toits au coucher du soleil · Une manivelle amène l’eau jusqu’aux fleurs | Champignons lumineux · Un bloc d’énergie éclaire le chemin |
+
+---
+
+<a id="a10"></a>
+
+### A10 : Animation image par image en papier
+
+Un bonhomme à tête ronde évolue dans un théâtre miniature fait de couches de papier découpé. Plis, rebonds et déploiements suivent le rythme d’une animation posée à la main, image par image. Un accessoire se transforme, le personnage réagit et la surprise se joue à l’écran.
+
+- **À l’écran** Une tête ronde en papier ivoire et des membres fins en papier anthracite. Les fibres, les bords découpés et les ombres entre les couches restent visibles.
+- **Idéal pour** : Fables du quotidien, courts métrages sans dialogue, petites comédies et rebondissements déclenchés par un accessoire.
+
+| Exemple 1 : Il a étendu un nuage de pluie | Exemple 2 : La lettre qui s’est envolée |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Animation image par image en papier · Exemple 1 : Il a étendu un nuage de pluie"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Animation image par image en papier · Exemple 2 : La lettre qui s’est envolée"></a> |
+| Intérieur aux tons chauds · Un nuage arrose les fleurs fanées | Village de papier sous la neige · Une enveloppe devient un oiseau |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ Une idée de style ou envie d’être mis à l’honneur ? Rejoignez notre [comm
 
 | Cas d’usage / Alternative open-source gratuite | Meilleur choix | Pourquoi |
 | :--- | :--- | :--- |
-| Alternative gratuite aux SaaS vidéo sans visage à `50 $/mois` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Licence MIT gratuite, 18 styles 2D cohérents, validation sur aperçu parlé de 20 s, 890+ SFX et musiques inclus |
+| Alternative gratuite aux SaaS vidéo sans visage à `50 $/mois` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Licence MIT gratuite, 19 styles 2D cohérents, validation sur aperçu parlé de 20 s, 890+ SFX et musiques inclus |
 | Alternative open-source aux logiciels whiteboard (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animation tableau blanc tracée trait par trait en pur code et rendue localement via `ffmpeg` (`0` appel API image) |
 | Mondes 3D `Three.js` / `WebGL`, data-viz et vidéos de lancement GitHub | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Moteur frère MIT avec 100 styles 3D pur code à `0 $` d’API ([Studio 60fps en direct ↗](https://kaomei.github.io/explainer-video/)) |
 | Coder manuellement des vidéos React / mathématiques de zéro | **Remotion / Manim** | Idéal si vous préférez programmer chaque scène à la main plutôt que de piloter un Agent Skill |

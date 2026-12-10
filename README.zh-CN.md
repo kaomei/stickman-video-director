@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>
-脚本、配音、字幕与音效全包 · 18 款实操验证的画风 · 支持 Claude Code、Codex 等
+脚本、配音、字幕与音效全包 · 19 款实操验证的画风 · 支持 Claude Code、Codex 等
 
 💬 发一句话 → ✅ 确认脚本和预览 → 🎬 拿到成片
 
@@ -130,6 +130,15 @@
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · 白板图解风" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>纸艺定格风</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 纸艺定格风" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 方块沙盒风 · 样片 1：屋顶风车" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风 · 样片 2：蘑菇林点灯" width="360"></a> |
 | 暖色屋顶 · 手摇风车引水浇花 | 发光蘑菇林 · 能量方块点亮小路 |
+
+---
+
+<a id="a10"></a>
+
+### A10：纸艺定格风
+
+圆头火柴人在层层剪贴的手工纸景里活动，像一座能动起来的微缩剧场。纸片的折叠、回弹和展开都有手摆定格的节奏。道具的变化和小人的反应，就能讲清一个俏皮的转折。
+
+- **视觉亮点**：象牙白纸片圆头、纤细的炭黑纸条四肢，搭配看得见的纸纤维、剪边和层叠阴影。
+- **适合内容**：生活小童话、无对白短片，以及由道具互动推动的小喜剧和反转故事。
+
+| 样片 1：他把乌云晾了起来 | 样片 2：雪夜里的飞信 |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 纸艺定格风 · 样片 1：他把乌云晾了起来"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 纸艺定格风 · 样片 2：雪夜里的飞信"></a> |
+| 暖色室内 · 夹云落雨，枯花展开 | 雪夜纸景 · 信封折成飞鸟 |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 创作场景 / 付费软件开源平替 | 推荐选择 | 核心原因 |
 | :--- | :--- | :--- |
-| 每月 `$50` 不露脸短视频 SaaS（`Autoshorts`、`InVideo AI`）的免费开源平替 | **本火柴人视频 Skill（`A` + `B`）** | MIT 免费开源，18 款稳定 2D 角色画风、20 秒有声样片确认门禁、内置 890+ 音效与配乐 |
+| 每月 `$50` 不露脸短视频 SaaS（`Autoshorts`、`InVideo AI`）的免费开源平替 | **本火柴人视频 Skill（`A` + `B`）** | MIT 免费开源，19 款稳定 2D 角色画风、20 秒有声样片确认门禁、内置 890+ 音效与配乐 |
 | 手绘白板动画软件（`VideoScribe`、`Doodly`）的免费开源平替 | **本火柴人视频 Skill（`B9` 白板）** | 纯代码逐笔手绘白板动画，本地 `ffmpeg` 直出高清 MP4（`0` 生图 API 调用） |
 | 3D `Three.js` / `WebGL` 数据视效与一行命令生成仓库发布大片 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | 姊妹 MIT 开源引擎，100 款纯代码 3D 模板、`$0` API 账单（[60fps 在线体验 ↗](https://kaomei.github.io/explainer-video/)） |
 | 程序员从零手写定制 React / 数学几何动画代码 | **Remotion / Manim** | 适合希望全程自行编写组件代码、而非用一句话驱动 Agent 出片的开发场景 |

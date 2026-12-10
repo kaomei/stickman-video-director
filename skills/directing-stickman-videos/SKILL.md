@@ -1,6 +1,6 @@
 ---
 name: directing-stickman-videos
-description: "Turn topics, notes, articles or scripts into finished 2D stickman (stick figure) & whiteboard animated MP4 videos for explainers, short stories, faceless YouTube, Shorts & TikTok across 18 styles (minimal line art, VideoScribe-style whiteboard, Greek myth, thriller, retro CRT, pixel art, rubber hose, Ghibli, meme). Model Engine (A) delivers storyboards & video-model prompts/clips; Code Engine (B, Autopilot) renders voiced, captioned, SFX-mixed videos locally via FFmpeg (including zero-API pure-code styles B3/B7/B9). Use for 火柴人视频, 白板动画, installation & setup."
+description: "Turn topics, notes, articles or scripts into finished 2D stickman (stick figure) & whiteboard animated MP4 videos for explainers, short stories, faceless YouTube, Shorts & TikTok across 19 styles (minimal line art, VideoScribe-style whiteboard, Greek myth, thriller, retro CRT, pixel art, rubber hose, Ghibli, meme). Model Engine (A) delivers storyboards & video-model prompts/clips; Code Engine (B, Autopilot) renders voiced, captioned, SFX-mixed videos locally via FFmpeg (including zero-API pure-code styles B3/B7/B9). Use for 火柴人视频, 白板动画, installation & setup."
 ---
 
 # Directing Stickman Videos
@@ -33,7 +33,9 @@ B6 works best in **portrait (9:16)**. **Sample 1's portrait Eiffel V44 is the st
 
 - **B7 · Pixel Theater:** read [B7](references/b7-pixel-theater.md), inspect both bundled approved full audiovisual references, then use reviewed project-local code with the bundled pixel/ending helpers. For 9:16, also read the [native portrait and short-caption contract](references/b7-native-portrait.md) and inspect its approved internal 10-second reference. Apply the [B7 evidence and actual-film review gate](references/b7-review.md). B7 is not a shared-manifest style or an image-generation fallback; preserve pixel geometry, causal contact/action, semantic captions and story-led sound.
 
-A/B share an installer. Use the [unified A workflow](references/mode-execution-boundaries.md#a-unified-workflow) for A1–A9. **A9 · 方块沙盒风 / Voxel Sandbox:** read [production and acceptance](references/a9-voxel-sandbox.md) first. Follow each B style's visuals, captions, voice, pacing and SFX rules. Preserve unrelated styles.
+A/B share an installer. Use the [unified A workflow](references/mode-execution-boundaries.md#a-unified-workflow) for A1–A10. **A9 · 方块沙盒风 / Voxel Sandbox:** read [production and acceptance](references/a9-voxel-sandbox.md) first. Follow each B style's visuals, captions, voice, pacing and SFX rules. Preserve unrelated styles.
+
+[A10 Paper Stop Motion](references/a10-paper-stop-motion.md)
 
 B1–B6: read the [installed workflow](references/b-style-installed-workflow.md) and run its style/ratio query before production.
 

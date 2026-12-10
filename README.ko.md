@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
-대본·내레이션·자막·사운드까지 한 번에 · 검증된 18가지 스타일 · Claude Code, Codex 등 지원
+대본·내레이션·자막·사운드까지 한 번에 · 검증된 19가지 스타일 · Claude Code, Codex 등 지원
 
 💬 메시지 한 줄 → ✅ 대본과 미리보기 확인 → 🎬 완성 영상
 
@@ -130,6 +130,15 @@
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>종이 스톱모션</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 종이 스톱모션" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 복셀 샌드박스 · 샘플 1: 옥상 풍차" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스 · 샘플 2: 버섯 숲에 불을 켜다" width="360"></a> |
 | 노을빛 옥상 · 손잡이를 돌려 화단에 물을 댄다 | 빛나는 버섯 숲 · 에너지 블록이 길을 밝힌다 |
+
+---
+
+<a id="a10"></a>
+
+### A10: 종이 스톱모션
+
+둥근 머리의 스틱맨이 오려낸 종이를 겹쳐 만든 미니어처 무대에서 움직입니다. 종이가 접히고, 튀고, 펼쳐질 때마다 손으로 한 프레임씩 움직이는 스톱모션 특유의 리듬이 느껴집니다. 소품의 변화와 인물의 반응이 장난스러운 반전을 보여줍니다.
+
+- **시각적 특징**: 아이보리색 종이로 만든 둥근 머리와 짙은 회색의 가느다란 종이 팔다리. 종이 섬유와 잘린 가장자리, 겹 사이의 그림자가 선명하게 보입니다.
+- **어울리는 소재**: 일상 동화, 대사 없는 단편, 소품과의 상호작용이 이끄는 짧은 코미디와 반전 이야기.
+
+| 샘플 1: 비구름을 빨랫줄에 걸었다 | 샘플 2: 눈 오는 밤에 날아간 편지 |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 종이 스톱모션 · 샘플 1: 비구름을 빨랫줄에 걸었다"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 종이 스톱모션 · 샘플 2: 눈 오는 밤에 날아간 편지"></a> |
+| 따뜻한 실내 · 비구름이 시든 꽃에 물을 준다 | 눈 내린 종이 마을 · 봉투가 접혀 새가 된다 |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 | 제작 목적 / 유료 툴 무료 오픈소스 대안 | 추천 선택 | 핵심 이유 |
 | :--- | :--- | :--- |
-| 월 `$50` 얼굴 없는 영상 SaaS(`Autoshorts`, `InVideo AI`) 무료 오픈소스 대안 | **Stickman Video Director (`A` + `B`)** | MIT 무료 라이선스, 일관된 18가지 2D 캐릭터 화풍, 20초 음성 미리보기 검수, 890개 이상 효과음·배경음 내장 |
+| 월 `$50` 얼굴 없는 영상 SaaS(`Autoshorts`, `InVideo AI`) 무료 오픈소스 대안 | **Stickman Video Director (`A` + `B`)** | MIT 무료 라이선스, 일관된 19가지 2D 캐릭터 화풍, 20초 음성 미리보기 검수, 890개 이상 효과음·배경음 내장 |
 | 화이트보드 애니메이션 소프트웨어(`VideoScribe`, `Doodly`) 무료 대안 | **Stickman Video Director (`B9`)** | 순수 코드로 한 획씩 그리는 화이트보드 영상을 로컬 `ffmpeg`로 MP4 렌더링(이미지 API 호출 0회) |
 | 3D `Three.js` / `WebGL` 데이터 시각화 및 GitHub 저장소 런칭 영상 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API 비용의 100가지 순수 코드 3D 스타일 자매 MIT 엔진([60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)) |
 | React / 수학 애니메이션을 처음부터 직접 코딩 | **Remotion / Manim** | 에이전트 프롬프트 대신 개발자가 직접 모든 씬 코드를 작성할 때 적합 |

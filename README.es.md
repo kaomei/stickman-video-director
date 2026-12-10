@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Manda un mensaje a tu agente de IA y recibe un video de stickman terminado.**<br>
-Guion, voz en off, subtítulos y sonido · 18 estilos probados · Para Claude Code, Codex y más
+Guion, voz en off, subtítulos y sonido · 19 estilos probados · Para Claude Code, Codex y más
 
 💬 Un mensaje → ✅ Aprueba el guion y la vista previa → 🎬 Video terminado
 
@@ -130,6 +130,15 @@ Guion, voz en off, subtítulos y sonido · 18 estilos probados · Para Claude Co
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Animación de pizarra" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Animación en papel fotograma a fotograma</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Animación en papel fotograma a fotograma" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ Una figura de palitos con cabeza de cubo corre, salta y opera mecanismos en un m
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Voxel Sandbox · Ejemplo 1: El molino de viento de la azotea" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox · Ejemplo 2: Iluminar el bosque de hongos" width="360"></a> |
 | Azoteas al atardecer · Una manivela lleva agua al parterre | Bosque de hongos luminoso · Bloque de energía y un rastro de luz |
+
+---
+
+<a id="a10"></a>
+
+### A10: Animación en papel fotograma a fotograma
+
+Una figura de cabeza redonda se mueve por un teatrillo de papel recortado. Cada pliegue y cada salto tienen el ritmo de la animación fotograma a fotograma. Un objeto cambia de forma y la reacción del personaje remata la escena.
+
+- **Estética**: Cabeza de papel marfil, extremidades finas de color carbón, fibras visibles y sombras entre las capas.
+- **Ideal para**: Fábulas cotidianas, cortos sin diálogo y giros cómicos que nacen al manipular un objeto.
+
+| Ejemplo 1: La nube tendida | Ejemplo 2: La carta que voló |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Animación en papel · Ejemplo 1: La nube tendida"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Animación en papel · Ejemplo 2: La carta que voló"></a> |
+| Interior cálido de papel · Una nube riega las flores marchitas | Pueblo nevado de papel · Un sobre se pliega hasta convertirse en pájaro |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ Estamos desarrollando activamente nuevos estilos para los nichos de YouTube sin 
 
 | Caso de uso / Alternativa open-source gratuita | Mejor opción | Por qué |
 | :--- | :--- | :--- |
-| Alternativa gratuita a SaaS de videos sin rostro de `$50/mes` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% gratis bajo MIT, 18 estilos 2D consistentes, vista previa narrada de 20s y 890+ efectos de sonido y pistas incluidos |
+| Alternativa gratuita a SaaS de videos sin rostro de `$50/mes` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% gratis bajo MIT, 19 estilos 2D consistentes, vista previa narrada de 20s y 890+ efectos de sonido y pistas incluidos |
 | Alternativa open-source a software de pizarra blanca (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animación whiteboard trazo a trazo en código puro renderizada localmente con `ffmpeg` (`0` llamadas a API de imagen) |
 | Mundos 3D `Three.js` / `WebGL`, visualización de datos y videos de lanzamiento de repos | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Motor hermano MIT con 100 estilos 3D en código puro a `$0` de API ([Estudio 60fps en vivo ↗](https://kaomei.github.io/explainer-video/)) |
 | Programar animaciones React / matemáticas a mano desde cero | **Remotion / Manim** | Ideal cuando prefieres escribir cada escena manualmente en lugar de dirigir un Agent Skill |

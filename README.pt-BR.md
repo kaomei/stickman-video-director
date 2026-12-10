@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Mande uma mensagem para seu agente de IA e receba um vídeo de boneco-palito pronto.**<br>
-Roteiro, locução, legendas e som · 18 estilos testados · Para Claude Code, Codex e mais
+Roteiro, locução, legendas e som · 19 estilos testados · Para Claude Code, Codex e mais
 
 💬 Uma mensagem → ✅ Aprove o roteiro e a prévia → 🎬 Vídeo pronto
 
@@ -130,6 +130,15 @@ Roteiro, locução, legendas e som · 18 estilos testados · Para Claude Code, C
 <a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
+</tr>
+<tr>
+<!-- a10:hero:start -->
+<td width="50%" align="center">
+<b>A10-</b><strong>Stop Motion de Papel</strong><br>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Stop Motion de Papel" width="90%"></a>
+</td>
+<!-- a10:hero:end -->
+<td width="50%" align="center"></td>
 </tr>
 </table>
 
@@ -434,6 +443,22 @@ Um boneco palito de cabeça cúbica corre, salta e aciona mecanismos em um mundo
 |:---:|:---:|
 | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Sandbox Voxel · Exemplo 1: O moinho no telhado" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Sandbox Voxel · Exemplo 2: A luz do bosque de cogumelos" width="360"></a> |
 | Telhados ao pôr do sol · Uma manivela leva água ao canteiro | Bosque de cogumelos luminosos · Um bloco de energia ilumina o caminho |
+
+---
+
+<a id="a10"></a>
+
+### A10: Stop Motion de Papel
+
+Um boneco palito de cabeça redonda se move por um teatro em miniatura feito de camadas de papel recortado. Dobras, rebotes e movimentos de abertura têm o ritmo do stop motion feito à mão. Um objeto muda de forma, o personagem reage, e a surpresa acontece em cena.
+
+- **Visual**: Cabeça redonda de papel marfim e membros finos de papel cinza-carvão, com fibras, bordas recortadas e sombras entre as camadas à vista.
+- **Ideal para**: Fábulas do cotidiano, curtas sem diálogo e pequenas comédias ou reviravoltas que nascem da interação com um objeto.
+
+| Exemplo 1: Ele pendurou a nuvem de chuva | Exemplo 2: A carta que voou |
+| :---: | :---: |
+| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Stop Motion de Papel · Exemplo 1: Ele pendurou a nuvem de chuva"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Stop Motion de Papel · Exemplo 2: A carta que voou"></a> |
+| Interior em tons quentes · Uma nuvem rega flores murchas | Vila de papel na neve · Um envelope se dobra e vira pássaro |
 
 <a id="b-styles"></a>
 
@@ -872,7 +897,7 @@ Tem uma ideia de estilo ou quer ganhar destaque? Entre na nossa [comunidade do T
 
 | Caso de uso / Alternativa open-source gratuita | Melhor escolha | Por quê |
 | :--- | :--- | :--- |
-| Alternativa gratuita aos SaaS de canais dark de `US$ 50/mês` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% grátis (MIT), 18 estilos 2D consistentes, prévia narrada de 20s antes da renderização e 890+ SFX/músicas inclusos |
+| Alternativa gratuita aos SaaS de canais dark de `US$ 50/mês` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% grátis (MIT), 19 estilos 2D consistentes, prévia narrada de 20s antes da renderização e 890+ SFX/músicas inclusos |
 | Alternativa open-source a softwares de quadro branco (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animação whiteboard traço a traço em puro código renderizada localmente via `ffmpeg` (`0` chamadas de API de imagem) |
 | Mundos 3D `Three.js` / `WebGL`, visualização de dados e trailers de repositórios | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Motor irmão MIT com 100 estilos 3D em puro código e `US$ 0` de API ([Estúdio 60fps ao vivo ↗](https://kaomei.github.io/explainer-video/)) |
 | Programar animações React / matemáticas manualmente do zero | **Remotion / Manim** | Ideal para desenvolvedores que preferem codificar cada cena manualmente em vez de usar um Agent Skill |
