@@ -1,0 +1,440 @@
+{
+  "component": "sfx",
+  "style": "B10",
+  "ratio": "9:16",
+  "output_sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610",
+  "items": [
+    {
+      "id": "ambience-2",
+      "start": 0,
+      "end": 16,
+      "purpose": "bedroom room tone — Low filtered indoor air, no recorded location samples",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/ambience.wav",
+        "sha256": "cfe9328da32c5dc24ea3b3aaffb6249d3748b408bed68535a763a5bb6dc0d8d0"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-3",
+      "start": 0.12,
+      "end": 0.205,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-4",
+      "start": 0.64,
+      "end": 0.734,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-5",
+      "start": 1.0,
+      "end": 1.31,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-6",
+      "start": 1.6,
+      "end": 2.15,
+      "purpose": "charging connector and confirmation — Dry plastic click and original soft two-note UI tone",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-7",
+      "start": 1.8,
+      "end": 2.17,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-8",
+      "start": 2.67,
+      "end": 2.773,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-9",
+      "start": 3.12,
+      "end": 3.205,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-10",
+      "start": 3.4,
+      "end": 3.88,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-11",
+      "start": 4.15,
+      "end": 4.244,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-12",
+      "start": 4.65,
+      "end": 4.753,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-13",
+      "start": 5.15,
+      "end": 5.69,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-14",
+      "start": 5.35,
+      "end": 5.435,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-15",
+      "start": 5.85,
+      "end": 5.944,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-16",
+      "start": 6.36,
+      "end": 6.463,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-17",
+      "start": 6.82,
+      "end": 6.905,
+      "purpose": "finger swipe — Close soft fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-18",
+      "start": 6.98,
+      "end": 7.53,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-19",
+      "start": 7.64,
+      "end": 7.96,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-20",
+      "start": 7.74,
+      "end": 8.0,
+      "purpose": "phone lands on quilt — Small padded low thud, cotton compression",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-21",
+      "start": 8.06,
+      "end": 8.12,
+      "purpose": "screen turns off — Quiet editorial dry tick",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-22",
+      "start": 9.1,
+      "end": 11.15,
+      "purpose": "incoming phone call — Original four-note mobile ringtone and muffled 8 Hz vibration on quilt",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-23",
+      "start": 10.0,
+      "end": 10.64,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-24",
+      "start": 10.62,
+      "end": 11.06,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-25",
+      "start": 11.15,
+      "end": 11.63,
+      "purpose": "missed-call notification — Soft descending two-note UI motif",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-26",
+      "start": 11.18,
+      "end": 11.3,
+      "purpose": "hand touches phone — Soft skin and fabric contact",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-27",
+      "start": 11.23,
+      "end": 11.58,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-28",
+      "start": 12.16,
+      "end": 12.61,
+      "purpose": "quilt and clothing rustle — Soft cotton, close perspective",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    }
+  ]
+}

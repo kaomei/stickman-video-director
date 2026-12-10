@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-15T07:24:51.167928+00:00",
+  "status": "authorized_maintenance_full_current_output_review_pending",
+  "version": 5,
+  "version_name": "landscape-dark-v5",
+  "aspect_ratio": "16:9",
+  "artifact": "../reference.mp4",
+  "artifact_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+  "source_history": "Current file binds landscape-dark-v5, not landscape-dark-v4; historical validation files and historical README are provenance only.",
+  "revision_scope": "Visible charging contact only; retained original composition, camera and closing caption; original AAC unchanged. Retention does not confer exact prior-output approval on this revision.",
+  "technical": {
+    "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+    "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+    "file_bytes": 4621169,
+    "original": {
+      "version": "landscape-dark-v4",
+      "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e"
+    },
+    "checks": {
+      "size_matches_native": true,
+      "960_decoded_frames": true,
+      "video_duration_16s": true,
+      "native_60fps": true,
+      "all_pts_exact_60fps": true,
+      "full_decode_no_errors": true,
+      "710_original_decoded_tail_frames_identical": true,
+      "710_original_video_packet_payloads_identical": true,
+      "aac_payload_identical": true,
+      "aac_packets_with_pts_and_padding_identical": true,
+      "original_source_sha_unchanged": true
+    },
+    "all_technical_checks_pass": true,
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "time_base": "1/15360",
+      "fps": "60/1",
+      "duration": "16.000000",
+      "frames": 960,
+      "first_pts": 0,
+      "last_pts": 245504,
+      "first_time": 0.0,
+      "last_time": 15.983333333333333,
+      "keyframes": [
+        {
+          "frame": 0,
+          "time": 0.0
+        },
+        {
+          "frame": 250,
+          "time": 4.166666666666667
+        },
+        {
+          "frame": 500,
+          "time": 8.333333333333334
+        },
+        {
+          "frame": 750,
+          "time": 12.5
+        }
+      ],
+      "decoded_frame_differences_vs_original": {
+        "count": 250,
+        "first": 0,
+        "last": 249,
+        "reason": "first 250 frames locally re-rendered and re-encoded; rest stream-copied"
+      }
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "duration": "16.000000",
+      "packets": 751,
+      "first_packet": {
+        "pts": -1024,
+        "pts_time": "-0.021333",
+        "dts": -1024,
+        "dts_time": "-0.021333",
+        "duration": 1024,
+        "duration_time": "0.021333",
+        "size": "575",
+        "data_hash": "SHA256:41972fba0bc22fcebcc994e1ea7a83e7a96f225066b6ece504cb23cebda9bb25",
+        "side_data_list": [
+          {
+            "side_data_type": "Skip Samples",
+            "skip_samples": 1024,
+            "discard_padding": 0,
+            "skip_reason": 0,
+            "discard_reason": 0
+          }
+        ]
+      },
+      "last_packet": {
+        "pts": 766976,
+        "pts_time": "15.978667",
+        "dts": 766976,
+        "dts_time": "15.978667",
+        "duration": 1024,
+        "duration_time": "0.021333",
+        "size": "634",
+        "data_hash": "SHA256:0e731194b3e84f82312c5a94b3de574d07dcb5b3447d148dcc981d48b127856e"
+      },
+      "payload_hash": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+      "packet_pts_and_skip_padding_match_original": true
+    },
+    "review_boundaries": {
+      "full_normal_speed_playback": "not_verified_by_this_technical_run",
+      "final_encoded_listening": "not_verified_by_this_technical_run",
+      "user_confirmation": "authorized_maintenance_no_new_creative_confirmation_required"
+    }
+  },
+  "targeted_visual_review": {
+    "status": "targeted_encoded_stills_checked",
+    "contact": {
+      "checked_encoded_frames": [
+        60,
+        87,
+        97,
+        98,
+        111,
+        138
+      ],
+      "observation": "Loose wall-end cable is visible before contact; free end is brought to the actual phone bottom; first fully connected 60fps frame is 98; click and green contact response follow contact; hands/cable return to retained pose. The encoded stills show no new extra limb or detached ownership defect at inspected moments.",
+      "contact_source_time_s": 1.62,
+      "first_fully_connected_frame": 98,
+      "first_fully_connected_time_s": 1.6333333333333333,
+      "limits": "Targeted decoded still-frame review only; this is not full normal-speed playback, final encoded listening or user approval."
+    },
+    "splice": {
+      "checked_frames": [
+        248,
+        249,
+        250,
+        251,
+        252
+      ],
+      "times_s": [
+        4.133333333333334,
+        4.15,
+        4.166666666666667,
+        4.183333333333334,
+        4.2
+      ],
+      "observation": "At the inspected native decoded frames the room, body/phone positions, camera, caption and HUD continue through the splice without a visible jump; battery increment remains part of the original progression. All frames 250–959 also have exact original decoded hashes."
+    },
+    "evidence": [
+      "historical-project/work/b10-fix-preview-20261115/dark/landscape-dark-v5-encoded-contact-board.jpg",
+      "historical-project/work/b10-fix-preview-20261115/dark/landscape-dark-v5-encoded-contact-detail.jpg",
+      "historical-project/work/b10-fix-preview-20261115/dark/landscape-dark-v5-encoded-splice-board.jpg"
+    ]
+  },
+  "acceptance_boundaries": {
+    "full_normal_speed_playback": "not_checked",
+    "final_encoded_listening": "not_checked",
+    "user_approval": "not_claimed_for_new_output",
+    "six_gate_full_artistic_acceptance": "not_established_by_technical_checks_or_targeted_stills",
+    "authorization": "authorized_local_maintenance_no_new_creative_confirmation_required",
+    "prior_output_approval": "not_inherited_as_exact_approval_for_V5"
+  },
+  "revision_record": "../revision-verification.json",
+  "published": false,
+  "audio_remixed": false,
+  "generation_calls": 0,
+  "uploads": 0,
+  "evidence_status_corrected_at": "2026-11-15T07:24:51.167928+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "output_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+  "method": "FFmpeg full-stream decode and EBU R128 true-peak measurement",
+  "decoded_frames": 960,
+  "duration_seconds": 16,
+  "integrated_lufs": -16.0,
+  "true_peak_dbtp": -3.3,
+  "encoded_audio_payload_sha256": "3ed237c763537c08896b170b3038bb47fb9b7e35e44d2375723f10f2eb4f8d4a"
+}

@@ -1,0 +1,51 @@
+{
+  "music": {
+    "source": "music.wav",
+    "sha256": "c292ccedb1c5cb01eba9017c0b6cf92e40033dbefe523169d62d9c3b2ba1a5a2",
+    "origin": "Reused original local procedural B10 score; bundled aligned stem",
+    "third_party": false
+  },
+  "sfx": "Bundled sfx.wav; previously synthesized causal Foley, no new synthesis in this freeze.",
+  "ambience": "Bundled ambience.wav; deterministic local synthesis, not copied from reference videos.",
+  "voice_over": false,
+  "stems": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration": 10
+  },
+  "final_encoded_listening": "not_checked",
+  "historical_provenance": {
+    "music": {
+      "source": "historical-project/outputs/B10多场景10秒测试/01-rain/stems/music.wav",
+      "sha256": "abd3a39f8b967c77522dbf825434e7a38c7e48b53e8d40c5c90ffad60f5d067a",
+      "origin": "Reused original local procedural B10 score",
+      "third_party": false
+    },
+    "sfx": "New causal Foley synthesis and timing in source/audio.py",
+    "ambience": "Deterministic local synthesis; not copied from references",
+    "note": "Original production provenance retained for history; old absolute paths need not exist in another installation."
+  },
+  "bundled_stems": [
+    {
+      "role": "music",
+      "file": "music.wav",
+      "sha256": "c292ccedb1c5cb01eba9017c0b6cf92e40033dbefe523169d62d9c3b2ba1a5a2"
+    },
+    {
+      "role": "sfx",
+      "file": "sfx.wav",
+      "sha256": "d8315fa748c02c434343a459026be9055899f6e9c5935b2997dc9478e327dcb0"
+    },
+    {
+      "role": "ambience",
+      "file": "ambience.wav",
+      "sha256": "785016bde8532a2f1ef4bf21ce9ce22dfd95e1e88620cd214ae15c4a99334601"
+    },
+    {
+      "role": "mix",
+      "file": "mix.wav",
+      "sha256": "7b05cbfcdf5462ebb6376329f112e13ad37059103b6bcd99d1c7383c82eb5f56"
+    }
+  ],
+  "reproduction_scope": "Picture replay uses bundled mix.wav. These complete aligned stems are editable. The original audio synthesis recipe is historical provenance and is not included in this supplemental picture-replay folder; do not claim recipe-level regeneration."
+}

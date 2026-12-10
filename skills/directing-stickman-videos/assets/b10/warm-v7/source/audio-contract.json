@@ -1,0 +1,20 @@
+{
+  "context": "16-second code-animated social short, 1080x1920, 60fps",
+  "voice_over": false,
+  "hierarchy": "Music drives repeated scrolling; swipe and time-passage effects foreground. Rhythm drops at cold-meal discovery. Phone landing stands out, then warm cadence supports the closing text.",
+  "target": {
+    "integrated_lufs": -16,
+    "tolerance_lu": 1,
+    "maximum_true_peak_dbtp": -2,
+    "basis": "Conservative project mixing heuristic, not a platform requirement"
+  },
+  "deliverables": [
+    "MP4 with AAC 256kbps stereo",
+    "48kHz/24-bit stereo master",
+    "Aligned music/effects/ambience pre-master stems",
+    "Source and sync cue manifest"
+  ],
+  "monitoring": "Numerical loudness, peak, sync, channel and mono analysis available; no acoustic headphone or phone-speaker listening available to the agent",
+  "sources": "Original procedural project instruments reused, score re-arranged for V5 timing; Foley synthesized locally; no external samples or paid generation",
+  "reuse_scope": "Preserve V5 story and V4 set/V3 material. Improve gesture reactions and add localized visual accents. Prior versions retained."
+}

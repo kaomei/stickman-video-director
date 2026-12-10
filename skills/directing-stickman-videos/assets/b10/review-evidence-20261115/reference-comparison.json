@@ -1,0 +1,733 @@
+{
+  "schema": "b10-reference-shot-comparison/1",
+  "generated_at": "2026-11-15T11:35:41.742420+08:00",
+  "scope": {
+    "local_only": true,
+    "publication": false,
+    "skill_or_package_modified": false,
+    "paid_calls": false
+  },
+  "review_status": "sampled_visual_reference_analysis_complete",
+  "full_1x_continuous_visual_review": "not_checked",
+  "reference_audio_review": "not_applicable_no_audio_streams",
+  "sources": [
+    {
+      "id": "exercise",
+      "title": "重复训练与不同选择",
+      "requested_path": "historical-references/videoplayback (1).mp4",
+      "requested_path_exists": false,
+      "verified_actual_path": "historical-references/优质火柴人参考视频/videoplayback (1)_副本.mp4",
+      "sha256": "024d59cbb820144ba514145cd81fc7633e5a0405ec2b7e8cc9d36f5c1fb016cc",
+      "historical_expected_sha256": "024d59cbb820144ba514145cd81fc7633e5a0405ec2b7e8cc9d36f5c1fb016cc",
+      "matches_historical_sha256": true,
+      "bytes": 4397794,
+      "duration_s": 28.566434,
+      "width": 1080,
+      "height": 1920,
+      "avg_frame_rate": "1287/43",
+      "audio_streams": [],
+      "existing_frame_evidence": [
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/00.00.jpg",
+          "sha256": "74ee8759c78bb6984d8d37e01d981f96c2b50ce06e9ea1ded9207c36a6b125a1"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/02.57.jpg",
+          "sha256": "eadc227c6a6e32707893733750444abde96c656dab1bdb6c3cfa866ac0967960"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/05.14.jpg",
+          "sha256": "160cb0b3ece40d3abda41ddb55cceb73e000d31555503cc29accdcd2e1fefa09"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/07.71.jpg",
+          "sha256": "cdcf74b70af5b1ddbbe43500bff4b495490b455feefcc23eeb61e96c31446380"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/10.28.jpg",
+          "sha256": "3850ed0f4dfe3781311765304d2e830178986be8c26aded7153d6dea6c73d717"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/12.85.jpg",
+          "sha256": "bbebc72c5ffc36cb12e3845cb34331f40498dfa361c11802baf8a5738a4ff2d3"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/15.42.jpg",
+          "sha256": "082f9f32d672176718b20d69d9caa12bc8c198d40c33620ca805680dac4a4f00"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/17.99.jpg",
+          "sha256": "d0be248dbb4fcb6f4614aa1362f1a30f388cc477d0369988bc3d39f94bad1c1d"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/20.56.jpg",
+          "sha256": "e880db7044e61f32fbe0e1a5141ebcc20a5a02710c031bd3ee497138fdd46372"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/23.13.jpg",
+          "sha256": "1ff286b60e2a03792573b8782677d319febc4723490d8f3b6036b135503f2fee"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/25.70.jpg",
+          "sha256": "5b73315e1f5b1d62e5d1fc9ce1332e9a0ac5bffc45da3c6f5cb01a221c54e162"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/28.27.jpg",
+          "sha256": "8594efa24557d22f841dc587261d38589ceaf756788d13260ede09151e98581e"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-a/contact.jpg",
+          "sha256": "f68145e780c4318966ccdfb0f7c75a4202c8f364c5dac7355e6402f89c900238"
+        }
+      ],
+      "targeted_contact_sheet": "historical-project/work/b10-final-review-20261115/reference/exercise/targeted-contact.jpg"
+    },
+    {
+      "id": "lake",
+      "title": "犹豫与入水",
+      "requested_path": "historical-references/videoplayback.mp4",
+      "requested_path_exists": false,
+      "verified_actual_path": "historical-references/优质火柴人参考视频/videoplayback_副本.mp4",
+      "sha256": "a74e16c74a692cf48db69f14326acb6fa962f3ad65ca1423295e880e935bfa76",
+      "historical_expected_sha256": "a74e16c74a692cf48db69f14326acb6fa962f3ad65ca1423295e880e935bfa76",
+      "matches_historical_sha256": true,
+      "bytes": 2620985,
+      "duration_s": 21.499793,
+      "width": 1080,
+      "height": 1920,
+      "avg_frame_rate": "19350/647",
+      "audio_streams": [],
+      "existing_frame_evidence": [
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/00.00.jpg",
+          "sha256": "9c500f1173b92e399bf83cf70ee1ed25e812a4d715e65aa4167f608ddb6803a7"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/01.93.jpg",
+          "sha256": "921fb10d649b29685ece5698497e41259ede4b523d80db2afdf9532368923610"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/03.85.jpg",
+          "sha256": "cd22ef595a2ef81b54504ec9ef9a180e0ebc7b2df6f7020fd9436a45838a2889"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/05.78.jpg",
+          "sha256": "08d2e01d662f0da9af3e8cae9c2a8335e2ac7e82a2c619cdf9698183363b3390"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/07.71.jpg",
+          "sha256": "a25c6bacece9d247adb12cc44c5266e9986a5db7df7779f3626155bdf0abe84a"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/09.64.jpg",
+          "sha256": "32f8c0c0985f60d03131a8996d43a6565afdf379ac2c782ecfadb42c7a7b72f4"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/11.56.jpg",
+          "sha256": "9e13e9b6cb83691ca5245c58698cffb73fda1c365b10ed6f784bbc68f9bda3ef"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/13.49.jpg",
+          "sha256": "53c7af72b7ff6f7c3c01e74ef0886ac2d2d4034466aad3928caead2461725548"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/15.42.jpg",
+          "sha256": "44f0a19c28bb0319587a3416a73851d56b9951aa88a5d86ff7f6e20437d7748d"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/17.35.jpg",
+          "sha256": "04e82a883419a73528b7159a603dcb737856f03d6064c8ffea2078c0ce4d35e6"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/19.27.jpg",
+          "sha256": "acfd598779e54803dab363d035f2f7c599d2837f40fbece5a832ac5a5f238415"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/21.20.jpg",
+          "sha256": "f19d10a1c058029526daff8cb6efbd75e95c5fa253487381492b54d294818ff8"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-v2/ref-b/contact.jpg",
+          "sha256": "bc4c7e26eca7a21e419b3cd1b84d71df085565cafad72f750dcca330b2db4ff6"
+        }
+      ],
+      "targeted_contact_sheet": "historical-project/work/b10-final-review-20261115/reference/lake/targeted-contact.jpg"
+    },
+    {
+      "id": "phone",
+      "title": "夜间习惯与次日来电",
+      "requested_path": "historical-references/优质火柴人参考视频/videoplayback (1).mp4",
+      "requested_path_exists": true,
+      "verified_actual_path": "historical-references/优质火柴人参考视频/videoplayback (1).mp4",
+      "sha256": "7c2819e25591a23a1dd6d6719dd1682950de70f6e13a0320c1191f786b5ec370",
+      "historical_expected_sha256": "7c2819e25591a23a1dd6d6719dd1682950de70f6e13a0320c1191f786b5ec370",
+      "matches_historical_sha256": true,
+      "bytes": 2019218,
+      "duration_s": 17.966296,
+      "width": 1080,
+      "height": 1920,
+      "avg_frame_rate": "8100/271",
+      "audio_streams": [],
+      "existing_frame_evidence": [
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/00.0.jpg",
+          "sha256": "68ba4999ac19f74b765a4309f9aba4b0e0478e318db6d5adcc3486793e09d963"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/01.0.jpg",
+          "sha256": "0f5220c7fc6537275be6abdd608c7ed46ac0a10cd3b47853a216e2673c5856be"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/02.5.jpg",
+          "sha256": "a1be1799a919e1aecc856e2d607e4c92fc3d1c1593ab550a7da598a87f003608"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/03.5.jpg",
+          "sha256": "4da6ed00d7c5b2307126aa3dd8efd37b4ce082262851a393840d321540c043bc"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/04.5.jpg",
+          "sha256": "e91993b394545f050f33a5c21fc1a165584e49c2900287632ce1eb1f26372960"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/05.5.jpg",
+          "sha256": "0c777898a65d94598da5f411c88d22a6cabce3c71dda82f52316041b18d969ab"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/06.5.jpg",
+          "sha256": "e2b731e590e58e10e51bfe62922eae82be1a130cf68a8b77bbaa57c01446f309"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/07.5.jpg",
+          "sha256": "00e6e8a0c561204e8e845b198e687b7342f66a946e558906a8b18e4b6767b65a"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/08.5.jpg",
+          "sha256": "ec192217d1976e7e0125f235e90f07f9062e0711ea8e3b3d67b5fb1e6000054d"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/09.0.jpg",
+          "sha256": "f86236cf70a3058465416b220b962a42ae89ae664d07ec14057abb38b4ae6c6c"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/09.5.jpg",
+          "sha256": "fcfea135ca9bfd443634e912a6af43eeef624f5a201e5446366ddba3099ee166"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/10.0.jpg",
+          "sha256": "0dc711fcba9ea7581534b374d88b0fe5e96a98739726c34d9cf3be2232031fa2"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/10.5.jpg",
+          "sha256": "a6f1a07564cd65d2523882ed0a4777f8ae92564af772809d467ab6ee2c7fb7aa"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/11.0.jpg",
+          "sha256": "24f48f8b257c53ee96995b2bdaf810fc35ca5a92a93810a42146ed6ba0b7d3fc"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/11.5.jpg",
+          "sha256": "e7666261cbab0501066594406246f7e3be92b320daec565e35adfc61d253207a"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/12.0.jpg",
+          "sha256": "b9f2fe724d767d6640c4877aacf93b1da2a6a373fa404fb123266d12bd251333"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/12.5.jpg",
+          "sha256": "d971f9baa1f01ef9a2fb90f04b6e47e88c708e471bef148b4e7d6320a83119fa"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/13.0.jpg",
+          "sha256": "9cff48717bf274e0b244a583200bc8c87b9de942f61f86860d61c764fa468eee"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/13.5.jpg",
+          "sha256": "eb198bd18bc0e966436230ffcf05d854600e5746d73d5a5624083f96d1f115ad"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/14.0.jpg",
+          "sha256": "f19a37384c3540df8252c70d32c4e0fcb9d57b6248e88c5b79cfd663b1abaf9d"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/15.0.jpg",
+          "sha256": "bdf01d0eadf74327e27ef3fe89f5e9a2039a15800042dd5920910bfa0476feb8"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/16.0.jpg",
+          "sha256": "1656b21628ee79d0633e764dff7fa7a61270aed8c972fff95f496be741aec209"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/17.0.jpg",
+          "sha256": "086c8c87ff74c0f7df28f12cd877c25eff4c3c8a0bde818ec05b2afd66be1185"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/contact.jpg",
+          "sha256": "6450682d27c37ba947f66e2c6937056c0705c0dd7a36ccf73e438f6e183243c1"
+        },
+        {
+          "path": "historical-project/work/b10-portrait-motion/reference/timed-contact.jpg",
+          "sha256": "c2313c41f65909dcdb7611fddf4b2d97cac5237532612d2aaa1b9e09588d7086"
+        }
+      ],
+      "targeted_contact_sheet": "historical-project/work/b10-final-review-20261115/reference/phone/targeted-contact.jpg"
+    }
+  ],
+  "standards_read": [
+    {
+      "path": "skills/directing-stickman-videos/references/b10-scene-storytelling.md",
+      "sha256": "cbcde7796b9209b79521fe3b2affe765abd18dae1f7bffdea899acaedcf26604"
+    },
+    {
+      "path": "skills/directing-stickman-videos/references/b10-performance-direction.md",
+      "sha256": "0d923f67860fb130a2b38e61aaf99a538b70cc618c3caf6d38d6dbac98cba02c"
+    }
+  ],
+  "targeted_frame_manifest": "historical-project/work/b10-final-review-20261115/reference/targeted-frame-manifest.json",
+  "segments": [
+    {
+      "source_id": "exercise",
+      "interval_s": [
+        0,
+        5.6
+      ],
+      "observed_sample_times_s": [
+        0.1,
+        2.57,
+        5.14
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "正面平视三座训练站，人物、横杆、计数一一对齐；大天空和暗地面把活动集中在中带。",
+      "material_and_light": "金属横杆浅亮、立柱较暗；远处楼窗、树形剪影、低位橙色日光与紫色天空形成近中远层。黑色人物由亮背景衬出。",
+      "environment_motion": "后续采样可见鸟形与天空斑块位置不同；不能据拼板判定其速度、循环质量或每帧粒子。",
+      "character_action": "站立→抬手握杆→双脚离地→屈肘抬身；三个角色同一动作、不同相位，完成重复后计数变化。",
+      "camera": "建立镜头以完整支撑关系为主；早段总体稳定，尚未连续核对微量变焦。",
+      "captions": "角色标签和计数对应各站位，颜色建立身份；字幕不遮横杆与身体。完整入场/退出曲线未审。",
+      "transferable_method": "先建立可比较条件，再通过姿态与完成动作区分角色；数值只记录可见动作。",
+      "content_not_to_copy": "不复制三个人格标签、训练剧情、黑色角色或相同天空/站台；B10仍使用已确认的柔白人物。",
+      "b10_verification": "新故事首个事件须能指出正在做什么、接触什么、处于哪一空间；隐藏计数与字幕后仍读得出行为。"
+    },
+    {
+      "source_id": "exercise",
+      "interval_s": [
+        5.6,
+        8.2
+      ],
+      "observed_sample_times_s": [
+        5.8,
+        6.2,
+        6.6,
+        7.0,
+        7.71
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "退出者在左，继续者仍在中右；退出后形成横向、低位的身体对照。",
+      "material_and_light": "环境光与站位连续，退出不是换底图；人物黑轮廓在亮天空和地面上都可辨。",
+      "environment_motion": "环境退居背景，没有用全屏粒子解释退出。背景动态的实际幅度待1×检查。",
+      "character_action": "左侧先下落回到地面、手臂放下，再在后续帧倒卧；另两人仍握杆重复。停止有真实身体状态，计数停在3。",
+      "camera": "保持三者关系，先让观众看见退出的后果。",
+      "captions": "退出提示与左侧角色同色，出现时能看到角色落地和停止；不是只有文字宣告。",
+      "transferable_method": "一次行为中断必须改变支撑、身体高度与后续状态；其他角色/道具保持连续。",
+      "content_not_to_copy": "不强制新故事出现倒地、对比人物或同样次数。",
+      "b10_verification": "对每次放弃/暂停列出动作前、接触/落地、稳定结果帧；复核双脚/身体支撑与空闲手回位。"
+    },
+    {
+      "source_id": "exercise",
+      "interval_s": [
+        8.2,
+        16.5
+      ],
+      "observed_sample_times_s": [
+        10.28,
+        12.85,
+        14.2,
+        14.6,
+        15.0,
+        15.42
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "左侧休息、中间达到目标、右侧继续，三种状态留在同一空间；画幅逐渐偏重中右。",
+      "material_and_light": "同一金属杆、地面和夕照持续存在；场景完成度来自空间层次，不新增抢眼装饰。",
+      "environment_motion": "背景鸟形/天空点状元素可见变化；并无证据要求所有家具或树木持续晃动。",
+      "character_action": "左侧持续躺卧，中间到达计数10后停止，右侧继续至11、12；停与动不再同相。中间最终落地后手臂回位。",
+      "camera": "中后段采样中左侧内容逐渐出画，后续角色变大；可确认取景重心变化，精确起止与缓动待1×核对。",
+      "captions": "计数与当前动作一致；同一画面内用少量提示说明选择差异。",
+      "transferable_method": "重复中保留可见的累计差异和有理由的停顿；取景随剩余冲突收束。",
+      "content_not_to_copy": "不把三路计数、多角色或逐渐放大变成所有B10的固定模板。",
+      "b10_verification": "重复段逐项记录本次新增的代价/状态；没有新后果的循环不能靠换字幕认定为新事件。"
+    },
+    {
+      "source_id": "exercise",
+      "interval_s": [
+        16.5,
+        18.5
+      ],
+      "observed_sample_times_s": [
+        16.8,
+        17.2,
+        17.6,
+        18.0,
+        18.4
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "右侧身体和红色手臂成为局部焦点；中间停止者保留作参照。",
+      "material_and_light": "局部红光和线条短时强调手臂，原场景仍可见；没有把画面全部改成红色背景。",
+      "environment_motion": "冲击线服务手臂受力，随后减弱；其逐帧消失时刻未核对。",
+      "character_action": "握杆悬挂→手臂红色强调/身体失衡→落到地面→受伤手臂下垂，另一手与躯干调整；受伤后姿态保留。",
+      "camera": "事件本身承担转折；无证据需要通过突然切镜掩盖接触。",
+      "captions": "受伤词着红色，出现与手臂高亮同一语义段；较暗到较亮的采样证实可见文字状态变化。",
+      "transferable_method": "将代价画在身体与后续行动中；接触、局部线、颜色和文字共用同一个事件节点。",
+      "content_not_to_copy": "不抄断臂情节、红色解剖表现或夸张关节；来源不构成B10放宽自然肢体要求的理由。",
+      "b10_verification": "检查受力是否传到肩、骨盆和支撑腿；转折后不能立刻回到完全无伤的循环；提示线须有明确对象。"
+    },
+    {
+      "source_id": "exercise",
+      "interval_s": [
+        18.5,
+        28.566434
+      ],
+      "observed_sample_times_s": [
+        20.56,
+        21.0,
+        23.13,
+        24.0,
+        25.7,
+        28.27
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "最终聚焦停止者和继续者，退出者逐步被取景边界省略；身体状态对比比背景更醒目。",
+      "material_and_light": "夕照和地面延续，受伤手臂红色在暗轮廓中保留。",
+      "environment_motion": "环境变化非结论主要载体；无需为收尾新增更多粒子。",
+      "character_action": "受伤后仍继续训练，计数继续增加；停止者手臂下落、身体站稳，形成结果对照。",
+      "camera": "后段主体更大、画幅更紧；仅确认采样边界变化，未评估推进的正常速度舒适度。",
+      "captions": "结论词与角色/代价配色呼应；结束仍留人物与训练装置。读速与完整淡出需1×复核。",
+      "transferable_method": "结尾回收前面建立的选择和代价，人物状态仍是答案；字幕负责提炼。",
+      "content_not_to_copy": "不复制人格价值判断、结尾句、训练次数与具体推镜轨迹。",
+      "b10_verification": "结尾拿掉总结句仍看得出谁/什么变了；最后人物轮廓、动作对象与环境层次可读，不能黑尾。"
+    },
+    {
+      "source_id": "lake",
+      "interval_s": [
+        0,
+        3.5
+      ],
+      "observed_sample_times_s": [
+        0.0,
+        1.93,
+        3.5
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "人物在左岸栈桥，水域为可行动空间，右侧小浮标交代水面位置；人物与水沿分离清楚。",
+      "material_and_light": "深蓝天空、低对比山/林剪影、木桥顶面与支柱、暖色岸灯；月亮与水面倒影形成远近层次。",
+      "environment_motion": "水面细线纹理与反射可见；拼板不足以评价水纹的连续运动和循环接缝。",
+      "character_action": "两人走到水边，站位、脚与桥面关系清楚；没有先用一张海报解释全部故事。",
+      "camera": "先交代桥、水、岸的完整关系，主要视角保持稳定。",
+      "captions": "角色标签/主题置于空天空，避免压到脚与水边；颜色区分两种态度。",
+      "transferable_method": "行动前先把可去哪里、障碍是什么画清楚；背景与道具提供空间事实。",
+      "content_not_to_copy": "不要求新B10有湖、月亮、双人对照或浮标；本风格角色仍遵照自身完整白色轮廓。",
+      "b10_verification": "按实际播放尺寸检查人物、支撑面、目标、可通行路线；环境不能挤掉核心动作面积。"
+    },
+    {
+      "source_id": "lake",
+      "interval_s": [
+        3.5,
+        7.5
+      ],
+      "observed_sample_times_s": [
+        3.5,
+        3.85,
+        4.5,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "两人分占桥的内侧与外沿，水面留出下一动作的落点空间；温度提示靠近取样位置。",
+      "material_and_light": "桥缘、反射和暖灯维持固定定位；夜景并非纯渐变空背景。",
+      "environment_motion": "水纹/反光持续提供水面；没有可据此量化的风/树摇摆结论。",
+      "character_action": "一人俯身/试水、缩身后退或思考；另一人回到桥沿下蹲准备。可见弯膝、躯干倾斜和身体高度变化。",
+      "camera": "保持完整行动区；节奏来自两人不同反应，不依赖持续漂移镜头。",
+      "captions": "冷感词、思考泡与温度辅助身体反应；泡透明度在采样中变化，不能据此认定所有字幕阶段已合格。",
+      "transferable_method": "同一刺激用身体反应区分人物；准备动作预告下一事件，字幕只补动机。",
+      "content_not_to_copy": "不照搬温度、思考次数或跳水情节；不为了微动画强加无目标的摆手。",
+      "b10_verification": "停顿须指向具体对象；手臂起止、重心与膝的改变讲得出犹豫/准备，而不是仅头上出现文字。"
+    },
+    {
+      "source_id": "lake",
+      "interval_s": [
+        7.5,
+        9.5
+      ],
+      "observed_sample_times_s": [
+        7.5,
+        7.71,
+        8.0,
+        8.5,
+        9.0,
+        9.5
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "人物从桥沿进入预留的水域，空中轮廓与水面分开；入水后水面遮挡身体下部。",
+      "material_and_light": "深水上的白色人物、浅色浪花有清楚对比；桥和岸灯保持原位置。",
+      "environment_motion": "落水引起局部浪花/水滴，之后收为角色周边水圈；环境反馈有物理事件来源。",
+      "character_action": "蹲身准备→离桥→空中翻转→直立入水→水花→头部回到水面；跳跃计数在实际入水后变为1。",
+      "camera": "保留出发点到落点的空间连续性；不靠切换构图补掉中间动作。",
+      "captions": "动作词在空中、入水等节点出现，颜色和位置指向正在发生的动作。没有音轨，屏幕拟声词不能当作实有SFX。",
+      "transferable_method": "一个关键动作必须有可读准备、接触和环境后果；计数/特效服从实际事件。",
+      "content_not_to_copy": "不复制翻跟斗、拟声词或高难动作；B10普通走路不能模仿来源的夸张腾空。",
+      "b10_verification": "核对身体路径、支撑释放、落点与遮挡连续；Foley应在本片真实接触上对齐，不能从无声参考推定已有音效。"
+    },
+    {
+      "source_id": "lake",
+      "interval_s": [
+        9.5,
+        17.0
+      ],
+      "observed_sample_times_s": [
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.56,
+        12.0,
+        13.49,
+        15.42
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "一人留在桥上，一人在水中；同一空间里位置、身体高度和道具形成持续对照。",
+      "material_and_light": "暗水纹、月光、木桥与远林保持材质差异；身体附近水圈退居次要层。",
+      "environment_motion": "水圈跟随入水者位置，后续恢复较平静状态；连续半径/速度仍未审。",
+      "character_action": "入水者先冷缩后放松、展开手臂，随后在水面活动；岸上人物继续顾虑并改变姿态，后续出现坐下/书本等状态。",
+      "camera": "总体静镜头让两个结果同时可见；镜头存在与否不等于故事进展。",
+      "captions": "短泡/短句对应冷→适应与继续犹豫，思考计数增加但跳跃仍为0。",
+      "transferable_method": "后果应经历身体反应与适应，不能接触后立刻跳到总结；同一空间支持时间流逝。",
+      "content_not_to_copy": "不套每个故事都放两条计数器、每段都说一句或同款泡泡。",
+      "b10_verification": "重复/等待段必须有不同的身体、道具或关系状态；水/雨/蒸汽等微动需有来源、状态和消失原因。"
+    },
+    {
+      "source_id": "lake",
+      "interval_s": [
+        17.0,
+        21.499793
+      ],
+      "observed_sample_times_s": [
+        17.35,
+        19.27,
+        21.2
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "人物和水边关系留到总结，文字占天空安全区；结果仍在画面里。",
+      "material_and_light": "尾段环境压暗，但月亮、水面和人物仍可辨；不是纯黑字幕页。",
+      "environment_motion": "未根据低频抽帧评价最后水纹是否自然收住。",
+      "character_action": "一人已享受水中活动，另一人仍未行动；结论由前面的身体位置和状态兑现。",
+      "camera": "取景关系保留，无需为收尾强制加推镜。",
+      "captions": "总结分阶段出现，语义关键词着色；全文读速和结束前实际停留尚需正常播放。",
+      "transferable_method": "总结不清空场景，保留已发生的结果；结尾阅读服从实际文案。",
+      "content_not_to_copy": "不照搬结论、角色价值判断、字幕原文与湖畔构图。",
+      "b10_verification": "尾段正常速度检查字幕进出可见、读完后有落点，同时人物/空间未被遮罩吞没。"
+    },
+    {
+      "source_id": "phone",
+      "interval_s": [
+        0,
+        2.5
+      ],
+      "observed_sample_times_s": [
+        0.0,
+        1.0,
+        2.5
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "双卧室剖面、共同屋顶，人物在各自床上；上方共同时间与两侧电量建立公平对照。",
+      "material_and_light": "夜空、屋顶、室内墙/窗/床/木地板分层；插座和充电线是因果道具而非摆设。",
+      "environment_motion": "外部夜景状态可辨，精细云/烟运动不据静帧推断。",
+      "character_action": "两人同时使用相似手机、相同起点；床面支撑和手机屏幕朝向建立动作意图。",
+      "camera": "完整剖面固定视点先建立可比较空间。",
+      "captions": "时间、电量和短句位置清晰；信息面板与相应房间对齐。",
+      "transferable_method": "用相同起点衬出后续选择；重要道具先建立可见位置和可达关系。",
+      "content_not_to_copy": "不把双卧室、刷手机、同一屋顶作为新B10默认；横屏尤其不得为填空多造房间。",
+      "b10_verification": "若采用对比，起点与规则须可见；若单人故事，仍优先人物与关键道具，不套双房间。"
+    },
+    {
+      "source_id": "phone",
+      "interval_s": [
+        2.5,
+        6.5
+      ],
+      "observed_sample_times_s": [
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "两边人物占位保持不变，手机、插座和床提供足够的因果链；环境未靠换房间制造进展。",
+      "material_and_light": "一侧手机屏幕光，另一侧充电绿光/睡眠状态；夜色逐步向清晨变化，窗外与室内光响应。",
+      "environment_motion": "天空和窗外亮度改变，天色承担时间后果；云/烟逐帧质量尚未审。",
+      "character_action": "一人继续刷屏，一人连接电源后入睡；手机电量开始分岔，睡姿与手持姿态不同。",
+      "camera": "稳定视点中用状态累积推进；没有证据要求每个语义段换镜。",
+      "captions": "时间、电量随选择发展；简短强调跟随当前状态。",
+      "transferable_method": "时间推进应让环境、身体/道具共同改变，不能只修改时钟数字。",
+      "content_not_to_copy": "不抄电量数据或相同日夜速度；日出不是所有B10必须有的效果。",
+      "b10_verification": "时间流逝有剧情作用时，至少能指出相关环境和行为状态的真实变化；所有变化仍服从主视觉。"
+    },
+    {
+      "source_id": "phone",
+      "interval_s": [
+        6.5,
+        9.2
+      ],
+      "observed_sample_times_s": [
+        6.5,
+        7.5,
+        8.5,
+        8.8,
+        9.2
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "日光窗和人物保持左右对应，床和地面提供将要起床的可走空间。",
+      "material_and_light": "室外转为亮蓝/暖色天际、太阳光晕；窗内地面出现方向明确的光区，而非全图统一调亮。",
+      "environment_motion": "夜→晨明确可见；不把它误标为听到清晨环境声。",
+      "character_action": "持续刷屏者有疲惫/手机碰脸等小后果，休息者仍睡；电量一侧接近耗尽，另一侧充满。",
+      "camera": "空间锚点固定，让观众比较整晚的状态差。",
+      "captions": "清晨/电量等提示在天空留白处，对照色与角色所属侧一致。",
+      "transferable_method": "用小后果铺垫大转折；环境光必须来自真实窗户/灯源，并和时间状态相符。",
+      "content_not_to_copy": "不复制手机砸脸或每次字幕都变色；不要用猛烈全屏闪光替代疲惫表演。",
+      "b10_verification": "暗部/亮部均能看见人物动作；新状态要在灯光与身体中可读，而非靠说明补全。"
+    },
+    {
+      "source_id": "phone",
+      "interval_s": [
+        9.2,
+        10.8
+      ],
+      "observed_sample_times_s": [
+        9.2,
+        9.6,
+        10.0,
+        10.4,
+        10.8
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "来电触发两侧反应；人物从床上伸手、起身，保持各自房间边界。",
+      "material_and_light": "手机附近局部光与小震动线强调触发，窗光持续，不重新布置整个环境。",
+      "environment_motion": "震动线是事件标记；有无真实手机震动/铃声不可从无音轨文件推断。",
+      "character_action": "同一来电，一人立即回应并离床，另一人迟滞/慌张；从躺姿到坐/站姿身体高度和脚的支撑都改变。来源包含夸张跃身，不能直接视作自然步态范本。",
+      "camera": "仍保留双方全身反应；没有靠单一手腕摆动独立完成起床。",
+      "captions": "来电语义句与局部短词分层，字幕与人物反应处于同一语义段；完整入场、强调与退出过程未审。",
+      "transferable_method": "同一刺激造成不同全身反应；先设计完整关键姿态，再解算接触/握持。",
+      "content_not_to_copy": "不复制抛身、跳跃式起床或不合物理的快移；B10以已确认雨站V3自然动作标准复核。",
+      "b10_verification": "对起身记录支撑变化、脚落地、重心移交与手持一致；连续看动作，不以固定骨长通过代替自然度。"
+    },
+    {
+      "source_id": "phone",
+      "interval_s": [
+        10.8,
+        14.0
+      ],
+      "observed_sample_times_s": [
+        10.8,
+        11.2,
+        11.6,
+        12.0,
+        12.4,
+        12.8,
+        13.0,
+        13.5,
+        14.0
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "一人从床移向插座，另一人拿手机走动/回应；行动路线与充电目标都在已建立的屋内。",
+      "material_and_light": "地板、床沿、墙上插座与窗光做接触/遮挡参照；道具是可用空间的一部分。",
+      "environment_motion": "提示线/短词随事件退去；其精确尾音不存在，只有文字。",
+      "character_action": "低电一侧手机熄灭，慌张下床/找插座，之后插上；另一侧顺利接听。失败真正改变道具状态与路线。",
+      "camera": "完整路线优先；参考中夸张跨步/腾空只说明动作意图，不作为B10足底验收豁免。",
+      "captions": "状态词与手机耗电、接通、补救结果对应；不会单靠一条旁白讲失败。",
+      "transferable_method": "后果必须改变动作决策；把失败→补救落实到身体路径、物体状态和接触节点。",
+      "content_not_to_copy": "不照搬错过来电、插座位置和对话；不把拟声文字当已有动作声。",
+      "b10_verification": "核对所有真实行走区间的连续root轨迹、支撑脚/脚掌滚动、起步收步，以及手持物实际变换。"
+    },
+    {
+      "source_id": "phone",
+      "interval_s": [
+        14.0,
+        17.966296
+      ],
+      "observed_sample_times_s": [
+        14.0,
+        15.0,
+        16.0,
+        17.0
+      ],
+      "boundary_precision": "约略语义段；所列采样时刻为证据，非逐帧剪辑点",
+      "composition": "结尾仍保留两个房间、人物与结果，摘要进入画面上部；空间没有突然消失。",
+      "material_and_light": "结尾压暗对比，但亮窗、白色角色和关键家具可识别；环境继续承接早晚选择。",
+      "environment_motion": "静态样本不能证明末尾微动收束、尾帧是否有瞬跳。",
+      "character_action": "两边不同结局成为总结依据；人物结果先于金句。",
+      "camera": "固定构图可以完成结尾，镜头感来自明确的信息层级与状态推进。",
+      "captions": "收尾文字叠在已完成结果上，语义关键词有强调；完整阅读时间需实际1×回放。",
+      "transferable_method": "保留结果画面，让最后一句提炼因果；不把结尾改成脱离故事的片名页。",
+      "content_not_to_copy": "不复制结尾原文、左右价值判断或固定时长。",
+      "b10_verification": "逐句核对语义、实际安全区与读速；最后一帧仍有可读角色/空间，不以黑场遮未收好的姿态。"
+    }
+  ],
+  "b10_operational_checks": [
+    {
+      "area": "事件与因果",
+      "required_effect": "每个本片语义段对应一条可见身体/道具事件，覆盖准备、动作/接触、后果、反应与回位或有理由停顿；去掉字幕仍能辨认主事件。",
+      "verification": "沿时间线逐条登记实际成片区间并正常速度观察；没有新状态的重复不得仅凭字幕/计数/缩放算通过。"
+    },
+    {
+      "area": "空间与材质",
+      "required_effect": "先让人找到人物、目标和支撑面；背景以低对比材质、局部来源光、前中后景完成生活空间。",
+      "verification": "在实际播放尺寸核对首中尾及关键接触；无关房间/家具不得抢主视觉，也不能退成空渐变。"
+    },
+    {
+      "area": "光照与环境微动",
+      "required_effect": "每个变化有来源和剧情理由；时光推进若重要，环境状态与信息面板互相印证。",
+      "verification": "记清哪一盏灯/哪一扇窗/哪次接触驱动变化；检查停顿与循环，不要求所有段落持续运动。"
+    },
+    {
+      "area": "肢体与支撑",
+      "required_effect": "完整姿态先于IK；手臂有合理起止，握持点、可达性、身体承重与遮挡一致。",
+      "verification": "正常速度全事件观察，辅助接触帧定位；姿态通过不能由骨长数值或用户对旧片的认可代替。"
+    },
+    {
+      "area": "步态",
+      "required_effect": "有走路就逐段检查连续身体轨迹、支撑转移、足底滚动、摆动脚净空、自然膝肘与完整起停。",
+      "verification": "从实际MP4确认所有行走区间；画面脚固定但世界坐标滑动、走一步停一下、root停而腿继续均不得通过。"
+    },
+    {
+      "area": "镜头",
+      "required_effect": "先维持行动空间；新信息/后果/选择需要时才推进、跟随、插入或重构图，静镜头可以合格。",
+      "verification": "检查镜头是否增加理解，是否切断动作或让背景成为主视觉；不以运镜数量评分，也不强制不断漂移。"
+    },
+    {
+      "area": "字幕与细节提示",
+      "required_effect": "按语义断句与本片阅读时间排版；每次实际换句有可见入场/强调/退出后稳定阅读，最多两行，关键动作不被遮。",
+      "verification": "在实际编码上逐条检查字形、安全区、关键词与动作一致；逐笔/文字参数存在不等于成片可见。"
+    },
+    {
+      "area": "最终声音",
+      "required_effect": "B10无旁白默认不等于静音；BGM、动作Foley、环境声按本片共用事件节点齐备。",
+      "verification": "这些参考均无音轨，只能研究画面；本片另做最终编码音轨听审，不能拿屏幕拟声词当实有声音。"
+    }
+  ],
+  "limitations_and_unchecked_items": [
+    "本报告是覆盖语义段的抽帧/动作关键帧对照。未声称在播放器中完成三条参考全片1×连续审看；不能据此评价全部动作速度、镜头缓动、字幕完整进出、循环接缝或逐帧稳定性。",
+    "三条参考已核验的实际MP4均只有视频流。音轨听审不适用于这些来源；其配乐、音色、Foley与环境声均未知。屏幕上的拟声词仅为视觉文字。",
+    "表内时间边界是语义分析分段，不是精确剪辑点；没有将参考动作时长、循环次数、镜头数量或停顿长度新增为B10通用硬阈值。",
+    "旧抽帧按原目录复用并保存当前文件哈希；新关键帧由已核对同hash的源副本提取。没有宣称逐一再生成/逐像素验证全部历史JPEG。",
+    "本报告只提供B10已存制作/动作标准的参考依据与审片问题，不为四条B10候选成片填pass，不代替六项验收、最终编码听审、许可核验或用户发布批准。",
+    "部分来源有夸张腾空、急速变姿等表现；本报告提取意图/因果方法，不把这些动作原样复制，也不以来源为由降低B10已确认的自然肢体和步态要求。"
+  ],
+  "source_path_recovery": "最新两条原Desktop路径已缺失；在优质火柴人参考视频目录发现副本，SHA256分别与历史024d59…和a74e16…完全相同，恢复有效来源。",
+  "excluded_similar_name_file": {
+    "path": "historical-references/优质火柴人参考视频/videoplayback.mp4",
+    "sha256": "c50cb851018ffe659670a2f979ed62708dffc0aad8e7c21c4cdd46b4d2e0924d",
+    "reason": "174.3122s横屏文件，与本任务两条最新参考hash不符；未混入此次参考分析。"
+  }
+}

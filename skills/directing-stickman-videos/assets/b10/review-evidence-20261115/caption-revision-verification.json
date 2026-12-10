@@ -1,0 +1,38 @@
+{
+  "updated_at": "2026-11-15T03:39:43.369626+00:00",
+  "status": "local_revision_awaiting_user_review",
+  "original": "skills/directing-stickman-videos/assets/b10/dark-v18/reference.mp4",
+  "original_sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+  "revision": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+  "revision_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+  "modification": "Closing caption changed from three semantic lines to two; same typography, color, timing and animation",
+  "closing_lines": [
+    "A better tomorrow begins",
+    "with one small choice tonight."
+  ],
+  "closing_interval_s": [
+    13.9,
+    16.0
+  ],
+  "reencoded_interval_s": [
+    12.5,
+    16.0
+  ],
+  "unchanged_decoded_prefix_frames": 750,
+  "unchanged_prefix_interval_s": [
+    0,
+    12.5
+  ],
+  "final_frames": 960,
+  "duration_s": 16.0,
+  "tail_matches_local_render": true,
+  "aac_payload_hash": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+  "aac_payload_identical": true,
+  "decode_errors": "",
+  "generation_calls": 0,
+  "uploaded_revision": false,
+  "full_normal_speed_playback": "not_checked",
+  "final_encoded_listening": "not_checked",
+  "user_approval": "pending",
+  "candidate_and_frozen_packet_changed": false
+}

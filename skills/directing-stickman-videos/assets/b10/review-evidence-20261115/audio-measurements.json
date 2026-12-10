@@ -1,0 +1,72 @@
+{
+  "measured_at": "2026-11-15T03:34:04.419919+00:00",
+  "pairs": [
+    {
+      "ids": [
+        "dark-v18",
+        "landscape-dark-v4"
+      ],
+      "same_encoded_audio_payload": true,
+      "same_decoded_pcm": true
+    },
+    {
+      "ids": [
+        "warm-v7",
+        "landscape-warm-v1"
+      ],
+      "same_encoded_audio_payload": true,
+      "same_decoded_pcm": true
+    }
+  ],
+  "reports": [
+    {
+      "id": "dark-v18",
+      "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -4.58,
+      "loudness_range_lu": 4.7,
+      "threshold_lufs": -26.91,
+      "silence_events": [],
+      "decode_errors": ""
+    },
+    {
+      "id": "warm-v7",
+      "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "integrated_lufs": -16.63,
+      "true_peak_dbtp": -3.29,
+      "loudness_range_lu": 7.9,
+      "threshold_lufs": -27.78,
+      "silence_events": [
+        "[Parsed_silencedetect_0 @ 0x7b9705ca80] silence_start: 15.839917",
+        "[Parsed_silencedetect_0 @ 0x7b9705ca80] silence_end: 16 | silence_duration: 0.160083"
+      ],
+      "decode_errors": ""
+    },
+    {
+      "id": "landscape-dark-v4",
+      "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+      "integrated_lufs": -16.01,
+      "true_peak_dbtp": -4.58,
+      "loudness_range_lu": 4.7,
+      "threshold_lufs": -26.91,
+      "silence_events": [],
+      "decode_errors": ""
+    },
+    {
+      "id": "landscape-warm-v1",
+      "sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+      "integrated_lufs": -16.63,
+      "true_peak_dbtp": -3.29,
+      "loudness_range_lu": 7.9,
+      "threshold_lufs": -27.78,
+      "silence_events": [
+        "[Parsed_silencedetect_0 @ 0x7706c40a80] silence_start: 15.839917",
+        "[Parsed_silencedetect_0 @ 0x7706c40a80] silence_end: 16 | silence_duration: 0.160083"
+      ],
+      "decode_errors": ""
+    }
+  ],
+  "mutations": [],
+  "generation_calls": 0,
+  "listening_pass_claimed": false
+}

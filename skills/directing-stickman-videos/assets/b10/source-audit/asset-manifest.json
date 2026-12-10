@@ -1,0 +1,2980 @@
+{
+  "schema": "b10-source-asset-audit/1",
+  "created_at": "2026-11-14T08:46:35.569584+00:00",
+  "style": "B10",
+  "display_name": "B10：生活哲思风",
+  "source_root": "historical-project/",
+  "audit_scope": {
+    "read_only_source": true,
+    "media_rendered": false,
+    "media_synthesized": false,
+    "media_remixed": false,
+    "paid_tools_used": false,
+    "published": false,
+    "full_rebuild_executed": false,
+    "method": [
+      "source dependency reading",
+      "ZIP member SHA equality",
+      "SHA256 original files",
+      "ffprobe metadata",
+      "ffmpeg compressed audio hash to stdout only"
+    ]
+  },
+  "references": {
+    "dark_v18": {
+      "variant": "cool/night complete scene; white figure with restrained pale-cyan glow",
+      "file": "historical-project/outputs/two-room-glow-v18/one-more-video-9x16-v18.mp4",
+      "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "native_ratio": "9:16",
+      "duration_seconds": 16,
+      "metadata": {
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "16.000000",
+          "size": "5110841",
+          "bit_rate": "2555420"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "bits_per_raw_sample": "8",
+            "duration": "16.000000",
+            "nb_frames": "960"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "16.000000",
+            "nb_frames": "751"
+          }
+        ]
+      },
+      "approval": {
+        "evidence_source": "Parent agent read original source chat; not inferred from validation flags.",
+        "quote": "我觉得不错，你觉得这个风格适合和你现在这个归到一起么",
+        "approved_scope": "Dark V18 portrait style acknowledged in following source-chat turn.",
+        "not_approved_by_this_evidence": [
+          "Landscape output",
+          "New story output",
+          "All sensory/audio checks",
+          "Open-source publication or Release"
+        ],
+        "publication_authorized": false
+      }
+    },
+    "warm_v7": {
+      "variant": "warm complete domestic scene; white figure with restrained warm-white glow",
+      "file": "historical-project/outputs/warm-dinner-story-v7/warm-dinner-no-vo-16s.mp4",
+      "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "native_ratio": "9:16",
+      "duration_seconds": 16,
+      "metadata": {
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "16.000000",
+          "size": "4321227",
+          "bit_rate": "2160613"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "bits_per_raw_sample": "8",
+            "duration": "16.000000",
+            "nb_frames": "960"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "16.000000",
+            "nb_frames": "751"
+          }
+        ]
+      },
+      "approval": {
+        "evidence_source": "Parent agent read original source chat; not inferred from validation flags.",
+        "quote": "可以的",
+        "approved_scope": "Lighter top-shade look approved as still; applying it to full film authorized. V7 full film delivered for user review.",
+        "not_approved_by_this_evidence": [
+          "V7 complete film acceptance",
+          "Landscape output",
+          "All sensory/audio checks",
+          "Open-source publication or Release"
+        ],
+        "publication_authorized": false
+      }
+    }
+  },
+  "source_archives": {
+    "warm_v7": {
+      "file": "historical-project/outputs/warm-dinner-story-v7/source.zip",
+      "sha256": "c0298125d2a1dc2672fc81805854a9095ff8ff5a9a3e190aa86bed9a6f613206",
+      "file_entries": 26,
+      "all_match_unpacked": true,
+      "mismatch_members": [],
+      "members": [
+        {
+          "member": "README.md",
+          "path": "historical-project/outputs/warm-dinner-story-v7/README.md",
+          "sha256": "c096f798c5281503d84e5fae9eacdb181e95c79f472668aa748ce1df0664cd6b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/assets/fonts/OFL-Poppins.txt",
+          "path": "historical-project/outputs/warm-dinner-story-v7/animation/assets/fonts/OFL-Poppins.txt",
+          "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/assets/fonts/Poppins-Bold.ttf",
+          "path": "historical-project/outputs/warm-dinner-story-v7/animation/assets/fonts/Poppins-Bold.ttf",
+          "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/drawing.py",
+          "path": "historical-project/outputs/warm-dinner-story-v7/animation/drawing.py",
+          "sha256": "896ab1126e36a668ee72e89ee641a4a8b36208041641ebc339c04c3a274e2544",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/poses.py",
+          "path": "historical-project/outputs/warm-dinner-story-v7/animation/poses.py",
+          "sha256": "b7997c30bc0c685179649590dd652263a4acb9dd64044a6b2e77685133345835",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/render.py",
+          "path": "historical-project/outputs/warm-dinner-story-v7/animation/render.py",
+          "sha256": "d371e8598099957a7316f46e4ea08cf1c1583521a26f2f0c761e0147391a738b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/scene.py",
+          "path": "historical-project/outputs/warm-dinner-story-v7/animation/scene.py",
+          "sha256": "210654a518b2c76d967f561ecf0ee0af1d47f87a0676aab7fc034a6416369591",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/scene_assets.py",
+          "path": "historical-project/outputs/warm-dinner-story-v7/animation/scene_assets.py",
+          "sha256": "3a8dff6b054fe80f9d6a07d716a1bf917ea96cb01b7d7ebc859883c441af1c4b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/setpiece.py",
+          "path": "historical-project/outputs/warm-dinner-story-v7/animation/setpiece.py",
+          "sha256": "a65c546a7b46a1ec2df1df9ddcade8b6c0f5d96242bb2c08d62349ae8b817c92",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio/audio-report.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/audio/audio-report.json",
+          "sha256": "887c7a680b29b6526e23c74f053d3f601f3eca63064bb2d1597a910b8e80b208",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio/encoded-loudness.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/audio/encoded-loudness.json",
+          "sha256": "938fb50b799329a891daeaee6b608e204aa0950c25ef7e09fe93d0a31d8f36eb",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio/master-loudness.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/audio/master-loudness.json",
+          "sha256": "ee89b4303ff737d62c013f4629a0c1d4c14ff6c3c0d9216084e5d91373bc6fa8",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio/validation.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/audio/validation.json",
+          "sha256": "7c68eb39450971cd7da1b746340e5fb3e3419dcb7570cd43b31210c95bbf5516",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-contract.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/audio-contract.json",
+          "sha256": "1cb0cb3bb1fdcb105fb82c7f487380d78346fbe5d95c9a8861b224a0aef49642",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-cues.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/audio-cues.json",
+          "sha256": "6c0677c376defb360bd11d4135c44c6f0a5b1ccbe8bd64ba0596dd177aaa3eee",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-sources.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/audio-sources.json",
+          "sha256": "8ed0c41105ddebdd64e3573a2a0b286d95d907231625f5d16fc3f5ba2692bd0b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "build_video.py",
+          "path": "historical-project/outputs/warm-dinner-story-v7/build_video.py",
+          "sha256": "6c3d73b9140b89ac5a62cd33a4aaaa7143844c20b95aff822ec3cc1aaaedd9eb",
+          "matches_unpacked": true
+        },
+        {
+          "member": "make_audio.py",
+          "path": "historical-project/outputs/warm-dinner-story-v7/make_audio.py",
+          "sha256": "f92d9a4717d192bc7a046c158ad4b9b44d933ea34f2f639f9be068160e15c748",
+          "matches_unpacked": true
+        },
+        {
+          "member": "requirements.txt",
+          "path": "historical-project/outputs/warm-dinner-story-v7/requirements.txt",
+          "sha256": "31c782cefc54f0868216bd92651358c9b7d0419ff5c2620a57681877177e63b7",
+          "matches_unpacked": true
+        },
+        {
+          "member": "script.md",
+          "path": "historical-project/outputs/warm-dinner-story-v7/script.md",
+          "sha256": "caa4acf82c56982abd8d7647e253c586ff3c1ff7b540dc50682900650d97a624",
+          "matches_unpacked": true
+        },
+        {
+          "member": "sound-captions.srt",
+          "path": "historical-project/outputs/warm-dinner-story-v7/sound-captions.srt",
+          "sha256": "72e128c49786ef34d2959ee0b8000e4abfb02dfdd55fbab9e0d47fefb2efe515",
+          "matches_unpacked": true
+        },
+        {
+          "member": "storyboard.jpg",
+          "path": "historical-project/outputs/warm-dinner-story-v7/storyboard.jpg",
+          "sha256": "24ad5a7b7a3df0a189b40d70029ede4e7d8178e0a995c9c36be687feb3d9d187",
+          "matches_unpacked": true
+        },
+        {
+          "member": "style-frame.png",
+          "path": "historical-project/outputs/warm-dinner-story-v7/style-frame.png",
+          "sha256": "9db3273522f9ab29d1d99f17c95cd56f6a294257a40a1a13080a1ba1dc0f8dd3",
+          "matches_unpacked": true
+        },
+        {
+          "member": "timeline.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/timeline.json",
+          "sha256": "12b9a38104554654b5ca49e2569530a228454671bad417bcdcd4cffbaf7d95af",
+          "matches_unpacked": true
+        },
+        {
+          "member": "top-shade-adjustment.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/top-shade-adjustment.json",
+          "sha256": "0751dab5e87d3bea944b8c9edaaf6cbf9068b8dd1e99348adc14844dfae21eec",
+          "matches_unpacked": true
+        },
+        {
+          "member": "validation.json",
+          "path": "historical-project/outputs/warm-dinner-story-v7/validation.json",
+          "sha256": "46d39805829d2af4a1884390123d305f4201f4442cc9121afe3f9c6545b6fb6e",
+          "matches_unpacked": true
+        }
+      ],
+      "font_license": {
+        "font_member": "animation/assets/fonts/Poppins-Bold.ttf",
+        "font_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "license_member": "animation/assets/fonts/OFL-Poppins.txt",
+        "license_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "declares": "SIL Open Font License 1.1",
+        "copyright_notice_present": true,
+        "full_license_sections_present": true,
+        "packaging_requirement": "Keep copyright and OFL text with the font. Other-language glyph coverage is not certified."
+      }
+    },
+    "dark_v18": {
+      "file": "historical-project/outputs/two-room-glow-v18/source.zip",
+      "sha256": "fc38dc58bc87966948cca8f0763da85013469125848f087b38ed113b67b69b83",
+      "file_entries": 22,
+      "all_match_unpacked": true,
+      "mismatch_members": [],
+      "members": [
+        {
+          "member": "animation/README.md",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/README.md",
+          "sha256": "0ea34113b2a53e13005df42cf8d425839a77680f1264ae5a91370bd1ae346bf5",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/assets/fonts/OFL-Poppins.txt",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/assets/fonts/OFL-Poppins.txt",
+          "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/assets/fonts/Poppins-Bold.ttf",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/assets/fonts/Poppins-Bold.ttf",
+          "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/drawing.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/drawing.py",
+          "sha256": "896ab1126e36a668ee72e89ee641a4a8b36208041641ebc339c04c3a274e2544",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/exterior.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/exterior.py",
+          "sha256": "ee98a16c12d91bb9751a549a590190fb06237960148375073c19350c2314bdd4",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/house.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/house.py",
+          "sha256": "3c2c6a06bc11aef024417d781fb1e33d91a234d07f650c7f43668a2f5a40fbc8",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/locomotion.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/locomotion.py",
+          "sha256": "b756d490e2858ad99d10a593235164112e50a38d003e6ac766e522241a6c160d",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/pacing.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/pacing.py",
+          "sha256": "6998b46af817011dd75dccecf696875e51b38133d6f8c421f24389f5b2cecee0",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/portrait.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/portrait.py",
+          "sha256": "fa056ad811c39003f73ae7046bf1757fa38459ef6ae8e3bff2e50030a5262a0b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/poses.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/poses.py",
+          "sha256": "b7997c30bc0c685179649590dd652263a4acb9dd64044a6b2e77685133345835",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/render.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/render.py",
+          "sha256": "5670cfa4af1e565f9dcd1e491caa1bc2854288c7e2b5b502c0f70fe6654135bd",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/room.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/room.py",
+          "sha256": "af6175881160f5fae82cc347e7db31d8066a04feabdfdc963045326152cf07cf",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/scene_assets.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/scene_assets.py",
+          "sha256": "3a8dff6b054fe80f9d6a07d716a1bf917ea96cb01b7d7ebc859883c441af1c4b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/scenery.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/scenery.py",
+          "sha256": "b2ddb210073afe9ff3c0047e302eca5f6cb0d0b9d30da29ce295ae0352af4c8e",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/script.txt",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/script.txt",
+          "sha256": "a71cde7dea28472396ec5cd15182df42e4039cfdccd879c3bfcbb8355b167afb",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/story.py",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/story.py",
+          "sha256": "8321ab7ea59a850dcd57991caecee8dc11ed67073a5c4bf7df1b3452913b1eff",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/timeline.json",
+          "path": "historical-project/outputs/two-room-glow-v18/animation/timeline.json",
+          "sha256": "cff66103ea86480e6790b7cdc3346c8b605a928a0e72a3351c5e0729a66503b2",
+          "matches_unpacked": true
+        },
+        {
+          "member": "build_video.py",
+          "path": "historical-project/outputs/two-room-glow-v18/build_video.py",
+          "sha256": "a7cf12a291bca23507aa53cf45b44314c76dfc9c6c6449822e3d627ad03da02a",
+          "matches_unpacked": true
+        },
+        {
+          "member": "requirements.txt",
+          "path": "historical-project/outputs/two-room-glow-v18/requirements.txt",
+          "sha256": "7bac51993040494cf1bb7856a682231aad3be694c2ada4c805ca29808d973c2d",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio.m4a",
+          "path": "historical-project/outputs/two-room-glow-v18/audio.m4a",
+          "sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+          "matches_unpacked": true
+        },
+        {
+          "member": "README.md",
+          "path": "historical-project/outputs/two-room-glow-v18/README.md",
+          "sha256": "4bba591db1ec9e4b06b638ba7ad09223f9cdc611da11d24c2acda1933d301eba",
+          "matches_unpacked": true
+        },
+        {
+          "member": "validation.json",
+          "path": "historical-project/outputs/two-room-glow-v18/validation.json",
+          "sha256": "20b3ed2a00be64c59324fdebc0d9704e552d8aab3994e03a84ae6c3e1a4bc3a7",
+          "matches_unpacked": true
+        }
+      ],
+      "font_license": {
+        "font_member": "animation/assets/fonts/Poppins-Bold.ttf",
+        "font_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "license_member": "animation/assets/fonts/OFL-Poppins.txt",
+        "license_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "declares": "SIL Open Font License 1.1",
+        "copyright_notice_present": true,
+        "full_license_sections_present": true,
+        "packaging_requirement": "Keep copyright and OFL text with the font. Other-language glyph coverage is not certified."
+      }
+    },
+    "dark_audio_v14": {
+      "file": "historical-project/outputs/two-room-audio-v14/source.zip",
+      "sha256": "087a894e25746c69a582cddc478cd0c543c599339cea3b123fa63ef4f3e197d2",
+      "file_entries": 25,
+      "all_match_unpacked": true,
+      "mismatch_members": [],
+      "members": [
+        {
+          "member": "README.md",
+          "path": "historical-project/outputs/two-room-audio-v14/README.md",
+          "sha256": "81ef257873b9202ed1e0c8c11141c5bfbf3dce857e55164609f78978dca6f54d",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/README.md",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/README.md",
+          "sha256": "c6c0c29eefe1ae754b23476c908e34a26cbda5b3557c01a98267bfb10652dd30",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/assets/fonts/OFL-Poppins.txt",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/assets/fonts/OFL-Poppins.txt",
+          "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/assets/fonts/Poppins-Bold.ttf",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/assets/fonts/Poppins-Bold.ttf",
+          "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/drawing.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/drawing.py",
+          "sha256": "896ab1126e36a668ee72e89ee641a4a8b36208041641ebc339c04c3a274e2544",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/exterior.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/exterior.py",
+          "sha256": "ee98a16c12d91bb9751a549a590190fb06237960148375073c19350c2314bdd4",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/house.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/house.py",
+          "sha256": "3c2c6a06bc11aef024417d781fb1e33d91a234d07f650c7f43668a2f5a40fbc8",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/locomotion.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/locomotion.py",
+          "sha256": "b756d490e2858ad99d10a593235164112e50a38d003e6ac766e522241a6c160d",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/pacing.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/pacing.py",
+          "sha256": "6998b46af817011dd75dccecf696875e51b38133d6f8c421f24389f5b2cecee0",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/portrait.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/portrait.py",
+          "sha256": "ed045b153335c1d4198706a5889b43bb5d923778f16404425c73a098a6377e62",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/poses.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/poses.py",
+          "sha256": "b7997c30bc0c685179649590dd652263a4acb9dd64044a6b2e77685133345835",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/render.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/render.py",
+          "sha256": "725adb7754b92cc38d94946fb5f1b3c48871c19e2caeb10f01ee183276b378c4",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/room.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/room.py",
+          "sha256": "d3b7c711c91d858125c2d4fd0ac72d56ee7fb1492101d0355de564ecc387bd08",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/scene_assets.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/scene_assets.py",
+          "sha256": "3a8dff6b054fe80f9d6a07d716a1bf917ea96cb01b7d7ebc859883c441af1c4b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/scenery.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/scenery.py",
+          "sha256": "b2ddb210073afe9ff3c0047e302eca5f6cb0d0b9d30da29ce295ae0352af4c8e",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/script.txt",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/script.txt",
+          "sha256": "74fd1c2c5bfdacc725398dfca2cfb0e5c1cf43d8ab221543b07294fffe37af8b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/story.py",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/story.py",
+          "sha256": "017f275efb76dc9ead6ebe037ecef3f4933a222aba9643534c395239ce1e8db7",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/timeline.json",
+          "path": "historical-project/outputs/two-room-audio-v14/animation/timeline.json",
+          "sha256": "e06dd9be967b82f938e370ca7b14504a41f529d138ef50b76fa7928e28dafb96",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-contract.json",
+          "path": "historical-project/outputs/two-room-audio-v14/audio-contract.json",
+          "sha256": "9f1b2f56d0a6de033b807a65c8e8d41455fcbb3d881ce2429c7ef2afd1cfaf79",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-cues.json",
+          "path": "historical-project/outputs/two-room-audio-v14/audio-cues.json",
+          "sha256": "028a4c419fe3ed17743e2e02d8e073a1125768ebcda556f5b21c81a8841f1483",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-sources.json",
+          "path": "historical-project/outputs/two-room-audio-v14/audio-sources.json",
+          "sha256": "016941ab49b6d9924806ab1a9c7ee1aed1c7e5655f704c2e904a970ca703faec",
+          "matches_unpacked": true
+        },
+        {
+          "member": "make_audio.py",
+          "path": "historical-project/outputs/two-room-audio-v14/make_audio.py",
+          "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5",
+          "matches_unpacked": true
+        },
+        {
+          "member": "requirements.txt",
+          "path": "historical-project/outputs/two-room-audio-v14/requirements.txt",
+          "sha256": "df5aabcfe8d0d96711b2244c2c2d6089f8fe21d93eaa5f851b739ab3504b21dc",
+          "matches_unpacked": true
+        },
+        {
+          "member": "sound-captions.srt",
+          "path": "historical-project/outputs/two-room-audio-v14/sound-captions.srt",
+          "sha256": "bd982fde2a2f53a2973ece441df4bb1f3a977b7b8f789ecd7877794f84d15cde",
+          "matches_unpacked": true
+        },
+        {
+          "member": "validation.json",
+          "path": "historical-project/outputs/two-room-audio-v14/validation.json",
+          "sha256": "7e08e1c36ca0f8080760f87ba322e4ba4d1d873283d7f5338bdd582655d7ab1a",
+          "matches_unpacked": true
+        }
+      ],
+      "font_license": {
+        "font_member": "animation/assets/fonts/Poppins-Bold.ttf",
+        "font_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "license_member": "animation/assets/fonts/OFL-Poppins.txt",
+        "license_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "declares": "SIL Open Font License 1.1",
+        "copyright_notice_present": true,
+        "full_license_sections_present": true,
+        "packaging_requirement": "Keep copyright and OFL text with the font. Other-language glyph coverage is not certified."
+      }
+    },
+    "dark_audio_v15": {
+      "file": "historical-project/outputs/two-room-inspiring-v15/source.zip",
+      "sha256": "8860c061efb419774b7d4d68844689447c7735563bb153893904f3a3ab2fadd0",
+      "file_entries": 27,
+      "all_match_unpacked": true,
+      "mismatch_members": [],
+      "members": [
+        {
+          "member": "README.md",
+          "path": "historical-project/outputs/two-room-inspiring-v15/README.md",
+          "sha256": "c72df6d168c0440c7bf2159f3cf62b3919c0f4bf17357b06d7bc7cb462094abc",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/README.md",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/README.md",
+          "sha256": "13df73ceba6225017fdb945b4f071cd0b1ced05857cc6f9b5a5c21df90537602",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/assets/fonts/OFL-Poppins.txt",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/assets/fonts/OFL-Poppins.txt",
+          "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/assets/fonts/Poppins-Bold.ttf",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/assets/fonts/Poppins-Bold.ttf",
+          "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/drawing.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/drawing.py",
+          "sha256": "896ab1126e36a668ee72e89ee641a4a8b36208041641ebc339c04c3a274e2544",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/exterior.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/exterior.py",
+          "sha256": "ee98a16c12d91bb9751a549a590190fb06237960148375073c19350c2314bdd4",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/house.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/house.py",
+          "sha256": "3c2c6a06bc11aef024417d781fb1e33d91a234d07f650c7f43668a2f5a40fbc8",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/locomotion.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/locomotion.py",
+          "sha256": "b756d490e2858ad99d10a593235164112e50a38d003e6ac766e522241a6c160d",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/pacing.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/pacing.py",
+          "sha256": "6998b46af817011dd75dccecf696875e51b38133d6f8c421f24389f5b2cecee0",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/portrait.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/portrait.py",
+          "sha256": "ed045b153335c1d4198706a5889b43bb5d923778f16404425c73a098a6377e62",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/poses.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/poses.py",
+          "sha256": "b7997c30bc0c685179649590dd652263a4acb9dd64044a6b2e77685133345835",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/render.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/render.py",
+          "sha256": "ad95e68ebed49eb2df55e4cbdbea89ddc9e00e6bd864421f164b9f348646b58d",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/room.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/room.py",
+          "sha256": "d3b7c711c91d858125c2d4fd0ac72d56ee7fb1492101d0355de564ecc387bd08",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/scene_assets.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/scene_assets.py",
+          "sha256": "3a8dff6b054fe80f9d6a07d716a1bf917ea96cb01b7d7ebc859883c441af1c4b",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/scenery.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/scenery.py",
+          "sha256": "b2ddb210073afe9ff3c0047e302eca5f6cb0d0b9d30da29ce295ae0352af4c8e",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/script.txt",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/script.txt",
+          "sha256": "a528d5aee413c0944c825f1456dd837357940fef77af6bb2c3d921beb8f10478",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/story.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/story.py",
+          "sha256": "298decd3eb5067cb434759134f474c718cf82a3cfcf757d3f125c34949a46f7e",
+          "matches_unpacked": true
+        },
+        {
+          "member": "animation/timeline.json",
+          "path": "historical-project/outputs/two-room-inspiring-v15/animation/timeline.json",
+          "sha256": "4ab86d45beed5b5ff18643aa75a5b1ee9bc0f3183a91ae1520923d18bbdd29e8",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-contract.json",
+          "path": "historical-project/outputs/two-room-inspiring-v15/audio-contract.json",
+          "sha256": "0c55fba599d83a0e840eda8cc74c77c6e1f1c3c57d24a0814e9a5619f5d7cfa4",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-cues.json",
+          "path": "historical-project/outputs/two-room-inspiring-v15/audio-cues.json",
+          "sha256": "085541a55ad0fcc5aee3d3539b9e3cd2d1bf8a9964fcdec43b5247873d00a0a2",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio-sources.json",
+          "path": "historical-project/outputs/two-room-inspiring-v15/audio-sources.json",
+          "sha256": "671ecb0a3aa211f3779f83675d3cf3cb981026f348b3fa251c1bf199f81a0bdb",
+          "matches_unpacked": true
+        },
+        {
+          "member": "audio_base_v14.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/audio_base_v14.py",
+          "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5",
+          "matches_unpacked": true
+        },
+        {
+          "member": "finish_video.py",
+          "path": "historical-project/outputs/two-room-inspiring-v15/finish_video.py",
+          "sha256": "0590fcdd4dc4436d9c02b776f841d5378ae99db9079be598d220ce01e09e18b5",
+          "matches_unpacked": true
+        },
+        {
+          "member": "requirements.txt",
+          "path": "historical-project/outputs/two-room-inspiring-v15/requirements.txt",
+          "sha256": "df5aabcfe8d0d96711b2244c2c2d6089f8fe21d93eaa5f851b739ab3504b21dc",
+          "matches_unpacked": true
+        },
+        {
+          "member": "sound-captions.srt",
+          "path": "historical-project/outputs/two-room-inspiring-v15/sound-captions.srt",
+          "sha256": "b1d7a24f1bfd9c520230a96e78c24568eab13b07e71dac6476e0211bc63d680e",
+          "matches_unpacked": true
+        },
+        {
+          "member": "timeline.json",
+          "path": "historical-project/outputs/two-room-inspiring-v15/timeline.json",
+          "sha256": "4ab86d45beed5b5ff18643aa75a5b1ee9bc0f3183a91ae1520923d18bbdd29e8",
+          "matches_unpacked": true
+        },
+        {
+          "member": "validation.json",
+          "path": "historical-project/outputs/two-room-inspiring-v15/validation.json",
+          "sha256": "a1f9ea20675a15c364d8ebf815541daf41084fdae043b3d30f6432085f7996c3",
+          "matches_unpacked": true
+        }
+      ],
+      "font_license": {
+        "font_member": "animation/assets/fonts/Poppins-Bold.ttf",
+        "font_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "license_member": "animation/assets/fonts/OFL-Poppins.txt",
+        "license_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "declares": "SIL Open Font License 1.1",
+        "copyright_notice_present": true,
+        "full_license_sections_present": true,
+        "packaging_requirement": "Keep copyright and OFL text with the font. Other-language glyph coverage is not certified."
+      }
+    }
+  },
+  "original_audio_preservation": {
+    "final_dark_audio_file": "historical-project/outputs/two-room-glow-v18/audio.m4a",
+    "file_sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+    "packet_hashes": {
+      "v16_video": "2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+      "v18_video": "2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+      "v18_audio_m4a": "2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a"
+    },
+    "all_packet_hashes_equal": true,
+    "packet_hash_method": "ffmpeg -map 0:a:0 -c copy -f hash -hash sha256 -; stdout only",
+    "original_dark_pcm_16_seconds": "historical-project/work/v16-build/mix.wav",
+    "pcm_sha256": "17ed205006f46d6ca042ab04419855173ac68615ce73d551486515b0c520239e",
+    "rule": "Keep V18 AAC untouched. Archive editing sources separately; do not remaster/re-encode the reference.",
+    "v14_source_equals_v15_base": true
+  },
+  "provenance": {
+    "audio": "Local procedural synthesis in inspected Python source; no third-party audio reads/external sample dependencies found in these recipes.",
+    "limits": "Provenance is not a legal determination, exclusive copyright grant, Content ID guarantee, account-licence verification or blanket public-distribution authorization. Preserve notices and verify project publication rights separately.",
+    "fonts": "Identical Poppins-Bold.ttf plus full SIL OFL1.1 text in both current source archives.",
+    "images": "Current scene pictures are local code drawing; ZIP storyboard/style-frame rasters are documentation rather than online runtime samples.",
+    "source_license_status": "No separate explicit project-source licence found in inspected ZIP roots; do not infer public redistribution licensing from generated provenance statements."
+  },
+  "pcm_integrity": {
+    "report": "historical-project/work/b10-integration/source-audit/pcm-integrity.json",
+    "sha256": "ba7601d3af22a100123ef0ff12e4f9ebd7d8d7688340ba47174f4757e9c45122",
+    "results": {
+      "two-room-inspiring-v15": {
+        "sample_rate": 48000,
+        "frames": 816000,
+        "channels": 2,
+        "stem_sum_max_abs_lsb24": 3.0,
+        "stem_sum_rms_lsb24": 0.6049990884776799,
+        "meaning": "Quantized separately; exact byte equality is not required for separate-original editability."
+      },
+      "warm-dinner-story-v7": {
+        "sample_rate": 48000,
+        "frames": 768000,
+        "channels": 2,
+        "stem_sum_max_abs_lsb24": 2.0,
+        "stem_sum_rms_lsb24": 0.8856843957970205,
+        "meaning": "Quantized separately; exact byte equality is not required for separate-original editability."
+      },
+      "v16_original_pcm_matches_trim_recipe": {
+        "frames": 768000,
+        "channels": 2,
+        "max_error_lsb24": 0.9959421157836914,
+        "ramp_seconds": 0.02,
+        "status": "matches within one 24-bit PCM quantization step"
+      }
+    }
+  },
+  "archive_profiles": {
+    "dark_current_minimal": {
+      "purpose": "Approved portrait style reference and source for current picture rebuilding with original AAC stream-copy.",
+      "files": [
+        "historical-project/outputs/two-room-glow-v18/one-more-video-9x16-v18.mp4",
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ],
+      "embedded_audio": "historical-project/outputs/two-room-glow-v18/audio.m4a",
+      "runtime": "Python3, Pillow, numpy, ffmpeg installed beforehand; extract source.zip into its own folder. No sibling project is needed.",
+      "claim_limit": "Static dependency and integrity audit only, no full render run. Retain original final MP4; picture bytes may vary by dependency versions.",
+      "total_files": 2,
+      "total_bytes": 5730562
+    },
+    "warm_current_minimal": {
+      "purpose": "Current delivered portrait film and self-contained picture/audio synthesis source.",
+      "files": [
+        "historical-project/outputs/warm-dinner-story-v7/warm-dinner-no-vo-16s.mp4",
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ],
+      "runtime": "Python3, Pillow>=10, numpy>=1.24, scipy>=1.10, ffmpeg installed beforehand. No online media/sample input found.",
+      "claim_limit": "Original MP4 retained. ZIP regenerates PCM rather than retaining original PCM; editable-original profile avoids resynthesis.",
+      "total_files": 2,
+      "total_bytes": 5799749
+    },
+    "warm_editable_original_audio": {
+      "purpose": "Keep actual PCM master and separate music/Foley/ambience unchanged.",
+      "files": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip",
+        "historical-project/outputs/warm-dinner-story-v7/warm-dinner-no-vo-16s.mp4",
+        "historical-project/outputs/warm-dinner-story-v7/audio.wav",
+        "historical-project/outputs/warm-dinner-story-v7/audio/music.wav",
+        "historical-project/outputs/warm-dinner-story-v7/audio/effects.wav",
+        "historical-project/outputs/warm-dinner-story-v7/audio/ambience.wav"
+      ],
+      "optional_cached_files": [
+        "historical-project/outputs/warm-dinner-story-v7/picture.mp4",
+        "historical-project/outputs/warm-dinner-story-v7/audio/mix-unmastered.wav"
+      ],
+      "runtime": "Start editing from original PCM; ZIP retains cue plan, procedural source and font/OFL.",
+      "total_files": 6,
+      "total_bytes": 24232157
+    },
+    "dark_editable_original_audio_minimal": {
+      "purpose": "Keep current encoded AAC unchanged plus editable originals and actual final 16-second pre-AAC PCM.",
+      "files": [
+        "historical-project/outputs/two-room-glow-v18/source.zip",
+        "historical-project/outputs/two-room-glow-v18/one-more-video-9x16-v18.mp4",
+        "historical-project/outputs/two-room-inspiring-v15/audio/music.wav",
+        "historical-project/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "historical-project/outputs/two-room-inspiring-v15/audio/ambience.wav",
+        "historical-project/work/v16-build/mix.wav",
+        "historical-project/outputs/two-room-cut-v16/trim_at_16.py",
+        "historical-project/outputs/two-room-audio-v14/make_audio.py",
+        "historical-project/outputs/two-room-audio-v14/audio-cues.json",
+        "historical-project/outputs/two-room-audio-v14/audio-sources.json",
+        "historical-project/outputs/two-room-audio-v14/audio-contract.json",
+        "historical-project/outputs/two-room-inspiring-v15/finish_video.py",
+        "historical-project/outputs/two-room-inspiring-v15/audio_base_v14.py",
+        "historical-project/outputs/two-room-inspiring-v15/audio-cues.json",
+        "historical-project/outputs/two-room-inspiring-v15/audio-sources.json",
+        "historical-project/outputs/two-room-inspiring-v15/audio-contract.json"
+      ],
+      "notes": [
+        "Three V15 stems are 17 seconds, original sources for editing, not separately approved new 16-second stems.",
+        "V16 master is the first 16 seconds of V15 master with a 20 ms edge ramp. V18 encoded AAC equals V16.",
+        "Do not replace or remix V18 reference audio merely because stems were archived.",
+        "This minimum preserves editing sources; unchanged legacy CLI execution needs the larger chain profile."
+      ],
+      "total_files": 16,
+      "total_bytes": 25084758
+    },
+    "dark_legacy_chain_reexecution": {
+      "purpose": "Optional larger archive preserving original V14/V15/V16 command dependency layout.",
+      "files": [
+        "historical-project/outputs/two-room-glow-v18/source.zip",
+        "historical-project/outputs/two-room-glow-v18/one-more-video-9x16-v18.mp4",
+        "historical-project/outputs/two-room-audio-v14/source.zip",
+        "historical-project/outputs/two-room-inspiring-v15/source.zip",
+        "historical-project/outputs/two-room-audio-v14/audio/music.wav",
+        "historical-project/outputs/two-room-audio-v14/audio/effects.wav",
+        "historical-project/outputs/two-room-audio-v14/audio/ambience.wav",
+        "historical-project/outputs/two-room-inspiring-v15/audio/music.wav",
+        "historical-project/outputs/two-room-inspiring-v15/audio/effects.wav",
+        "historical-project/outputs/two-room-inspiring-v15/audio/ambience.wav",
+        "historical-project/outputs/two-room-inspiring-v15/audio/final-mix.wav",
+        "historical-project/outputs/two-room-inspiring-v15/one-more-video-9x16-v15.mp4",
+        "historical-project/outputs/two-room-cut-v16/trim_at_16.py",
+        "historical-project/outputs/two-room-cut-v16/validation.json",
+        "historical-project/work/v16-build/mix.wav"
+      ],
+      "runtime": "Keep outputs/two-room-audio-v14, outputs/two-room-inspiring-v15, outputs/two-room-cut-v16 and work/v16-build relative layout; extract historical ZIPs into corresponding folders. Requires Python3, Pillow, numpy, scipy and ffmpeg.",
+      "notes": [
+        "V14 defaults --picture to two-room-smooth-v13/one-more-video-9x16-v13.mp4, not included. An explicit existing --picture avoids this legacy mux dependency; synthesis functions do not sample/read the video.",
+        "V15 needs --picture plus V14 PCM stems/audio-cues. Its ZIP includes identical base synthesis module.",
+        "V16 needs V15 movie, V15 animation source and V15 final-mix.wav; writes work/v16-build.",
+        "Legacy-chain reexecution is unnecessary to rebuild V18 using its original AAC and was not performed. V15 movie is historical cache, not current accepted reference."
+      ],
+      "total_files": 15,
+      "total_bytes": 49490582
+    }
+  },
+  "dependency_findings": [
+    {
+      "id": "current_dark_source_complete",
+      "status": "pass_static",
+      "details": "V18 renders its own animation and stream-copies included audio.m4a. Local code/font runtime inputs are inside ZIP."
+    },
+    {
+      "id": "current_warm_source_complete",
+      "status": "pass_static",
+      "details": "Warm ZIP includes picture code, audio synthesis, font/OFL, cues and requirements. WAVs are omitted but audio code needs no external samples; originals exist in folder."
+    },
+    {
+      "id": "dark_editable_audio_not_in_v18_zip",
+      "status": "archive_additions_required",
+      "details": "V18 ZIP has final AAC only; keep V15 stems, V16 PCM and V14/V15/V16 code/provenance to retain editable sound."
+    },
+    {
+      "id": "runtime_dependency_lock",
+      "status": "gap",
+      "details": "No exact Python/Pillow/numpy/scipy/FFmpeg lock or offline wheel/runtime bundle. Install dependencies before offline use; static self-containment is not byte-identical reproduction certification."
+    },
+    {
+      "id": "native_landscape_baseline",
+      "status": "gap",
+      "details": "Latest V18 and warm V7 renderers are portrait-native. No latest approved complete 16:9 baseline. Historical V11 landscape had subsequent timing/ending correction requests and is not a current accepted reference."
+    },
+    {
+      "id": "multilingual_font",
+      "status": "gap",
+      "details": "Only Poppins Bold bundled. Non-Latin languages require checked fallback font plus actual glyph/layout review."
+    },
+    {
+      "id": "continuous_sensory_review",
+      "status": "not_checked",
+      "details": "Numeric/structural/selected-frame QA is not full continuous visual playback and encoded listening evidence; leave unperformed sensory gates not_checked."
+    },
+    {
+      "id": "warm_provenance_absolute_paths",
+      "status": "non_runtime_notice",
+      "details": "Warm timeline environment_base and validation reused_validation preserve old absolute paths as provenance only; render/audio code does not consume them."
+    }
+  ],
+  "observed_local_package_versions": {
+    "Pillow": "11.3.0",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1"
+  },
+  "assets": [
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/README.md",
+      "archive_path": "outputs/two-room-audio-v14/README.md",
+      "bytes": 2550,
+      "sha256": "81ef257873b9202ed1e0c8c11141c5bfbf3dce857e55164609f78978dca6f54d",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/README.md",
+      "archive_path": "outputs/two-room-audio-v14/animation/README.md",
+      "bytes": 1780,
+      "sha256": "c6c0c29eefe1ae754b23476c908e34a26cbda5b3557c01a98267bfb10652dd30",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/assets/fonts/OFL-Poppins.txt",
+      "archive_path": "outputs/two-room-audio-v14/animation/assets/fonts/OFL-Poppins.txt",
+      "bytes": 4385,
+      "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/assets/fonts/Poppins-Bold.ttf",
+      "archive_path": "outputs/two-room-audio-v14/animation/assets/fonts/Poppins-Bold.ttf",
+      "bytes": 155996,
+      "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/drawing.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/drawing.py",
+      "bytes": 6963,
+      "sha256": "896ab1126e36a668ee72e89ee641a4a8b36208041641ebc339c04c3a274e2544",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/exterior.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/exterior.py",
+      "bytes": 3673,
+      "sha256": "ee98a16c12d91bb9751a549a590190fb06237960148375073c19350c2314bdd4",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/house.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/house.py",
+      "bytes": 6710,
+      "sha256": "3c2c6a06bc11aef024417d781fb1e33d91a234d07f650c7f43668a2f5a40fbc8",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/locomotion.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/locomotion.py",
+      "bytes": 5043,
+      "sha256": "b756d490e2858ad99d10a593235164112e50a38d003e6ac766e522241a6c160d",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/pacing.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/pacing.py",
+      "bytes": 152,
+      "sha256": "6998b46af817011dd75dccecf696875e51b38133d6f8c421f24389f5b2cecee0",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/portrait.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/portrait.py",
+      "bytes": 9507,
+      "sha256": "ed045b153335c1d4198706a5889b43bb5d923778f16404425c73a098a6377e62",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/poses.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/poses.py",
+      "bytes": 5950,
+      "sha256": "b7997c30bc0c685179649590dd652263a4acb9dd64044a6b2e77685133345835",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/render.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/render.py",
+      "bytes": 5036,
+      "sha256": "725adb7754b92cc38d94946fb5f1b3c48871c19e2caeb10f01ee183276b378c4",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/room.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/room.py",
+      "bytes": 4241,
+      "sha256": "d3b7c711c91d858125c2d4fd0ac72d56ee7fb1492101d0355de564ecc387bd08",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/scene_assets.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/scene_assets.py",
+      "bytes": 2850,
+      "sha256": "3a8dff6b054fe80f9d6a07d716a1bf917ea96cb01b7d7ebc859883c441af1c4b",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/scenery.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/scenery.py",
+      "bytes": 8586,
+      "sha256": "b2ddb210073afe9ff3c0047e302eca5f6cb0d0b9d30da29ce295ae0352af4c8e",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/script.txt",
+      "archive_path": "outputs/two-room-audio-v14/animation/script.txt",
+      "bytes": 1105,
+      "sha256": "74fd1c2c5bfdacc725398dfca2cfb0e5c1cf43d8ab221543b07294fffe37af8b",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/story.py",
+      "archive_path": "outputs/two-room-audio-v14/animation/story.py",
+      "bytes": 7523,
+      "sha256": "017f275efb76dc9ead6ebe037ecef3f4933a222aba9643534c395239ce1e8db7",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/animation/timeline.json",
+      "archive_path": "outputs/two-room-audio-v14/animation/timeline.json",
+      "bytes": 2916,
+      "sha256": "e06dd9be967b82f938e370ca7b14504a41f529d138ef50b76fa7928e28dafb96",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/audio-contract.json",
+      "archive_path": "outputs/two-room-audio-v14/audio-contract.json",
+      "bytes": 866,
+      "sha256": "9f1b2f56d0a6de033b807a65c8e8d41455fcbb3d881ce2429c7ef2afd1cfaf79",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/audio-cues.json",
+      "archive_path": "outputs/two-room-audio-v14/audio-cues.json",
+      "bytes": 9467,
+      "sha256": "028a4c419fe3ed17743e2e02d8e073a1125768ebcda556f5b21c81a8841f1483",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/audio-sources.json",
+      "archive_path": "outputs/two-room-audio-v14/audio-sources.json",
+      "bytes": 1472,
+      "sha256": "016941ab49b6d9924806ab1a9c7ee1aed1c7e5655f704c2e904a970ca703faec",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/audio/ambience.wav",
+      "archive_path": "outputs/two-room-audio-v14/audio/ambience.wav",
+      "bytes": 4665702,
+      "sha256": "943e5bd310114b9bfbd2539d2ed7670298e38762165199a33817fdd67f54b423",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.200000",
+          "size": "4665702",
+          "bit_rate": "2304050"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.200000"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/audio/effects.wav",
+      "archive_path": "outputs/two-room-audio-v14/audio/effects.wav",
+      "bytes": 4665702,
+      "sha256": "e2b46cb01b75341925dda7e9aa90502763404e371c2f28d2430a09efd5aeef05",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.200000",
+          "size": "4665702",
+          "bit_rate": "2304050"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.200000"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/audio/music.wav",
+      "archive_path": "outputs/two-room-audio-v14/audio/music.wav",
+      "bytes": 4665702,
+      "sha256": "a4aa059911fea76c1e4eaa0a3f9bb0ab4539f6587c29b98e7dfd1f09e96e8727",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.200000",
+          "size": "4665702",
+          "bit_rate": "2304050"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.200000"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/make_audio.py",
+      "archive_path": "outputs/two-room-audio-v14/make_audio.py",
+      "bytes": 13844,
+      "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5",
+      "roles": [
+        "source_zip_member",
+        "dark_audio_procedural_source"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/requirements.txt",
+      "archive_path": "outputs/two-room-audio-v14/requirements.txt",
+      "bytes": 35,
+      "sha256": "df5aabcfe8d0d96711b2244c2c2d6089f8fe21d93eaa5f851b739ab3504b21dc",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/sound-captions.srt",
+      "archive_path": "outputs/two-room-audio-v14/sound-captions.srt",
+      "bytes": 341,
+      "sha256": "bd982fde2a2f53a2973ece441df4bb1f3a977b7b8f789ecd7877794f84d15cde",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/source.zip",
+      "archive_path": "outputs/two-room-audio-v14/source.zip",
+      "bytes": 117609,
+      "sha256": "087a894e25746c69a582cddc478cd0c543c599339cea3b123fa63ef4f3e197d2",
+      "roles": [
+        "historical_audio_chain_source_archive"
+      ],
+      "embedded_in": [],
+      "profiles": [
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/validation.json",
+      "archive_path": "outputs/two-room-audio-v14/validation.json",
+      "bytes": 2983,
+      "sha256": "7e08e1c36ca0f8080760f87ba322e4ba4d1d873283d7f5338bdd582655d7ab1a",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-audio-v14/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-cut-v16/trim_at_16.py",
+      "archive_path": "outputs/two-room-cut-v16/trim_at_16.py",
+      "bytes": 2466,
+      "sha256": "c04a872558d9d8b6adc4c859df4a691784943492f09d875e32da23126d3a220d",
+      "roles": [
+        "dark_audio_16_second_trim_recipe"
+      ],
+      "embedded_in": [],
+      "profiles": [
+        "dark_editable_original_audio_minimal",
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-cut-v16/validation.json",
+      "archive_path": "outputs/two-room-cut-v16/validation.json",
+      "bytes": 875,
+      "sha256": "3a2aab76d078b235f0a771476c50a6ae99c3f170beab90a3127b438833ad6f9f",
+      "roles": [
+        "historical_audio_chain_validation"
+      ],
+      "embedded_in": [],
+      "profiles": [
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/README.md",
+      "archive_path": "outputs/two-room-glow-v18/README.md",
+      "bytes": 787,
+      "sha256": "4bba591db1ec9e4b06b638ba7ad09223f9cdc611da11d24c2acda1933d301eba",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/README.md",
+      "archive_path": "outputs/two-room-glow-v18/animation/README.md",
+      "bytes": 487,
+      "sha256": "0ea34113b2a53e13005df42cf8d425839a77680f1264ae5a91370bd1ae346bf5",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/assets/fonts/OFL-Poppins.txt",
+      "archive_path": "outputs/two-room-glow-v18/animation/assets/fonts/OFL-Poppins.txt",
+      "bytes": 4385,
+      "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/assets/fonts/Poppins-Bold.ttf",
+      "archive_path": "outputs/two-room-glow-v18/animation/assets/fonts/Poppins-Bold.ttf",
+      "bytes": 155996,
+      "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/drawing.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/drawing.py",
+      "bytes": 6963,
+      "sha256": "896ab1126e36a668ee72e89ee641a4a8b36208041641ebc339c04c3a274e2544",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/exterior.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/exterior.py",
+      "bytes": 3673,
+      "sha256": "ee98a16c12d91bb9751a549a590190fb06237960148375073c19350c2314bdd4",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/house.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/house.py",
+      "bytes": 6710,
+      "sha256": "3c2c6a06bc11aef024417d781fb1e33d91a234d07f650c7f43668a2f5a40fbc8",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/locomotion.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/locomotion.py",
+      "bytes": 5043,
+      "sha256": "b756d490e2858ad99d10a593235164112e50a38d003e6ac766e522241a6c160d",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/pacing.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/pacing.py",
+      "bytes": 152,
+      "sha256": "6998b46af817011dd75dccecf696875e51b38133d6f8c421f24389f5b2cecee0",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/portrait.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/portrait.py",
+      "bytes": 9802,
+      "sha256": "fa056ad811c39003f73ae7046bf1757fa38459ef6ae8e3bff2e50030a5262a0b",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/poses.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/poses.py",
+      "bytes": 5950,
+      "sha256": "b7997c30bc0c685179649590dd652263a4acb9dd64044a6b2e77685133345835",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/render.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/render.py",
+      "bytes": 5917,
+      "sha256": "5670cfa4af1e565f9dcd1e491caa1bc2854288c7e2b5b502c0f70fe6654135bd",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/room.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/room.py",
+      "bytes": 4893,
+      "sha256": "af6175881160f5fae82cc347e7db31d8066a04feabdfdc963045326152cf07cf",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/scene_assets.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/scene_assets.py",
+      "bytes": 2850,
+      "sha256": "3a8dff6b054fe80f9d6a07d716a1bf917ea96cb01b7d7ebc859883c441af1c4b",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/scenery.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/scenery.py",
+      "bytes": 8586,
+      "sha256": "b2ddb210073afe9ff3c0047e302eca5f6cb0d0b9d30da29ce295ae0352af4c8e",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/script.txt",
+      "archive_path": "outputs/two-room-glow-v18/animation/script.txt",
+      "bytes": 1270,
+      "sha256": "a71cde7dea28472396ec5cd15182df42e4039cfdccd879c3bfcbb8355b167afb",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/story.py",
+      "archive_path": "outputs/two-room-glow-v18/animation/story.py",
+      "bytes": 8007,
+      "sha256": "8321ab7ea59a850dcd57991caecee8dc11ed67073a5c4bf7df1b3452913b1eff",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/animation/timeline.json",
+      "archive_path": "outputs/two-room-glow-v18/animation/timeline.json",
+      "bytes": 3563,
+      "sha256": "cff66103ea86480e6790b7cdc3346c8b605a928a0e72a3351c5e0729a66503b2",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/audio.m4a",
+      "archive_path": "outputs/two-room-glow-v18/audio.m4a",
+      "bytes": 516363,
+      "sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+      "roles": [
+        "source_zip_member",
+        "immutable_original_dark_encoded_audio"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ],
+      "media": {
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "16.000000",
+          "size": "516363",
+          "bit_rate": "258181"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "16.000000",
+            "nb_frames": "751"
+          }
+        ]
+      }
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/build_video.py",
+      "archive_path": "outputs/two-room-glow-v18/build_video.py",
+      "bytes": 1132,
+      "sha256": "a7cf12a291bca23507aa53cf45b44314c76dfc9c6c6449822e3d627ad03da02a",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/one-more-video-9x16-v18.mp4",
+      "archive_path": "outputs/two-room-glow-v18/one-more-video-9x16-v18.mp4",
+      "bytes": 5110841,
+      "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "roles": [
+        "current_dark_reference"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "16.000000",
+          "size": "5110841",
+          "bit_rate": "2555420"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "bits_per_raw_sample": "8",
+            "duration": "16.000000",
+            "nb_frames": "960"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "16.000000",
+            "nb_frames": "751"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_current_minimal",
+        "dark_editable_original_audio_minimal",
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/requirements.txt",
+      "archive_path": "outputs/two-room-glow-v18/requirements.txt",
+      "bytes": 13,
+      "sha256": "7bac51993040494cf1bb7856a682231aad3be694c2ada4c805ca29808d973c2d",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/source.zip",
+      "archive_path": "outputs/two-room-glow-v18/source.zip",
+      "bytes": 619721,
+      "sha256": "fc38dc58bc87966948cca8f0763da85013469125848f087b38ed113b67b69b83",
+      "roles": [
+        "current_source_archive"
+      ],
+      "embedded_in": [],
+      "profiles": [
+        "dark_current_minimal",
+        "dark_editable_original_audio_minimal",
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-glow-v18/validation.json",
+      "archive_path": "outputs/two-room-glow-v18/validation.json",
+      "bytes": 2189,
+      "sha256": "20b3ed2a00be64c59324fdebc0d9704e552d8aab3994e03a84ae6c3e1a4bc3a7",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-glow-v18/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/README.md",
+      "archive_path": "outputs/two-room-inspiring-v15/README.md",
+      "bytes": 2340,
+      "sha256": "c72df6d168c0440c7bf2159f3cf62b3919c0f4bf17357b06d7bc7cb462094abc",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/README.md",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/README.md",
+      "bytes": 501,
+      "sha256": "13df73ceba6225017fdb945b4f071cd0b1ced05857cc6f9b5a5c21df90537602",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/assets/fonts/OFL-Poppins.txt",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/assets/fonts/OFL-Poppins.txt",
+      "bytes": 4385,
+      "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/assets/fonts/Poppins-Bold.ttf",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/assets/fonts/Poppins-Bold.ttf",
+      "bytes": 155996,
+      "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/drawing.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/drawing.py",
+      "bytes": 6963,
+      "sha256": "896ab1126e36a668ee72e89ee641a4a8b36208041641ebc339c04c3a274e2544",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/exterior.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/exterior.py",
+      "bytes": 3673,
+      "sha256": "ee98a16c12d91bb9751a549a590190fb06237960148375073c19350c2314bdd4",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/house.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/house.py",
+      "bytes": 6710,
+      "sha256": "3c2c6a06bc11aef024417d781fb1e33d91a234d07f650c7f43668a2f5a40fbc8",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/locomotion.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/locomotion.py",
+      "bytes": 5043,
+      "sha256": "b756d490e2858ad99d10a593235164112e50a38d003e6ac766e522241a6c160d",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/pacing.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/pacing.py",
+      "bytes": 152,
+      "sha256": "6998b46af817011dd75dccecf696875e51b38133d6f8c421f24389f5b2cecee0",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/portrait.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/portrait.py",
+      "bytes": 9507,
+      "sha256": "ed045b153335c1d4198706a5889b43bb5d923778f16404425c73a098a6377e62",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/poses.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/poses.py",
+      "bytes": 5950,
+      "sha256": "b7997c30bc0c685179649590dd652263a4acb9dd64044a6b2e77685133345835",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/render.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/render.py",
+      "bytes": 5907,
+      "sha256": "ad95e68ebed49eb2df55e4cbdbea89ddc9e00e6bd864421f164b9f348646b58d",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/room.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/room.py",
+      "bytes": 4241,
+      "sha256": "d3b7c711c91d858125c2d4fd0ac72d56ee7fb1492101d0355de564ecc387bd08",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/scene_assets.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/scene_assets.py",
+      "bytes": 2850,
+      "sha256": "3a8dff6b054fe80f9d6a07d716a1bf917ea96cb01b7d7ebc859883c441af1c4b",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/scenery.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/scenery.py",
+      "bytes": 8586,
+      "sha256": "b2ddb210073afe9ff3c0047e302eca5f6cb0d0b9d30da29ce295ae0352af4c8e",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/script.txt",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/script.txt",
+      "bytes": 1170,
+      "sha256": "a528d5aee413c0944c825f1456dd837357940fef77af6bb2c3d921beb8f10478",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/story.py",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/story.py",
+      "bytes": 7523,
+      "sha256": "298decd3eb5067cb434759134f474c718cf82a3cfcf757d3f125c34949a46f7e",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/animation/timeline.json",
+      "archive_path": "outputs/two-room-inspiring-v15/animation/timeline.json",
+      "bytes": 3148,
+      "sha256": "4ab86d45beed5b5ff18643aa75a5b1ee9bc0f3183a91ae1520923d18bbdd29e8",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio-contract.json",
+      "archive_path": "outputs/two-room-inspiring-v15/audio-contract.json",
+      "bytes": 899,
+      "sha256": "0c55fba599d83a0e840eda8cc74c77c6e1f1c3c57d24a0814e9a5619f5d7cfa4",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio-cues.json",
+      "archive_path": "outputs/two-room-inspiring-v15/audio-cues.json",
+      "bytes": 9584,
+      "sha256": "085541a55ad0fcc5aee3d3539b9e3cd2d1bf8a9964fcdec43b5247873d00a0a2",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio-sources.json",
+      "archive_path": "outputs/two-room-inspiring-v15/audio-sources.json",
+      "bytes": 1783,
+      "sha256": "671ecb0a3aa211f3779f83675d3cf3cb981026f348b3fa251c1bf199f81a0bdb",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio/ambience.wav",
+      "archive_path": "outputs/two-room-inspiring-v15/audio/ambience.wav",
+      "bytes": 4896102,
+      "sha256": "cfe9328da32c5dc24ea3b3aaffb6249d3748b408bed68535a763a5bb6dc0d8d0",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "17.000000",
+          "size": "4896102",
+          "bit_rate": "2304048"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "17.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_editable_original_audio_minimal",
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio/effects.wav",
+      "archive_path": "outputs/two-room-inspiring-v15/audio/effects.wav",
+      "bytes": 4896102,
+      "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "17.000000",
+          "size": "4896102",
+          "bit_rate": "2304048"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "17.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_editable_original_audio_minimal",
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio/final-mix.wav",
+      "archive_path": "outputs/two-room-inspiring-v15/audio/final-mix.wav",
+      "bytes": 4896102,
+      "sha256": "bb0b423bfe8880a22918b39e86b3dfe83401f102af9783610b0639444baae226",
+      "roles": [
+        "dark_original_17_second_master"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "17.000000",
+          "size": "4896102",
+          "bit_rate": "2304048"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "17.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio/music.wav",
+      "archive_path": "outputs/two-room-inspiring-v15/audio/music.wav",
+      "bytes": 4896102,
+      "sha256": "9142fef5db3f47e614793f6dae62ebae49c8b10efd672ba3e6e782118fba0578",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "17.000000",
+          "size": "4896102",
+          "bit_rate": "2304048"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "17.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_editable_original_audio_minimal",
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio_base_v14.py",
+      "archive_path": "outputs/two-room-inspiring-v15/audio_base_v14.py",
+      "bytes": 13844,
+      "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5",
+      "roles": [
+        "source_zip_member",
+        "dark_audio_procedural_source"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/finish_video.py",
+      "archive_path": "outputs/two-room-inspiring-v15/finish_video.py",
+      "bytes": 3563,
+      "sha256": "0590fcdd4dc4436d9c02b776f841d5378ae99db9079be598d220ce01e09e18b5",
+      "roles": [
+        "source_zip_member",
+        "dark_audio_procedural_source"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ],
+      "profiles": [
+        "dark_editable_original_audio_minimal"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/one-more-video-9x16-v15.mp4",
+      "archive_path": "outputs/two-room-inspiring-v15/one-more-video-9x16-v15.mp4",
+      "bytes": 5328177,
+      "sha256": "7a3f02400580d2cc4c6a40bec237180bbf74339dc164899b4af6c848f8c921b9",
+      "roles": [
+        "legacy_cli_cached_picture_dependency_not_current_approved_reference"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "17.000000",
+          "size": "5328177",
+          "bit_rate": "2507377"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "bits_per_raw_sample": "8",
+            "duration": "17.000000",
+            "nb_frames": "1020"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "17.000000",
+            "nb_frames": "798"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/requirements.txt",
+      "archive_path": "outputs/two-room-inspiring-v15/requirements.txt",
+      "bytes": 35,
+      "sha256": "df5aabcfe8d0d96711b2244c2c2d6089f8fe21d93eaa5f851b739ab3504b21dc",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/sound-captions.srt",
+      "archive_path": "outputs/two-room-inspiring-v15/sound-captions.srt",
+      "bytes": 341,
+      "sha256": "b1d7a24f1bfd9c520230a96e78c24568eab13b07e71dac6476e0211bc63d680e",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/source.zip",
+      "archive_path": "outputs/two-room-inspiring-v15/source.zip",
+      "bytes": 121277,
+      "sha256": "8860c061efb419774b7d4d68844689447c7735563bb153893904f3a3ab2fadd0",
+      "roles": [
+        "historical_audio_chain_source_archive"
+      ],
+      "embedded_in": [],
+      "profiles": [
+        "dark_legacy_chain_reexecution"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/timeline.json",
+      "archive_path": "outputs/two-room-inspiring-v15/timeline.json",
+      "bytes": 3148,
+      "sha256": "4ab86d45beed5b5ff18643aa75a5b1ee9bc0f3183a91ae1520923d18bbdd29e8",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/validation.json",
+      "archive_path": "outputs/two-room-inspiring-v15/validation.json",
+      "bytes": 3187,
+      "sha256": "a1f9ea20675a15c364d8ebf815541daf41084fdae043b3d30f6432085f7996c3",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/two-room-inspiring-v15/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/README.md",
+      "archive_path": "outputs/warm-dinner-story-v7/README.md",
+      "bytes": 2477,
+      "sha256": "c096f798c5281503d84e5fae9eacdb181e95c79f472668aa748ce1df0664cd6b",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/animation/assets/fonts/OFL-Poppins.txt",
+      "archive_path": "outputs/warm-dinner-story-v7/animation/assets/fonts/OFL-Poppins.txt",
+      "bytes": 4385,
+      "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/animation/assets/fonts/Poppins-Bold.ttf",
+      "archive_path": "outputs/warm-dinner-story-v7/animation/assets/fonts/Poppins-Bold.ttf",
+      "bytes": 155996,
+      "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/animation/drawing.py",
+      "archive_path": "outputs/warm-dinner-story-v7/animation/drawing.py",
+      "bytes": 6963,
+      "sha256": "896ab1126e36a668ee72e89ee641a4a8b36208041641ebc339c04c3a274e2544",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/animation/poses.py",
+      "archive_path": "outputs/warm-dinner-story-v7/animation/poses.py",
+      "bytes": 5950,
+      "sha256": "b7997c30bc0c685179649590dd652263a4acb9dd64044a6b2e77685133345835",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/animation/render.py",
+      "archive_path": "outputs/warm-dinner-story-v7/animation/render.py",
+      "bytes": 2161,
+      "sha256": "d371e8598099957a7316f46e4ea08cf1c1583521a26f2f0c761e0147391a738b",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/animation/scene.py",
+      "archive_path": "outputs/warm-dinner-story-v7/animation/scene.py",
+      "bytes": 10855,
+      "sha256": "210654a518b2c76d967f561ecf0ee0af1d47f87a0676aab7fc034a6416369591",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/animation/scene_assets.py",
+      "archive_path": "outputs/warm-dinner-story-v7/animation/scene_assets.py",
+      "bytes": 2850,
+      "sha256": "3a8dff6b054fe80f9d6a07d716a1bf917ea96cb01b7d7ebc859883c441af1c4b",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/animation/setpiece.py",
+      "archive_path": "outputs/warm-dinner-story-v7/animation/setpiece.py",
+      "bytes": 21496,
+      "sha256": "a65c546a7b46a1ec2df1df9ddcade8b6c0f5d96242bb2c08d62349ae8b817c92",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio-contract.json",
+      "archive_path": "outputs/warm-dinner-story-v7/audio-contract.json",
+      "bytes": 1138,
+      "sha256": "1cb0cb3bb1fdcb105fb82c7f487380d78346fbe5d95c9a8861b224a0aef49642",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio-cues.json",
+      "archive_path": "outputs/warm-dinner-story-v7/audio-cues.json",
+      "bytes": 5960,
+      "sha256": "6c0677c376defb360bd11d4135c44c6f0a5b1ccbe8bd64ba0596dd177aaa3eee",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio-sources.json",
+      "archive_path": "outputs/warm-dinner-story-v7/audio-sources.json",
+      "bytes": 2163,
+      "sha256": "8ed0c41105ddebdd64e3573a2a0b286d95d907231625f5d16fc3f5ba2692bd0b",
+      "roles": [
+        "source_zip_member",
+        "audio_provenance_or_cue_plan"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio.wav",
+      "archive_path": "outputs/warm-dinner-story-v7/audio.wav",
+      "bytes": 4608102,
+      "sha256": "cad681466748591a2cb6be3783644ad74638be3dfa72eb815bb2c74f9b5aea59",
+      "roles": [
+        "warm_original_master_or_cached_picture"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.000000",
+          "size": "4608102",
+          "bit_rate": "2304051"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "warm_editable_original_audio"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio/ambience.wav",
+      "archive_path": "outputs/warm-dinner-story-v7/audio/ambience.wav",
+      "bytes": 4608102,
+      "sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.000000",
+          "size": "4608102",
+          "bit_rate": "2304051"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "warm_editable_original_audio"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio/audio-report.json",
+      "archive_path": "outputs/warm-dinner-story-v7/audio/audio-report.json",
+      "bytes": 779,
+      "sha256": "887c7a680b29b6526e23c74f053d3f601f3eca63064bb2d1597a910b8e80b208",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio/effects.wav",
+      "archive_path": "outputs/warm-dinner-story-v7/audio/effects.wav",
+      "bytes": 4608102,
+      "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.000000",
+          "size": "4608102",
+          "bit_rate": "2304051"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "warm_editable_original_audio"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio/encoded-loudness.json",
+      "archive_path": "outputs/warm-dinner-story-v7/audio/encoded-loudness.json",
+      "bytes": 1565,
+      "sha256": "938fb50b799329a891daeaee6b608e204aa0950c25ef7e09fe93d0a31d8f36eb",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio/master-loudness.json",
+      "archive_path": "outputs/warm-dinner-story-v7/audio/master-loudness.json",
+      "bytes": 1564,
+      "sha256": "ee89b4303ff737d62c013f4629a0c1d4c14ff6c3c0d9216084e5d91373bc6fa8",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio/mix-unmastered.wav",
+      "archive_path": "outputs/warm-dinner-story-v7/audio/mix-unmastered.wav",
+      "bytes": 4608102,
+      "sha256": "fd633dcf46b87635d776d7b1f1095d9bc9361c2fa1759ece54c8f66269ed37f8",
+      "roles": [
+        "warm_original_master_or_cached_picture"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.000000",
+          "size": "4608102",
+          "bit_rate": "2304051"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.000000"
+          }
+        ]
+      }
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio/music.wav",
+      "archive_path": "outputs/warm-dinner-story-v7/audio/music.wav",
+      "bytes": 4608102,
+      "sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+      "roles": [
+        "editable_audio_stem"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.000000",
+          "size": "4608102",
+          "bit_rate": "2304051"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "warm_editable_original_audio"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/audio/validation.json",
+      "archive_path": "outputs/warm-dinner-story-v7/audio/validation.json",
+      "bytes": 2269,
+      "sha256": "7c68eb39450971cd7da1b746340e5fb3e3419dcb7570cd43b31210c95bbf5516",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/build_video.py",
+      "archive_path": "outputs/warm-dinner-story-v7/build_video.py",
+      "bytes": 1310,
+      "sha256": "6c3d73b9140b89ac5a62cd33a4aaaa7143844c20b95aff822ec3cc1aaaedd9eb",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/make_audio.py",
+      "archive_path": "outputs/warm-dinner-story-v7/make_audio.py",
+      "bytes": 12385,
+      "sha256": "f92d9a4717d192bc7a046c158ad4b9b44d933ea34f2f639f9be068160e15c748",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/picture.mp4",
+      "archive_path": "outputs/warm-dinner-story-v7/picture.mp4",
+      "bytes": 3799249,
+      "sha256": "d7908d3553aada2a8907c6b9e54ee1e3d06c61ef6413fc911931c13eea75f736",
+      "roles": [
+        "warm_original_master_or_cached_picture"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "16.000000",
+          "size": "3799249",
+          "bit_rate": "1899624"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "bits_per_raw_sample": "8",
+            "duration": "16.000000",
+            "nb_frames": "960"
+          }
+        ]
+      }
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/requirements.txt",
+      "archive_path": "outputs/warm-dinner-story-v7/requirements.txt",
+      "bytes": 35,
+      "sha256": "31c782cefc54f0868216bd92651358c9b7d0419ff5c2620a57681877177e63b7",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/script.md",
+      "archive_path": "outputs/warm-dinner-story-v7/script.md",
+      "bytes": 1722,
+      "sha256": "caa4acf82c56982abd8d7647e253c586ff3c1ff7b540dc50682900650d97a624",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/sound-captions.srt",
+      "archive_path": "outputs/warm-dinner-story-v7/sound-captions.srt",
+      "bytes": 530,
+      "sha256": "72e128c49786ef34d2959ee0b8000e4abfb02dfdd55fbab9e0d47fefb2efe515",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/source.zip",
+      "archive_path": "outputs/warm-dinner-story-v7/source.zip",
+      "bytes": 1478522,
+      "sha256": "c0298125d2a1dc2672fc81805854a9095ff8ff5a9a3e190aa86bed9a6f613206",
+      "roles": [
+        "current_source_archive"
+      ],
+      "embedded_in": [],
+      "profiles": [
+        "warm_current_minimal",
+        "warm_editable_original_audio"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/storyboard.jpg",
+      "archive_path": "outputs/warm-dinner-story-v7/storyboard.jpg",
+      "bytes": 223512,
+      "sha256": "24ad5a7b7a3df0a189b40d70029ede4e7d8178e0a995c9c36be687feb3d9d187",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/style-frame.png",
+      "archive_path": "outputs/warm-dinner-story-v7/style-frame.png",
+      "bytes": 1145401,
+      "sha256": "9db3273522f9ab29d1d99f17c95cd56f6a294257a40a1a13080a1ba1dc0f8dd3",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/timeline.json",
+      "archive_path": "outputs/warm-dinner-story-v7/timeline.json",
+      "bytes": 8195,
+      "sha256": "12b9a38104554654b5ca49e2569530a228454671bad417bcdcd4cffbaf7d95af",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/top-shade-adjustment.json",
+      "archive_path": "outputs/warm-dinner-story-v7/top-shade-adjustment.json",
+      "bytes": 625,
+      "sha256": "0751dab5e87d3bea944b8c9edaaf6cbf9068b8dd1e99348adc14844dfae21eec",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/validation.json",
+      "archive_path": "outputs/warm-dinner-story-v7/validation.json",
+      "bytes": 2261,
+      "sha256": "46d39805829d2af4a1884390123d305f4201f4442cc9121afe3f9c6545b6fb6e",
+      "roles": [
+        "source_zip_member"
+      ],
+      "embedded_in": [
+        "historical-project/outputs/warm-dinner-story-v7/source.zip"
+      ]
+    },
+    {
+      "path": "historical-project/outputs/warm-dinner-story-v7/warm-dinner-no-vo-16s.mp4",
+      "archive_path": "outputs/warm-dinner-story-v7/warm-dinner-no-vo-16s.mp4",
+      "bytes": 4321227,
+      "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "roles": [
+        "current_warm_reference"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "16.000000",
+          "size": "4321227",
+          "bit_rate": "2160613"
+        },
+        "streams": [
+          {
+            "codec_type": "video",
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "bits_per_raw_sample": "8",
+            "duration": "16.000000",
+            "nb_frames": "960"
+          },
+          {
+            "codec_type": "audio",
+            "codec_name": "aac",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "16.000000",
+            "nb_frames": "751"
+          }
+        ]
+      },
+      "profiles": [
+        "warm_current_minimal",
+        "warm_editable_original_audio"
+      ]
+    },
+    {
+      "path": "historical-project/work/v16-build/mix.wav",
+      "archive_path": "work/v16-build/mix.wav",
+      "bytes": 4608102,
+      "sha256": "17ed205006f46d6ca042ab04419855173ac68615ce73d551486515b0c520239e",
+      "roles": [
+        "dark_original_16_second_pre_aac_master"
+      ],
+      "embedded_in": [],
+      "media": {
+        "format": {
+          "format_name": "wav",
+          "duration": "16.000000",
+          "size": "4608102",
+          "bit_rate": "2304051"
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s24le",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 24,
+            "bits_per_raw_sample": "24",
+            "duration": "16.000000"
+          }
+        ]
+      },
+      "profiles": [
+        "dark_editable_original_audio_minimal",
+        "dark_legacy_chain_reexecution"
+      ]
+    }
+  ]
+}

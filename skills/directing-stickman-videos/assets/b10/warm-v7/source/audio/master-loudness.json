@@ -1,0 +1,52 @@
+{
+  "input": "outputs/warm-dinner-story-v6/audio.wav",
+  "measurements": {
+    "integrated_lufs": -16.61,
+    "loudness_range_lu": 7.9,
+    "threshold_lufs": -27.76,
+    "true_peak_dbtp": -3.28
+  },
+  "raw": {
+    "ffmpeg_reported_target_offset": "0.38",
+    "input_i": "-16.61",
+    "input_lra": "7.90",
+    "input_thresh": "-27.76",
+    "input_tp": "-3.28",
+    "normalization_type": "dynamic"
+  },
+  "status": "pass",
+  "targets": {
+    "checks": [
+      {
+        "actual": -16.61,
+        "comparison": "absolute difference within tolerance",
+        "delta": -0.6099999999999994,
+        "field": "measurements.integrated_lufs",
+        "passed": true,
+        "target": -16.0,
+        "tolerance": 1.0
+      },
+      {
+        "actual": -3.28,
+        "allowed_max": -2.0,
+        "comparison": "actual true peak must not exceed target plus tolerance",
+        "delta_to_ceiling": -1.2799999999999998,
+        "field": "measurements.true_peak_dbtp",
+        "passed": true,
+        "target_max": -2.0,
+        "tolerance": 0.0
+      }
+    ],
+    "status": "pass"
+  },
+  "tool": {
+    "algorithm": "ffmpeg loudnorm single-pass analysis",
+    "analysis_mode": "single_pass_measurement",
+    "dual_mono": false,
+    "ffmpeg_reported_offset_lu": 0.38,
+    "filter": "loudnorm",
+    "measurement_standard": "EBU R128 / ITU-R BS.1770 family via FFmpeg loudnorm",
+    "mode_note": "Measurements depend on the loudness algorithm, filter, FFmpeg build, and analysis mode; this script measures only and never normalizes or mutates media.",
+    "name": "ffmpeg"
+  }
+}

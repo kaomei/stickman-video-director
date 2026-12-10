@@ -1,0 +1,107 @@
+{
+  "status": "technical_measurement_complete_listening_not_checked",
+  "voice_over": false,
+  "target": {
+    "integrated_lufs": -16,
+    "true_peak_max_dbtp": -2,
+    "purpose": "project heuristic, not a platform guarantee"
+  },
+  "premaster_measurement": {
+    "integrated_lufs": -27.18,
+    "true_peak_dbtp": -14.01,
+    "loudness_range_lu": 1.0,
+    "measured_with": "FFmpeg loudnorm analysis; measurement only",
+    "raw": {
+      "input_i": "-27.18",
+      "input_tp": "-14.01",
+      "input_lra": "1.00",
+      "input_thresh": "-37.58",
+      "output_i": "-16.14",
+      "output_tp": "-2.90",
+      "output_lra": "1.20",
+      "output_thresh": "-26.48",
+      "normalization_type": "dynamic",
+      "target_offset": "0.14"
+    }
+  },
+  "master_gain_db": 11.18,
+  "final_measurement": {
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -2.83,
+    "loudness_range_lu": 1.0,
+    "measured_with": "FFmpeg loudnorm analysis; measurement only",
+    "raw": {
+      "input_i": "-16.00",
+      "input_tp": "-2.83",
+      "input_lra": "1.00",
+      "input_thresh": "-26.40",
+      "output_i": "-16.14",
+      "output_tp": "-2.91",
+      "output_lra": "1.20",
+      "output_thresh": "-26.48",
+      "normalization_type": "dynamic",
+      "target_offset": "0.14"
+    }
+  },
+  "processing": "Music-only gentle peak levelling, then linear common gain; no final limiter or dynamic normalization",
+  "music_bus_dynamics": {
+    "stage": "music bus only, before stem export",
+    "ratio": 2.5,
+    "threshold_linear": 0.16,
+    "detector_window_seconds": 0.02,
+    "maximum_reduction_db": 2.7713178806301664,
+    "active_fraction": 0.0686412037037037
+  },
+  "stem_sum_max_absolute_error": 5.948822945356369e-08,
+  "stem_sum_error_rms_dbfs": -167.66454586863392,
+  "final_encoded_audio_listening": "not_checked",
+  "final_video_encoded_measurement": "not_checked; this report covers WAV only",
+  "sensory_claim": "No human or model listening is claimed by this script.",
+  "files": {
+    "ambience.wav": {
+      "sha256": "cd65d278ea7aed7091122c00395809d0c50fe8b4cc840766876e1cb0304fa84d",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -31.18427276611328
+    },
+    "effects.wav": {
+      "sha256": "558086cec3f3409243c3f3f162bc6d4313f927321f1493365cdd9ba5fa958c08",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -7.839133262634277
+    },
+    "mix-premaster.wav": {
+      "sha256": "553a2a3c46e2bea8b79d68e248f820aee2d702dbcedc6eca8f75d6a2170fd269",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -14.013906478881836
+    },
+    "mix.wav": {
+      "sha256": "7794c969b4efffb0f5e80bf6b0f208084f0ff68f57b554413afa5a6bb22b3920",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -2.83390736579895
+    },
+    "music.wav": {
+      "sha256": "4cddd017b5f58bf5a51a021029ac1aff0a2f1a881b3253d490627710804e3805",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -2.8879170417785645
+    }
+  }
+}

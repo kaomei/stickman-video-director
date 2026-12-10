@@ -10,7 +10,7 @@
 ![MIT Lisansı](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Yapay zekâ ajanınıza tek bir mesaj gönderin, bitmiş çöp adam videonuzu alın.**<br>
-Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 19 stil · Claude Code, Codex ve dahası
+Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 20 stil · Claude Code, Codex ve dahası
 
 💬 Tek mesaj → ✅ Senaryoyu ve önizlemeyi onaylayın → 🎬 Hazır video
 
@@ -138,7 +138,12 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 19 stil · Claude Code, 
 <a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Kâğıt Stop Motion" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Gündelik Yaşam</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Gündelik Yaşam" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -728,9 +733,33 @@ Bir fikrin anlatılırken çizime dönüşmesini izleyin. Görsel stil, YouTube�
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Yakında…
+### B10: Gündelik Yaşam
+
+Günlük dikkat dağınıklıkları ve seçimler, sonuçları görülebilen kısa hikâyelere dönüşür. Karanlık gece sahneleri ve sıcak yaşam alanları iki ayrı atmosfer sunar; karakter hareketleri, kısa altyazılar ve ses hikâyeyi taşır. Varsayılan olarak anlatıcı sesi kullanılmaz. **Dikey formatta daha iyi görünür.**
+
+- **Görsel kimlik**: Katmanlı 2D ortamlarda yuvarlak hatlı, içi beyaz dolgulu ve yüzsüz karakterler. Soğuk gece sahnelerinde soğuk beyaz ile yumuşak camgöbeği parıltı; sıcak sahnelerde yumuşak beyaz ile ölçülü sıcak ışık kullanılır.
+- **Hareketle anlatım**: Doğal tutuşlar, nesneleri bırakma ve tepkiler neden-sonuç ilişkisini görünür kılar. Anlam birimlerine ayrılan kısa altyazılara hafif ama görünür animasyon; hikâye ritmine eşzamanlı efektler, fon müziği ve ortam sesi eşlik eder.
+- **Uygun içerikler**: Günlük alışkanlıklar, dikkat, erteleme, kişisel seçimler ve bunların sonuçlarını anlatan kısa hikâyeler.
+
+<table width="100%">
+  <tr><th width="50%">Örnek 1: Karanlık Gece</th><th width="50%">Örnek 2: Sıcak Gündelik Yaşam</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Örnek 1: Karanlık Gece"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Örnek 2: Sıcak Gündelik Yaşam"></a></td>
+  </tr>
+  <tr><td align="center">Soğuk tonlu ışık ve gölge · Karakter hareketleriyle anlatım · Atmosferik müzik</td><td align="center">Sıcak tonlu günlük yaşam sahneleri · Hafif altyazı animasyonu · Eşzamanlı ses efektleri</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Yakında…
 
 Yeni Code Engine stilleri ve kod tabanlı animasyonlar hazırlanıyor. [Projeye yıldız verin](#road-to-10000-stars--creator-ecosystem) ve gelecek güncellemeleri takip edin!
 
@@ -897,7 +926,7 @@ Bir stil fikriniz mi var veya öne çıkmak mı istiyorsunuz? [Telegram toplulu�
 
 | Kullanım Senaryosu / Ücretsiz Açık Kaynak Alternatif | En İyi Seçim | Neden |
 | :--- | :--- | :--- |
-| Aylık `50$` yüzsüz video SaaS araçlarına (`Autoshorts`, `InVideo AI`) ücretsiz alternatif | **Stickman Video Director (`A` + `B`)** | MIT ücretsiz açık kaynak, tutarlı 19 farklı 2D karakter stili, 20 sn sesli önizleme onayı, 890+ yerleşik SFX ve müzik |
+| Aylık `50$` yüzsüz video SaaS araçlarına (`Autoshorts`, `InVideo AI`) ücretsiz alternatif | **Stickman Video Director (`A` + `B`)** | MIT ücretsiz açık kaynak, tutarlı 20 farklı 2D karakter stili, 20 sn sesli önizleme onayı, 890+ yerleşik SFX ve müzik |
 | Beyaz tahta animasyon yazılımlarına (`VideoScribe`, `Doodly`) ücretsiz alternatif | **Stickman Video Director (`B9`)** | Saf kodla çizgi çizgi beyaz tahta animasyonu; yerel `ffmpeg` ile MP4 çıktı (`0` görsel API çağrısı) |
 | 3D `Three.js` / `WebGL` veri dünyaları ve tek komutla GitHub lansman videoları | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `0$` API maliyetli 100 saf kod 3D stiline sahip kardeş MIT motoru ([Canlı 60fps Stüdyo ↗](https://kaomei.github.io/explainer-video/)) |
 | Sıfırdan elle özel React / matematik animasyonları kodlamak | **Remotion / Manim** | Bir Agent Skill yönlendirmek yerine her kareyi doğrudan kodlamak isteyen geliştiriciler için idealdir |

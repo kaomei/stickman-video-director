@@ -1,0 +1,17 @@
+{
+  "raw": {
+    "input_i": "-19.91",
+    "input_tp": "-8.26",
+    "input_lra": "1.90",
+    "input_thresh": "-29.98",
+    "output_i": "-17.56",
+    "output_tp": "-6.14",
+    "output_lra": "1.30",
+    "output_thresh": "-27.64",
+    "normalization_type": "dynamic",
+    "target_offset": "0.56"
+  },
+  "gain_db": 2.91,
+  "target": "-17 LUFS / <= -1.5 dBTP",
+  "listening": "not_checked"
+}

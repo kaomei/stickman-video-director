@@ -1,0 +1,146 @@
+{
+  "updated_at": "2026-11-15T07:24:51.167928+00:00",
+  "status": "authorized_maintenance_full_current_output_review_pending",
+  "original": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+  "original_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+  "revision": "skills/directing-stickman-videos/assets/b10/landscape-dark-v5/reference.mp4",
+  "revision_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+  "modification": "Visible charging free-end grip, phone-bottom insertion, and contact-linked click/green response; original style/composition/camera/ending/audio retained.",
+  "aspect_ratio": "16:9",
+  "charging_contact_source_interval_s": [
+    0.9,
+    2.38
+  ],
+  "charging_actual_approach_and_insertion_s": [
+    1.22,
+    1.6333333333333333
+  ],
+  "first_fully_connected_frame": 98,
+  "reencoded_interval_s": [
+    0,
+    4.166666666666667
+  ],
+  "reencoded_frames": 250,
+  "unchanged_decoded_suffix_frames": 710,
+  "unchanged_suffix_interval_s": [
+    4.166666666666667,
+    16.0
+  ],
+  "unchanged_suffix_packet_payloads": true,
+  "final_frames": 960,
+  "duration_s": 16.0,
+  "native_fps": 60,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "aac_payload_hash": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+  "aac_payload_identical": true,
+  "aac_packet_pts_and_padding_identical": true,
+  "decode_errors": "",
+  "all_video_pts_exact_60fps": true,
+  "targeted_encoded_visual_review": {
+    "status": "targeted_encoded_stills_checked",
+    "contact": {
+      "checked_encoded_frames": [
+        60,
+        87,
+        97,
+        98,
+        111,
+        138
+      ],
+      "observation": "Loose wall-end cable is visible before contact; free end is brought to the actual phone bottom; first fully connected 60fps frame is 98; click and green contact response follow contact; hands/cable return to retained pose. The encoded stills show no new extra limb or detached ownership defect at inspected moments.",
+      "contact_source_time_s": 1.62,
+      "first_fully_connected_frame": 98,
+      "first_fully_connected_time_s": 1.6333333333333333,
+      "limits": "Targeted decoded still-frame review only; this is not full normal-speed playback, final encoded listening or user approval."
+    },
+    "splice": {
+      "checked_frames": [
+        248,
+        249,
+        250,
+        251,
+        252
+      ],
+      "times_s": [
+        4.133333333333334,
+        4.15,
+        4.166666666666667,
+        4.183333333333334,
+        4.2
+      ],
+      "observation": "At the inspected native decoded frames the room, body/phone positions, camera, caption and HUD continue through the splice without a visible jump; battery increment remains part of the original progression. All frames 250–959 also have exact original decoded hashes."
+    },
+    "evidence": [
+      "historical-project/work/b10-fix-preview-20261115/dark/landscape-dark-v5-encoded-contact-board.jpg",
+      "historical-project/work/b10-fix-preview-20261115/dark/landscape-dark-v5-encoded-contact-detail.jpg",
+      "historical-project/work/b10-fix-preview-20261115/dark/landscape-dark-v5-encoded-splice-board.jpg"
+    ]
+  },
+  "full_normal_speed_playback": "not_checked",
+  "final_encoded_listening": "not_checked",
+  "user_approval": "not_claimed_for_new_output",
+  "current_source_validation": {
+    "path": "source/validation.json",
+    "sha256": "6073b49c81f96d07774f97a2a43114b88306acf9a533ea3a0b9f627bd3a90993"
+  },
+  "source_files_modified_or_added": {
+    "README.md": {
+      "before": "8a5dff70f195f5d0168e74bd08a118ec77ffe2c2568463e9bfa9c3e029ef6d99",
+      "after": "bfb93f0e1d532bb05b765a3e4d2d2c9273e29c98c83401cd85a2db40b714dc63",
+      "change": "modified"
+    },
+    "timeline.json": {
+      "before": "29b4ca21aea8d857534f9fe94918428ee58197974f6c2a15acfd672c13289a96",
+      "after": "866eafa841230eba7090a244c056c9dec915f63b39d3dbd51e838f26f4c35b38",
+      "change": "modified"
+    },
+    "validation.json": {
+      "before": null,
+      "after": "6073b49c81f96d07774f97a2a43114b88306acf9a533ea3a0b9f627bd3a90993",
+      "change": "added"
+    },
+    "README-historical-v4.md": {
+      "before": null,
+      "after": "8a5dff70f195f5d0168e74bd08a118ec77ffe2c2568463e9bfa9c3e029ef6d99",
+      "change": "added"
+    },
+    "build_landscape.py": {
+      "before": "561a6a7797eed1ad4f6f81afe5476a081be8a8c94679af68bf0e068bfd3a3e40",
+      "after": "c1d2d2d258b9a6d73bcfb80a11151d074aec073aaf25297e5c2bf22c5b36e2e5",
+      "change": "modified"
+    },
+    "animation/story.py": {
+      "before": "8321ab7ea59a850dcd57991caecee8dc11ed67073a5c4bf7df1b3452913b1eff",
+      "after": "6ca6c9af3953cdcff934e7c795a301645b6e4151a67b90a49ef2825858319681",
+      "change": "modified"
+    },
+    "animation/timeline.json": {
+      "before": "cff66103ea86480e6790b7cdc3346c8b605a928a0e72a3351c5e0729a66503b2",
+      "after": "fe2c9c49b80eac34481489f57b841210b57df893f4820749b3c7a952a3ff6b19",
+      "change": "modified"
+    },
+    "animation/render_landscape.py": {
+      "before": "c49a0623a0f815e42b1981700f0adae662d5c6c5afb03c1728c8785f887786ba",
+      "after": "af0e5b85ac29e3a38cc87d39c189bbbfae80f5db75f4a4d45f09ac2647845f4d",
+      "change": "modified"
+    },
+    "animation/landscape.py": {
+      "before": "a167626f35719a10434be6583c387f3eacd1ce6a3af10071ea34d8361cf47cce",
+      "after": "b4e505997ee461670c98e08169f40f64a337fb12dd3f42234bc97d6400aa4741",
+      "change": "modified"
+    }
+  },
+  "source_files_removed": [],
+  "source_manifest_evidence": "historical-project/work/b10-fix-preview-20261115/dark/source-after-manifest.json",
+  "technical_evidence": "historical-project/work/b10-fix-preview-20261115/dark/encoded-verification.json",
+  "generation_calls": 0,
+  "uploaded_revision": false,
+  "published": false,
+  "original_AAC_remixed": false,
+  "authorization": "authorized_local_maintenance_no_new_creative_confirmation_required",
+  "prior_output_approval": "not_inherited_as_exact_approval_for_V5",
+  "evidence_status_corrected_at": "2026-11-15T07:24:51.167928+00:00"
+}

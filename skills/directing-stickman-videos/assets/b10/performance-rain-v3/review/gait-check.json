@@ -1,0 +1,83 @@
+{
+  "scope": "Specific geometric defect checks only; no sensory acceptance",
+  "sample_rate_hz": 120,
+  "max_bone_length_error_px": 1.4210854715202004e-13,
+  "stance": [
+    {
+      "foot": "farfoot",
+      "window": [
+        5.8,
+        6.63
+      ],
+      "world_ankle_range_px": 0.0,
+      "knee_flexion_degrees": [
+        11.572268355165168,
+        18.373453115408
+      ]
+    },
+    {
+      "foot": "foot",
+      "window": [
+        6.74,
+        7.5
+      ],
+      "world_ankle_range_px": 0.0,
+      "knee_flexion_degrees": [
+        18.200568473746664,
+        23.9696987968828
+      ]
+    },
+    {
+      "foot": "farfoot",
+      "window": [
+        7.6,
+        8.3
+      ],
+      "world_ankle_range_px": 0.0,
+      "knee_flexion_degrees": [
+        18.198606100596546,
+        22.54262049679932
+      ]
+    },
+    {
+      "foot": "foot",
+      "window": [
+        8.44,
+        9.6
+      ],
+      "world_ankle_range_px": 0.0,
+      "knee_flexion_degrees": [
+        12.784992179022725,
+        23.17744383095361
+      ]
+    },
+    {
+      "foot": "farfoot",
+      "window": [
+        9.24,
+        10
+      ],
+      "world_ankle_range_px": 0.0,
+      "knee_flexion_degrees": [
+        21.941055988975492,
+        25.42901495430431
+      ]
+    }
+  ],
+  "root_speed_at_contacts_and_swing_midpoints_px_per_s": [
+    49.999033267909,
+    49.99999999981242,
+    49.999999999954525,
+    49.999999999954525,
+    49.999999999954525,
+    49.99999999967031,
+    49.99739583354312
+  ],
+  "final_knee_angles_degrees": {
+    "foot": 12.784992179022725,
+    "farfoot": 25.42901495430431
+  },
+  "verdict": "limited_geometry_pass",
+  "normal_speed_perceptual_review": "not_checked",
+  "user_acceptance": "pending"
+}

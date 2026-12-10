@@ -1,0 +1,23 @@
+{
+  "voice_over": false,
+  "sample_rate": 48000,
+  "samples": 768000,
+  "duration_seconds": 16,
+  "channels": 2,
+  "music_bpm": 137.14285714285714,
+  "stems": "Pre-master; equal start and length, sum to mix-unmastered.wav; final master normalized separately",
+  "normalization": {
+    "input_i": "-26.38",
+    "input_tp": "-13.64",
+    "input_lra": "8.40",
+    "input_thresh": "-37.74",
+    "output_i": "-16.00",
+    "output_tp": "-3.28",
+    "output_lra": "5.20",
+    "output_thresh": "-27.17",
+    "normalization_type": "dynamic",
+    "target_offset": "0.00"
+  },
+  "sources": "Original procedural instruments reused from project V14/V15; new scene-fitted arrangement and Foley; no external samples",
+  "monitoring": "Numerical QA only; acoustic playback checks unavailable"
+}

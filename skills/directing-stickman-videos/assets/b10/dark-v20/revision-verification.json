@@ -1,0 +1,143 @@
+{
+  "updated_at": "2026-11-15T07:24:51.167928+00:00",
+  "status": "local_revision_visual_scope_approved_full_review_pending",
+  "original": "skills/directing-stickman-videos/assets/b10/dark-v19/reference.mp4",
+  "original_sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+  "revision": "skills/directing-stickman-videos/assets/b10/dark-v20/reference.mp4",
+  "revision_sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610",
+  "modification": "Visible charging free-end grip, phone-bottom insertion, and contact-linked click/green response; original style/composition/camera/ending/audio retained.",
+  "aspect_ratio": "9:16",
+  "charging_contact_source_interval_s": [
+    0.9,
+    2.38
+  ],
+  "charging_actual_approach_and_insertion_s": [
+    1.22,
+    1.6333333333333333
+  ],
+  "first_fully_connected_frame": 98,
+  "reencoded_interval_s": [
+    0,
+    4.166666666666667
+  ],
+  "reencoded_frames": 250,
+  "unchanged_decoded_suffix_frames": 710,
+  "unchanged_suffix_interval_s": [
+    4.166666666666667,
+    16.0
+  ],
+  "unchanged_suffix_packet_payloads": true,
+  "final_frames": 960,
+  "duration_s": 16.0,
+  "native_fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "aac_payload_hash": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+  "aac_payload_identical": true,
+  "aac_packet_pts_and_padding_identical": true,
+  "decode_errors": "",
+  "all_video_pts_exact_60fps": true,
+  "targeted_encoded_visual_review": {
+    "status": "targeted_encoded_stills_checked",
+    "contact": {
+      "checked_encoded_frames": [
+        60,
+        87,
+        97,
+        98,
+        111,
+        138
+      ],
+      "observation": "Loose wall-end cable is visible before contact; free end is brought to the actual phone bottom; first fully connected 60fps frame is 98; click and green contact response follow contact; hands/cable return to retained pose. The encoded stills show no new extra limb or detached ownership defect at inspected moments.",
+      "contact_source_time_s": 1.62,
+      "first_fully_connected_frame": 98,
+      "first_fully_connected_time_s": 1.6333333333333333,
+      "limits": "Targeted decoded still-frame review only; this is not full normal-speed playback, final encoded listening or user approval."
+    },
+    "splice": {
+      "checked_frames": [
+        248,
+        249,
+        250,
+        251,
+        252
+      ],
+      "times_s": [
+        4.133333333333334,
+        4.15,
+        4.166666666666667,
+        4.183333333333334,
+        4.2
+      ],
+      "observation": "At the inspected native decoded frames the room, body/phone positions, camera, caption and HUD continue through the splice without a visible jump; battery increment remains part of the original progression. All frames 250–959 also have exact original decoded hashes."
+    },
+    "evidence": [
+      "historical-project/work/b10-fix-preview-20261115/dark/dark-v20-encoded-contact-board.jpg",
+      "historical-project/work/b10-fix-preview-20261115/dark/dark-v20-encoded-contact-detail.jpg",
+      "historical-project/work/b10-fix-preview-20261115/dark/dark-v20-encoded-splice-board.jpg"
+    ]
+  },
+  "full_normal_speed_playback": "not_checked",
+  "final_encoded_listening": "not_checked",
+  "user_approval": "approved_visual_scope_only",
+  "current_source_validation": {
+    "path": "source/validation.json",
+    "sha256": "892d418af8d2d9ff3c34d87be2e8d61946c411995681462e5451470a9ad650b7"
+  },
+  "source_files_modified_or_added": {
+    "README-historical-v19.md": {
+      "before": null,
+      "after": "1dd7daaa0e75e9e1a34d5c208bd275c2003de9692f5d00c9e0bd3e0cba4d4de1",
+      "change": "added"
+    },
+    "README.md": {
+      "before": "1dd7daaa0e75e9e1a34d5c208bd275c2003de9692f5d00c9e0bd3e0cba4d4de1",
+      "after": "9e59c5613851d12d6ca0de540673ef9c6e74dfa5c9ced5b45946118c7f9b560e",
+      "change": "modified"
+    },
+    "validation-historical-v19.json": {
+      "before": null,
+      "after": "f74d4a00dd0e057b715529e5f5f3bfc6d89b3a3a63c96537e212c54ecfa24654",
+      "change": "added"
+    },
+    "validation.json": {
+      "before": "f74d4a00dd0e057b715529e5f5f3bfc6d89b3a3a63c96537e212c54ecfa24654",
+      "after": "892d418af8d2d9ff3c34d87be2e8d61946c411995681462e5451470a9ad650b7",
+      "change": "modified"
+    },
+    "build_video.py": {
+      "before": "a7cf12a291bca23507aa53cf45b44314c76dfc9c6c6449822e3d627ad03da02a",
+      "after": "94317eafa6445bc28982a5c20cfe67ac6c63bd46460685cdc5babacb2ef41ca9",
+      "change": "modified"
+    },
+    "animation/story.py": {
+      "before": "8321ab7ea59a850dcd57991caecee8dc11ed67073a5c4bf7df1b3452913b1eff",
+      "after": "6ca6c9af3953cdcff934e7c795a301645b6e4151a67b90a49ef2825858319681",
+      "change": "modified"
+    },
+    "animation/render.py": {
+      "before": "44afc299342363882292b213ae4a04974fc701749bf9fb04ddc0b07379b654b6",
+      "after": "bc004d1242690e1dcaa0098a508580b64404beb554924ab2389d9a27d54dcfce",
+      "change": "modified"
+    },
+    "animation/timeline.json": {
+      "before": "a181ed9927ea12f53fabae4897c60c045dbcbac6c42d70f7c7e0d67c2905b96d",
+      "after": "75470bd6e68d2eeb4071879a0429356809a93c1d8061dca0848aa26fad1a61c0",
+      "change": "modified"
+    }
+  },
+  "source_files_removed": [],
+  "source_manifest_evidence": "historical-project/work/b10-fix-preview-20261115/dark/source-after-manifest.json",
+  "technical_evidence": "historical-project/work/b10-fix-preview-20261115/dark/encoded-verification.json",
+  "generation_calls": 0,
+  "uploaded_revision": false,
+  "published": false,
+  "original_AAC_remixed": false,
+  "evidence_status_corrected_at": "2026-11-15T07:24:51.167928+00:00",
+  "user_visual_confirmation": {
+    "file": "skills/directing-stickman-videos/assets/b10/review-fixes-20261115/user-visual-confirmations.json",
+    "sha256": "1116d51b29b033e9635bb22f83ba79f5ee38b78cd14f07b166ff2ee63be6961c"
+  }
+}

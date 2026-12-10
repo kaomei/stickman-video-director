@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Kirim satu pesan ke agen AI Anda, dapatkan video stickman yang sudah jadi.**<br>
-Naskah, voiceover, subtitle & suara · 19 gaya teruji · Untuk Claude Code, Codex & lainnya
+Naskah, voiceover, subtitle & suara · 20 gaya teruji · Untuk Claude Code, Codex & lainnya
 
 💬 Satu pesan → ✅ Setujui naskah & pratinjau → 🎬 Video jadi
 
@@ -138,7 +138,12 @@ Naskah, voiceover, subtitle & suara · 19 gaya teruji · Untuk Claude Code, Code
 <a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Stop Motion Kertas" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>Keseharian</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Keseharian" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -728,9 +733,33 @@ Lihat sebuah gagasan terbentuk sambil dijelaskan. Gaya visualnya terinspirasi da
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: Segera hadir…
+### B10: Keseharian
+
+Gangguan dan pilihan sehari-hari menjadi cerita pendek dengan konsekuensi yang terlihat. Adegan malam bernuansa gelap dan ruang kehidupan bernuansa hangat menghadirkan dua suasana; gerakan tokoh, teks singkat, dan suara membawa alur cerita. Tanpa narasi secara default. **Hasilnya lebih baik dalam format vertikal.**
+
+- **Ciri visual**: Tokoh putih solid, membulat, dan tanpa wajah dalam lingkungan 2D berlapis. Adegan malam dingin memakai tokoh putih dingin dengan cahaya sian lembut; adegan hangat memakai putih lembut dan cahaya hangat yang tidak berlebihan.
+- **Gerak cerita**: Genggaman, peletakan benda, dan reaksi alami memperjelas sebab-akibat. Teks singkat dipisah berdasarkan makna dengan animasi halus yang terlihat, didukung SFX sinkron, musik latar, dan suara lingkungan.
+- **Cocok untuk**: Kebiasaan sehari-hari, perhatian, penundaan, pilihan pribadi, dan konsekuensinya.
+
+<table width="100%">
+  <tr><th width="50%">Contoh 1: Malam Gelap</th><th width="50%">Contoh 2: Kehidupan Hangat</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Contoh 1: Malam Gelap"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Contoh 2: Kehidupan Hangat"></a></td>
+  </tr>
+  <tr><td align="center">Pencahayaan bernuansa dingin · Cerita melalui gerak tokoh · Musik atmosferis</td><td align="center">Latar keseharian bernuansa hangat · Animasi teks halus · Efek suara sinkron</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: Segera hadir…
 
 Gaya Code Engine dan animasi berbasis kode yang baru sedang disiapkan. [Beri Star pada proyek ini](#road-to-10000-stars--creator-ecosystem) untuk mengikuti pembaruan selanjutnya!
 
@@ -897,7 +926,7 @@ Punya ide gaya atau ingin ditampilkan? Bergabunglah dengan [komunitas Telegram k
 
 | Skenario / Alternatif Open-Source Gratis | Pilihan Terbaik | Mengapa |
 | :--- | :--- | :--- |
-| Alternatif gratis untuk SaaS video tanpa wajah `$50/bulan` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Gratis berlisensi MIT, 19 gaya karakter 2D konsisten, pratinjau bersuara 20 detik, 890+ SFX & musik bawaan |
+| Alternatif gratis untuk SaaS video tanpa wajah `$50/bulan` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | Gratis berlisensi MIT, 20 gaya karakter 2D konsisten, pratinjau bersuara 20 detik, 890+ SFX & musik bawaan |
 | Alternatif open-source untuk software whiteboard (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animasi papan tulis goresan demi goresan murni kode yang dirender secara lokal lewat `ffmpeg` (`0` panggilan API gambar) |
 | Dunia 3D `Three.js` / `WebGL`, visualisasi data & video rilis repo GitHub | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Mesin saudara MIT dengan 100 gaya 3D murni kode seharga `$0` API ([Studio 60fps Langsung ↗](https://kaomei.github.io/explainer-video/)) |
 | Menulis animasi React / matematika manual dari nol | **Remotion / Manim** | Cocok bagi engineer yang ingin menulis seluruh kode komponen sendiri daripada memandu Agent Skill |

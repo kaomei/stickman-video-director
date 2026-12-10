@@ -1,0 +1,52 @@
+{
+  "input": "B10-\u5148\u79cd\u4e0b\u518d\u7b49\u5f85-\u7ad6\u5c4f\u9884\u89c8.mp4",
+  "measurements": {
+    "integrated_lufs": -16.02,
+    "loudness_range_lu": 1.1,
+    "threshold_lufs": -26.42,
+    "true_peak_dbtp": -2.84
+  },
+  "raw": {
+    "ffmpeg_reported_target_offset": "0.17",
+    "input_i": "-16.02",
+    "input_lra": "1.10",
+    "input_thresh": "-26.42",
+    "input_tp": "-2.84",
+    "normalization_type": "dynamic"
+  },
+  "status": "pass",
+  "targets": {
+    "checks": [
+      {
+        "actual": -16.02,
+        "comparison": "absolute difference within tolerance",
+        "delta": -0.019999999999999574,
+        "field": "measurements.integrated_lufs",
+        "passed": true,
+        "target": -16.0,
+        "tolerance": 1.0
+      },
+      {
+        "actual": -2.84,
+        "allowed_max": -2.0,
+        "comparison": "actual true peak must not exceed target plus tolerance",
+        "delta_to_ceiling": -0.8399999999999999,
+        "field": "measurements.true_peak_dbtp",
+        "passed": true,
+        "target_max": -2.0,
+        "tolerance": 0.0
+      }
+    ],
+    "status": "pass"
+  },
+  "tool": {
+    "algorithm": "ffmpeg loudnorm single-pass analysis",
+    "analysis_mode": "single_pass_measurement",
+    "dual_mono": false,
+    "ffmpeg_reported_offset_lu": 0.17,
+    "filter": "loudnorm",
+    "measurement_standard": "EBU R128 / ITU-R BS.1770 family via FFmpeg loudnorm",
+    "mode_note": "Measurements depend on the loudness algorithm, filter, FFmpeg build, and analysis mode; this script measures only and never normalizes or mutates media.",
+    "name": "ffmpeg"
+  }
+}

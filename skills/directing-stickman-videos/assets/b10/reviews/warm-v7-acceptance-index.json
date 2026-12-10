@@ -1,0 +1,16 @@
+{
+  "schema": "b-style-acceptance-index/1",
+  "style": "B10",
+  "ratio": "9:16",
+  "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+  "verdict": "pass",
+  "reports": [
+    {
+      "kind": "scene-storytelling",
+      "review": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/warm-v7.json",
+        "sha256": "e8d7cf5154793d25963fd5eb69137b27202517aada3c4e84974396925af3504b"
+      }
+    }
+  ]
+}

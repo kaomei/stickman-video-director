@@ -1,0 +1,56 @@
+{
+  "scope": "V3 narrow-change regression and exact reused-audio evidence",
+  "unaffected_source_picture_samples": [
+    {
+      "time_s": 0,
+      "source_RGB_sha256": "61ffe0bd2025db839812bb0fd4ff3ecce33c515b42eb9dd45097d2d2156921ad",
+      "identical": true
+    },
+    {
+      "time_s": 2.93,
+      "source_RGB_sha256": "5bd6a726afcccbe486b65216e59c6e3525ab30c5017e825ae7a9b818656f4f9b",
+      "identical": true
+    },
+    {
+      "time_s": 4.8,
+      "source_RGB_sha256": "60413244d1b39ace3835da7d53547b8ade141dee96cf9b80d3697129b71c0ef5",
+      "identical": true
+    },
+    {
+      "time_s": 7.65,
+      "source_RGB_sha256": "390d25accfb5a79bcfa1295f3250dfbecf9e4daa10b4811e9a3dc329d65fe436",
+      "identical": true
+    },
+    {
+      "time_s": 10.48,
+      "source_RGB_sha256": "b0efb9312bcc0ad916aaad9d446ba18662e88ae0bb80107179cd4fb6fbeb1e5d",
+      "identical": true
+    },
+    {
+      "time_s": 13.7,
+      "source_RGB_sha256": "d52111a8a078add9fd0443a82888bb581601f5f7fe2a2754f033a27a14cfdb07",
+      "identical": true
+    },
+    {
+      "time_s": 14.65,
+      "source_RGB_sha256": "19f466ed65b89edbe32f95a8a090cf789f0a99f84333a19e63cd7d5b7f9c0aad",
+      "identical": true
+    },
+    {
+      "time_s": 17.6,
+      "source_RGB_sha256": "355e0731932ccbd630277c5385df042306315bcdce34cc31227152d2db58a243",
+      "identical": true
+    }
+  ],
+  "audio": {
+    "AAC_packet_payload": {
+      "sha256": "62e2eac729a5bf4772bd6a46c2f27c2a30c978601f8b3c38840c69fe5978d4bd",
+      "same_as_V2": true
+    },
+    "decoded_PCM": {
+      "sha256": "f8bb15849e0ad59c46de710f96834f5f98fce8d70005d75158632ea03c4b251c",
+      "same_as_V2": true
+    }
+  },
+  "original_V2_video_sha256": "8c78a3d83590883939973503a9689150f69fc0748d70dc63eefc400a4e458641"
+}

@@ -1,0 +1,57 @@
+{
+  "component": "captions",
+  "style": "B10",
+  "ratio": "9:16",
+  "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+  "items": [
+    {
+      "id": "caption-1",
+      "start": 0,
+      "end": 2.0,
+      "text": "Just one more.",
+      "purpose": "On-screen narrative: Just one more."
+    },
+    {
+      "id": "caption-2",
+      "start": 2.0,
+      "end": 3.8,
+      "text": "Dinner won't wait.",
+      "purpose": "On-screen narrative: Dinner won't wait."
+    },
+    {
+      "id": "caption-3",
+      "start": 3.8,
+      "end": 5.55,
+      "text": "And one more.",
+      "purpose": "On-screen narrative: And one more."
+    },
+    {
+      "id": "caption-4",
+      "start": 5.55,
+      "end": 8.0,
+      "text": "And another.",
+      "purpose": "On-screen narrative: And another."
+    },
+    {
+      "id": "caption-5",
+      "start": 8.0,
+      "end": 9.8,
+      "text": "Now dinner is cold.",
+      "purpose": "On-screen narrative: Now dinner is cold."
+    },
+    {
+      "id": "caption-6",
+      "start": 9.8,
+      "end": 12.8,
+      "text": "The next one\ncan wait.",
+      "purpose": "On-screen narrative: The next one can wait."
+    },
+    {
+      "id": "caption-7",
+      "start": 12.8,
+      "end": 16,
+      "text": "The feed can wait.\nYour life can't.",
+      "purpose": "On-screen narrative: The feed can wait. Your life can't."
+    }
+  ]
+}

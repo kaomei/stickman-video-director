@@ -1,0 +1,132 @@
+{
+  "id": 597937,
+  "res": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"version\":\"v1\",\"mode\":\"standalone\",\"target\":\"audio\",\"source\":{\"reference\":\"material:597937\",\"type\":\"video\",\"mimeType\":\"video/mp4\"},\"analysis\":{\"summary\":\"一段关于沉迷手机导致饭菜变凉的简笔动画短片配音，伴有轻柔的钟表滴答声、滑动屏幕的音效、手机熄屏声以及柔和的反思风格背景音乐。\",\"durationSeconds\":16,\"aspectRatio\":\"9:16\",\"composition\":\"居中偏左的火柴人坐在餐桌旁看手机，餐桌位于画面中央偏右，上方有吊灯，背景为窗户与挂钟。\",\"facePresence\":\"absent\",\"timeline\":[{\"start\":0,\"end\":9,\"visual\":\"火柴人坐在餐桌前一直滑动浏览手机，桌上的热汤逐渐失去蒸汽，时间从19:00流逝至19:45，温度从72℃降至21℃。\",\"action\":\"持续快速滑动手机屏幕。\",\"camera\":\"固定全景镜头，后期微弱缩放推进。\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"稳定的时钟秒针滴答声（走字声），伴随几声轻微的界面滑动提示音与柔和缓慢的钢琴/合成器铺底音乐。\"},{\"start\":9,\"end\":10,\"visual\":\"火柴人放下手机，手机屏幕熄灭。\",\"action\":\"放下手机并平放在桌面上。\",\"camera\":\"保持平视全景镜头。\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"清脆的手机锁屏声（扣下/熄屏音）以及物品轻放桌面的碰撞声。\"},{\"start\":10,\"end\":16,\"visual\":\"火柴人双手放在桌上，面对变凉的食物准备进餐，窗外夜色渐深，显示提示标语。\",\"action\":\"火柴人安静坐着端详食物。\",\"camera\":\"微弱推进。\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"舒缓、充满沉思与温暖感的钢琴配乐渐渐淡出。\"}],\"onScreenText\":[{\"start\":0,\"end\":1.5,\"text\":\"Just one more.\",\"position\":\"画面顶部\"},{\"start\":1.5,\"end\":3.5,\"text\":\"Dinner won't wait.\",\"position\":\"画面顶部\"},{\"start\":3.5,\"end\":5.5,\"text\":\"And one more.\",\"position\":\"画面顶部\"},{\"start\":5.5,\"end\":7.5,\"text\":\"And another.\",\"position\":\"画面顶部\"},{\"start\":7.5,\"end\":9.5,\"text\":\"Now dinner is cold.\",\"position\":\"画面顶部\"},{\"start\":9.5,\"end\":12.5,\"text\":\"The next one can wait.\",\"position\":\"画面顶部\"},{\"start\":12.5,\"end\":16,\"text\":\"The feed can wait. Your life can't.\",\"position\":\"画面顶部\"}],\"style\":{\"description\":\"极简2D插画风格，暖色调室内光线，温馨中略带时光流逝的警示氛围。\",\"palette\":[\"#E8D5B5\",\"#3B2E24\",\"#1B2838\",\"#F3A83B\"]},\"subjects\":[{\"id\":\"subject_1\",\"type\":\"火柴人角色\",\"description\":\"白色火柴人，手持发光的智能手机坐在木椅上。\"}],\"audio\":{\"speakers\":[],\"dialogue\":\"\",\"music\":\"轻柔而带有一丝忧伤和反思情绪的独奏钢琴旋律，伴随温暖的环境氛围垫音。\",\"effects\":\"清晰有节奏的挂钟滴答声、手机触屏滑动的微小嗖嗖声、手机锁屏清脆的点击声。\"}},\"prompt\":\"一段约16秒的安静沉思风格音频。背景为稳定的时钟秒针滴答声（走字音），伴随着轻柔缓慢的独奏钢琴抒情旋律。前半段包含数次轻微的手机触屏滑动声，中段（约第9秒）出现一声清脆明了的手机熄屏/锁屏音效及手机轻放在木质桌面上的轻响，随后滴答声渐弱，钢琴旋律温暖舒缓地收尾淡出。\",\"slots\":[],\"warnings\":[\"目标格式为音频，已根据原视频音画推断并生成独立的纯音频生成提示词。\",\"Exact video duration is unknown; durationSeconds is an analysis estimate.\"]}"
+      }
+    ],
+    "structuredContent": {
+      "version": "v1",
+      "mode": "standalone",
+      "target": "audio",
+      "source": {
+        "reference": "material:597937",
+        "type": "video",
+        "mimeType": "video/mp4"
+      },
+      "analysis": {
+        "summary": "一段关于沉迷手机导致饭菜变凉的简笔动画短片配音，伴有轻柔的钟表滴答声、滑动屏幕的音效、手机熄屏声以及柔和的反思风格背景音乐。",
+        "durationSeconds": 16,
+        "aspectRatio": "9:16",
+        "composition": "居中偏左的火柴人坐在餐桌旁看手机，餐桌位于画面中央偏右，上方有吊灯，背景为窗户与挂钟。",
+        "facePresence": "absent",
+        "timeline": [
+          {
+            "start": 0,
+            "end": 9,
+            "visual": "火柴人坐在餐桌前一直滑动浏览手机，桌上的热汤逐渐失去蒸汽，时间从19:00流逝至19:45，温度从72℃降至21℃。",
+            "action": "持续快速滑动手机屏幕。",
+            "camera": "固定全景镜头，后期微弱缩放推进。",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "稳定的时钟秒针滴答声（走字声），伴随几声轻微的界面滑动提示音与柔和缓慢的钢琴/合成器铺底音乐。"
+          },
+          {
+            "start": 9,
+            "end": 10,
+            "visual": "火柴人放下手机，手机屏幕熄灭。",
+            "action": "放下手机并平放在桌面上。",
+            "camera": "保持平视全景镜头。",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "清脆的手机锁屏声（扣下/熄屏音）以及物品轻放桌面的碰撞声。"
+          },
+          {
+            "start": 10,
+            "end": 16,
+            "visual": "火柴人双手放在桌上，面对变凉的食物准备进餐，窗外夜色渐深，显示提示标语。",
+            "action": "火柴人安静坐着端详食物。",
+            "camera": "微弱推进。",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "舒缓、充满沉思与温暖感的钢琴配乐渐渐淡出。"
+          }
+        ],
+        "onScreenText": [
+          {
+            "start": 0,
+            "end": 1.5,
+            "text": "Just one more.",
+            "position": "画面顶部"
+          },
+          {
+            "start": 1.5,
+            "end": 3.5,
+            "text": "Dinner won't wait.",
+            "position": "画面顶部"
+          },
+          {
+            "start": 3.5,
+            "end": 5.5,
+            "text": "And one more.",
+            "position": "画面顶部"
+          },
+          {
+            "start": 5.5,
+            "end": 7.5,
+            "text": "And another.",
+            "position": "画面顶部"
+          },
+          {
+            "start": 7.5,
+            "end": 9.5,
+            "text": "Now dinner is cold.",
+            "position": "画面顶部"
+          },
+          {
+            "start": 9.5,
+            "end": 12.5,
+            "text": "The next one can wait.",
+            "position": "画面顶部"
+          },
+          {
+            "start": 12.5,
+            "end": 16,
+            "text": "The feed can wait. Your life can't.",
+            "position": "画面顶部"
+          }
+        ],
+        "style": {
+          "description": "极简2D插画风格，暖色调室内光线，温馨中略带时光流逝的警示氛围。",
+          "palette": [
+            "#E8D5B5",
+            "#3B2E24",
+            "#1B2838",
+            "#F3A83B"
+          ]
+        },
+        "subjects": [
+          {
+            "id": "subject_1",
+            "type": "火柴人角色",
+            "description": "白色火柴人，手持发光的智能手机坐在木椅上。"
+          }
+        ],
+        "audio": {
+          "speakers": [],
+          "dialogue": "",
+          "music": "轻柔而带有一丝忧伤和反思情绪的独奏钢琴旋律，伴随温暖的环境氛围垫音。",
+          "effects": "清晰有节奏的挂钟滴答声、手机触屏滑动的微小嗖嗖声、手机锁屏清脆的点击声。"
+        }
+      },
+      "prompt": "一段约16秒的安静沉思风格音频。背景为稳定的时钟秒针滴答声（走字音），伴随着轻柔缓慢的独奏钢琴抒情旋律。前半段包含数次轻微的手机触屏滑动声，中段（约第9秒）出现一声清脆明了的手机熄屏/锁屏音效及手机轻放在木质桌面上的轻响，随后滴答声渐弱，钢琴旋律温暖舒缓地收尾淡出。",
+      "slots": [],
+      "warnings": [
+        "目标格式为音频，已根据原视频音画推断并生成独立的纯音频生成提示词。",
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ]
+    }
+  }
+}

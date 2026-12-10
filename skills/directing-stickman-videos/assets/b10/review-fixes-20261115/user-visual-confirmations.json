@@ -1,0 +1,26 @@
+{
+  "schema": "b10-user-visual-confirmations/1",
+  "recorded_at": "2026-11-15T07:36:19.160772+00:00",
+  "quote": "ok",
+  "interpretation_basis": "The immediately preceding explanation explicitly offered to record these two visual confirmations while continuing to withhold publication. The user replied ok.",
+  "outputs": [
+    {
+      "id": "dark-v20",
+      "output_sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610",
+      "status": "approved",
+      "scope": "Visual confirmation of the revised hand-held plug approach/insertion and retained two-line closing caption readability only."
+    },
+    {
+      "id": "landscape-warm-v1",
+      "output_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+      "status": "approved",
+      "scope": "Visual confirmation of character focus, native landscape composition, motion/camera rhythm, and scrolling-phone-to-cold-meal storytelling; retained as the warm landscape sample."
+    }
+  ],
+  "full_normal_speed_independent_review": "not_certified",
+  "final_encoded_listening": "not_certified",
+  "full_native_six_gate_review": "not_certified",
+  "common_completeness": "not_certified",
+  "publication_authorized": false,
+  "other_outputs_approved": false
+}

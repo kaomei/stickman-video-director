@@ -1,0 +1,478 @@
+{
+  "updated_at": "2026-11-15T04:55:02.663573+00:00",
+  "objective": "对B10深色竖横两片及本地字幕修版做只读实际音轨/接触与来电帧时间证据核对。",
+  "constraints": [
+    "local-only",
+    "no generation",
+    "no changes to candidate/package/original media",
+    "no full1x sensory listening approval from measurements"
+  ],
+  "stage": "objective_audio_visual_timing_audit_complete; final sensory listening pending",
+  "verdict": "未确证需要修改混音的声画错位、关键FX缺失或编码新增突刺；保留待感官听审，不能宣称整片视听验收通过。",
+  "files": {
+    "dark-v18": {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/reference.mp4",
+      "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "samples_per_channel": 768000,
+      "duration_s": 16.0,
+      "aac_payload_hash": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+      "decoded_pcm_f32le_sha256": "00d7ba512d871179b5f14ef28f8c8b92fc1071d8fb20d5a870bfb79ce22d96f0",
+      "peak_dbfs": -4.594307371621053,
+      "full_scale_samples": 0
+    },
+    "landscape-dark-v4": {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+      "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+      "samples_per_channel": 768000,
+      "duration_s": 16.0,
+      "aac_payload_hash": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+      "decoded_pcm_f32le_sha256": "00d7ba512d871179b5f14ef28f8c8b92fc1071d8fb20d5a870bfb79ce22d96f0",
+      "peak_dbfs": -4.594307371621053,
+      "full_scale_samples": 0
+    },
+    "portrait-caption-revision": {
+      "path": "historical-project/outputs/B10最终审片-20261115/深色竖屏-两行字幕修订/深色竖屏-两行字幕修订.mp4",
+      "sha256": "8ab711ea5a8200c6b6012d74d01100e8ed4eeec54fdbc6fcd3ec32a0c06211b4",
+      "samples_per_channel": 768000,
+      "duration_s": 16.0,
+      "aac_payload_hash": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+      "decoded_pcm_f32le_sha256": "00d7ba512d871179b5f14ef28f8c8b92fc1071d8fb20d5a870bfb79ce22d96f0",
+      "peak_dbfs": -4.594307371621053,
+      "full_scale_samples": 0
+    }
+  },
+  "source_chain_checks": {
+    "final_mixes_identical_between_three": true,
+    "decoded_aac_vs_v16_master_zero_lag_correlation": 0.9999145113438316,
+    "decoded_aac_vs_v16_master_alignment": {
+      "best_lag_samples": 0,
+      "best_lag_ms": 0.0,
+      "max_scan_lag_ms": 50.0
+    },
+    "decoded_aac_vs_v16_master_error_rms_dbfs": -56.60922967064225,
+    "decoded_aac_vs_v16_master_signal_to_error_db": 37.667521116334584,
+    "source_stems_sum_vs_v16_master_max_abs_error": 3.5762786865234375e-07,
+    "source_stems_sum_vs_v16_master_error_rms_dbfs": -142.93894350017877,
+    "effects_residual_vs_real_effects_stem_zero_lag_correlation": 0.9997143791176911,
+    "effects_residual_vs_real_effects_stem_alignment": {
+      "best_lag_samples": 0,
+      "best_lag_ms": 0.0,
+      "max_scan_lag_ms": 50.0
+    },
+    "method_note": "Residual = final decoded AAC - known actual music stem - known actual ambience stem. It retains AAC coding error; correlation is objective presence/alignment evidence, not perceptual audibility or mix quality."
+  },
+  "event_measurements": [
+    {
+      "name": "charging connector and confirmation",
+      "planned_interval_s": [
+        1.6,
+        2.15
+      ],
+      "measured_window_s": [
+        1.6,
+        2.15
+      ],
+      "decoded_mix_rms_dbfs": -15.58220892432046,
+      "real_fx_stem_rms_dbfs": -20.053207882029902,
+      "residual_rms_dbfs": -20.055079004159854,
+      "residual_vs_fx_correlation": 0.9999656776878053,
+      "residual_vs_fx_alignment": {
+        "best_lag_samples": 0,
+        "best_lag_ms": 0.0,
+        "max_scan_lag_ms": 25.0
+      },
+      "residual_error_rms_dbfs": -61.68514312282997,
+      "fx_to_residual_error_db": 41.63193524080007,
+      "visual_anchor": {
+        "anchor": "visible cable emergence and click caption; actual connector insertion obscured by quilt",
+        "frames_s": [
+          1.5,
+          1.85
+        ],
+        "uncertainty": "No unambiguous visible insertion contact time; cannot certify exact physical connector sync."
+      },
+      "conclusion": "The known real effects-stem waveform is retained in the final decoded mix at zero delay if best_lag=0 and high correlation. This does not isolate each overlapping source or prove perceived synchronization."
+    },
+    {
+      "name": "phone lands on quilt",
+      "planned_interval_s": [
+        7.74,
+        8.0
+      ],
+      "measured_window_s": [
+        7.74,
+        8.0
+      ],
+      "decoded_mix_rms_dbfs": -23.39327402357538,
+      "real_fx_stem_rms_dbfs": -24.525577989391486,
+      "residual_rms_dbfs": -24.52867143435553,
+      "residual_vs_fx_correlation": 0.9999828929081924,
+      "residual_vs_fx_alignment": {
+        "best_lag_samples": 0,
+        "best_lag_ms": 0.0,
+        "max_scan_lag_ms": 25.0
+      },
+      "residual_error_rms_dbfs": -69.16899235203522,
+      "fx_to_residual_error_db": 44.64341436264373,
+      "visual_anchor": {
+        "anchor": "phone rotates toward quilt and settles; hand retracts",
+        "frames_s": [
+          7.35,
+          7.85
+        ],
+        "uncertainty": "Exact quilt contact within the native frame pair around7.74s; timing quantized at1/60s."
+      },
+      "conclusion": "The known real effects-stem waveform is retained in the final decoded mix at zero delay if best_lag=0 and high correlation. This does not isolate each overlapping source or prove perceived synchronization."
+    },
+    {
+      "name": "screen turns off",
+      "planned_interval_s": [
+        8.06,
+        8.12
+      ],
+      "measured_window_s": [
+        8.06,
+        8.12
+      ],
+      "decoded_mix_rms_dbfs": -29.950010647386215,
+      "real_fx_stem_rms_dbfs": -47.40686945533593,
+      "residual_rms_dbfs": -47.42995257735742,
+      "residual_vs_fx_correlation": 0.9989990284981312,
+      "residual_vs_fx_alignment": {
+        "best_lag_samples": 0,
+        "best_lag_ms": 0.0,
+        "max_scan_lag_ms": 25.0
+      },
+      "residual_error_rms_dbfs": -74.38859967121148,
+      "fx_to_residual_error_db": 26.98173021587555,
+      "visual_anchor": {
+        "anchor": "screen dims after quilt settling",
+        "frames_s": [
+          8.0,
+          8.0333333333,
+          8.05,
+          8.0666666667,
+          8.0833333333,
+          8.1
+        ],
+        "uncertainty": "Actual encoded frames show fading UI at8.0s, very dim by8.033s, visually off by8.0667s; cue8.06s is within this terminal fade. No sensory click audibility verdict."
+      },
+      "conclusion": "The known real effects-stem waveform is retained in the final decoded mix at zero delay if best_lag=0 and high correlation. This does not isolate each overlapping source or prove perceived synchronization."
+    },
+    {
+      "name": "incoming phone call",
+      "planned_interval_s": [
+        9.1,
+        11.15
+      ],
+      "measured_window_s": [
+        9.1,
+        11.15
+      ],
+      "decoded_mix_rms_dbfs": -16.159565377717602,
+      "real_fx_stem_rms_dbfs": -16.160681645391655,
+      "residual_rms_dbfs": -16.16499196377649,
+      "residual_vs_fx_correlation": 0.9999729835858848,
+      "residual_vs_fx_alignment": {
+        "best_lag_samples": 0,
+        "best_lag_ms": 0.0,
+        "max_scan_lag_ms": 25.0
+      },
+      "residual_error_rms_dbfs": -58.816511537390156,
+      "fx_to_residual_error_db": 42.6558298919985,
+      "visual_anchor": {
+        "anchor": "phone changes to incoming-green UI and vibrates; BZZZ caption",
+        "frames_s": [
+          9.0,
+          9.05,
+          9.0833333333,
+          9.1,
+          9.1166666667,
+          9.15,
+          9.2
+        ],
+        "uncertainty": "Actual frame546 at9.10s remains blank, frame547 at9.1167s shows green incoming UI/vibration; source ring begins9.10s. Observed picture onset within one native frame, not a full1x perceptual verdict."
+      },
+      "conclusion": "The known real effects-stem waveform is retained in the final decoded mix at zero delay if best_lag=0 and high correlation. This does not isolate each overlapping source or prove perceived synchronization."
+    },
+    {
+      "name": "missed-call notification",
+      "planned_interval_s": [
+        11.15,
+        11.63
+      ],
+      "measured_window_s": [
+        11.15,
+        11.63
+      ],
+      "decoded_mix_rms_dbfs": -20.164734506687232,
+      "real_fx_stem_rms_dbfs": -20.18483967212339,
+      "residual_rms_dbfs": -20.18672363346775,
+      "residual_vs_fx_correlation": 0.9999951572973312,
+      "residual_vs_fx_alignment": {
+        "best_lag_samples": 0,
+        "best_lag_ms": 0.0,
+        "max_scan_lag_ms": 25.0
+      },
+      "residual_error_rms_dbfs": -70.30355959827023,
+      "fx_to_residual_error_db": 50.11871992614684,
+      "visual_anchor": {
+        "anchor": "phone green incoming UI switches to red missed UI before pickup",
+        "frames_s": [
+          11.05,
+          11.35
+        ],
+        "uncertainty": "Native consecutive-frame strip covers the switch; compare source11.15s within one native frame."
+      },
+      "conclusion": "The known real effects-stem waveform is retained in the final decoded mix at zero delay if best_lag=0 and high correlation. This does not isolate each overlapping source or prove perceived synchronization."
+    },
+    {
+      "name": "hand touches phone",
+      "planned_interval_s": [
+        11.18,
+        11.3
+      ],
+      "measured_window_s": [
+        11.18,
+        11.3
+      ],
+      "decoded_mix_rms_dbfs": -18.83460986922377,
+      "real_fx_stem_rms_dbfs": -18.87060785082659,
+      "residual_rms_dbfs": -18.86961909283866,
+      "residual_vs_fx_correlation": 0.9999978958095046,
+      "residual_vs_fx_alignment": {
+        "best_lag_samples": 0,
+        "best_lag_ms": 0.0,
+        "max_scan_lag_ms": 25.0
+      },
+      "residual_error_rms_dbfs": -72.61561076799123,
+      "fx_to_residual_error_db": 53.74500291716464,
+      "visual_anchor": {
+        "anchor": "hand reaches phone before lift",
+        "frames_s": [
+          11.05,
+          11.35
+        ],
+        "uncertainty": "Touch noise overlaps missed-call motif; silhouette/contact partly occluded. Aggregate effects correlation cannot establish isolated touch audibility or exact finger-contact instant."
+      },
+      "conclusion": "The known real effects-stem waveform is retained in the final decoded mix at zero delay if best_lag=0 and high correlation. This does not isolate each overlapping source or prove perceived synchronization."
+    }
+  ],
+  "source_chain": [
+    "V14原始本地程序合成：120 BPM G-major音乐、玻璃滑动/塑料插头/布料/被子轻碰/原创来电与未接UI音，低水平室内空气。make_audio.py、真实WAV与来源清单均在archive。",
+    "V15复用真实三分轨，末段13.84s起只给音乐增加原创G6 pad，延至17s，关键事件无重映射。",
+    "V16保留前16s，对最后20ms施加cos²音频边缘渐出，再AAC编码。三分轨按同样截断/边缘处理后与保存的16s master最大误差3.5763e-7。",
+    "V18复制原AAC；横屏V4也复用同一AAC，当前两行字幕修版亦相同。三个实际文件的AAC payload与解码PCM双重hash一致。"
+  ],
+  "source_duration_note": "V15 cues/stems are17s archival material; current16s comes from truncate-to16 plus20ms cosine-squared audio edge ramp. All six measured events are before12s and no timing remap was found.17s source cue duration must not be mistaken for current delivery duration.",
+  "provenance_scope": "Archive describes original local procedural composition/FX with no external samples. Synth source, actual aligned stems, trim script and final master are present and cross-checked. This is a traceable local provenance chain, not an independent legal ownership judgment.",
+  "actual_encoded_visual_observations": [
+    {
+      "event": "charging connector/confirmation",
+      "source_time_s": 1.6,
+      "observation": "两片1.50–1.85s原生连续帧显示手机降低、线缆显现及click文字；插接物理点被遮挡。",
+      "precision": "不能建立清晰的单帧插入锚点",
+      "evidence_paths": [
+        "historical-project/work/b10-final-review-20261115/dark/dark-v18/plug-consecutive-board.jpg",
+        "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/plug-consecutive-board.jpg"
+      ]
+    },
+    {
+      "event": "phone lands on quilt",
+      "source_time_s": 7.74,
+      "observation": "两片7.35–7.85s连续帧显示手机连续下落/旋转成水平并贴近被子，随后手撤走。7.7333/7.7500s跨越planned contact；没有观察到音轨整体延迟。",
+      "precision": "图像时间量化1/60s，柔软接触非清晰冲击点",
+      "evidence_paths": [
+        "historical-project/work/b10-final-review-20261115/dark/dark-v18/drop-consecutive-board.jpg",
+        "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/drop-consecutive-board.jpg"
+      ]
+    },
+    {
+      "event": "screen off",
+      "source_time_s": 8.06,
+      "observation": "两片n480/8.0000s仍见正在淡出的原屏幕，n482/8.0333s非常暗，n484/8.0667s视觉上熄灭；8.06s tick在淡灭末端。",
+      "precision": "观察区间8.0–8.1s；不声称tick感官可听",
+      "evidence_paths": [
+        "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-screen-off-board.jpg",
+        "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-screen-off-board.jpg"
+      ]
+    },
+    {
+      "event": "incoming call",
+      "source_time_s": 9.1,
+      "observation": "两片n546/9.1000s仍黑屏，n547/9.1167s首次在本组相邻帧见绿色来电UI与振动线；9.2s见BZZZ。",
+      "precision": "视觉相对声源设计起点≤16.7ms；未进行完整1×听看",
+      "evidence_paths": [
+        "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-incoming-board.jpg",
+        "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-incoming-board.jpg"
+      ]
+    },
+    {
+      "event": "missed call",
+      "source_time_s": 11.15,
+      "observation": "两片n668/11.1333s仍绿色，n669/11.1500s为红色未接UI；源下行提示音起点11.15s。",
+      "precision": "所查原生帧的状态切换与源cue时刻相符",
+      "evidence_paths": [
+        "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-missed-board.jpg",
+        "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-missed-board.jpg"
+      ]
+    },
+    {
+      "event": "hand contact",
+      "source_time_s": 11.18,
+      "observation": "两片11.05–11.35s连续帧见手靠近手机/即将抬起；未接来电状态已经出现，精确接触点受遮挡。",
+      "precision": "细小接触点不能单帧确证；声音又与未接提示重叠",
+      "evidence_paths": [
+        "historical-project/work/b10-final-review-20261115/dark/dark-v18/contact-consecutive-board.jpg",
+        "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/contact-consecutive-board.jpg"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "DARK-SYNC-01",
+      "severity": "no_confirmed_audio_repair_needed",
+      "finding": "在核查的实际音轨与真实分轨中，没有发现全局时移、关键FX整体丢失、满幅削波或与原始master显著不一致的新增数字突刺。六个局部窗口的最佳残差/FX时移均为0ms。该结论不表示感官音质或所有单独子声源可辨性通过。",
+      "action": "保留原混音；无需仅凭cue表重新混音。"
+    },
+    {
+      "id": "DARK-SYNC-02",
+      "severity": "perceptual_review_pending",
+      "finding": "8.06s熄屏tick的FX能量约-47.41dBFS RMS，整个混音约-29.95dBFS RMS；11.18s手触声与11.15s未接来电旋律重叠。聚合FX波形一致不证明这些细声在手机外放中分别清楚可辨。",
+      "action": "最终MP4以正常音量完整1×播放，再单独听8.0–8.2s和11.1–11.4s；无确证前不提高增益。"
+    },
+    {
+      "id": "DARK-SYNC-03",
+      "severity": "visual_contact_evidence_limited",
+      "finding": "1.60s充电反馈与线缆显现相邻，但插入部位被被子/手臂遮挡。11.18s细小手指接触同样无法从轮廓准确定位；不能给精确物理接触同步盖章。",
+      "action": "保留原有DARK-ACT-02人工审片项；若正常速度仍读不出插接/触碰，再局部修接触动作，不能拿声音补偿不明动作。"
+    },
+    {
+      "id": "DARK-META-01",
+      "severity": "low_metadata_only",
+      "finding": "横屏source/timeline.json的resolution是1920×1080、ratio是16:9，但aspect_ratio仍残留9:16；animation/timeline.json是保留的竖屏来源资料。",
+      "action": "候选集成时可只修横屏主timeline的aspect_ratio字段，来源archive不必改；本次只读未修改。"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/music.wav",
+      "sha256": "9142fef5db3f47e614793f6dae62ebae49c8b10efd672ba3e6e782118fba0578"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/effects.wav",
+      "sha256": "a8f0146178262dc72e7e3e4e6b4364a6cdd573f659e266ecaf54d3ad246b2aab"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/ambience.wav",
+      "sha256": "cfe9328da32c5dc24ea3b3aaffb6249d3748b408bed68535a763a5bb6dc0d8d0"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/work/v16-build/mix.wav",
+      "sha256": "17ed205006f46d6ca042ab04419855173ac68615ce73d551486515b0c520239e"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio-cues.json",
+      "sha256": "085541a55ad0fcc5aee3d3539b9e3cd2d1bf8a9964fcdec43b5247873d00a0a2"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio-sources.json",
+      "sha256": "671ecb0a3aa211f3779f83675d3cf3cb981026f348b3fa251c1bf199f81a0bdb"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/finish_video.py",
+      "sha256": "0590fcdd4dc4436d9c02b776f841d5378ae99db9079be598d220ce01e09e18b5"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-cut-v16/trim_at_16.py",
+      "sha256": "c04a872558d9d8b6adc4c859df4a691784943492f09d875e32da23126d3a220d"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-audio-v14/make_audio.py",
+      "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/source/animation/timeline.json",
+      "sha256": "cff66103ea86480e6790b7cdc3346c8b605a928a0e72a3351c5e0729a66503b2"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/source/README.md",
+      "sha256": "4bba591db1ec9e4b06b638ba7ad09223f9cdc611da11d24c2acda1933d301eba"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/timeline.json",
+      "sha256": "b4dd6d1256386c02fc90dd48c3916881f56b8f67243f090f9a52d77446f26ac9"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/README.md",
+      "sha256": "8a5dff70f195f5d0168e74bd08a118ec77ffe2c2568463e9bfa9c3e029ef6d99"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/measurements.json",
+      "sha256": "18ac3d5123450bddf620b62c48475638cac5d83b551c9ac4b9b3e3b93f620287"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/frame-manifest.json",
+      "sha256": "2eb9ba10cb85299791944b23a79176a1eb8a8cd44e183059de95c591881b6322"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/event-energy.png",
+      "sha256": "6c25973446aadee04e6cc45f9c5d3f4b660bd2dc81301752316b8f8473d2e599"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-incoming-board.jpg",
+      "sha256": "0e59cd778bb3b0731dedc97ede377c0eb3ac4efc45ae84be42935d9d3b59402c"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-missed-board.jpg",
+      "sha256": "e76cc4acffbba6e1fc80851f9988f51dd8d7b782e52e419f63b4198ac5ccfa03"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/dark-v18-screen-off-board.jpg",
+      "sha256": "fb4c6ece5ce4aac5d911c2e8546c49fdffd5636aa70d74e73b9efb08b9661893"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-incoming-board.jpg",
+      "sha256": "4a4a21f59cdd17e93d1b5bf9b14e033f36f18bef9f178645b0a84110aa775960"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-missed-board.jpg",
+      "sha256": "389a70ef0835c0bb6c7f630807122b9578f4f41ac68e5c57710bd450f87b2de6"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/followup/dark-sync/landscape-dark-v4-screen-off-board.jpg",
+      "sha256": "b59d08f1d7d42430e78c5e923b5833622599ffcd78bd1430fa77aa2b8231daef"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/plug-consecutive-board.jpg",
+      "sha256": "695b3130efbb1ea2cbf7e24c6ed0d40daf6c8a685510521f3f353d4f9bfbd0c0"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/drop-consecutive-board.jpg",
+      "sha256": "ca9e89876b95ac2cab498f407cc285cfdcd12f09ff346180f3b073a5bf619cdd"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/dark-v18/contact-consecutive-board.jpg",
+      "sha256": "258beb7e35fab8671c02a5bfba67ee9e9f2360967b0d811062f014bc50046e83"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/plug-consecutive-board.jpg",
+      "sha256": "073c3c0f390e2f348bdedbe354ce37bbb38a1dec9d182e02e3d0bf1eb8c4b830"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/drop-consecutive-board.jpg",
+      "sha256": "8f3c987e241b5af937a267c340d5b856c6319856639157a7db48764de33bd6ab"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/dark/landscape-dark-v4/contact-consecutive-board.jpg",
+      "sha256": "9dfc50f78bc739896869f3b1c763f63c048a4d43d113c2d1e9099e104d616ab6"
+    }
+  ],
+  "full_1x_visual_review_status": "not performed by this audit",
+  "final_audio_listening_status": "pending; not performed by agent",
+  "changes_performed": "Only reports, extracted frames, analysis script and energy chart written under followup/dark-sync plus this report pair. No original/candidate/package edited.",
+  "next_step": "root集成客观证据；最终MP4完整1×听看，重点8.06s弱tick、11.18s重叠触碰、结尾音乐自然度与手机外放平衡。未发现确定缺陷前保留已确认混音。",
+  "running_processes": []
+}

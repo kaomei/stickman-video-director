@@ -1,0 +1,24 @@
+{
+  "component": "music",
+  "style": "B10",
+  "ratio": "16:9",
+  "output_sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d",
+  "items": [
+    {
+      "id": "music-1",
+      "start": 0,
+      "end": 16,
+      "purpose": "background music — Original 120 BPM G-major muted keys, wood plucks, bass and brushes",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/dark-v18/audio-editing-archive/outputs/two-room-inspiring-v15/audio/music.wav",
+        "sha256": "9142fef5db3f47e614793f6dae62ebae49c8b10efd672ba3e6e782118fba0578"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+[
+  {
+    "start": 0,
+    "end": 16,
+    "name": "original background score",
+    "role": "music",
+    "material": "Muted keys, wood plucks, bass and brushes; arrangement follows the scene",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 0.5,
+    "end": 0.94,
+    "name": "fingertip swipe",
+    "role": "Foley foreground",
+    "material": "Close fingertip friction on glass",
+    "sync": "gesture-locked",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 0.72,
+    "end": 1.0,
+    "name": "swipe motion-mark accent",
+    "role": "editorial",
+    "material": "Soft wood pluck and restrained air",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 2.0,
+    "end": 2.22,
+    "name": "caption entrance",
+    "role": "editorial",
+    "material": "Quiet muted wood punctuation",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 2.8,
+    "end": 3.25,
+    "name": "camera push air",
+    "role": "editorial background",
+    "material": "Soft filtered air",
+    "sync": "loose sync",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 3.8,
+    "end": 4.02,
+    "name": "caption entrance",
+    "role": "editorial",
+    "material": "Quiet muted wood punctuation",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 4.1,
+    "end": 4.62,
+    "name": "fingertip swipe",
+    "role": "Foley foreground",
+    "material": "Close fingertip friction on glass",
+    "sync": "gesture-locked",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 4.19,
+    "end": 4.62,
+    "name": "time passage ticks",
+    "role": "designed FX",
+    "material": "Short dry clock-like ticks",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 4.36,
+    "end": 4.64,
+    "name": "swipe motion-mark accent",
+    "role": "editorial",
+    "material": "Soft wood pluck and restrained air",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 5.55,
+    "end": 5.77,
+    "name": "caption entrance",
+    "role": "editorial",
+    "material": "Quiet muted wood punctuation",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 5.85,
+    "end": 6.43,
+    "name": "fingertip swipe",
+    "role": "Foley foreground",
+    "material": "Close fingertip friction on glass",
+    "sync": "gesture-locked",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 5.94,
+    "end": 6.43,
+    "name": "time passage ticks",
+    "role": "designed FX",
+    "material": "Short dry clock-like ticks",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 6.14,
+    "end": 6.42,
+    "name": "swipe motion-mark accent",
+    "role": "editorial",
+    "material": "Soft wood pluck and restrained air",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 7.6,
+    "end": 8.2,
+    "name": "fingertip swipe",
+    "role": "Foley foreground",
+    "material": "Close fingertip friction on glass",
+    "sync": "gesture-locked",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 7.69,
+    "end": 8.2,
+    "name": "time passage ticks",
+    "role": "designed FX",
+    "material": "Short dry clock-like ticks",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 7.9,
+    "end": 8.18,
+    "name": "swipe motion-mark accent",
+    "role": "editorial",
+    "material": "Soft wood pluck and restrained air",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 8.0,
+    "end": 8.52,
+    "name": "cold meal consequence",
+    "role": "editorial foreground",
+    "material": "Descending original two-note wood punctuation and light air",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 8.87,
+    "end": 9.09,
+    "name": "fingers touch cold bowl",
+    "role": "Foley",
+    "material": "Small ceramic resonance",
+    "sync": "frame-locked",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 9.6,
+    "end": 10.12,
+    "name": "sleeve and body movement",
+    "role": "Foley background",
+    "material": "Soft cotton and seated movement",
+    "sync": "loose sync",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 9.8,
+    "end": 10.02,
+    "name": "caption entrance",
+    "role": "editorial",
+    "material": "Quiet muted wood punctuation",
+    "sync": "rhythmic",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 10.24,
+    "end": 10.38,
+    "name": "phone lands face-down",
+    "role": "Foley foreground",
+    "material": "Dry plastic/glass contact on wooden table",
+    "sync": "frame-locked",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 10.56,
+    "end": 11.06,
+    "name": "sleeve and body movement",
+    "role": "Foley background",
+    "material": "Soft cotton and seated movement",
+    "sync": "loose sync",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 11.18,
+    "end": 11.4,
+    "name": "two hands grip bowl",
+    "role": "Foley",
+    "material": "Soft ceramic contact",
+    "sync": "frame-locked",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 11.38,
+    "end": 11.93,
+    "name": "sleeve and body movement",
+    "role": "Foley background",
+    "material": "Soft cotton and seated movement",
+    "sync": "loose sync",
+    "source": "Original local procedural synthesis"
+  },
+  {
+    "start": 11.38,
+    "end": 11.64,
+    "name": "bowl lifts from plate",
+    "role": "Foley",
+    "material": "Quiet ceramic separation",
+    "sync": "frame-locked",
+    "source": "Original local procedural synthesis"
+  }
+]

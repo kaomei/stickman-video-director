@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "style": "B10",
+  "ratio": "16:9",
+  "delivery_classification": "final_delivery",
+  "output": {
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/reference.mp4",
+    "sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+    "duration": 16,
+    "width": 1920,
+    "height": 1080
+  },
+  "reference": {
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/reference.mp4",
+    "sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+    "study_observations": "Window, dinner table and figure occupy distinct horizontal zones; phone and bowl stay in reach. With each swipe the clock advances and the meal cools; the character finally puts down the phone and picks up the bowl."
+  },
+  "approved_script": {
+    "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/script.md",
+    "sha256": "caa4acf82c56982abd8d7647e253c586ff3c1ff7b540dc50682900650d97a624"
+  },
+  "reviewer": {
+    "id": "Project owner",
+    "inspected_at": "2026-12-10",
+    "actual_picture_playback": true,
+    "actual_encoded_audio_listening": true
+  },
+  "full_scope_review": {
+    "verdict": "pass",
+    "ranges": [
+      {
+        "start": 0,
+        "end": 16,
+        "speed": 1,
+        "observation": "The project owner watched and listened to the complete final Warm Everyday Life, 16:9, landscape-warm-v1 at original speed and accepted this version."
+      }
+    ]
+  },
+  "components": {
+    "captions": {
+      "plan": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-warm-v1-captions.json",
+        "sha256": "12982dee1a1aa9ec246bc530c22093519c7307043c59eb9c13d69625c78a82b2"
+      },
+      "verdict": "pass",
+      "all_planned_items_checked": true,
+      "rendered_in_candidate": true,
+      "items": [
+        {
+          "id": "caption-1",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“Just one more.” occupies 153 × 15 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-2",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“Dinner won't wait.” occupies 185 × 17 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-3",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“And one more.” occupies 150 × 15 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-4",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“And another.” occupies 135 × 15 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-5",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“Now dinner is cold.” occupies 196 × 17 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-6",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“The next one can wait.” occupies 131 × 38 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        },
+        {
+          "id": "caption-7",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "“The feed can wait. Your life can't.” occupies 189 × 40 pixels in the 640 × 360 viewport. Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+        }
+      ],
+      "encoded_review": {
+        "verdict": "pass",
+        "observation": "Colored emphasis and lit glyphs stay distinct from the room, leaving the object action visible."
+      }
+    },
+    "sfx": {
+      "plan": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-warm-v1-sfx.json",
+        "sha256": "176b850c7fd2f417b9d4f4d7c38eeeaa65989b0529cf2f86ba1ed24300bce3b1"
+      },
+      "verdict": "pass",
+      "all_planned_items_checked": true,
+      "rendered_in_candidate": true,
+      "items": [
+        {
+          "id": "sfx-2",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "fingertip swipe at 0.5–0.94 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-3",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "swipe motion-mark accent at 0.72–1 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-4",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "caption entrance at 2–2.22 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-5",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "camera push air at 2.8–3.25 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-6",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "caption entrance at 3.8–4.02 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-7",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "fingertip swipe at 4.1–4.62 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-8",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "time passage ticks at 4.19–4.62 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-9",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "swipe motion-mark accent at 4.36–4.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-10",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "caption entrance at 5.55–5.77 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-11",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "fingertip swipe at 5.85–6.43 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-12",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "time passage ticks at 5.94–6.43 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-13",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "swipe motion-mark accent at 6.14–6.42 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-14",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "fingertip swipe at 7.6–8.2 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-15",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "time passage ticks at 7.69–8.2 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-16",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "swipe motion-mark accent at 7.9–8.18 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-17",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "cold meal consequence at 8–8.52 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-18",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "fingers touch cold bowl at 8.87–9.09 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-19",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "sleeve and body movement at 9.6–10.12 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-20",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "caption entrance at 9.8–10.02 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-21",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "phone lands face-down at 10.24–10.38 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-22",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "sleeve and body movement at 10.56–11.06 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-23",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "two hands grip bowl at 11.18–11.4 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-24",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "sleeve and body movement at 11.38–11.93 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "sfx-25",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "bowl lifts from plate at 11.38–11.64 s in the original effects arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        },
+        {
+          "id": "ambience-26",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "dining room ambience at 0–16 s in the original ambience arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        }
+      ],
+      "encoded_review": {
+        "verdict": "pass",
+        "observation": "The retained soundtrack fingerprint agrees with the encoded film. The project owner listened to and accepted the final mix."
+      }
+    },
+    "music": {
+      "plan": {
+        "file": "skills/directing-stickman-videos/assets/b10/reviews/plans/landscape-warm-v1-music.json",
+        "sha256": "d1f70df4711bf4a5f90f82fa2a3b9f07dd32cc37778b7a0d3c7cfa49a3d5fe67"
+      },
+      "verdict": "pass",
+      "all_planned_items_checked": true,
+      "rendered_in_candidate": true,
+      "items": [
+        {
+          "id": "music-1",
+          "verdict": "pass",
+          "present_in_candidate": true,
+          "observation": "original background score at 0–16 s in the original music arrangement. The final AAC matches the retained soundtrack; the owner accepted the encoded mix."
+        }
+      ],
+      "encoded_review": {
+        "verdict": "pass",
+        "observation": "The retained soundtrack fingerprint agrees with the encoded film. The project owner listened to and accepted the final mix."
+      },
+      "intentional_silence": []
+    }
+  },
+  "style_specific_acceptance": {
+    "style": "B10",
+    "ratio": "16:9",
+    "output_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+    "verdict": "pass",
+    "evidence": {
+      "file": "skills/directing-stickman-videos/assets/b10/reviews/landscape-warm-v1-acceptance-index.json",
+      "sha256": "e99c73160646e9f5cdcaa790dc6d533463cb3ed8eb5abebc2ccdef4f2e7ac205"
+    }
+  },
+  "unresolved_issues": []
+}

@@ -1,0 +1,159 @@
+{
+  "id": "dark-v18",
+  "material_id": 597936,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"version\":\"v1\",\"mode\":\"standalone\",\"target\":\"video\",\"source\":{\"reference\":\"material:597936\",\"type\":\"video\",\"mimeType\":\"video/mp4\"},\"analysis\":{\"summary\":\"一段极简扁平插画风格的竖屏动画，展现一个火柴人角色通宵玩手机充电直到清晨错过电话，最后出现反思文案。\",\"durationSeconds\":16,\"aspectRatio\":\"9:16\",\"composition\":\"剖面透视视角展示一间带阁楼的屋子，下半部分是卧室，主角在床上，顶部显示文案、时间和电量UI。\",\"facePresence\":\"absent\",\"timeline\":[{\"start\":0,\"end\":2,\"visual\":\"黑夜中，火柴人侧卧在床上看发光的手机，电量1%，时间23:00。\",\"action\":\"火柴人放下手机，插上墙壁充电线。\",\"camera\":\"固定剖面全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"轻柔背景音乐伴随通知提示音\"},{\"start\":2,\"end\":7,\"visual\":\"时间快速流逝，从23:00流逝至02:30、06:59，电量从5%逐渐充到91%。室外天空从深黑变为破晓灰蓝。\",\"action\":\"火柴人一直侧躺在床上盯着手机屏幕滑动浏览。\",\"camera\":\"固定剖面全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"平缓的背景旋律\"},{\"start\":7,\"end\":9,\"visual\":\"时间06:59，电量99%，火柴人把手机放在床头闭眼睡去。\",\"action\":\"火柴人盖上被子入睡。\",\"camera\":\"固定剖面全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"呼噜声或微弱音效\"},{\"start\":9,\"end\":13,\"visual\":\"时间跳转到07:30，太阳升起，电量100%。手机开始振动来电。\",\"action\":\"手机闪烁发出嗡嗡声，火柴人迟疑后惊醒坐起拿起手机，显示错过来电。\",\"camera\":\"固定剖面全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"手机振动嗡嗡声和急促音效\"},{\"start\":13,\"end\":16,\"visual\":\"火柴人颓丧地坐在床沿看着手机，顶部出现总结字幕。\",\"action\":\"火柴人坐在床边静止不动。\",\"camera\":\"固定剖面全景镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"深沉舒缓的结语配乐\"}],\"onScreenText\":[{\"start\":0,\"end\":1,\"text\":\"Last one.\",\"position\":\"顶部居中\"},{\"start\":2,\"end\":3,\"text\":\"Just charging.\",\"position\":\"顶部居中\"},{\"start\":4,\"end\":5,\"text\":\"One more.\",\"position\":\"顶部居中\"},{\"start\":5,\"end\":7,\"text\":\"Still scrolling.\",\"position\":\"顶部居中\"},{\"start\":7,\"end\":8,\"text\":\"Zzz...\",\"position\":\"顶部居中\"},{\"start\":9,\"end\":10,\"text\":\"7:30 AM. The call.\",\"position\":\"顶部居中\"},{\"start\":11,\"end\":13,\"text\":\"Missed call.\",\"position\":\"顶部居中\"},{\"start\":14,\"end\":16,\"text\":\"A better tomorrow begins with one small choice tonight.\",\"position\":\"顶部居中\"}],\"style\":{\"description\":\"2D矢量扁平插画风格，黑夜到清晨的渐变色调，简约建筑剖面设计，静态机位配合时间流逝的时间轴UI。\",\"palette\":[\"#111827\",\"#1E293B\",\"#F59E0B\",\"#10B981\",\"#FFFFFF\"]},\"subjects\":[{\"id\":\"subject_1\",\"type\":\"火柴人主角\",\"description\":\"极简纯白色火柴人线条人偶，无五官表情。\"}],\"audio\":{\"speakers\":[],\"dialogue\":\"\",\"music\":\"轻柔治愈的氛围电子合成音\",\"effects\":\"手机振动声、微弱提示音\"}},\"prompt\":\"2D扁平插画风格动画，9:16竖屏，固定剖面全景镜头。画面下方是一间温馨简约的二层木质小屋卧室，一个纯白色极简火柴人躺在床上通宵看手机。上方显示时间流逝UI与手机电量百分比：深夜23:00（电量1%）插上充电线，时间快速流逝到凌晨02:30、06:59（电量91%），火柴人一直不睡滑动手机。清晨近7点火柴人刚睡下，7:30太阳升起手机开始剧烈振动，火柴人惊慌坐起查看时已显示未接来电。画面上方伴随简约英文文字提示。深蓝至晨光渐变色调，富有哲思与警示意味的现代插画动画。\",\"slots\":[],\"warnings\":[\"Exact video duration is unknown; durationSeconds is an analysis estimate.\"]}"
+      }
+    ],
+    "structuredContent": {
+      "version": "v1",
+      "mode": "standalone",
+      "target": "video",
+      "source": {
+        "reference": "material:597936",
+        "type": "video",
+        "mimeType": "video/mp4"
+      },
+      "analysis": {
+        "summary": "一段极简扁平插画风格的竖屏动画，展现一个火柴人角色通宵玩手机充电直到清晨错过电话，最后出现反思文案。",
+        "durationSeconds": 16,
+        "aspectRatio": "9:16",
+        "composition": "剖面透视视角展示一间带阁楼的屋子，下半部分是卧室，主角在床上，顶部显示文案、时间和电量UI。",
+        "facePresence": "absent",
+        "timeline": [
+          {
+            "start": 0,
+            "end": 2,
+            "visual": "黑夜中，火柴人侧卧在床上看发光的手机，电量1%，时间23:00。",
+            "action": "火柴人放下手机，插上墙壁充电线。",
+            "camera": "固定剖面全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "轻柔背景音乐伴随通知提示音"
+          },
+          {
+            "start": 2,
+            "end": 7,
+            "visual": "时间快速流逝，从23:00流逝至02:30、06:59，电量从5%逐渐充到91%。室外天空从深黑变为破晓灰蓝。",
+            "action": "火柴人一直侧躺在床上盯着手机屏幕滑动浏览。",
+            "camera": "固定剖面全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "平缓的背景旋律"
+          },
+          {
+            "start": 7,
+            "end": 9,
+            "visual": "时间06:59，电量99%，火柴人把手机放在床头闭眼睡去。",
+            "action": "火柴人盖上被子入睡。",
+            "camera": "固定剖面全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "呼噜声或微弱音效"
+          },
+          {
+            "start": 9,
+            "end": 13,
+            "visual": "时间跳转到07:30，太阳升起，电量100%。手机开始振动来电。",
+            "action": "手机闪烁发出嗡嗡声，火柴人迟疑后惊醒坐起拿起手机，显示错过来电。",
+            "camera": "固定剖面全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "手机振动嗡嗡声和急促音效"
+          },
+          {
+            "start": 13,
+            "end": 16,
+            "visual": "火柴人颓丧地坐在床沿看着手机，顶部出现总结字幕。",
+            "action": "火柴人坐在床边静止不动。",
+            "camera": "固定剖面全景镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "深沉舒缓的结语配乐"
+          }
+        ],
+        "onScreenText": [
+          {
+            "start": 0,
+            "end": 1,
+            "text": "Last one.",
+            "position": "顶部居中"
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "text": "Just charging.",
+            "position": "顶部居中"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "text": "One more.",
+            "position": "顶部居中"
+          },
+          {
+            "start": 5,
+            "end": 7,
+            "text": "Still scrolling.",
+            "position": "顶部居中"
+          },
+          {
+            "start": 7,
+            "end": 8,
+            "text": "Zzz...",
+            "position": "顶部居中"
+          },
+          {
+            "start": 9,
+            "end": 10,
+            "text": "7:30 AM. The call.",
+            "position": "顶部居中"
+          },
+          {
+            "start": 11,
+            "end": 13,
+            "text": "Missed call.",
+            "position": "顶部居中"
+          },
+          {
+            "start": 14,
+            "end": 16,
+            "text": "A better tomorrow begins with one small choice tonight.",
+            "position": "顶部居中"
+          }
+        ],
+        "style": {
+          "description": "2D矢量扁平插画风格，黑夜到清晨的渐变色调，简约建筑剖面设计，静态机位配合时间流逝的时间轴UI。",
+          "palette": [
+            "#111827",
+            "#1E293B",
+            "#F59E0B",
+            "#10B981",
+            "#FFFFFF"
+          ]
+        },
+        "subjects": [
+          {
+            "id": "subject_1",
+            "type": "火柴人主角",
+            "description": "极简纯白色火柴人线条人偶，无五官表情。"
+          }
+        ],
+        "audio": {
+          "speakers": [],
+          "dialogue": "",
+          "music": "轻柔治愈的氛围电子合成音",
+          "effects": "手机振动声、微弱提示音"
+        }
+      },
+      "prompt": "2D扁平插画风格动画，9:16竖屏，固定剖面全景镜头。画面下方是一间温馨简约的二层木质小屋卧室，一个纯白色极简火柴人躺在床上通宵看手机。上方显示时间流逝UI与手机电量百分比：深夜23:00（电量1%）插上充电线，时间快速流逝到凌晨02:30、06:59（电量91%），火柴人一直不睡滑动手机。清晨近7点火柴人刚睡下，7:30太阳升起手机开始剧烈振动，火柴人惊慌坐起查看时已显示未接来电。画面上方伴随简约英文文字提示。深蓝至晨光渐变色调，富有哲思与警示意味的现代插画动画。",
+      "slots": [],
+      "warnings": [
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ]
+    }
+  }
+}

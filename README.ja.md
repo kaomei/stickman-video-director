@@ -10,7 +10,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AIエージェントにひと言送るだけで、完成した棒人間動画が届く。**<br>
-台本・音声・字幕・効果音までおまかせ · 実戦検証済みの19画風 · Claude Code・Codex 対応
+台本・音声・字幕・効果音までおまかせ · 実戦検証済みの20画風 · Claude Code・Codex 対応
 
 💬 ひと言送る → ✅ 台本とプレビューを確認 → 🎬 完成動画
 
@@ -138,7 +138,12 @@
 <a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · ペーパーストップモーション風" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
-<td width="50%" align="center"></td>
+<!-- b10:hero:start -->
+<td width="50%" align="center">
+<b>B10-</b><strong>日常系</strong><br>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 日常系" width="90%"></a>
+</td>
+<!-- b10:hero:end -->
 </tr>
 </table>
 
@@ -728,9 +733,33 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 ---
 
+<!-- b10:section:start -->
 <a id="b10"></a>
 
-### B10: 近日公開…
+### B10：日常系
+
+日常のよそ見や先延ばし、選択を、結果が目に見える短い物語にします。暗い夜景と暖かな生活空間の二つの雰囲気を、人物の動作、短い字幕、音で描きます。標準ではナレーションを加えません。**縦長画面のほうが映えます**。
+
+- **画面の質感**：奥行きのある2Dの生活風景に、丸みのある白い塗りの顔なし人物を配置。寒色の夜景には冷たい白と淡いシアンの光、暖色の場面には柔らかな白と控えめな暖光を合わせます。
+- **物語の動き**：自然なつかみ方、物を置く動作、反応が因果関係を伝えます。意味のまとまりで切り替える短い字幕には控えめで見える微細な動きを加え、同期した効果音、BGM、環境音で展開を支えます。
+- **向いている内容**：生活習慣、注意力、先延ばし、個人の選択と、その結果を描く短編。
+
+<table width="100%">
+  <tr><th width="50%">サンプル1：暗い夜景</th><th width="50%">サンプル2：暖かな日常</th></tr>
+  <tr>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="サンプル1：暗い夜景"></a></td>
+    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="サンプル2：暖かな日常"></a></td>
+  </tr>
+  <tr><td align="center">寒色の光と影 · 人物の動作で語る物語 · 雰囲気を支える音楽</td><td align="center">暖かな日常風景 · 字幕の微細アニメーション · 同期効果音</td></tr>
+</table>
+
+<!-- b10:section:end -->
+
+---
+
+<a id="b11"></a>
+
+### B11: 近日公開…
 
 新しい Code Engine の画風とコードアニメーションを準備中です。[プロジェクトに Star を付けて](#road-to-10000-stars--creator-ecosystem)、今後の更新をチェックしてください！
 
@@ -897,7 +926,7 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 | 用途・有料ツールの無料オープンソース代替 | おすすめの選択 | 理由 |
 | :--- | :--- | :--- |
-| 月額 `$50` の顔出しなし動画 SaaS（`Autoshorts`、`InVideo AI`）の無料代替 | **Stickman Video Director（`A` + `B`）** | MIT 無料公開、一貫した19種類の2D画風、20秒の音声付きプレビュー確認、890以上の効果音・BGM同梱 |
+| 月額 `$50` の顔出しなし動画 SaaS（`Autoshorts`、`InVideo AI`）の無料代替 | **Stickman Video Director（`A` + `B`）** | MIT 無料公開、一貫した20種類の2D画風、20秒の音声付きプレビュー確認、890以上の効果音・BGM同梱 |
 | ホワイトボード動画ソフト（`VideoScribe`、`Doodly`）の無料代替 | **Stickman Video Director（`B9`）** | 純コードによる一筆ずつのホワイトボード描画をローカル `ffmpeg` で MP4 出力（画像 API 呼び出しゼロ） |
 | 3D `Three.js` / `WebGL` データ演出・GitHub リポジトリ紹介動画 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API コスト・100種の純コード 3D スタイルを備えた姉妹 MIT エンジン（[60fps ライブ体験 ↗](https://kaomei.github.io/explainer-video/)） |
 | React / 数式アニメーションを一から手動コーディング | **Remotion / Manim** | AI エージェントへの指示ではなく、全フレームを自分でコード記述したい開発者向け |

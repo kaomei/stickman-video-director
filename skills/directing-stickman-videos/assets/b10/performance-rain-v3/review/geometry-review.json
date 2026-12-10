@@ -1,0 +1,38 @@
+{
+  "scope": "Geometry and authored contact checks only. Not a naturalness, storytelling, sensory sound or creative acceptance.",
+  "scenes": {
+    "01-rain": {
+      "max_bone_error_logical_px": 1.4210854715202004e-13,
+      "max_joint_displacement_per_60fps_frame": 9.906519748177203,
+      "errors": [],
+      "geometry_pass": true,
+      "naturalness": "pending_user_review",
+      "visual_storytelling": "pending_user_review",
+      "final_audio_listening": "not_checked"
+    },
+    "02-park": {
+      "max_bone_error_logical_px": 6.394884621840902e-14,
+      "max_joint_displacement_per_60fps_frame": 5.854174248097902,
+      "errors": [],
+      "geometry_pass": true,
+      "naturalness": "pending_user_review",
+      "visual_storytelling": "pending_user_review",
+      "final_audio_listening": "not_checked"
+    },
+    "03-laundry": {
+      "max_bone_error_logical_px": 1.2079226507921703e-13,
+      "max_joint_displacement_per_60fps_frame": 15.28133722172126,
+      "errors": [],
+      "geometry_pass": true,
+      "naturalness": "pending_user_review",
+      "visual_storytelling": "pending_user_review",
+      "final_audio_listening": "not_checked"
+    }
+  },
+  "contact_spots": {
+    "cancel_button_error": 2.842170943040401e-14,
+    "door_latch_error": 0.0,
+    "phone_set_down_error": 1.6077746776921858e-13,
+    "basket_grip_error": 1.1368683772161603e-13
+  }
+}

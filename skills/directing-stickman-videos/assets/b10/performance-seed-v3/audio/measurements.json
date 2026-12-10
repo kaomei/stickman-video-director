@@ -1,0 +1,80 @@
+{
+  "status": "WAV_measured_final_listening_not_checked",
+  "final_measurement": {
+    "integrated_lufs": -15.99,
+    "true_peak_dbtp": -2.83,
+    "loudness_range_lu": 1.0,
+    "raw": {
+      "input_i": "-15.99",
+      "input_tp": "-2.83",
+      "input_lra": "1.00",
+      "input_thresh": "-26.40",
+      "output_i": "-16.15",
+      "output_tp": "-2.91",
+      "output_lra": "1.20",
+      "output_thresh": "-26.48",
+      "normalization_type": "dynamic",
+      "target_offset": "0.15"
+    },
+    "method": "FFmpeg loudnorm input analysis, not normalized output"
+  },
+  "target": {
+    "lufs_range": [
+      -17,
+      -15
+    ],
+    "true_peak_max_dbtp": -2
+  },
+  "processing": "Additive local Foley patch only; original music/ambience unchanged; no gain, limiter or normalization",
+  "original_common_master_gain_db": 11.18,
+  "additional_v2_master_gain_db": 0,
+  "stem_sum_max_absolute_error": 6.903428584337234e-08,
+  "final_encoded_audio_listening": "not_checked",
+  "files": {
+    "music.wav": {
+      "sha256": "4cddd017b5f58bf5a51a021029ac1aff0a2f1a881b3253d490627710804e3805",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -2.8879170417785645
+    },
+    "effects.wav": {
+      "sha256": "4ccf78d06bdeaeb872615b28c89dd9e467b16020bdfb8d6bb70316eaf475aa19",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -7.839133262634277
+    },
+    "ambience.wav": {
+      "sha256": "cd65d278ea7aed7091122c00395809d0c50fe8b4cc840766876e1cb0304fa84d",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -31.18427276611328
+    },
+    "effects-v2-additions.wav": {
+      "sha256": "4a60b1c3c8968c0734e37d6a083dc3f1b3e613f82978302fb46e2831a05ffd51",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -23.01744842529297
+    },
+    "mix.wav": {
+      "sha256": "a21df1fb8e1aa29701fcec95df0c526b726730b0fa67aef3e07d3e518389a9f8",
+      "frames": 864000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 18.0,
+      "pcm_format": "float32",
+      "sample_peak_dbfs": -2.83390736579895
+    }
+  }
+}

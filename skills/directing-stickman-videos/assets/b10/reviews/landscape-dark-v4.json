@@ -1,0 +1,544 @@
+{
+  "schema": "b10-native-review/1",
+  "template_only": false,
+  "style": "B10",
+  "display_name": "生活哲思风",
+  "standard": "references/b10-scene-storytelling-acceptance.md",
+  "status": "partially_evidenced_not_passed",
+  "variant": "dark_cool",
+  "language": "en",
+  "ratio": "16:9",
+  "scope": {
+    "start": 0,
+    "end": 16.0
+  },
+  "output": {
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+    "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+    "duration": 16.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0
+  },
+  "reference": {
+    "id": "landscape-dark-v4",
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+    "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+    "variant": "dark_cool",
+    "ratio": "16:9",
+    "reference_format_status": "user_approved_visual_reference",
+    "study": {
+      "method": "not_checked",
+      "ranges": [],
+      "observations": [],
+      "evidence": [],
+      "range_shape": {
+        "start": 0,
+        "end": 0,
+        "speed": 1,
+        "observation": ""
+      },
+      "observation_shape": {
+        "start": 0,
+        "end": 0,
+        "observation": ""
+      }
+    },
+    "known_approval_scope": "Dark landscape V4 visual sample replacement only; not full six-gate/listening or publication approval"
+  },
+  "requested_formats": [
+    "16:9"
+  ],
+  "unrequested_formats": [],
+  "native_layout": {
+    "logical_canvas": [],
+    "method": "",
+    "safe_areas": [],
+    "evidence": [],
+    "safe_area_shape": {
+      "id": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  "checks": [
+    {
+      "id": "story_progress",
+      "verdict": "not_checked",
+      "findings": [
+        "Partial measured/model/encoded-frame evidence attached; gate remains open until required actual full-speed review."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "character_contact",
+      "verdict": "not_checked",
+      "findings": [
+        "Partial measured/model/encoded-frame evidence attached; gate remains open until required actual full-speed review."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "scene_native_layout",
+      "verdict": "not_checked",
+      "findings": [
+        "Partial measured/model/encoded-frame evidence attached; gate remains open until required actual full-speed review."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "caption_language_motion",
+      "verdict": "not_checked",
+      "findings": [
+        "Partial measured/model/encoded-frame evidence attached; gate remains open until required actual full-speed review."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "audio_sync_mix",
+      "verdict": "not_checked",
+      "findings": [
+        "Partial measured/model/encoded-frame evidence attached; gate remains open until required actual full-speed review."
+      ],
+      "evidence": []
+    },
+    {
+      "id": "encoded_continuous_review",
+      "verdict": "not_checked",
+      "findings": [
+        "Partial measured/model/encoded-frame evidence attached; gate remains open until required actual full-speed review."
+      ],
+      "evidence": []
+    }
+  ],
+  "evidence_item_shape": {
+    "start": 0,
+    "end": 0,
+    "file": "",
+    "sha256": "",
+    "output_sha256": "",
+    "observation": ""
+  },
+  "semantic_beats": [],
+  "semantic_beat_shape": {
+    "id": "",
+    "start": 0,
+    "end": 0,
+    "trigger": "",
+    "action": "",
+    "consequence": "",
+    "caption_ids": [],
+    "audio_cue_ids": [],
+    "picture_progress_evidence": [],
+    "verdict": "not_checked"
+  },
+  "contact_review": {
+    "status": "not_checked",
+    "observation": "",
+    "reason": "",
+    "evidence": []
+  },
+  "contacts": [],
+  "contact_shape": {
+    "id": "",
+    "start": null,
+    "end": null,
+    "contact_time": null,
+    "actor_object": "",
+    "before": "",
+    "contact": "",
+    "after": "",
+    "verdict": "not_checked",
+    "evidence": []
+  },
+  "captions": {
+    "events": [],
+    "maximum_lines": 2,
+    "semantic_break_review": "not_checked",
+    "font_sources": [
+      {
+        "id": "poppins-bold",
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/animation/assets/fonts/Poppins-Bold.ttf",
+        "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "source": "Vendored reference source; Poppins SIL OFL",
+        "license_evidence": {
+          "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/animation/assets/fonts/OFL-Poppins.txt",
+          "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
+        }
+      }
+    ],
+    "font_source_shape": {
+      "id": "",
+      "file": "",
+      "sha256": "",
+      "source": "",
+      "license_evidence": {
+        "file": "",
+        "sha256": ""
+      }
+    },
+    "glyph_review": "not_checked",
+    "motion_evidence": [],
+    "event_shape": {
+      "id": "",
+      "start": 0,
+      "end": 0,
+      "text": "",
+      "language": "",
+      "rendered_line_count": null,
+      "font_ids": [],
+      "motion": {
+        "verdict": "not_checked",
+        "observation": "",
+        "evidence": [],
+        "entry": {
+          "start": null,
+          "end": null
+        },
+        "settle": {
+          "start": null,
+          "end": null
+        }
+      },
+      "readability": {
+        "verdict": "not_checked",
+        "bounds": {
+          "x": null,
+          "y": null,
+          "width": null,
+          "height": null
+        },
+        "observation": "",
+        "hierarchy": "",
+        "evidence": []
+      }
+    },
+    "readability_review": {
+      "status": "not_checked",
+      "viewport": {
+        "width": null,
+        "height": null
+      },
+      "observation": "",
+      "bounds_definition": "Actual visible glyph/information extents throughout the visible animation, in the corresponding phone viewport pixels; not a font declaration or container border.",
+      "evidence": []
+    }
+  },
+  "audio": {
+    "voice_over": false,
+    "voice_override_user_instruction": "",
+    "voice_override_evidence": {
+      "file": "",
+      "sha256": ""
+    },
+    "music": {
+      "file": "",
+      "source": "",
+      "license_evidence": [],
+      "attribution": ""
+    },
+    "effects": {
+      "file": "",
+      "source": "",
+      "license_evidence": [],
+      "attribution": ""
+    },
+    "ambience": {
+      "file": "",
+      "source": "",
+      "license_evidence": [],
+      "attribution": ""
+    },
+    "ambience_review": {
+      "status": "not_checked",
+      "observation": "",
+      "reason": "",
+      "cue_ids": [],
+      "evidence": []
+    },
+    "stems_review": {
+      "status": "not_checked",
+      "mode": "",
+      "observation": "",
+      "reason": "",
+      "evidence": []
+    },
+    "aligned_stems": [],
+    "aligned_stem_shape": {
+      "role": "",
+      "file": "",
+      "sha256": "",
+      "start": 0,
+      "end": null,
+      "sample_rate": null
+    },
+    "cues": [],
+    "measurements": [],
+    "measurement_shape": {
+      "file": "",
+      "sha256": "",
+      "output_sha256": "",
+      "source": "final_encoded_output",
+      "method": "",
+      "observation": "",
+      "values": {
+        "integrated_lufs": null,
+        "true_peak_dbtp": null
+      }
+    },
+    "preservation_review": {
+      "status": "not_checked",
+      "observation": "",
+      "reason": "",
+      "evidence": []
+    },
+    "preserved_audio_fingerprints": [],
+    "preserved_audio_fingerprint_shape": {
+      "source": {
+        "file": "",
+        "sha256": ""
+      },
+      "output_sha256": "",
+      "method": "",
+      "source_audio_sha256": "",
+      "output_audio_sha256": "",
+      "verdict": "not_checked",
+      "observation": ""
+    },
+    "cue_shape": {
+      "id": "",
+      "component": "sfx|music",
+      "start": 0,
+      "end": 0,
+      "verdict": "not_checked",
+      "observation": "",
+      "evidence": []
+    }
+  },
+  "playback": {
+    "status": "not_checked",
+    "output_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+    "method": "not_checked",
+    "reviewer": "",
+    "normal_speed": false,
+    "ranges": [],
+    "observations": [],
+    "evidence": [],
+    "range_shape": {
+      "start": 0,
+      "end": 0,
+      "speed": 1,
+      "observation": ""
+    },
+    "observation_shape": {
+      "start": 0,
+      "end": 0,
+      "observation": ""
+    }
+  },
+  "listening": {
+    "status": "not_checked",
+    "output_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+    "method": "not_checked",
+    "reviewer": "",
+    "source": "final_encoded_output",
+    "ranges": [],
+    "observations": [],
+    "evidence": [],
+    "normal_speed": false,
+    "range_shape": {
+      "start": 0,
+      "end": 0,
+      "speed": 1,
+      "observation": ""
+    },
+    "observation_shape": {
+      "start": 0,
+      "end": 0,
+      "observation": ""
+    }
+  },
+  "preserved_artifacts_and_checks": [],
+  "technical_reports": [
+    {
+      "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-measurements.json",
+      "sha256": "83a4b41f465b3028c4d6a6065c0be6d94bbae330037bb62f1114a1fa8cc73de9",
+      "method": "documented_partial_or_machine_review",
+      "observation": "Evidence scope and source media SHA are recorded in this file; sampling, measurements or generic model analysis are not normal-speed sensory signoff."
+    },
+    {
+      "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.json",
+      "sha256": "55881ec1d978b93d479c7dea89599abd171e10c3ecb19a2da141572309ceb013",
+      "method": "documented_partial_or_machine_review",
+      "observation": "Evidence scope and source media SHA are recorded in this file; sampling, measurements or generic model analysis are not normal-speed sensory signoff."
+    },
+    {
+      "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/encoded-continuity.json",
+      "sha256": "f177e04fe1a94a17cdb8ca91e0f735a45fa9bf727ff8fd80d0257d48d413d4ec",
+      "method": "documented_partial_or_machine_review",
+      "observation": "Evidence scope and source media SHA are recorded in this file; sampling, measurements or generic model analysis are not normal-speed sensory signoff."
+    },
+    {
+      "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/review-capability.md",
+      "sha256": "2a9597649e8bf54b0ab23abb590ce67cc134ea21485cb00f3ce3fc0547247b50",
+      "method": "documented_partial_or_machine_review",
+      "observation": "Evidence scope and source media SHA are recorded in this file; sampling, measurements or generic model analysis are not normal-speed sensory signoff."
+    },
+    {
+      "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/dark-sync-audit.json",
+      "sha256": "275a30fc0b74ce56bc8e48b08bed5a4e6bca85cbb291f674f371fed1af00eaea",
+      "method": "documented_partial_or_machine_review",
+      "observation": "Evidence scope and source media SHA are recorded in this file; sampling, measurements or generic model analysis are not normal-speed sensory signoff."
+    },
+    {
+      "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/dark-picture-review.json",
+      "sha256": "0f1ed661ccca8d4bce5bddd5bce82df71178b22372aef01737e9207da9bf3db7",
+      "method": "documented_partial_or_machine_review",
+      "observation": "Evidence scope and source media SHA are recorded in this file; sampling, measurements or generic model analysis are not normal-speed sensory signoff."
+    },
+    {
+      "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/landscape-dark-v4-model-av-analysis.json",
+      "sha256": "bf8154c12e35cc97d87be2fb2a1a22c8e2ea36ea756182cb6191d675e75d2802",
+      "method": "documented_partial_or_machine_review",
+      "observation": "Evidence scope and source media SHA are recorded in this file; sampling, measurements or generic model analysis are not normal-speed sensory signoff."
+    },
+    {
+      "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/dark-model-audio-analysis.json",
+      "sha256": "02d3e1978a49dac7d0f48c61805fa1a9895f593919aa85b153997fab5b4890fc",
+      "method": "documented_partial_or_machine_review",
+      "observation": "Evidence scope and source media SHA are recorded in this file; sampling, measurements or generic model analysis are not normal-speed sensory signoff."
+    }
+  ],
+  "issues": [],
+  "blocking_items": [
+    "Strict whole-film 1x picture and final-encoded listening evidence remains unavailable from current analysis interface; do not auto-pass.",
+    "Complete native six-gate and common delivery review after actual sensory review.",
+    "Camera, phone-size caption readability and conditional narrative time-passage reviews remain not_checked."
+  ],
+  "user_acceptance": {
+    "schema": "b10-user-acceptance/1",
+    "status": "approved",
+    "quote": "可以的，替换吧",
+    "output_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+    "scope": "Dark landscape V4 visual sample replacement only; not full six-gate/listening or publication approval",
+    "publication_authorized": false,
+    "recorded_at": "2026-11-14T13:27:19.484666+00:00",
+    "evidence": [
+      {
+        "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/review/user-acceptance.json",
+        "sha256": "5dec5e7ccdcd4a0747f689e47c72303ad0ab37b4864718c3052564a09b99fae5"
+      }
+    ]
+  },
+  "publication": {
+    "status": "not_authorized",
+    "user_instruction": ""
+  },
+  "performance_review": {
+    "status": "not_checked",
+    "observation": "",
+    "evidence": [],
+    "events": [],
+    "event_shape": {
+      "id": "",
+      "start": null,
+      "end": null,
+      "preparation": "",
+      "action": "",
+      "consequence": "",
+      "recovery": "",
+      "verdict": "not_checked",
+      "evidence": []
+    }
+  },
+  "locomotion_review": {
+    "status": "not_checked",
+    "observation": "",
+    "reason": "",
+    "evidence": [],
+    "segments": [],
+    "segment_shape": {
+      "id": "",
+      "start": null,
+      "end": null,
+      "support_transfer": "",
+      "foot_roll": "",
+      "root_continuity": "",
+      "limb_naturalness": "",
+      "start_stop": "",
+      "verdict": "not_checked",
+      "evidence": []
+    }
+  },
+  "partial_review": {
+    "updated_at": "2026-11-15T04:56:02.578694+00:00",
+    "full_file_model_av_analysis": "completed_for_original_uploaded_media",
+    "model_av_source_id": "landscape-dark-v4",
+    "full_file_model_audio_analysis": "completed_for_identical_original_final_AAC",
+    "model_limit": "No authenticated playback-speed/coverage receipt; model inferred details require encoded-frame/source confirmation.",
+    "encoded_timeline_and_decode": "passed_see_report",
+    "final_aac_stem_preservation_and_objective_sync": "passed_see_pair_report",
+    "full_normal_speed_playback": "not_checked",
+    "final_encoded_listening": "not_checked"
+  },
+  "camera_review": {
+    "status": "not_checked",
+    "observation": "",
+    "evidence": [],
+    "shots": [],
+    "shot_shape": {
+      "id": "",
+      "start": null,
+      "end": null,
+      "framing": "",
+      "motivation": "",
+      "readable_detail": "",
+      "contact_continuity": "",
+      "contact_ids": [],
+      "verdict": "not_checked",
+      "evidence": []
+    }
+  },
+  "time_passage_review": {
+    "status": "not_checked",
+    "observation": "",
+    "reason": "",
+    "evidence": [],
+    "segments": [],
+    "segment_shape": {
+      "id": "",
+      "start": null,
+      "end": null,
+      "viewport": {
+        "width": null,
+        "height": null
+      },
+      "states": [],
+      "state_shape": {
+        "at": null,
+        "text": "",
+        "unit": "",
+        "bounds": {
+          "x": null,
+          "y": null,
+          "width": null,
+          "height": null
+        }
+      },
+      "bounds_definition": "Actual visible glyph/information extents throughout the visible animation, in the corresponding phone viewport pixels; not a font declaration or container border.",
+      "legibility": "",
+      "environment_correlation": "",
+      "consequence_correlation": "",
+      "transition": {
+        "start": null,
+        "end": null,
+        "observation": ""
+      },
+      "overlap_review": "",
+      "verdict": "not_checked",
+      "evidence": []
+    }
+  }
+}

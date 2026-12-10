@@ -1,0 +1,233 @@
+{
+  "title_zh": "先种下，再等待",
+  "title_en": "Start Before You Feel Ready",
+  "duration": 18,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "voice_over": false,
+  "palette": "sage, cream, terracotta, soft morning light",
+  "idea": "A seed left in its packet never becomes a plant. The character starts small, tends it, and sees growth over several days.",
+  "beats": [
+    {
+      "id": "hesitate",
+      "range": [
+        0,
+        3.1
+      ],
+      "action": "reaches with the seed, withdraws twice; head and torso hesitate before a grounded half-step toward the pot",
+      "caption": [
+        "Still waiting",
+        "to feel ready?"
+      ]
+    },
+    {
+      "id": "seed",
+      "range": [
+        3.1,
+        5.8
+      ],
+      "action": "step lands at 3.35s before the 3.50s insert; holds the seed over the pot, releases at 4.10s and presses the soil with a whole-arm motion",
+      "caption": [
+        "Start small."
+      ]
+    },
+    {
+      "id": "water",
+      "range": [
+        5.8,
+        10.0
+      ],
+      "action": "supports the packet on the bench before release; bends, grips, lifts with the body, pours onto the soil and returns the can to a supported rest",
+      "caption": [
+        "Give it a little care."
+      ]
+    },
+    {
+      "id": "time",
+      "range": [
+        10.0,
+        14.1
+      ],
+      "action": "releases the supported can, steps back, uncoils and looks away, then inspects the sprout across three clearly marked days",
+      "caption": [
+        "Then give it time."
+      ]
+    },
+    {
+      "id": "growth",
+      "range": [
+        14.1,
+        18
+      ],
+      "action": "notices the leaves, leans and gently touches the left leaf; releases, returns both arms to rest and settles as the final two sentences appear separately",
+      "caption": [
+        "You grow by starting.",
+        "Not by waiting."
+      ]
+    }
+  ],
+  "contacts": {
+    "seed_release": 4.1,
+    "seed_soil": 4.32,
+    "soil_press": 4.8,
+    "packet_set_down": 5.65,
+    "can_grip": 6.4,
+    "can_lift": 6.62,
+    "water_on": 7.4,
+    "water_off": 8.92,
+    "can_set_down": 9.75,
+    "can_release": 10.05,
+    "forward_foot_lands": 3.35,
+    "return_foot_lands": 10.48,
+    "leaf_touch": 14.65,
+    "leaf_release": 15.12
+  },
+  "review_state": "mechanical and sampled decoded-time-section checks passed; normal-speed sensory and listening not certified; local user preview pending",
+  "version": "V3",
+  "revision_of": "historical-project/outputs/B10-先种下再等待-V2-20261115",
+  "shot_plan": [
+    {
+      "range": [
+        0,
+        3.5
+      ],
+      "purpose": "full-figure hesitation and complete step, finite decision push",
+      "zoom": [
+        1.34,
+        1.44
+      ]
+    },
+    {
+      "range": [
+        3.5,
+        5.5
+      ],
+      "purpose": "seed flight and soil pressure insert; shoulder/elbow/hand/target visible",
+      "zoom": 2.06
+    },
+    {
+      "range": [
+        5.5,
+        7.08
+      ],
+      "purpose": "show supported packet release and whole-body can lift",
+      "zoom": 1.48
+    },
+    {
+      "range": [
+        7.08,
+        10.5
+      ],
+      "purpose": "hold pour; finite pull-back reveals set-down, release and complete return step",
+      "zoom": [
+        1.86,
+        1.4
+      ]
+    },
+    {
+      "range": [
+        10.5,
+        13.82
+      ],
+      "purpose": "three-day inspection and emerging leaves",
+      "zoom": 1.82
+    },
+    {
+      "range": [
+        13.82,
+        18
+      ],
+      "purpose": "leaf contact, relaxed body and readable ending",
+      "zoom": [
+        1.5,
+        1.58
+      ]
+    }
+  ],
+  "caption_cards": [
+    {
+      "range": [
+        0,
+        3.1
+      ],
+      "lines": [
+        "Still waiting",
+        "to feel ready?"
+      ]
+    },
+    {
+      "range": [
+        3.1,
+        5.8
+      ],
+      "lines": [
+        "Start small."
+      ]
+    },
+    {
+      "range": [
+        5.8,
+        10
+      ],
+      "lines": [
+        "Give it",
+        "a little care."
+      ]
+    },
+    {
+      "range": [
+        10,
+        14.1
+      ],
+      "lines": [
+        "Then give it",
+        "time."
+      ]
+    },
+    {
+      "range": [
+        14.1,
+        16.15
+      ],
+      "lines": [
+        "You grow",
+        "by starting."
+      ]
+    },
+    {
+      "range": [
+        16.15,
+        18
+      ],
+      "lines": [
+        "Not by",
+        "waiting."
+      ]
+    }
+  ],
+  "time_passage": {
+    "range_s": [
+      10.55,
+      13.7
+    ],
+    "ordered_days": [
+      1,
+      2,
+      3
+    ],
+    "native_date_font_px": 46,
+    "old_native_date_font_px": 17,
+    "native_card_box": [
+      180,
+      262,
+      493,
+      336
+    ],
+    "visible_nights": 2,
+    "day_3": "daylight retained; new leaves visible",
+    "environment": "large sun/crescent, outdoor dusk and dawn, lit night windows; character and props stay readable"
+  }
+}

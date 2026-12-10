@@ -1,0 +1,11 @@
+{
+  "schema": "b10-user-acceptance/1",
+  "status": "approved",
+  "quote": "这版可以了，把这次人物动作、镜头节奏、字幕和时间流逝要放大直观的标准都写进 B10 Skill，更新本地待发布包，暂时不发布。",
+  "output_sha256": "9edf5447cc1491c3928afc794e3e417affc7f14c41f263a92cf26089ffa7fa2b",
+  "recorded_at": "2026-11-15T06:32:11.342666+00:00",
+  "scope": "Seed V3 visual performance, camera rhythm, prominent semantic captions and large intuitive time passage accepted; not a blanket six-gate pass for other films, not final encoded listening, not publication authorization",
+  "publication_authorized": false,
+  "normal_speed_independent_review": "not_certified",
+  "final_encoded_listening": "not_certified"
+}

@@ -1,0 +1,32 @@
+{
+  "scope": "Encoded format, source unchanged checks, contact-frame boards and loudness; no normal-speed sensory review",
+  "video": "historical-project/outputs/B10竖屏叙事修订V2/walk-v3/01-rain/preview.mp4",
+  "sha256": "b3e8346509753a5caeb668b09d0235d40ce015dbbab8fab9cbe2026f1a9b3ee2",
+  "width": 1080,
+  "height": 1920,
+  "frames": 600,
+  "fps": 60,
+  "duration": 10.0,
+  "audio": {
+    "input_i": "-16.99",
+    "input_tp": "-5.33",
+    "input_lra": "1.90",
+    "input_thresh": "-27.12",
+    "output_i": "-17.57",
+    "output_tp": "-6.10",
+    "output_lra": "1.30",
+    "output_thresh": "-27.65",
+    "normalization_type": "dynamic",
+    "target_offset": "0.57"
+  },
+  "unchanged_prior_artifacts": {
+    "historical-project/outputs/B10竖屏叙事修订V2/01-rain/preview.mp4": true,
+    "historical-project/outputs/B10竖屏叙事修订V2/02-park/preview.mp4": true,
+    "historical-project/outputs/B10竖屏叙事修订V2/03-laundry/preview.mp4": true,
+    "historical-project/outputs/B10竖屏叙事修订V2/01-rain/stems/mix.wav": true
+  },
+  "same_audio_master_as_V2": true,
+  "normal_speed_perceptual_review": "not_checked",
+  "final_encoded_listening": "not_checked",
+  "user_acceptance": "pending"
+}

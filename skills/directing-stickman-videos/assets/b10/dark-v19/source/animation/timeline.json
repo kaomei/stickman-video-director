@@ -1,0 +1,137 @@
+{
+  "version": 18,
+  "updated_at": "2026-11-15T03:40:42.865330+00:00",
+  "status": "awaiting_user_review",
+  "duration": 16.0,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "aspect_ratio": "9:16",
+  "character_count": 1,
+  "audio_streams": 1,
+  "voice_over": "None; original local music and effects retained",
+  "beats": [
+    {
+      "beat": 1,
+      "start": 0.0,
+      "end": 1.6,
+      "name": "冲突开场",
+      "visual": "夜里躺在床上划屏，保持连续机位。",
+      "on_screen": "Last one."
+    },
+    {
+      "beat": 2,
+      "start": 1.6,
+      "end": 3.65,
+      "name": "地点与规则",
+      "visual": "手机接上电源，镜头平滑拉开带出卧室和客厅。",
+      "on_screen": "Just charging."
+    },
+    {
+      "beat": 3,
+      "start": 3.65,
+      "end": 9.1,
+      "name": "熬夜升级",
+      "visual": "身体连续变换卧姿、时钟跳转、天色变亮；松手后手机落在被子上熄屏，手收回被子。",
+      "on_screen": "One more. → Still scrolling. → Zzz..."
+    },
+    {
+      "beat": 4,
+      "start": 9.1,
+      "end": 13.65,
+      "name": "早晨后果",
+      "visual": "来电时手机满电，人物迟缓醒来，伸手刚够到手机时来电已经结束；拿起后看到未接来电，垂头疲惫。",
+      "on_screen": "7:30 AM. The call. → Missed call."
+    },
+    {
+      "beat": 5,
+      "start": 13.65,
+      "end": 16.0,
+      "name": "主题收束",
+      "visual": "维持疲惫坐姿，镜头连续拉开；时钟、电量先消失，两行收束文字浮现，16秒在可见场景结束。人物保持冷白色与微光。",
+      "on_screen": "A better tomorrow begins / with one small choice tonight."
+    }
+  ],
+  "camera": "Continuous C1 moves and holds with no hard cuts",
+  "animation": "Native 60 fps; stronger softly feathered character halo throughout all 960 frames",
+  "phone_events": {
+    "release": 7.4,
+    "quilt_contact": 7.74,
+    "screen_off": 8.06,
+    "call_start": 9.1,
+    "call_ends": 11.15,
+    "hand_contact": 11.18,
+    "pickup_start": 11.23,
+    "pickup_end": 11.94
+  },
+  "ending_adaptation": "One character keeps the charged phone but misses the call from exhaustion. This preserves the source night-before/morning-consequence theme without restoring its two-character comparison.",
+  "source_reference": "historical-references/优质火柴人参考视频/videoplayback (1).mp4",
+  "reused": "V17 core white, actions, camera, scene, typography, ending and unchanged encoded AAC",
+  "clock_keys": [
+    [
+      0.0,
+      "23:00"
+    ],
+    [
+      3.35,
+      "23:05"
+    ],
+    [
+      4.95,
+      "02:30"
+    ],
+    [
+      6.8,
+      "06:59"
+    ],
+    [
+      9.1,
+      "07:30"
+    ],
+    [
+      10.05,
+      "07:31"
+    ],
+    [
+      11.15,
+      "07:32"
+    ],
+    [
+      12.3,
+      "07:33"
+    ]
+  ],
+  "titles": [
+    "When One More Costs Your Morning",
+    "Fully Charged, Still Exhausted",
+    "Your Morning Starts Tonight"
+  ],
+  "closing_timing": {
+    "start": 13.9,
+    "end": 16.0,
+    "fade_in": 0.32,
+    "full_opacity_seconds": 1.78,
+    "fade_out": 0,
+    "black_tail": false
+  },
+  "character_material": {
+    "night_core": "#e3f7f3",
+    "day_core": "#effaf5",
+    "halo": "#7eece2",
+    "blur_radii_in_actor_units": [
+      10,
+      4
+    ],
+    "halo_opacities_at_night": [
+      0.16,
+      0.38
+    ],
+    "ending_dim": "Visible body excluded; quilt and phone occlusion retained",
+    "daylight_glow_multiplier": 0.7,
+    "glow_scope": "Wider soft cyan halo; body color and brightness unchanged"
+  },
+  "local_revision": "two-line-closing-20261115",
+  "local_revision_provenance": "Only closing line breaks/vertical positions changed; original 0–12.5s picture and 16s AAC payload preserved in spliced preview."
+}

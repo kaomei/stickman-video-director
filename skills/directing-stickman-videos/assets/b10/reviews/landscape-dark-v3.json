@@ -1,0 +1,454 @@
+{
+  "schema": "b10-native-review/1",
+  "template_only": true,
+  "style": "B10",
+  "display_name": "生活哲思风",
+  "standard": "references/b10-scene-storytelling-acceptance.md",
+  "status": "not_checked",
+  "variant": "dark_cool",
+  "language": "en",
+  "ratio": "16:9",
+  "scope": {
+    "start": 0,
+    "end": 16.0
+  },
+  "output": {
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v3/reference.mp4",
+    "sha256": "ad52a8659c41e8683cad7cca1a7cd28747429e4c7e8f44e7a7b048ce8ed10d1d",
+    "duration": 16.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0
+  },
+  "reference": {
+    "id": "landscape-dark-v3",
+    "file": "skills/directing-stickman-videos/assets/b10/landscape-dark-v3/reference.mp4",
+    "sha256": "ad52a8659c41e8683cad7cca1a7cd28747429e4c7e8f44e7a7b048ce8ed10d1d",
+    "variant": "dark_cool",
+    "ratio": "16:9",
+    "reference_format_status": "unapproved_native_adaptation",
+    "study": {
+      "method": "not_checked",
+      "ranges": [],
+      "observations": [],
+      "evidence": [],
+      "range_shape": {
+        "start": 0,
+        "end": 0,
+        "speed": 1,
+        "observation": ""
+      },
+      "observation_shape": {
+        "start": 0,
+        "end": 0,
+        "observation": ""
+      }
+    },
+    "known_approval_scope": "Current landscape user review remains pending."
+  },
+  "requested_formats": [
+    "16:9"
+  ],
+  "unrequested_formats": [],
+  "native_layout": {
+    "logical_canvas": [],
+    "method": "",
+    "safe_areas": [],
+    "evidence": [],
+    "safe_area_shape": {
+      "id": "",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  "checks": [
+    {
+      "id": "story_progress",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "character_contact",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "scene_native_layout",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "caption_language_motion",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "audio_sync_mix",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    },
+    {
+      "id": "encoded_continuous_review",
+      "verdict": "not_checked",
+      "findings": [],
+      "evidence": []
+    }
+  ],
+  "evidence_item_shape": {
+    "start": 0,
+    "end": 0,
+    "file": "",
+    "sha256": "",
+    "output_sha256": "",
+    "observation": ""
+  },
+  "semantic_beats": [],
+  "semantic_beat_shape": {
+    "id": "",
+    "start": 0,
+    "end": 0,
+    "trigger": "",
+    "action": "",
+    "consequence": "",
+    "caption_ids": [],
+    "audio_cue_ids": [],
+    "picture_progress_evidence": [],
+    "verdict": "not_checked"
+  },
+  "contact_review": {
+    "status": "not_checked",
+    "observation": "",
+    "reason": "",
+    "evidence": []
+  },
+  "contacts": [],
+  "contact_shape": {
+    "id": "",
+    "start": null,
+    "end": null,
+    "contact_time": null,
+    "actor_object": "",
+    "before": "",
+    "contact": "",
+    "after": "",
+    "verdict": "not_checked",
+    "evidence": []
+  },
+  "captions": {
+    "events": [],
+    "maximum_lines": 2,
+    "semantic_break_review": "not_checked",
+    "font_sources": [],
+    "font_source_shape": {
+      "id": "",
+      "file": "",
+      "sha256": "",
+      "source": "",
+      "license_evidence": {
+        "file": "",
+        "sha256": ""
+      }
+    },
+    "glyph_review": "not_checked",
+    "motion_evidence": [],
+    "event_shape": {
+      "id": "",
+      "start": 0,
+      "end": 0,
+      "text": "",
+      "language": "",
+      "rendered_line_count": null,
+      "font_ids": [],
+      "motion": {
+        "verdict": "not_checked",
+        "observation": "",
+        "evidence": [],
+        "entry": {
+          "start": null,
+          "end": null
+        },
+        "settle": {
+          "start": null,
+          "end": null
+        }
+      },
+      "readability": {
+        "verdict": "not_checked",
+        "bounds": {
+          "x": null,
+          "y": null,
+          "width": null,
+          "height": null
+        },
+        "observation": "",
+        "hierarchy": "",
+        "evidence": []
+      }
+    },
+    "readability_review": {
+      "status": "not_checked",
+      "viewport": {
+        "width": null,
+        "height": null
+      },
+      "observation": "",
+      "bounds_definition": "Actual visible glyph/information extents throughout the visible animation, in the corresponding phone viewport pixels; not a font declaration or container border.",
+      "evidence": []
+    }
+  },
+  "audio": {
+    "voice_over": false,
+    "voice_override_user_instruction": "",
+    "voice_override_evidence": {
+      "file": "",
+      "sha256": ""
+    },
+    "music": {
+      "file": "",
+      "source": "",
+      "license_evidence": [],
+      "attribution": ""
+    },
+    "effects": {
+      "file": "",
+      "source": "",
+      "license_evidence": [],
+      "attribution": ""
+    },
+    "ambience": {
+      "file": "",
+      "source": "",
+      "license_evidence": [],
+      "attribution": ""
+    },
+    "ambience_review": {
+      "status": "not_checked",
+      "observation": "",
+      "reason": "",
+      "cue_ids": [],
+      "evidence": []
+    },
+    "stems_review": {
+      "status": "not_checked",
+      "mode": "",
+      "observation": "",
+      "reason": "",
+      "evidence": []
+    },
+    "aligned_stems": [],
+    "aligned_stem_shape": {
+      "role": "",
+      "file": "",
+      "sha256": "",
+      "start": 0,
+      "end": null,
+      "sample_rate": null
+    },
+    "cues": [],
+    "measurements": [],
+    "measurement_shape": {
+      "file": "",
+      "sha256": "",
+      "output_sha256": "",
+      "source": "final_encoded_output",
+      "method": "",
+      "observation": "",
+      "values": {
+        "integrated_lufs": null,
+        "true_peak_dbtp": null
+      }
+    },
+    "preservation_review": {
+      "status": "not_checked",
+      "observation": "",
+      "reason": "",
+      "evidence": []
+    },
+    "preserved_audio_fingerprints": [],
+    "preserved_audio_fingerprint_shape": {
+      "source": {
+        "file": "",
+        "sha256": ""
+      },
+      "output_sha256": "",
+      "method": "",
+      "source_audio_sha256": "",
+      "output_audio_sha256": "",
+      "verdict": "not_checked",
+      "observation": ""
+    },
+    "cue_shape": {
+      "id": "",
+      "component": "sfx|music",
+      "start": 0,
+      "end": 0,
+      "verdict": "not_checked",
+      "observation": "",
+      "evidence": []
+    }
+  },
+  "playback": {
+    "status": "not_checked",
+    "output_sha256": "ad52a8659c41e8683cad7cca1a7cd28747429e4c7e8f44e7a7b048ce8ed10d1d",
+    "method": "not_checked",
+    "reviewer": "",
+    "normal_speed": false,
+    "ranges": [],
+    "observations": [],
+    "evidence": [],
+    "range_shape": {
+      "start": 0,
+      "end": 0,
+      "speed": 1,
+      "observation": ""
+    },
+    "observation_shape": {
+      "start": 0,
+      "end": 0,
+      "observation": ""
+    }
+  },
+  "listening": {
+    "status": "not_checked",
+    "output_sha256": "ad52a8659c41e8683cad7cca1a7cd28747429e4c7e8f44e7a7b048ce8ed10d1d",
+    "method": "not_checked",
+    "reviewer": "",
+    "source": "final_encoded_output",
+    "ranges": [],
+    "observations": [],
+    "evidence": [],
+    "normal_speed": false,
+    "range_shape": {
+      "start": 0,
+      "end": 0,
+      "speed": 1,
+      "observation": ""
+    },
+    "observation_shape": {
+      "start": 0,
+      "end": 0,
+      "observation": ""
+    }
+  },
+  "preserved_artifacts_and_checks": [],
+  "technical_reports": [],
+  "issues": [],
+  "blocking_items": [
+    "All six native gates require actual time-ranged review.",
+    "Full normal-speed encoded picture review and final encoded listening are not completed.",
+    "Current native landscape needs user review and hash-bound approval.",
+    "Camera, phone-size caption readability and conditional narrative time-passage reviews remain not_checked."
+  ],
+  "user_acceptance": {
+    "status": "not_reviewed",
+    "quote": "",
+    "scope": "",
+    "output_sha256": "ad52a8659c41e8683cad7cca1a7cd28747429e4c7e8f44e7a7b048ce8ed10d1d",
+    "evidence": []
+  },
+  "publication": {
+    "status": "not_authorized",
+    "user_instruction": ""
+  },
+  "performance_review": {
+    "status": "not_checked",
+    "observation": "",
+    "evidence": [],
+    "events": [],
+    "event_shape": {
+      "id": "",
+      "start": null,
+      "end": null,
+      "preparation": "",
+      "action": "",
+      "consequence": "",
+      "recovery": "",
+      "verdict": "not_checked",
+      "evidence": []
+    }
+  },
+  "locomotion_review": {
+    "status": "not_checked",
+    "observation": "",
+    "reason": "",
+    "evidence": [],
+    "segments": [],
+    "segment_shape": {
+      "id": "",
+      "start": null,
+      "end": null,
+      "support_transfer": "",
+      "foot_roll": "",
+      "root_continuity": "",
+      "limb_naturalness": "",
+      "start_stop": "",
+      "verdict": "not_checked",
+      "evidence": []
+    }
+  },
+  "camera_review": {
+    "status": "not_checked",
+    "observation": "",
+    "evidence": [],
+    "shots": [],
+    "shot_shape": {
+      "id": "",
+      "start": null,
+      "end": null,
+      "framing": "",
+      "motivation": "",
+      "readable_detail": "",
+      "contact_continuity": "",
+      "contact_ids": [],
+      "verdict": "not_checked",
+      "evidence": []
+    }
+  },
+  "time_passage_review": {
+    "status": "not_checked",
+    "observation": "",
+    "reason": "",
+    "evidence": [],
+    "segments": [],
+    "segment_shape": {
+      "id": "",
+      "start": null,
+      "end": null,
+      "viewport": {
+        "width": null,
+        "height": null
+      },
+      "states": [],
+      "state_shape": {
+        "at": null,
+        "text": "",
+        "unit": "",
+        "bounds": {
+          "x": null,
+          "y": null,
+          "width": null,
+          "height": null
+        }
+      },
+      "bounds_definition": "Actual visible glyph/information extents throughout the visible animation, in the corresponding phone viewport pixels; not a font declaration or container border.",
+      "legibility": "",
+      "environment_correlation": "",
+      "consequence_correlation": "",
+      "transition": {
+        "start": null,
+        "end": null,
+        "observation": ""
+      },
+      "overlap_review": "",
+      "verdict": "not_checked",
+      "evidence": []
+    }
+  }
+}

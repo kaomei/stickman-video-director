@@ -1,0 +1,408 @@
+{
+  "component": "sfx",
+  "style": "B10",
+  "ratio": "9:16",
+  "output_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+  "items": [
+    {
+      "id": "sfx-2",
+      "start": 0.5,
+      "end": 0.94,
+      "purpose": "fingertip swipe — Close fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-3",
+      "start": 0.72,
+      "end": 1.0,
+      "purpose": "swipe motion-mark accent — Soft wood pluck and restrained air",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-4",
+      "start": 2.0,
+      "end": 2.22,
+      "purpose": "caption entrance — Quiet muted wood punctuation",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-5",
+      "start": 2.8,
+      "end": 3.25,
+      "purpose": "camera push air — Soft filtered air",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-6",
+      "start": 3.8,
+      "end": 4.02,
+      "purpose": "caption entrance — Quiet muted wood punctuation",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-7",
+      "start": 4.1,
+      "end": 4.62,
+      "purpose": "fingertip swipe — Close fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-8",
+      "start": 4.19,
+      "end": 4.62,
+      "purpose": "time passage ticks — Short dry clock-like ticks",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-9",
+      "start": 4.36,
+      "end": 4.64,
+      "purpose": "swipe motion-mark accent — Soft wood pluck and restrained air",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-10",
+      "start": 5.55,
+      "end": 5.77,
+      "purpose": "caption entrance — Quiet muted wood punctuation",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-11",
+      "start": 5.85,
+      "end": 6.43,
+      "purpose": "fingertip swipe — Close fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-12",
+      "start": 5.94,
+      "end": 6.43,
+      "purpose": "time passage ticks — Short dry clock-like ticks",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-13",
+      "start": 6.14,
+      "end": 6.42,
+      "purpose": "swipe motion-mark accent — Soft wood pluck and restrained air",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-14",
+      "start": 7.6,
+      "end": 8.2,
+      "purpose": "fingertip swipe — Close fingertip friction on glass",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-15",
+      "start": 7.69,
+      "end": 8.2,
+      "purpose": "time passage ticks — Short dry clock-like ticks",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-16",
+      "start": 7.9,
+      "end": 8.18,
+      "purpose": "swipe motion-mark accent — Soft wood pluck and restrained air",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-17",
+      "start": 8.0,
+      "end": 8.52,
+      "purpose": "cold meal consequence — Descending original two-note wood punctuation and light air",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-18",
+      "start": 8.87,
+      "end": 9.09,
+      "purpose": "fingers touch cold bowl — Small ceramic resonance",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-19",
+      "start": 9.6,
+      "end": 10.12,
+      "purpose": "sleeve and body movement — Soft cotton and seated movement",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-20",
+      "start": 9.8,
+      "end": 10.02,
+      "purpose": "caption entrance — Quiet muted wood punctuation",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-21",
+      "start": 10.24,
+      "end": 10.38,
+      "purpose": "phone lands face-down — Dry plastic/glass contact on wooden table",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-22",
+      "start": 10.56,
+      "end": 11.06,
+      "purpose": "sleeve and body movement — Soft cotton and seated movement",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-23",
+      "start": 11.18,
+      "end": 11.4,
+      "purpose": "two hands grip bowl — Soft ceramic contact",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-24",
+      "start": 11.38,
+      "end": 11.93,
+      "purpose": "sleeve and body movement — Soft cotton and seated movement",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "sfx-25",
+      "start": 11.38,
+      "end": 11.64,
+      "purpose": "bowl lifts from plate — Quiet ceramic separation",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    },
+    {
+      "id": "ambience-26",
+      "start": 0,
+      "end": 16,
+      "purpose": "dining room ambience — Continuous locally synthesized room bed, retained on the ambience stem.",
+      "source": {
+        "file": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/ambience.wav",
+        "sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e"
+      },
+      "license_evidence": {
+        "file": "skills/directing-stickman-videos/assets/b10/review-evidence-20261115/audio-provenance.md",
+        "sha256": "fff519c0dab053ac13bf23e97c367ba399956fcb59b9e7672273a74ad42f4796"
+      },
+      "rights_status": "cleared_for_declared_use",
+      "declared_use": "Bundled project-authored soundtrack in the public B10 reference film."
+    }
+  ]
+}

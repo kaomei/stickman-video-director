@@ -1,0 +1,41 @@
+{
+  "verified_at": "2026-11-11T10:52:25.681037+00:00",
+  "source_method": "Original local code synthesis",
+  "external_audio_recordings": false,
+  "reference_audio_sampled": false,
+  "recognizable_brand_tones": false,
+  "assets": [
+    {
+      "file": "audio/music.wav",
+      "description": "Original 120 BPM G-major score, muted keys and wood plucks, bass and brushes",
+      "source": "V14 audio stem; ending extended by finish_video.py",
+      "third_party_samples": false,
+      "attribution_required_for_audio_samples": false,
+      "terms_url": null,
+      "notes": "No external audio sample license is involved; original synthesized project material."
+    },
+    {
+      "file": "audio/effects.wav",
+      "description": "Fingertip swipes, plastic click, cotton rustles, padded contact, original call UI motifs",
+      "source": "V14 audio stem; ending extended by finish_video.py",
+      "third_party_samples": false,
+      "attribution_required_for_audio_samples": false,
+      "terms_url": null,
+      "notes": "No external audio sample license is involved; original synthesized project material."
+    },
+    {
+      "file": "audio/ambience.wav",
+      "description": "Very low level filtered indoor air noise",
+      "source": "V14 audio stem; ending extended by finish_video.py",
+      "third_party_samples": false,
+      "attribution_required_for_audio_samples": false,
+      "terms_url": null,
+      "notes": "No external audio sample license is involved; original synthesized project material."
+    }
+  ],
+  "font_license": "animation/assets/fonts/OFL-Poppins.txt",
+  "v15_addition": {
+    "source": "finish_video.py using audio_base_v14.py instrument synthesis",
+    "description": "Original G6 pad supporting the longer ending; no new third-party recordings"
+  }
+}

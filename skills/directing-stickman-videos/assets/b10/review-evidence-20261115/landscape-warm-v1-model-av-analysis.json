@@ -1,0 +1,203 @@
+{
+  "id": "landscape-warm-v1",
+  "material_id": 597939,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"version\":\"v1\",\"mode\":\"standalone\",\"target\":\"video\",\"source\":{\"reference\":\"material:597939\",\"type\":\"video\",\"mimeType\":\"video/mp4\"},\"analysis\":{\"summary\":\"一段关于减少看手机的2D扁平动画公益短片，白色火柴人在餐桌前看手机导致热汤变冷，最后放下手机端起汤碗。\",\"durationSeconds\":16,\"aspectRatio\":\"16:9\",\"composition\":\"固定正面中景视角，展示温馨的餐厅环境，左侧为坐在椅子上的火柴人，中央为餐桌，右侧为窗户与夜景。\",\"facePresence\":\"absent\",\"timeline\":[{\"start\":0,\"end\":2,\"visual\":\"火柴人坐在椅子上看着发光的手机，餐桌上有一碗冒热气的汤，上方显示时间和温度19:00 / 72°C。\",\"action\":\"火柴人单手拿着手机滑屏，上方冒气逐渐微弱。\",\"camera\":\"固定正面镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"滑稽轻松的卡丁车风格节奏音乐伴奏\"},{\"start\":2,\"end\":4,\"visual\":\"文字切换为'Dinner won't wait.'，时间与温度仍为19:00 / 72°C。\",\"action\":\"火柴人继续盯着手机屏幕滑动。\",\"camera\":\"固定正面镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"背景节拍音乐\"},{\"start\":4,\"end\":6,\"visual\":\"顶部文字切换为'And one more.'，时间快速跳至19:04-19:05，温度降至58°C，热气变少。\",\"action\":\"火柴人持续看手机。\",\"camera\":\"固定正面镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"背景节拍音乐\"},{\"start\":6,\"end\":8,\"visual\":\"文字变更为'And another.'，时间跳至19:20，温度降至38°C，热气消失。\",\"action\":\"火柴人专注刷手机屏幕。\",\"camera\":\"固定正面镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"背景音乐节拍\"},{\"start\":8,\"end\":10,\"visual\":\"文字变为红色'Now dinner is cold.'，时间跳至19:45，温度骤降至21°C，冷气无热气，环境微暗。\",\"action\":\"火柴人放下手机放在桌下或腿上。\",\"camera\":\"固定正面镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"轻微放下手机声与节拍音乐\"},{\"start\":10,\"end\":12,\"visual\":\"文字变为蓝色'The next one can wait.'，时间依然是19:45 / 21°C。\",\"action\":\"火柴人伸出双手端起冷掉的汤碗。\",\"camera\":\"固定正面镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"餐具轻微碰撞声，背景音乐\"},{\"start\":12,\"end\":16,\"visual\":\"上方时间和温度标识消失，文字替换为白黄双色提示语'The feed can wait. Your life can't.'。\",\"action\":\"火柴人保持端起汤碗准备进食的姿势。\",\"camera\":\"固定正面镜头\",\"speaker\":\"\",\"dialogue\":\"\",\"sound\":\"音乐平稳结尾\"}],\"onScreenText\":[{\"start\":0,\"end\":2,\"text\":\"Just one more.\",\"position\":\"画面上方中央\"},{\"start\":0,\"end\":4,\"text\":\"19:00    72°C\",\"position\":\"餐桌吊灯上方信息框\"},{\"start\":2,\"end\":4,\"text\":\"Dinner won't wait.\",\"position\":\"画面上方中央\"},{\"start\":4,\"end\":6,\"text\":\"And one more.\",\"position\":\"画面上方中央\"},{\"start\":4,\"end\":5,\"text\":\"19:04    59°C\",\"position\":\"餐桌吊灯上方信息框\"},{\"start\":5,\"end\":6,\"text\":\"19:05    58°C\",\"position\":\"餐桌吊灯上方信息框\"},{\"start\":6,\"end\":8,\"text\":\"And another.\",\"position\":\"画面上方中央\"},{\"start\":6,\"end\":8,\"text\":\"19:20    38°C\",\"position\":\"餐桌吊灯上方信息框\"},{\"start\":8,\"end\":10,\"text\":\"Now dinner is cold.\",\"position\":\"画面上方中央\"},{\"start\":8,\"end\":12,\"text\":\"19:45    21°C\",\"position\":\"餐桌吊灯上方信息框\"},{\"start\":10,\"end\":12,\"text\":\"The next one can wait.\",\"position\":\"画面上方中央\"},{\"start\":12,\"end\":16,\"text\":\"The feed can wait.\\nYour life can't.\",\"position\":\"画面上方中央\"}],\"style\":{\"description\":\"极简2D矢量扁平插画风格，线条干净，暖米色复古壁纸，夜间窗外深蓝，柔和温馨灯光。\",\"palette\":[\"#f3e5ab\",\"#3b2219\",\"#ffffff\",\"#1d2b44\",\"#f7b731\"]},\"subjects\":[{\"id\":\"subject_1\",\"type\":\"火柴人角色\",\"description\":\"全身纯白色的无脸火柴人，手持智能手机，动作平滑简约。\"}],\"audio\":{\"speakers\":[],\"dialogue\":\"\",\"music\":\"轻快滑稽的电子低保真合成器节奏乐。\",\"effects\":\"极微弱的碗具端起声。\"}},\"prompt\":\"2D扁平插画动画，固定机位正面镜头。米黄色条纹壁纸餐厅内，一盏暖光吊灯照亮木质餐桌，右侧窗外是星空夜景。左侧坐着一个纯白色极简火柴人，单手举着亮屏手机不停滑动。餐桌上放着一碗冒着白烟的热汤、面包和水杯。餐桌上方浮现HUD风格的状态栏，显示时间和汤的温度，从“19:00, 72°C”快速跳动流逝至“19:45, 21°C”，热气逐渐消失。画面上方同步切换提示短句：“Just one more.”，“Dinner won't wait.”，“And one more.”，“And another.”，“Now dinner is cold.”。最终火柴人收起手机，双手端起变冷的汤碗，屏幕居中浮现结论文字：“The feed can wait. Your life can't.”，极简矢量风格，流畅定格动画质感。\",\"slots\":[],\"warnings\":[\"Exact video duration is unknown; durationSeconds is an analysis estimate.\"]}"
+      }
+    ],
+    "structuredContent": {
+      "version": "v1",
+      "mode": "standalone",
+      "target": "video",
+      "source": {
+        "reference": "material:597939",
+        "type": "video",
+        "mimeType": "video/mp4"
+      },
+      "analysis": {
+        "summary": "一段关于减少看手机的2D扁平动画公益短片，白色火柴人在餐桌前看手机导致热汤变冷，最后放下手机端起汤碗。",
+        "durationSeconds": 16,
+        "aspectRatio": "16:9",
+        "composition": "固定正面中景视角，展示温馨的餐厅环境，左侧为坐在椅子上的火柴人，中央为餐桌，右侧为窗户与夜景。",
+        "facePresence": "absent",
+        "timeline": [
+          {
+            "start": 0,
+            "end": 2,
+            "visual": "火柴人坐在椅子上看着发光的手机，餐桌上有一碗冒热气的汤，上方显示时间和温度19:00 / 72°C。",
+            "action": "火柴人单手拿着手机滑屏，上方冒气逐渐微弱。",
+            "camera": "固定正面镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "滑稽轻松的卡丁车风格节奏音乐伴奏"
+          },
+          {
+            "start": 2,
+            "end": 4,
+            "visual": "文字切换为'Dinner won't wait.'，时间与温度仍为19:00 / 72°C。",
+            "action": "火柴人继续盯着手机屏幕滑动。",
+            "camera": "固定正面镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "背景节拍音乐"
+          },
+          {
+            "start": 4,
+            "end": 6,
+            "visual": "顶部文字切换为'And one more.'，时间快速跳至19:04-19:05，温度降至58°C，热气变少。",
+            "action": "火柴人持续看手机。",
+            "camera": "固定正面镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "背景节拍音乐"
+          },
+          {
+            "start": 6,
+            "end": 8,
+            "visual": "文字变更为'And another.'，时间跳至19:20，温度降至38°C，热气消失。",
+            "action": "火柴人专注刷手机屏幕。",
+            "camera": "固定正面镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "背景音乐节拍"
+          },
+          {
+            "start": 8,
+            "end": 10,
+            "visual": "文字变为红色'Now dinner is cold.'，时间跳至19:45，温度骤降至21°C，冷气无热气，环境微暗。",
+            "action": "火柴人放下手机放在桌下或腿上。",
+            "camera": "固定正面镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "轻微放下手机声与节拍音乐"
+          },
+          {
+            "start": 10,
+            "end": 12,
+            "visual": "文字变为蓝色'The next one can wait.'，时间依然是19:45 / 21°C。",
+            "action": "火柴人伸出双手端起冷掉的汤碗。",
+            "camera": "固定正面镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "餐具轻微碰撞声，背景音乐"
+          },
+          {
+            "start": 12,
+            "end": 16,
+            "visual": "上方时间和温度标识消失，文字替换为白黄双色提示语'The feed can wait. Your life can't.'。",
+            "action": "火柴人保持端起汤碗准备进食的姿势。",
+            "camera": "固定正面镜头",
+            "speaker": "",
+            "dialogue": "",
+            "sound": "音乐平稳结尾"
+          }
+        ],
+        "onScreenText": [
+          {
+            "start": 0,
+            "end": 2,
+            "text": "Just one more.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 0,
+            "end": 4,
+            "text": "19:00    72°C",
+            "position": "餐桌吊灯上方信息框"
+          },
+          {
+            "start": 2,
+            "end": 4,
+            "text": "Dinner won't wait.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 4,
+            "end": 6,
+            "text": "And one more.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 4,
+            "end": 5,
+            "text": "19:04    59°C",
+            "position": "餐桌吊灯上方信息框"
+          },
+          {
+            "start": 5,
+            "end": 6,
+            "text": "19:05    58°C",
+            "position": "餐桌吊灯上方信息框"
+          },
+          {
+            "start": 6,
+            "end": 8,
+            "text": "And another.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 6,
+            "end": 8,
+            "text": "19:20    38°C",
+            "position": "餐桌吊灯上方信息框"
+          },
+          {
+            "start": 8,
+            "end": 10,
+            "text": "Now dinner is cold.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 8,
+            "end": 12,
+            "text": "19:45    21°C",
+            "position": "餐桌吊灯上方信息框"
+          },
+          {
+            "start": 10,
+            "end": 12,
+            "text": "The next one can wait.",
+            "position": "画面上方中央"
+          },
+          {
+            "start": 12,
+            "end": 16,
+            "text": "The feed can wait.\nYour life can't.",
+            "position": "画面上方中央"
+          }
+        ],
+        "style": {
+          "description": "极简2D矢量扁平插画风格，线条干净，暖米色复古壁纸，夜间窗外深蓝，柔和温馨灯光。",
+          "palette": [
+            "#f3e5ab",
+            "#3b2219",
+            "#ffffff",
+            "#1d2b44",
+            "#f7b731"
+          ]
+        },
+        "subjects": [
+          {
+            "id": "subject_1",
+            "type": "火柴人角色",
+            "description": "全身纯白色的无脸火柴人，手持智能手机，动作平滑简约。"
+          }
+        ],
+        "audio": {
+          "speakers": [],
+          "dialogue": "",
+          "music": "轻快滑稽的电子低保真合成器节奏乐。",
+          "effects": "极微弱的碗具端起声。"
+        }
+      },
+      "prompt": "2D扁平插画动画，固定机位正面镜头。米黄色条纹壁纸餐厅内，一盏暖光吊灯照亮木质餐桌，右侧窗外是星空夜景。左侧坐着一个纯白色极简火柴人，单手举着亮屏手机不停滑动。餐桌上放着一碗冒着白烟的热汤、面包和水杯。餐桌上方浮现HUD风格的状态栏，显示时间和汤的温度，从“19:00, 72°C”快速跳动流逝至“19:45, 21°C”，热气逐渐消失。画面上方同步切换提示短句：“Just one more.”，“Dinner won't wait.”，“And one more.”，“And another.”，“Now dinner is cold.”。最终火柴人收起手机，双手端起变冷的汤碗，屏幕居中浮现结论文字：“The feed can wait. Your life can't.”，极简矢量风格，流畅定格动画质感。",
+      "slots": [],
+      "warnings": [
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ]
+    }
+  }
+}

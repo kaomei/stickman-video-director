@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "reviewer": "Project owner",
+  "film": "Warm Everyday Life, 16:9, landscape-warm-v1",
+  "output_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+  "scope": {
+    "start": 0,
+    "end": 16
+  },
+  "playback_speed": 1,
+  "full_picture_playback": true,
+  "final_encoded_audio_listening": true,
+  "accepted": true
+}

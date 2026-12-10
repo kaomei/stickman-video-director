@@ -56,6 +56,8 @@ After the selected style's applicable sample review, use the user's **actual exi
 
 Then complete the authorized full film and extract fresh full-scope evidence. The opening's review does not cover the body or ending. Independently review that final media and record acceptance through B1–B3 `accept-visual`, B4 **both** `accept-picture` and `accept-text`, B5 `accept` when formal strict acceptance is requested, or B6's dedicated final review gate. Preserve the original reference media and previous valid versions. Deliver the film with verified output-folder link, applicable subtitle sidecars, project/checkpoint and truthful review/user-acceptance state. A completed production or review never grants public-upload or GitHub publication authority.
 
-## Default component completeness, B1–B9
+## Default component completeness, B1–B10
 
-Before calling a preview or final film complete, run the [actual-output captions/SFX/music gate](b-delivery-completeness.md) in addition to the selected style’s original acceptance. This separate gate also accepts B7–B9 external-code MP4s without pretending that the B1–B6 renderer supports their project schemas. Automatically include the sample-directed caption treatment, meaningful effects and suitable background music; only explicit user omissions or documented short story silence apply. An individual style pass is not complete-delivery acceptance.
+Before calling a preview or final film complete, run the [actual-output captions/SFX/music gate](b-delivery-completeness.md) in addition to the selected style’s original acceptance. This separate gate also accepts B7–B10 external-code MP4s without pretending that the B1–B6 renderer supports their project schemas. Automatically include the sample-directed caption treatment, meaningful effects and suitable background music; only explicit user omissions or documented short story silence apply. An individual style pass is not complete-delivery acceptance.
+
+B10 uses its own [installed project-local workflow](b10-installed-workflow.md), not the B1–B6 style query or manifest renderer. Its default has no narration; captions, music, SFX and ambience stay required.

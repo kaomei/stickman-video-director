@@ -1,0 +1,596 @@
+{
+  "schema": "b10-audio-source-analysis-crosscheck-v1",
+  "created_at": "2026-11-15T03:41:43.669808+00:00",
+  "scope": {
+    "read_only_sources": true,
+    "generated_reports_only": true,
+    "ffmpeg_remeasurement": false,
+    "audio_regeneration": false,
+    "source_or_skill_mutation": false,
+    "paid_calls": false,
+    "publish": false,
+    "normal_speed_encoded_listening": "not_checked_by_this_audit",
+    "legal_clearance_claimed": false
+  },
+  "conclusion": "The current four films preserve two existing locally synthesized audio mixes. No third-party track/sample requiring a new permission request was identified in the inspected source chain. Source, model and numeric checks do not replace encoded audiovisual listening, nor determine ownership or Content ID clearance.",
+  "four_current_films": [
+    {
+      "id": "dark-v18",
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/reference.mp4",
+      "current_file_sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "measurement_file_sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3",
+      "unchanged_since_measurement": true,
+      "measurement_report": "historical-project/work/b10-final-review-20261115/audio/dark-v18.json",
+      "encoded_aac_payload_sha256": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+      "decoded_pcm_sha256": "00d7ba512d871179b5f14ef28f8c8b92fc1071d8fb20d5a870bfb79ce22d96f0",
+      "samples_per_channel": 768000,
+      "listening_status": "not_checked_by_this_measurement"
+    },
+    {
+      "id": "warm-v7",
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+      "current_file_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "measurement_file_sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+      "unchanged_since_measurement": true,
+      "measurement_report": "historical-project/work/b10-final-review-20261115/audio/warm-v7.json",
+      "encoded_aac_payload_sha256": "SHA256=3ed237c763537c08896b170b3038bb47fb9b7e35e44d2375723f10f2eb4f8d4a",
+      "decoded_pcm_sha256": "07ca55f903557a677ad340b50ec0ce4af5de1f98c83b38b4aa1d3da451855302",
+      "samples_per_channel": 768000,
+      "listening_status": "not_checked_by_this_measurement"
+    },
+    {
+      "id": "landscape-dark-v4",
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+      "current_file_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+      "measurement_file_sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e",
+      "unchanged_since_measurement": true,
+      "measurement_report": "historical-project/work/b10-final-review-20261115/audio/landscape-dark-v4.json",
+      "encoded_aac_payload_sha256": "SHA256=2424282d4f7bd051a01a3465627f55b573d4acc7eac514ccf5d871473238d17a",
+      "decoded_pcm_sha256": "00d7ba512d871179b5f14ef28f8c8b92fc1071d8fb20d5a870bfb79ce22d96f0",
+      "samples_per_channel": 768000,
+      "listening_status": "not_checked_by_this_measurement"
+    },
+    {
+      "id": "landscape-warm-v1",
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/reference.mp4",
+      "current_file_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+      "measurement_file_sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649",
+      "unchanged_since_measurement": true,
+      "measurement_report": "historical-project/work/b10-final-review-20261115/audio/landscape-warm-v1.json",
+      "encoded_aac_payload_sha256": "SHA256=3ed237c763537c08896b170b3038bb47fb9b7e35e44d2375723f10f2eb4f8d4a",
+      "decoded_pcm_sha256": "07ca55f903557a677ad340b50ec0ce4af5de1f98c83b38b4aa1d3da451855302",
+      "samples_per_channel": 768000,
+      "listening_status": "not_checked_by_this_measurement"
+    }
+  ],
+  "existing_measurement_summary": {
+    "path": "historical-project/work/b10-final-review-20261115/audio/summary.json",
+    "measured_at": "2026-11-15T03:34:04.419919+00:00",
+    "pairs": [
+      {
+        "ids": [
+          "dark-v18",
+          "landscape-dark-v4"
+        ],
+        "same_encoded_audio_payload": true,
+        "same_decoded_pcm": true
+      },
+      {
+        "ids": [
+          "warm-v7",
+          "landscape-warm-v1"
+        ],
+        "same_encoded_audio_payload": true,
+        "same_decoded_pcm": true
+      }
+    ],
+    "listening_pass_claimed": false,
+    "remeasured": false
+  },
+  "current_candidate_vs_integration": {
+    "all_compared_source_files_equal": true,
+    "files": [
+      {
+        "id": "dark-v18",
+        "relative_path": "audio.m4a",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/dark-v18/source/audio.m4a",
+        "integration_sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+        "candidate_sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+        "equal": true
+      },
+      {
+        "id": "dark-v18",
+        "relative_path": "build_video.py",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/dark-v18/source/build_video.py",
+        "integration_sha256": "a7cf12a291bca23507aa53cf45b44314c76dfc9c6c6449822e3d627ad03da02a",
+        "candidate_sha256": "a7cf12a291bca23507aa53cf45b44314c76dfc9c6c6449822e3d627ad03da02a",
+        "equal": true
+      },
+      {
+        "id": "dark-v18",
+        "relative_path": "animation/assets/fonts/OFL-Poppins.txt",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/dark-v18/source/animation/assets/fonts/OFL-Poppins.txt",
+        "integration_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "candidate_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "equal": true
+      },
+      {
+        "id": "dark-v18",
+        "relative_path": "animation/assets/fonts/Poppins-Bold.ttf",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/dark-v18/source/animation/assets/fonts/Poppins-Bold.ttf",
+        "integration_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "candidate_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "make_audio.py",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/make_audio.py",
+        "integration_sha256": "f92d9a4717d192bc7a046c158ad4b9b44d933ea34f2f639f9be068160e15c748",
+        "candidate_sha256": "f92d9a4717d192bc7a046c158ad4b9b44d933ea34f2f639f9be068160e15c748",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "audio-cues.json",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-cues.json",
+        "integration_sha256": "6c0677c376defb360bd11d4135c44c6f0a5b1ccbe8bd64ba0596dd177aaa3eee",
+        "candidate_sha256": "6c0677c376defb360bd11d4135c44c6f0a5b1ccbe8bd64ba0596dd177aaa3eee",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "audio-sources.json",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-sources.json",
+        "integration_sha256": "8ed0c41105ddebdd64e3573a2a0b286d95d907231625f5d16fc3f5ba2692bd0b",
+        "candidate_sha256": "8ed0c41105ddebdd64e3573a2a0b286d95d907231625f5d16fc3f5ba2692bd0b",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "build_video.py",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/build_video.py",
+        "integration_sha256": "6c3d73b9140b89ac5a62cd33a4aaaa7143844c20b95aff822ec3cc1aaaedd9eb",
+        "candidate_sha256": "6c3d73b9140b89ac5a62cd33a4aaaa7143844c20b95aff822ec3cc1aaaedd9eb",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "audio.wav",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio.wav",
+        "integration_sha256": "cad681466748591a2cb6be3783644ad74638be3dfa72eb815bb2c74f9b5aea59",
+        "candidate_sha256": "cad681466748591a2cb6be3783644ad74638be3dfa72eb815bb2c74f9b5aea59",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "animation/assets/fonts/OFL-Poppins.txt",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/animation/assets/fonts/OFL-Poppins.txt",
+        "integration_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "candidate_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "animation/assets/fonts/Poppins-Bold.ttf",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/animation/assets/fonts/Poppins-Bold.ttf",
+        "integration_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "candidate_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "audio/music.wav",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/music.wav",
+        "integration_sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+        "candidate_sha256": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "audio/ambience.wav",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/ambience.wav",
+        "integration_sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+        "candidate_sha256": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "audio/effects.wav",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/effects.wav",
+        "integration_sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+        "candidate_sha256": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+        "equal": true
+      },
+      {
+        "id": "warm-v7",
+        "relative_path": "audio/mix-unmastered.wav",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio/mix-unmastered.wav",
+        "integration_sha256": "fd633dcf46b87635d776d7b1f1095d9bc9361c2fa1759ece54c8f66269ed37f8",
+        "candidate_sha256": "fd633dcf46b87635d776d7b1f1095d9bc9361c2fa1759ece54c8f66269ed37f8",
+        "equal": true
+      },
+      {
+        "id": "landscape-dark-v4",
+        "relative_path": "audio.m4a",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/audio.m4a",
+        "integration_sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+        "candidate_sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+        "equal": true
+      },
+      {
+        "id": "landscape-dark-v4",
+        "relative_path": "build_landscape.py",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/build_landscape.py",
+        "integration_sha256": "561a6a7797eed1ad4f6f81afe5476a081be8a8c94679af68bf0e068bfd3a3e40",
+        "candidate_sha256": "561a6a7797eed1ad4f6f81afe5476a081be8a8c94679af68bf0e068bfd3a3e40",
+        "equal": true
+      },
+      {
+        "id": "landscape-dark-v4",
+        "relative_path": "animation/assets/fonts/OFL-Poppins.txt",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/animation/assets/fonts/OFL-Poppins.txt",
+        "integration_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "candidate_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "equal": true
+      },
+      {
+        "id": "landscape-dark-v4",
+        "relative_path": "animation/assets/fonts/Poppins-Bold.ttf",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/source/animation/assets/fonts/Poppins-Bold.ttf",
+        "integration_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "candidate_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "equal": true
+      },
+      {
+        "id": "landscape-warm-v1",
+        "relative_path": "audio.m4a",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source/audio.m4a",
+        "integration_sha256": "ea6677a85175517bd7633daf794294d4d1ededcf402559709c91238a3578a673",
+        "candidate_sha256": "ea6677a85175517bd7633daf794294d4d1ededcf402559709c91238a3578a673",
+        "equal": true
+      },
+      {
+        "id": "landscape-warm-v1",
+        "relative_path": "build_landscape.py",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source/build_landscape.py",
+        "integration_sha256": "561a6a7797eed1ad4f6f81afe5476a081be8a8c94679af68bf0e068bfd3a3e40",
+        "candidate_sha256": "561a6a7797eed1ad4f6f81afe5476a081be8a8c94679af68bf0e068bfd3a3e40",
+        "equal": true
+      },
+      {
+        "id": "landscape-warm-v1",
+        "relative_path": "animation/assets/fonts/OFL-Poppins.txt",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source/animation/assets/fonts/OFL-Poppins.txt",
+        "integration_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "candidate_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+        "equal": true
+      },
+      {
+        "id": "landscape-warm-v1",
+        "relative_path": "animation/assets/fonts/Poppins-Bold.ttf",
+        "candidate_path": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source/animation/assets/fonts/Poppins-Bold.ttf",
+        "integration_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "candidate_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+        "equal": true
+      }
+    ]
+  },
+  "audio_lineage": [
+    {
+      "family": "dark",
+      "current_films": [
+        "dark-v18",
+        "landscape-dark-v4"
+      ],
+      "chain": [
+        "V14 procedural composition and three stems",
+        "V15 reads those project stems, adds a locally synthesized ending chord, writes 17-second master",
+        "V16 selects the first 16 seconds and applies a 20ms tail de-click",
+        "V18 retains the V16 AAC payload",
+        "landscape-dark-v4 stream-copies retained AAC"
+      ],
+      "source_recipe": "historical-project/outputs/two-room-audio-v14/make_audio.py",
+      "source_record": "historical-project/outputs/two-room-audio-v14/audio-sources.json",
+      "historical_pcm_audit": "skills/directing-stickman-videos/assets/b10/source-audit/pcm-integrity.json",
+      "current_aac_file": "skills/directing-stickman-videos/assets/b10/dark-v18/source/audio.m4a",
+      "current_aac_container_sha256": "cfb105c3cd6e7596e190f9ad87a510379a8cf07248b6ffce6301135d48a4284d",
+      "music": "Sine/harmonic/noise based muted keys, wood plucks, bass and brush-like percussion; V14 source describes 120 BPM G-major score. V15 adds its own ending chord.",
+      "sfx": "Procedural glass swipe friction, plastic connector/click, original short UI motifs, quilt/cloth/padded contact and four-note incoming-call tone with muffled vibration.",
+      "ambience": "Procedural low-level filtered indoor air noise.",
+      "external_audio_read_finding": "Inspected V14 synthesis code has no recorded-audio sample input. V15/V16 read the documented existing project PCM stems/master. No external recorded sample dependency found.",
+      "reference_audio_sampled_record": false,
+      "editable_source_limit": "Current V18/landscape-dark source folders retain AAC but do not themselves contain the legacy synthesis recipe/stems. Those are documented and present in the local historical audit chain; source-audit is a historical provenance record, not current landscape listening approval."
+    },
+    {
+      "family": "warm",
+      "current_films": [
+        "warm-v7",
+        "landscape-warm-v1"
+      ],
+      "chain": [
+        "warm-v7 local make_audio.py reads timeline.json and synthesizes its score/Foley/room tone",
+        "warm-v7 source README records unchanged V6 PCM/stems reused in V7",
+        "warm-v7 build encodes the supplied PCM to AAC",
+        "landscape-warm-v1 retains and stream-copies the warm AAC; measurement confirms exact payload and decoded PCM equality"
+      ],
+      "source_recipe": "skills/directing-stickman-videos/assets/b10/warm-v7/source/make_audio.py",
+      "source_record": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-sources.json",
+      "cue_sheet": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-cues.json",
+      "current_aac_file": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/source/audio.m4a",
+      "current_aac_container_sha256": "ea6677a85175517bd7633daf794294d4d1ededcf402559709c91238a3578a673",
+      "music": "Locally synthesized muted keys, wood plucks, bass and brushes. Reuses the project procedural timbre vocabulary with a new dinner-scene arrangement.",
+      "sfx": "Procedural finger/glass friction, dry time-passage ticks, quiet wood/air punctuation, cotton movement, phone-on-wood contact and ceramic bowl resonances/separation.",
+      "ambience": "Locally synthesized filtered indoor air noise, explicitly not recorded location sound.",
+      "external_audio_read_finding": "Only timeline JSON is read as composition input; synthesis uses deterministic numpy/noise/envelopes and scipy processing. No audio-sample file input found.",
+      "reference_audio_sampled_record": false,
+      "stems_present_in_current_candidate": true
+    }
+  ],
+  "font_evidence": {
+    "font_name": "Poppins Bold",
+    "font_sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+    "notice_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573",
+    "copyright": "2020 The Poppins Project Authors",
+    "license": "SIL Open Font License 1.1",
+    "four_current_source_folders_bundle_same_font_and_full_notice": true,
+    "distribution_action": "Preserve the bundled font copyright and complete OFL text; keep the font notice distinct from the repository MIT notice.",
+    "not_confirmed": "Non-Latin glyph coverage and every future language/font substitution."
+  },
+  "publication_notice_evidence": {
+    "outer_repository_license": "historical-project/work/pending-sync-latest-20261114/b10-candidate/LICENSE",
+    "outer_license": "MIT License; Copyright (c) 2026 Stickman Video Director contributors",
+    "inner_historical_zip_license_statement": "Historical source-audit reports no separate LICENSE at the two source ZIP roots. This is not evidence of a third-party audio claim or an automatic requirement to contact an external composer.",
+    "source_scope": "Inspected audio is project-local procedural synthesis. The source records explicitly limit their claims to provenance, not exclusive copyright or platform clearance.",
+    "actual_third_party_music_permission_gap_identified": false,
+    "permission_request_to_user_needed_from_this_audit": false,
+    "optional_release_documentation_cleanup": "If distributing standalone source ZIPs separately from the licensed repository, carry the applicable project notice alongside the existing OFL and make the project-audio coverage explicit. This is a packaging/notice mapping item, not a detected external-song license problem.",
+    "not_claimed": [
+      "Legal ownership determination",
+      "Exclusive copyright",
+      "No future third-party claim",
+      "Content ID pass",
+      "Permission from an unidentified external composer"
+    ]
+  },
+  "renoise_analyses": [
+    {
+      "id": "dark-v18",
+      "path": "historical-project/work/b10-final-review-20261115/renoise/dark-v18.json",
+      "material_id": 597936,
+      "duration_estimate_seconds": 16,
+      "audio_description": {
+        "speakers": [],
+        "dialogue": "",
+        "music": "轻柔治愈的氛围电子合成音",
+        "effects": "手机振动声、微弱提示音"
+      },
+      "warnings": [
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ],
+      "is_exact_mix_or_license_evidence": false
+    },
+    {
+      "id": "warm-v7",
+      "path": "historical-project/work/b10-final-review-20261115/renoise/warm-v7.json",
+      "material_id": 597937,
+      "duration_estimate_seconds": 15.6,
+      "audio_description": {
+        "speakers": [],
+        "dialogue": "",
+        "music": "轻柔低缓的合成器电子乐，伴随着时钟滴答声和舒缓吉他尾音。",
+        "effects": "刷手机的微弱音效和物体放置声。"
+      },
+      "warnings": [
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ],
+      "is_exact_mix_or_license_evidence": false
+    },
+    {
+      "id": "landscape-dark-v4",
+      "path": "historical-project/work/b10-final-review-20261115/renoise/landscape-dark-v4.json",
+      "material_id": 597938,
+      "duration_estimate_seconds": 15,
+      "audio_description": {
+        "speakers": [],
+        "dialogue": "",
+        "music": "轻快且富有戏剧张力的器乐配乐",
+        "effects": "手机震动蜂鸣声、滑动界面音、时钟嘀嗒声"
+      },
+      "warnings": [
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ],
+      "is_exact_mix_or_license_evidence": false
+    },
+    {
+      "id": "landscape-warm-v1",
+      "path": "historical-project/work/b10-final-review-20261115/renoise/landscape-warm-v1.json",
+      "material_id": 597939,
+      "duration_estimate_seconds": 16,
+      "audio_description": {
+        "speakers": [],
+        "dialogue": "",
+        "music": "轻快滑稽的电子低保真合成器节奏乐。",
+        "effects": "极微弱的碗具端起声。"
+      },
+      "warnings": [
+        "Exact video duration is unknown; durationSeconds is an analysis estimate."
+      ],
+      "is_exact_mix_or_license_evidence": false
+    }
+  ],
+  "source_vs_model_crosscheck": [
+    {
+      "topic": "No voice-over",
+      "source": "Warm source says voice_over=false; code recipes generate music, effects and ambience only.",
+      "model": "All four analyses return empty speakers and dialogue.",
+      "status": "Corroborated by code/source and model; source evidence is stronger than model silence alone."
+    },
+    {
+      "topic": "Music plus event effects",
+      "source": "Two local source recipes and cue sheets explicitly contain background score and event effects; prior measured streams are nonempty.",
+      "model": "All four detect music and at least some event effects.",
+      "status": "Presence supported; exact balance, timbre quality and every cue audibility remain listening questions."
+    },
+    {
+      "topic": "Room tone",
+      "source": "Both recipes synthesize low-level filtered indoor noise; stems/source records exist.",
+      "model": "Not named reliably in the summaries.",
+      "status": "Model omission is not evidence that ambience is absent. Audibility at playback volume is not established by this audit."
+    },
+    {
+      "topic": "Genre/instrument labels",
+      "source": "Identical AAC and decoded PCM within each horizontal/vertical pair. Source recipes name muted keys/plucks/bass/brushes; no acoustic-guitar sample source.",
+      "model": "Dark pair described differently as healing ambient versus light dramatic instrumental; warm pair as reflective synth/guitar-tail versus comic lo-fi/carting-style beat.",
+      "status": "Generic model interpretations, not a reason to recompose or proof that a different mix was used. Do not convert guessed guitar or genre into source metadata."
+    },
+    {
+      "topic": "Clock/snore details",
+      "source": "Warm cue sheet has explicit clock-like time-passage ticks. Dark source has screen-off tick, contact/Foley and incoming-call vibration; no named snore or dedicated continuous clock-tick cue in inspected source.",
+      "model": "Dark models mention clock tick and an uncertain snore/micro-sound; warm model identifies time ticks.",
+      "status": "Warm ticks corroborated. Dark snore/clock labels remain unverified model guesses, not factual audible defects."
+    },
+    {
+      "topic": "Exact duration and event sync",
+      "source": "Existing media measurements identify all four streams as 16 seconds. Cue sheets give intended source event times.",
+      "model": "Estimates include 15 and 15.6 seconds and an explicit unknown-exact-duration warning.",
+      "status": "Use measured duration. Cue intention or coarse model ranges cannot certify event-to-picture sync after a new aspect-ratio rendering."
+    }
+  ],
+  "confirmed": [
+    "Current four file hashes still match the existing measurement reports.",
+    "Two horizontal/vertical pairs have exactly preserved AAC payload and decoded PCM in existing measurements.",
+    "Local procedural source, cue sheets and three-role design support music, Foley/SFX and room tone provenance.",
+    "All four source folders preserve matching Poppins font and full OFL notice.",
+    "No recorded third-party song/sample source requiring a new permission request was found."
+  ],
+  "not_confirmed": [
+    "Normal-speed listening of each final encoded file, including phone speaker/headphone balance, masking, fatigue, transients and tail feel.",
+    "Frame/event sync of retained audio after horizontal picture changes; same audio bytes do not certify new picture alignment.",
+    "Every intended low-level ambience/Foley cue is perceptible at representative playback volume.",
+    "Exclusive copyright, Content ID/platform clearance, or a legal rights determination.",
+    "A clean-machine exact audio rebuild; no synthesis/rebuild was run."
+  ],
+  "next_checks": [
+    {
+      "id": "encoded-listening",
+      "action": "Play final encoded files continuously at 1x and record the actual reviewer, device and specific cue observations. Keep not_checked until performed.",
+      "criterion": "Dark: swipe/connector, phone/quilt landing, incoming-call vibration and missed-call cue support visible events without distracting peaks. Warm: swipe/time passage, cold-bowl touch, face-down phone contact and bowl lift are audible when meant to carry story, with music supporting the consequence/change. Inspect each horizontal version against its own picture even where audio is shared.",
+      "requires_user_action_now": false
+    },
+    {
+      "id": "fade-tail",
+      "action": "At normal playback volume listen through each ending and transitions; warm has an existing near-silent final 0.160083 seconds under the measured threshold.",
+      "criterion": "Decide by audible tail/cutoff and scene rhythm; a threshold silence event alone is neither an automatic fail nor a listening pass. Do not add a generic extra-duration rule.",
+      "requires_user_action_now": false
+    },
+    {
+      "id": "release-notices",
+      "action": "Before any later authorized publication, keep repository MIT plus font OFL notices with applicable distributed sources; clarify standalone-archive notice coverage if those archives are distributed.",
+      "criterion": "Project procedural audio provenance and bundled font notice remain traceable; do not request nonexistent external-track permission from the user.",
+      "requires_user_action_now": false
+    }
+  ],
+  "evidence_fingerprints": [
+    {
+      "path": "historical-project/work/b10-final-review-20261115/audio/dark-v18.json",
+      "sha256": "c1cbb3722aec0b947678b72dd72b3d3123192f23bd12d17b07e18ccadeaeea9f"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/renoise/dark-v18.json",
+      "sha256": "1333b45d50eb3734e133669bbc54bd936079b683cfe6f5daea13f73c472ba674"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/dark-v18/reference.mp4",
+      "sha256": "6d932abd02477b2f78fe62786e6bda17130462f0e193c0be358f787e14a512e3"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/audio/warm-v7.json",
+      "sha256": "7106eb27858eb27ef5aea7cff81890cef460670c13985ddbe2264ea484e042a7"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/renoise/warm-v7.json",
+      "sha256": "26e7666d9636a808e5a3f4d6a8cede1dbeacc5ff88e10e50705608a2e09ddfbc"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/reference.mp4",
+      "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/audio/landscape-dark-v4.json",
+      "sha256": "6bcb7d3edfa7bb280215dc230b5cd4fa893c45b5de93590aefbc9709446e3d0f"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/renoise/landscape-dark-v4.json",
+      "sha256": "bf8154c12e35cc97d87be2fb2a1a22c8e2ea36ea756182cb6191d675e75d2802"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-dark-v4/reference.mp4",
+      "sha256": "4c87527aa30936f69106ba1f9a779c67d6211ecdff25825e3dd20dcf3a18765e"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/audio/landscape-warm-v1.json",
+      "sha256": "b2832aa7ad5401cd602ecce2ef39960b558cf28bba90312a897195c20815db17"
+    },
+    {
+      "path": "historical-project/work/b10-final-review-20261115/renoise/landscape-warm-v1.json",
+      "sha256": "4bff25fce0e5fef9dd9f4c92400a9e7149bf3d38fa98ce342481bdc9dbfaa642"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/landscape-warm-v1/reference.mp4",
+      "sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/source-audit/README.md",
+      "sha256": "ea03fa646087cf1450155e09244c8d4f4d5fa90d9aa43647771cfdc76f76ce64"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/source-audit/asset-manifest.json",
+      "sha256": "22f0d7334223dcb6577e1a69ca86355173dc1fc2d1d66ffc730ba49480a1e76c"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/source-audit/pcm-integrity.json",
+      "sha256": "ba7601d3af22a100123ef0ff12e4f9ebd7d8d7688340ba47174f4757e9c45122"
+    },
+    {
+      "path": "historical-project/work/b10-integration/repo/LICENSE",
+      "sha256": "39db520f9483ddb84418c21d59547f39da00083bf2dae1039166299d64f715c3"
+    },
+    {
+      "path": "historical-project/work/pending-sync-latest-20261114/b10-candidate/LICENSE",
+      "sha256": "39db520f9483ddb84418c21d59547f39da00083bf2dae1039166299d64f715c3"
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/make_audio.py",
+      "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5"
+    },
+    {
+      "path": "historical-project/outputs/two-room-audio-v14/audio-sources.json",
+      "sha256": "016941ab49b6d9924806ab1a9c7ee1aed1c7e5655f704c2e904a970ca703faec"
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio_base_v14.py",
+      "sha256": "9a7308c238c1d974d2a06bf691ba0b7def6f5cf1cbabd343f1dbfb040da001e5"
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/finish_video.py",
+      "sha256": "0590fcdd4dc4436d9c02b776f841d5378ae99db9079be598d220ce01e09e18b5"
+    },
+    {
+      "path": "historical-project/outputs/two-room-inspiring-v15/audio-cues.json",
+      "sha256": "085541a55ad0fcc5aee3d3539b9e3cd2d1bf8a9964fcdec43b5247873d00a0a2"
+    },
+    {
+      "path": "historical-project/outputs/two-room-cut-v16/trim_at_16.py",
+      "sha256": "c04a872558d9d8b6adc4c859df4a691784943492f09d875e32da23126d3a220d"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/make_audio.py",
+      "sha256": "f92d9a4717d192bc7a046c158ad4b9b44d933ea34f2f639f9be068160e15c748"
+    },
+    {
+      "path": "skills/directing-stickman-videos/assets/b10/warm-v7/source/audio-sources.json",
+      "sha256": "8ed0c41105ddebdd64e3573a2a0b286d95d907231625f5d16fc3f5ba2692bd0b"
+    }
+  ]
+}

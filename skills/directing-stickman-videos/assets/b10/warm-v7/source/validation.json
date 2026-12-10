@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "video": "historical-project/outputs/warm-dinner-story-v7/warm-dinner-no-vo-16s.mp4",
+  "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507",
+  "stream": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 960,
+    "duration_seconds": 16,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2
+  },
+  "changed_animation_functions": [
+    "top_shade"
+  ],
+  "approved_preview_pixel_match": true,
+  "audio_and_timeline_sha256_unchanged": {
+    "timeline.json": "12b9a38104554654b5ca49e2569530a228454671bad417bcdcd4cffbaf7d95af",
+    "audio.wav": "cad681466748591a2cb6be3783644ad74638be3dfa72eb815bb2c74f9b5aea59",
+    "audio/music.wav": "15bcd9f312ae65ef22a595bfaf2c7359714da47a859d68be4b195f19ba485e33",
+    "audio/effects.wav": "5363c430c2d64b88797911070407cca9b0a77cfe1ff8c8299174b199b14b45e2",
+    "audio/ambience.wav": "1cd6aec1a6779ac9a52dd586fec0e414de4a9c35d2f16e7583e7b5a3a07d186e",
+    "audio/mix-unmastered.wav": "fd633dcf46b87635d776d7b1f1095d9bc9361c2fa1759ece54c8f66269ed37f8"
+  },
+  "encoded_audio_packet_hash_unchanged": "SHA256=3ed237c763537c08896b170b3038bb47fb9b7e35e44d2375723f10f2eb4f8d4a",
+  "brightness": [
+    {
+      "seconds": 0.2,
+      "top_luma_increase": 48.10583883708884
+    },
+    {
+      "seconds": 6.133333333333334,
+      "top_luma_increase": 46.30571904946903
+    },
+    {
+      "seconds": 8.9,
+      "top_luma_increase": 43.81362179487179
+    },
+    {
+      "seconds": 10.25,
+      "top_luma_increase": 46.46779493654492
+    },
+    {
+      "seconds": 14.4,
+      "top_luma_increase": 47.63264698264699
+    },
+    {
+      "seconds": 15.8,
+      "top_luma_increase": 52.21305037555038
+    }
+  ],
+  "ending_scene_luma": 135.79741688538934,
+  "reused_validation": "historical-project/outputs/warm-dinner-story-v6/validation.json",
+  "scope_note": "Only the top shading changed. Prior V6 pose/contact/caption/audio checks reused by exact source and asset fingerprints.",
+  "visual_review": "Inspected six final encoded keyframes for consistent lighter top gradient and caption readability, plus full-resolution notice and closing fade. Approved preview matches source pixels exactly."
+}

@@ -1,0 +1,42 @@
+{
+  "status": "WAV_technical_checks_only",
+  "music_sha256_unchanged": true,
+  "ambience_sha256_unchanged": true,
+  "original_effects_unchanged_outside_new_windows": true,
+  "original_mix_unchanged_outside_new_windows": true,
+  "full_duration_seconds": 18.0,
+  "all_files_48khz_stereo": true,
+  "no_sample_clipping": true,
+  "maximum_stem_sum_error": 6.903428584337234e-08,
+  "maximum_patch_addition_error": 2.9802322387695312e-08,
+  "measured_cue_onsets": [
+    {
+      "name": "small forward step lands",
+      "timeline_seconds": 3.35,
+      "first_sample_above_1e_7_seconds": 3.3500208333333332,
+      "offset_ms": 0.020833333333333332
+    },
+    {
+      "name": "small return step lands",
+      "timeline_seconds": 10.48,
+      "first_sample_above_1e_7_seconds": 10.480020833333333,
+      "offset_ms": 0.020833333333333332
+    },
+    {
+      "name": "fingertip gently touches live leaf",
+      "timeline_seconds": 14.65,
+      "first_sample_above_1e_7_seconds": 14.651104166666666,
+      "offset_ms": 1.1041666666666667
+    }
+  ],
+  "final_encoded_listening": "not_checked",
+  "final_encoded_audio_measurement": {
+    "scope": "AAC technical measurements only",
+    "file": "encoded-measurements.json",
+    "video_sha256": "8c78a3d83590883939973503a9689150f69fc0748d70dc63eefc400a4e458641",
+    "status": "pass",
+    "lufs": -16.02,
+    "true_peak_dbtp": -2.84
+  },
+  "limitation": "Sample-level measurements cannot establish perceived audibility or actual listening quality."
+}

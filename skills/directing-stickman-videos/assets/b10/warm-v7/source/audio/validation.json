@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "voice_over": false,
+  "sample_rate": 48000,
+  "master_samples": 768000,
+  "master_bits": 24,
+  "duration_seconds": 16,
+  "stems_aligned": true,
+  "stem_sum_residual_peak": 2.384185791015625e-07,
+  "stem_sum_note": "Premaster stems sum to mix-unmastered, not separately normalized master",
+  "master_peak_dbfs": -3.2861953420746004,
+  "mono_loss_db": -0.03921404111316809,
+  "channel_correlation": 0.982178299503951,
+  "aac_vs_master_correlation": 0.9999175314716591,
+  "aac_decoded_samples_including_padding": 768000,
+  "measurements": {
+    "master": {
+      "integrated_lufs": -16.61,
+      "loudness_range_lu": 7.9,
+      "threshold_lufs": -27.76,
+      "true_peak_dbtp": -3.28
+    },
+    "encoded": {
+      "integrated_lufs": -16.63,
+      "loudness_range_lu": 7.9,
+      "threshold_lufs": -27.78,
+      "true_peak_dbtp": -3.29
+    }
+  },
+  "contacts": [
+    {
+      "cue": "fingers touch cold bowl",
+      "contact_seconds": 8.87,
+      "cue_vs_picture_contact_error_seconds": 0,
+      "peak_quantization_error_to_nearest_frame_seconds": 0.003333333333332078,
+      "effect_rms_dbfs_after_contact": -39.183763679006475
+    },
+    {
+      "cue": "phone lands face-down",
+      "contact_seconds": 10.24,
+      "cue_vs_picture_contact_error_seconds": 0,
+      "peak_quantization_error_to_nearest_frame_seconds": 0.006666666666667709,
+      "effect_rms_dbfs_after_contact": -28.264148675794626
+    },
+    {
+      "cue": "two hands grip bowl",
+      "contact_seconds": 11.18,
+      "cue_vs_picture_contact_error_seconds": 0,
+      "peak_quantization_error_to_nearest_frame_seconds": 0.0033333333333338544,
+      "effect_rms_dbfs_after_contact": -40.51991671755743
+    },
+    {
+      "cue": "bowl lifts from plate",
+      "contact_seconds": 11.38,
+      "cue_vs_picture_contact_error_seconds": 0,
+      "peak_quantization_error_to_nearest_frame_seconds": 0.003333333333332078,
+      "effect_rms_dbfs_after_contact": -38.02006668779144
+    }
+  ],
+  "swipe_interval_seconds": 1.75,
+  "ending_fades_without_click": true,
+  "source_sha256": "f92d9a4717d192bc7a046c158ad4b9b44d933ea34f2f639f9be068160e15c748",
+  "monitoring_limitation": "Numerical and structural QA; full acoustic headphone / phone-speaker listening not available to the agent."
+}
