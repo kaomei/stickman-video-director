@@ -18,6 +18,12 @@ Use this structure by default for both A1 Light and Dark. Open with one sentence
 
 The original examples below preserve the supplied timing, model settings, native narration, palettes, and any specifically approved text. Use the structure with the current project's duration, platform settings, palette, text policy, and sound plan.
 
+### 15s Flow stability & Light-theme color-channel isolation (2026-12-11 verified)
+
+- **Keep 15s Omni 1.2 Flash scripts compact (~200–220 words):** Use an unbounded 2D motion-graphics 4-beat skeleton (`STYLE`, `TIMED SEQUENCE`, `VOICEOVER` or `AUDIO`, `CONSTRAINTS`) rather than dense 370+ word prose or cramped 5-chapter scripts.
+- **Hold clear medium 2D side framing through the ending (12–15s):** Avoid 3D perspective horizon sprinting in the closing beat (which drifts minimalist stick figures into realistic human silhouettes), and avoid the phrase `"kinetic transformations"` (which can trigger anatomical morphing).
+- **Light Theme (`A1.1`) Black-on-Black Color-Channel Separation:** Never overlap black-outlined desks, black grid lines, or black obstacle blocks across the black-line stick figure—black-on-black contact fuses and deforms limbs over 15 seconds. Keep pure-white breathing margin around Stick Figure A and color all nearby moving frames, pillars, waves, and obstacles in solid saturated accents (vivid red, electric blue, warm gold).
+
 ### New-topic trial prompts
 
 These two text-only Flow trial prompts illustrate the structure for different topics. The approved original sample prompts follow below.

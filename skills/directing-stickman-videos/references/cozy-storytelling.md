@@ -45,6 +45,8 @@ Graphical alerts or metaphors belong only to their approved timed beats. Use sim
 
 Use concrete actions, related effects and purposeful shot changes about every two to three seconds, with enough time to complete each handoff. Avoid liquid furniture transformations and too many simultaneous actions. A short sip, hesitation or reaction is useful; do not make the entire clip an idle talking pose. Warm daylight, moving leaves, passing trains and location-specific details can enrich the image without redesigning the character.
 
+For standalone 15s Flow generations, keep each single clip focused on one cohesive setting and at most one simple clean prop; save multi-location transitions for separate edited clips rather than cramming simultaneous laptop, phone, and mug handoffs into one generation. To preserve visual separation from Style 2B's high-contrast saturated pop-vector look, lean toward a soft low-saturation muted pastel Morandi storybook palette (dusty sage green, warm oatmeal cream, muted terracotta and ochre, with soft charcoal-brown outlines instead of harsh jet-black pop blocks), gentle watercolor-gouache background washes dissolving into warm creamy sunlit atmospheric mist, and intimate waist-up or medium-close framing.
+
 Apply `voice-continuity.md` and the [A audio timeline contract](a-audio-timeline-and-review.md). Freeze the approved voice identity for the whole narration master; repeat its full block only in prompts actually generating native speech. External VO does not belong in every footage prompt. A new place, mood or character cannot recast the narrator. Keep emotions in visuals/music, and environmental acoustics in independent ambience/SFX rather than changing dry narration into station/cafe reverb. Use a continuous story-appropriate score or deliberate musical cues; matching prompt wording does not guarantee a seamless regenerated soundtrack. The style is not limited to one male voice.
 
 ## Delivery and acceptance
@@ -59,6 +61,7 @@ Before publishing a result or calling it consistent, check:
 - Movement direction and narrative meaning connect the cuts; time jumps are named. Different furniture after an intentional location cut is not itself a failure.
 - Wipes land at actual usable frames, not necessarily the last generated frame; provide a candidate trim point rather than claiming seamless assembly without checking.
 - No white card border, unwanted written labels, unintended people, or pressure graphics leaking into the calm ending.
+- Standalone 15s clips stay grounded in one clean location and prop focus and maintain A4's soft low-saturation painterly storybook warmth rather than drifting into A2.2's harsh saturated pop-vector look.
 - Actual audio is compared by listening. Repeated voice text and screenshots are not audio certification.
 
 The 2026-10-14 Flow samples support the location-change approach and show the intended visual style. They are not a guarantee of frame-perfect anatomy, prop state or voice matching; detailed scoped observations live in repository `tests/reports/style-4.md`, not as marketing claims in the README.

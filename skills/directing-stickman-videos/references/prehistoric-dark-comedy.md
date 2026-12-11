@@ -28,7 +28,7 @@ When supported, reuse approved character images and prior ending frames as refer
 
 ## Prompt assembly
 
-Each prompt includes: duration/ratio → full drawing-style anchor → full cast cards for visible roles → location/layout and opening state → timed actions and prop transfers → intended sound role and timed SFX cues → ending state → negatives. Only native-speech prompts add the exact complete line and frozen voice block; external narration and continuous music use their own final-timeline plan. Name colors naturally; never use technical color notation. Forbid visible text, subtitles, logos, speech bubbles, color swatches, extra humans, duplicate props, extra limbs and unintended identity changes. Do not forbid the cartoon faces, hair or texture that define this mode.
+Each prompt includes: duration/ratio → full drawing-style anchor → full cast cards for visible roles → location/layout and opening state → timed actions and prop transfers → intended sound role and timed SFX cues → ending state → negatives. Only native-speech prompts add the exact complete line and frozen voice block; external narration and continuous music use their own final-timeline plan. Name colors naturally; never use technical color notation. Forbid visible text, subtitles, logos, speech bubbles, color swatches, extra humans, duplicate props, extra limbs and unintended identity changes. Do not forbid the cartoon faces, hair or texture that define this mode. Because Style 3 allows subtle paper texture, avoid wide pullback or zoom-out camera moves that cross a virtual sheet edge and expose white margins or card borders; explicitly lock full-bleed edge-to-edge 2D artwork filling 100 percent of the 16:9 frame in every shot—strictly no white borders, no white margins, no paper edges, and no vignette frame—and prefer lateral pans or steady medium two-shots over pullbacks.
 
 ## Review checklist
 
@@ -42,3 +42,4 @@ Each prompt includes: duration/ratio → full drawing-style anchor → full cast
 - Generated footage contains no writing; subtitles are a post-production step.
 - Voice/reference limitations are disclosed, not advertised as guarantees.
 - One approved voice identity spans the complete narration master or relevant native-speech prompts, separate from the prehistoric score and cast design; alternative voices may be chosen for other stories.
+- Full-bleed framing holds edge-to-edge across the entire clip with zero white margins, paper edges, or pullback card borders.

@@ -123,6 +123,15 @@ Negative constraints: no photorealistic human skin or faces, no 3D humanoid CGI 
 
 ---
 
+### Bundled Reference Images & 15s Flow Stability (2026-12-11 Verified)
+
+- **Default Flow workflow with bundled Zeke references (`2A` & `2B`)**: Attach [zeke-2a-style.jpg](../assets/a2/zeke-2a-style.jpg) (for Sub-Style 2A) or [zeke-2b-style.jpg](../assets/a2/zeke-2b-style.jpg) (for Sub-Style 2B) in Flow **Ingredients (`素材`)** rather than as a start frame. Open the prompt with an explicit scene-isolation line stating that the attached image locks only Zeke's exact tall slim 2D stick-figure proportions, bright red ribbed beanie, round white face, yellow t-shirt, slender black stick limbs, and clean 2D drawing style—starting directly in the new scene below (explicitly excluding the reference glass bridge, dark cave, or backpack). Text-only generation remains available by repeating the verbatim Character DNA Anchor above.
+- **Explicit 2D video opener & flat 2B scenery lock**: Always open prompts with `2D stickman vector-animated video` (never bare `video`). For Sub-Style 2B, specify `flat 2D cel-shaded vector scenery with clean black ink outlines and solid flat color blocks` rather than photorealistic or volumetric depth-of-field phrasing that can pull live-action environments.
+- **Closing beat framing (`11.5–15s`)**: Keep the final beats in stable `medium-wide` framing so Zeke's tall slim proportions hold cleanly without leg stretching or face loss.
+- **Policy-safe staging**: Avoid combining despair or failure narration with high rooftops, ledges, cliffs, or railings (which can trigger Flow content-policy false positives); use grounded everyday locations such as desks, studios, or trails.
+
+---
+
 ## 4. Style 4: Cozy Storytelling (治愈故事风)
 
 Minimalist expressive characters inside colorful cartoon worlds: an office, a metro platform, a street-side cafe, a park or another story-appropriate setting. Use close action inserts, wide establishing views, lateral tracking and motivated location cuts. Warmth belongs to the visual treatment; preserve the source's conflict and meaning rather than making every topic cheerful.
