@@ -1,4 +1,5 @@
 // Shared B1–B3 production checks. These establish evidence, not creative acceptance.
+import fs from 'node:fs';
 import path from 'node:path';
 import {walkLayers} from './b3-graphics.mjs';
 import {isSceneScaleMotion} from './b-style-motion-geometry.mjs';
@@ -18,9 +19,19 @@ function* layerTree(layers, ancestors = []) {
 // The accepted B1 portrait uses the same handwritten family for scene labels
 // and captions. Caveat is a licensed portable candidate, not an assertion that
 // future output matches the approved sample's supplied Chalkboard/Hand font.
+export function defaultHandFont(root) {
+  if (process.env.AUTOPILOT_NO_SYSTEM_CHALKBOARD !== '1') {
+    for (const candidate of ['/System/Library/Fonts/Supplemental/Chalkboard.ttc', '/System/Library/Fonts/Supplemental/ChalkboardSE.ttc']) {
+      if (fs.existsSync(candidate)) return candidate;
+    }
+  }
+  const comicNeue = path.join(root, 'assets/fonts/ComicNeue-Bold.ttf');
+  if (fs.existsSync(comicNeue)) return comicNeue;
+  return path.join(root, 'assets/fonts/Caveat.ttf');
+}
 export function defaultBStyleCaptionFont(p, {root, mediaPath}) {
   if (p.style === 'B1' && isBStylePortrait(p))
-    return p.font ? mediaPath(p.base, p.font) : process.env.AUTOPILOT_FONT ? mediaPath(p.base, process.env.AUTOPILOT_FONT) : path.join(root, 'assets/fonts/Caveat.ttf');
+    return p.font ? mediaPath(p.base, p.font) : process.env.AUTOPILOT_FONT ? mediaPath(p.base, process.env.AUTOPILOT_FONT) : defaultHandFont(root);
   return path.join(root, 'assets/fonts/NotoSans.ttf');
 }
 export function prepareBStyleQuality(p, {root, hashFile, mediaPath}) {
@@ -31,7 +42,11 @@ export function prepareBStyleQuality(p, {root, hashFile, mediaPath}) {
   const override = p.caption_override;
   const defaultFont = defaultBStyleCaptionFont(p, {root, mediaPath});
   const defaultTreatment = p.style === 'B1' && isBStylePortrait(p) ? 'selected handwritten portrait font' : 'bundled Noto Sans';
-  const changedFont = p.captionFont && hashFile(mediaPath(p.base, p.captionFont)) !== hashFile(defaultFont);
+  const captionFontHash = p.captionFont ? hashFile(mediaPath(p.base, p.captionFont)) : null;
+  const b1AllowedChalkFonts = p.style === 'B1'
+    ? [defaultHandFont(root), path.join(root, 'assets/fonts/ComicNeue-Regular.ttf'), path.join(root, 'assets/fonts/ComicNeue-Bold.ttf')].filter(f => fs.existsSync(f)).map(hashFile)
+    : [];
+  const changedFont = captionFontHash && captionFontHash !== hashFile(defaultFont) && !b1AllowedChalkFonts.includes(captionFontHash);
   const changedSize = p.captionSize !== undefined && p.captionSize !== presetSize;
   if ((changedFont || changedSize) && !(text(override?.reason) && text(override?.user_approval))) {
     // A scoped script/language fallback may replace glyph coverage, not restyle the video.
@@ -112,4 +127,49 @@ export async function checkBStyleMotionPaint(p, draw) {
   }
   return {intervals:[...evidence.values()],windows,sample_step:SAMPLE_STEP,max_window:size,
     limits:'Bounded isolated-layer pixel change, with text/shadows excluded and ancestors frozen; geometry is conservative. Causal action, final visibility/occlusion, semantic captions and sound still require playback review'};
+}
+
+// Detect machine-gun pileups (multiple staggered from>0 reveals inside 0.9s),
+// stationary B1 actor horizontal drift, and excessive per-shot clutter.
+export function auditBStyleWordRhythm(p, words = []) {
+  const warnings = [];
+  const shots = Array.isArray(p?.shots) ? p.shots : [];
+  for (const s of shots) {
+    const layers = [...layerTree(s.layers || [])].map(x => x.layer);
+    const timed = layers.filter(l => typeof l.from === 'number' && l.from > 0.05).map(l => l.from).sort((a, b) => a - b);
+    for (let i = 0; i < timed.length; i++) {
+      let count = 1;
+      for (let j = i + 1; j < timed.length && timed[j] - timed[i] <= 0.90; j++) count++;
+      if (count >= 4) {
+        warnings.push(`${p?.style || 'B'} shot "${s.id || '?'}" clusters ${count} timed layers inside 0.9s at ${timed[i].toFixed(2)}s; trigger each reveal on its spoken word onset instead`);
+        break;
+      }
+    }
+    if (p?.style === 'B1') {
+      for (const l of layers) {
+        if (l.motion?.role === 'actor' && Array.isArray(l.keys) && l.keys.length > 1) {
+          const xs = l.keys.map(k => k.x).filter(v => Number.isFinite(v));
+          if (xs.length > 1 && Math.max(...xs) - Math.min(...xs) > 3 && !/walk/i.test(l.path || '')) {
+            warnings.push(`B1 stationary actor "${l.id || '?'}" drifts horizontally (${Math.min(...xs)}..${Math.max(...xs)}px); keep planted feet still`);
+          }
+        }
+      }
+    }
+    if (Array.isArray(words) && words.length) {
+      for (const l of layers) {
+        if (typeof l.from === 'number' && l.from > 0.08) {
+          const abs = Number(s.start) + l.from;
+          const nearest = Math.min(...words.map(w => Math.abs(Number(w.start) - abs)));
+          if (nearest > 0.35) {
+            warnings.push(`${p?.style || 'B'} shot "${s.id || '?'}" layer "${l.id || '?'}" enters at ${abs.toFixed(2)}s, ${nearest.toFixed(2)}s away from nearest spoken word onset`);
+          }
+        }
+      }
+    }
+  }
+  return {ok: warnings.length === 0, warnings};
+}
+
+export function auditBStyleBreathingPace(p, words = []) {
+  return auditBStyleWordRhythm(p, words);
 }

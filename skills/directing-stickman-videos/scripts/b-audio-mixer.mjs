@@ -150,7 +150,9 @@ export function mixSoundtrack({
   );
 
   fs.mkdirSync(path.dirname(path.resolve(outputAudioPath)), { recursive: true });
-  args.push('-filter_complex', filters.join(';'), '-map', '[outa]', '-t', duration.toFixed(3), '-c:a', 'aac', '-b:a', '192k', path.resolve(outputAudioPath));
+  const ext = path.extname(outputAudioPath).toLowerCase();
+  const codecArgs = ext === '.wav' ? ['-c:a', 'pcm_s16le'] : ext === '.mp3' ? ['-c:a', 'libmp3lame', '-b:a', '192k'] : ['-c:a', 'aac', '-b:a', '192k'];
+  args.push('-filter_complex', filters.join(';'), '-map', '[outa]', '-t', duration.toFixed(3), ...codecArgs, path.resolve(outputAudioPath));
   execFileSync('ffmpeg', args, { stdio: 'pipe' });
   return path.resolve(outputAudioPath);
 }

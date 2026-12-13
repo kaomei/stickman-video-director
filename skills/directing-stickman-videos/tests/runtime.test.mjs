@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
-import {ROOT, FFMPEG, run, save, loadProject, groupWords, hashFile, probe, designPlane, fontPaths} from '../scripts/autopilot-core.mjs';
+import {ROOT, FFMPEG, run, save, loadProject, groupWords, hashFile, probe, designPlane, fontPaths, defaultHandFont} from '../scripts/autopilot-core.mjs';
 import {keyState, render, painter} from '../scripts/autopilot-render.mjs';
 import {writeSyntheticReferenceReview} from './helpers/reference-review.mjs';
 
@@ -74,10 +74,14 @@ test('portrait uses a taller design plane without stretching local shapes', asyn
   assert.ok(x1 > x0); assert.ok(Math.abs((x1 - x0) - (y1 - y0)) <= 1, 'A square must stay square in portrait');
 });
 test('B1 portrait reuses the selected handwritten font while landscape and B2/B3 keep their caption families', async t => {
-  const f=fixture(t),noto=path.join(ROOT,'assets/fonts/NotoSans.ttf'),caveat=path.join(ROOT,'assets/fonts/Caveat.ttf');
+  const f=fixture(t),noto=path.join(ROOT,'assets/fonts/NotoSans.ttf'),caveat=path.join(ROOT,'assets/fonts/Caveat.ttf'),hand=defaultHandFont(ROOT);
   const portrait={...f.project,width:360,height:640,base:f.dir};
   assert.equal(fontPaths(portrait).caption,fontPaths(portrait).hand);
-  if(!process.env.AUTOPILOT_FONT)assert.equal(fontPaths(portrait).caption,caveat);
+  if(!process.env.AUTOPILOT_FONT)assert.equal(fontPaths(portrait).caption,hand);
+  const prevNoSys=process.env.AUTOPILOT_NO_SYSTEM_CHALKBOARD;
+  process.env.AUTOPILOT_NO_SYSTEM_CHALKBOARD='1';
+  try{assert.equal(defaultHandFont(ROOT),path.join(ROOT,'assets/fonts/ComicNeue-Bold.ttf'));}
+  finally{if(prevNoSys===undefined)delete process.env.AUTOPILOT_NO_SYSTEM_CHALKBOARD;else process.env.AUTOPILOT_NO_SYSTEM_CHALKBOARD=prevNoSys;}
   portrait.font=noto;assert.equal(fontPaths(portrait).caption,noto,'A supplied handwritten/scene font carries through to B1 portrait captions');
   portrait.captionFont=caveat;assert.equal(fontPaths(portrait).caption,caveat,'Explicit captionFont retains precedence');
   delete portrait.captionFont;

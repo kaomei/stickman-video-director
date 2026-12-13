@@ -320,7 +320,226 @@ export function drawSpeedLines(ctx, W, H, t, intensity = 0.35, color = 'rgba(255
   ctx.restore();
 }
 
-// Register bundled OFL fonts cleanly
+export function createWarmPaperGrain(width = 1280, height = 720, seed = 2026) {
+  const grainCanvas = createCanvas(width, height);
+  const gctx = grainCanvas.getContext('2d');
+  const img = gctx.createImageData(width, height);
+  let s = seed >>> 0;
+  for (let i = 0; i < img.data.length; i += 4) {
+    s = (s * 1664525 + 1013904223) >>> 0;
+    const v = (s & 15) - 8;
+    img.data[i] = 182 + v;
+    img.data[i + 1] = 174 + v;
+    img.data[i + 2] = 156 + v;
+    img.data[i + 3] = 8;
+  }
+  gctx.putImageData(img, 0, 0);
+  return grainCanvas;
+}
+
+export function drawB2Plate(ctx, img, zoom = 1.0, panX = 0, panY = 0, width = 1280, height = 720) {
+  const dw = width * zoom;
+  const dh = height * zoom;
+  ctx.drawImage(img, (width - dw) / 2 + panX, (height - dh) / 2 + panY, dw, dh);
+}
+
+export function withPlateCamera(ctx, img, zoom, panX, panY, fn, width = 1280, height = 720) {
+  ctx.save();
+  ctx.translate(width / 2 + panX, height / 2 + panY);
+  ctx.scale(zoom, zoom);
+  ctx.translate(-width / 2, -height / 2);
+  ctx.drawImage(img, 0, 0, width, height);
+  fn();
+  ctx.restore();
+}
+
+export function drawB2Heading(ctx, text, x, y, { size = 44, color = '#2B2622', alpha = 1, align = 'left' } = {}) {
+  if (alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha *= clamp(alpha);
+  ctx.font = `700 ${size}px "Chalk", "ComicNeueBold", "Caveat", sans-serif`;
+  ctx.textAlign = align;
+  ctx.textBaseline = 'top';
+  ctx.lineJoin = 'round';
+  ctx.strokeStyle = 'rgba(250, 247, 238, 0.88)';
+  ctx.lineWidth = 7;
+  ctx.strokeText(text, x, y);
+  ctx.fillStyle = color;
+  ctx.fillText(text, x, y);
+  ctx.restore();
+}
+
+export function drawB2SubLabel(ctx, text, x, y, { size = 24, color = '#5D554C', alpha = 1, align = 'left' } = {}) {
+  if (alpha <= 0.01) return;
+  ctx.save();
+  ctx.globalAlpha *= clamp(alpha);
+  ctx.font = `600 ${size}px "NotoSans", sans-serif`;
+  ctx.fillStyle = color;
+  ctx.textAlign = align;
+  ctx.textBaseline = 'top';
+  ctx.fillText(text, x, y);
+  ctx.restore();
+}
+
+export function drawB2CaptionPill(ctx, text, { cx = 640, cy = 666, fontSize = 27 } = {}) {
+  if (!text) return;
+  ctx.save();
+  ctx.font = `600 ${fontSize}px "NotoSans", sans-serif`;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  const width = ctx.measureText(text).width;
+  const paddingX = 22, boxHeight = Math.round(fontSize * 1.78);
+  ctx.fillStyle = 'rgba(249, 246, 236, 0.95)';
+  ctx.strokeStyle = 'rgba(182, 173, 155, 0.68)';
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.roundRect(cx - width / 2 - paddingX, cy - boxHeight / 2, width + paddingX * 2, boxHeight, 10);
+  ctx.fill();
+  ctx.stroke();
+  ctx.fillStyle = '#231F1D';
+  ctx.fillText(text, cx, cy + 1);
+  ctx.restore();
+}
+
+// Resolve spoken word onset timestamp from words.json for strict voice-led element triggering.
+export function wordAt(words, match, { fromTime = 0, occurrence = 0 } = {}) {
+  if (!Array.isArray(words) || !words.length) throw new Error(`wordAt(${match}): non-empty words array required`);
+  const cleanMatch = String(match).toLowerCase().replace(/[^a-z0-9']+/g, '');
+  let hits = 0;
+  for (const w of words) {
+    if (Number(w.start) < fromTime - 0.001) continue;
+    const wc = (w.clean || String(w.word || '')).toLowerCase().replace(/[^a-z0-9']+/g, '');
+    if (wc === cleanMatch) {
+      if (hits === occurrence) return +Number(w.start).toFixed(3);
+      hits++;
+    }
+  }
+  throw new Error(`wordAt: word "${match}" (fromTime=${fromTime}, occ=${occurrence}) not found in words.json`);
+}
+
+export function relWordAt(words, shotStart, match, opts = {}) {
+  const abs = wordAt(words, match, { fromTime: opts.fromTime ?? shotStart, occurrence: opts.occurrence ?? 0 });
+  return +Math.max(0, abs - shotStart + (opts.offset ?? 0)).toFixed(3);
+}
+
+export function handArrow(ctx, x1, y1, cx, cy, x2, y2, p = 1, color = '#2B2622', lw = 2.6) {
+  if (p <= 0.01) return;
+  ctx.save();
+  ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  const steps = Math.max(2, Math.floor(28 * clamp(p)));
+  ctx.beginPath();
+  for (let i = 0; i <= steps; i++) {
+    const u = i / 28;
+    const px = (1 - u) * (1 - u) * x1 + 2 * (1 - u) * u * cx + u * u * x2;
+    const py = (1 - u) * (1 - u) * y1 + 2 * (1 - u) * u * cy + u * u * y2;
+    if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+  }
+  ctx.stroke();
+  if (p > 0.9) {
+    const ang = Math.atan2(y2 - cy, x2 - cx);
+    ctx.beginPath();
+    ctx.moveTo(x2 - Math.cos(ang - 0.52) * 11, y2 - Math.sin(ang - 0.52) * 11);
+    ctx.lineTo(x2, y2);
+    ctx.lineTo(x2 - Math.cos(ang + 0.52) * 11, y2 - Math.sin(ang + 0.52) * 11);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+export function drawCheckmark(ctx, x, y, size = 24, p = 1, color = '#6E8F6A') {
+  if (p <= 0.01) return;
+  ctx.save();
+  ctx.strokeStyle = color; ctx.lineWidth = 3.4; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.beginPath();
+  const p1 = clamp(p * 2.2);
+  ctx.moveTo(x, y);
+  ctx.lineTo(lerp(x, x + size * 0.36, p1), lerp(y, y + size * 0.38, p1));
+  if (p > 0.45) {
+    const p2 = clamp((p - 0.45) / 0.55);
+    ctx.lineTo(lerp(x + size * 0.36, x + size, p2), lerp(y + size * 0.38, y - size * 0.48, p2));
+  }
+  ctx.stroke();
+  ctx.restore();
+}
+
+export function drawStar(ctx, cx, cy, rOuter = 11, rInner = 5, color = '#D8A24A') {
+  ctx.save();
+  ctx.fillStyle = color; ctx.strokeStyle = '#2B2622'; ctx.lineWidth = 1.6;
+  ctx.beginPath();
+  for (let i = 0; i < 10; i++) {
+    const r = i % 2 === 0 ? rOuter : rInner;
+    const a = -Math.PI / 2 + (i * Math.PI) / 5;
+    const px = cx + Math.cos(a) * r, py = cy + Math.sin(a) * r;
+    if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+  }
+  ctx.closePath();
+  ctx.fill(); ctx.stroke();
+  ctx.restore();
+}
+
+// Authentic B2 minimalist round-white-head dot-eye single-line stickman (walking, pointing, or resting)
+export function drawB2Stickman(ctx, {
+  x, footY, scale = 1, gaze = 1, smile = false, frown = false, blink = false, tiltHead = 0,
+  walkPhase = 0, walkAmp = 0,
+  leftElbow = [-20, -110], leftHand = [-30, -82],
+  rightElbow = [22, -112], rightHand = [36, -92],
+  ink = '#2B2622', white = '#FAF8F2',
+}) {
+  ctx.save();
+  ctx.translate(x, footY);
+  ctx.scale(scale, scale);
+
+  const hipY = -82, shY = -156, neckY = -168, headY = -198;
+  ctx.fillStyle = 'rgba(40, 32, 24, 0.10)';
+  ctx.beginPath(); ctx.ellipse(0, 3, 28, 6, 0, 0, Math.PI * 2); ctx.fill();
+
+  ctx.strokeStyle = ink; ctx.lineWidth = 3.2; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  for (const side of [-1, 1]) {
+    const ph = walkPhase + (side === 1 ? 0 : Math.PI);
+    const stride = Math.sin(ph) * 18 * walkAmp;
+    const lift = Math.max(0, -Math.cos(ph)) * 9 * walkAmp;
+    const fx = side * (17 * (1 - walkAmp * 0.35)) + stride;
+    const fy = -lift;
+    const kx = fx * 0.52 + gaze * 3 * walkAmp;
+    const ky = (hipY + fy) * 0.5 - lift * 0.35;
+    ctx.beginPath(); ctx.moveTo(0, hipY); ctx.lineTo(kx, ky); ctx.lineTo(fx, fy); ctx.stroke();
+  }
+  ctx.beginPath(); ctx.moveTo(0, hipY); ctx.lineTo(0, neckY); ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(0, shY); ctx.lineTo(leftElbow[0], leftElbow[1]); ctx.lineTo(leftHand[0], leftHand[1]);
+  ctx.moveTo(0, shY); ctx.lineTo(rightElbow[0], rightElbow[1]); ctx.lineTo(rightHand[0], rightHand[1]);
+  ctx.stroke();
+
+  ctx.save();
+  ctx.translate(0, headY);
+  ctx.rotate(tiltHead);
+  ctx.fillStyle = white;
+  ctx.beginPath(); ctx.arc(0, 0, 29, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  const gx = gaze * 6;
+  ctx.fillStyle = ink;
+  if (blink) {
+    ctx.lineWidth = 2.1;
+    ctx.beginPath();
+    ctx.moveTo(gx - 9, -4); ctx.lineTo(gx - 3, -4);
+    ctx.moveTo(gx + 3, -4); ctx.lineTo(gx + 9, -4);
+    ctx.stroke();
+  } else {
+    ctx.beginPath();
+    ctx.ellipse(gx - 6, -4, 1.9, 2.8, 0, 0, Math.PI * 2);
+    ctx.ellipse(gx + 6, -4, 1.9, 2.8, 0, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.lineWidth = 2.2;
+  ctx.beginPath();
+  if (smile) ctx.arc(gx + 1, 5, 6.5, 0.2, Math.PI - 0.2);
+  else if (frown) ctx.arc(gx + 1, 13, 6.0, Math.PI + 0.25, -0.25);
+  else { ctx.moveTo(gx - 4.5, 8); ctx.lineTo(gx + 5.5, 8); }
+  ctx.stroke();
+  ctx.restore();
+  ctx.restore();
+}
+
+// Register bundled OFL fonts cleanly (preferring native Chalkboard.ttc on macOS for B1/B2, falling back to ComicNeue-Bold on Windows/Linux)
 export function registerBundledFonts(skillRoot) {
   const fontDir = path.join(skillRoot, 'assets/fonts');
   const map = [
@@ -328,6 +547,11 @@ export function registerBundledFonts(skillRoot) {
     ['Anton.ttf', 'Anton'],
     ['AmaticSC-Regular.ttf', 'AmaticSC'],
     ['AmaticSC-Bold.ttf', 'AmaticSCBold'],
+    ['ComicNeue-Regular.ttf', 'ComicNeue'],
+    ['ComicNeue-Bold.ttf', 'ComicNeueBold'],
+    ['Poppins-SemiBold.ttf', 'PoppinsSemiBold'],
+    ['Poppins-Bold.ttf', 'PoppinsBold'],
+    ['Poppins-ExtraBold.ttf', 'PoppinsExtraBold'],
     ['Caveat.ttf', 'Caveat'],
     ['Nunito.ttf', 'Nunito'],
     ['NotoSans.ttf', 'NotoSans'],
@@ -335,6 +559,18 @@ export function registerBundledFonts(skillRoot) {
   for (const [f, name] of map) {
     const p = path.join(fontDir, f);
     if (fs.existsSync(p)) GlobalFonts.registerFromPath(p, name);
+  }
+  const inst = path.join(skillRoot, 'assets/b5/example/assets/fonts/Instrument-Sans-1.ttf');
+  if (fs.existsSync(inst)) GlobalFonts.registerFromPath(inst, 'InstrumentSans');
+  let chalkPath = path.join(fontDir, 'ComicNeue-Bold.ttf');
+  if (process.env.AUTOPILOT_NO_SYSTEM_CHALKBOARD !== '1') {
+    for (const sys of ['/System/Library/Fonts/Supplemental/Chalkboard.ttc', '/System/Library/Fonts/Supplemental/ChalkboardSE.ttc']) {
+      if (fs.existsSync(sys)) { chalkPath = sys; break; }
+    }
+  }
+  if (fs.existsSync(chalkPath)) {
+    GlobalFonts.registerFromPath(chalkPath, 'Chalk');
+    GlobalFonts.registerFromPath(chalkPath, 'Chalkboard');
   }
 }
 

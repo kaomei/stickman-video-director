@@ -47,9 +47,19 @@ const number = (x, name, min = 0, max = Infinity) => {
   if (!Number.isFinite(x) || x < min || x > max) throw new Error(`Invalid ${name}`);
   return x;
 };
+export function defaultHandFont(root = ROOT) {
+  if (process.env.AUTOPILOT_NO_SYSTEM_CHALKBOARD !== '1') {
+    for (const candidate of ['/System/Library/Fonts/Supplemental/Chalkboard.ttc', '/System/Library/Fonts/Supplemental/ChalkboardSE.ttc']) {
+      if (fs.existsSync(candidate)) return candidate;
+    }
+  }
+  const comicNeue = path.join(root, 'assets/fonts/ComicNeue-Bold.ttf');
+  if (fs.existsSync(comicNeue)) return comicNeue;
+  return path.join(root, 'assets/fonts/Caveat.ttf');
+}
 export function fontPaths(project) {
   return {
-    hand: project.font ? mediaPath(project.base, project.font) : process.env.AUTOPILOT_FONT ? mediaPath(project.base, process.env.AUTOPILOT_FONT) : path.join(ROOT, 'assets/fonts/Caveat.ttf'),
+    hand: project.font ? mediaPath(project.base, project.font) : process.env.AUTOPILOT_FONT ? mediaPath(project.base, process.env.AUTOPILOT_FONT) : defaultHandFont(ROOT),
     caption: project.captionFont ? mediaPath(project.base, project.captionFont) : defaultBStyleCaptionFont(project, {root: ROOT, mediaPath}),
     ...(project.style === 'B4' ? {hook: path.join(ROOT, 'assets/fonts/Nunito.ttf'), cinematic: path.join(ROOT, 'assets/fonts/Anton.ttf')} : {}),
   };
@@ -167,9 +177,9 @@ export function loadProject(file, {seconds} = {}) {
           }
         }
       }
-      if (p.style !== 'B3' && ['children', 'commands', 'radius', 'fill', 'stroke', ...(!b4Title && !b4Type ? ['pivotX', 'pivotY', 'scaleX', 'scaleY'] : [])].some(k => l[k] !== undefined)) throw new Error('B3 artwork properties cannot be used in another style');
+      if (p.style !== 'B3' && ['children', 'commands', 'radius', 'fill', 'stroke'].some(k => l[k] !== undefined)) throw new Error('B3 artwork properties cannot be used in another style');
       if (l.b4Hook !== undefined && !b4Title) throw new Error('Fixed B4 hook typography belongs to B4 text only');
-      for (const k of ['x', 'y', 'w', 'h', 'size', 'angle', 'alpha', 'progress', 'lineWidth']) if (l[k] !== undefined) number(l[k], k, -10000, 10000);
+      for (const k of ['x', 'y', 'w', 'h', 'size', 'angle', 'alpha', 'progress', 'lineWidth', 'pivotX', 'pivotY', 'scaleX', 'scaleY']) if (l[k] !== undefined) number(l[k], k, -10000, 10000);
       if (l.w !== undefined && l.w <= 0 || l.size !== undefined && l.size <= 0) throw new Error('Layer dimensions must be positive');
       if (l.type === 'shadow') { number(l.w, 'shadow width', 1, 10000); number(l.h, 'shadow height', 1, 10000); }
       if (l.type === 'image') { const f = mediaPath(base, l.path); if (!/\.(png|jpe?g)$/i.test(f)) throw new Error('Only PNG/JPEG image layers'); if(p.style==='B4')assertB4StoryAsset(f); assets.add(f); }
@@ -184,7 +194,7 @@ export function loadProject(file, {seconds} = {}) {
         if (key.t <= previous) throw new Error('Key times must increase');
         previous = key.t;
         for (const k of Object.keys(key)) {
-          if (!['t', 'x', 'y', 'w', 'angle', 'alpha', 'progress', ...(p.style === 'B3' || b4Title || b4Type ? ['scaleX', 'scaleY'] : [])].includes(k)) throw new Error(`Unsupported keyframe property: ${k}`);
+          if (!['t', 'x', 'y', 'w', 'angle', 'alpha', 'progress', 'scaleX', 'scaleY'].includes(k)) throw new Error(`Unsupported keyframe property: ${k}`);
           number(key[k], k, -10000, 10000);
           if (k === 'w' && key[k] <= 0 || ['alpha', 'progress'].includes(k) && (key[k] < 0 || key[k] > 1)) throw new Error('Invalid size/opacity/progress keyframe');
           if (['scaleX', 'scaleY'].includes(k) && (key[k] <= 0 || key[k] > 100)) throw new Error('Invalid artwork scale keyframe');

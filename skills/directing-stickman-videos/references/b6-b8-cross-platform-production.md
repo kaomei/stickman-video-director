@@ -1,14 +1,13 @@
 # B6 (`@RicksClips3000`) & B8 (`@HeyHistorically`) Cross-Platform YouTube Replication Guide
 
-When an AI Agent on **Claude Code, Antigravity, OpenCode, or Codex** produces a new **B6 (Dynamic Meme)** or **B8 (Greek Mythology)** story via external still-image APIs ([APIMart](recommended-api-providers.md) `scripts/apimart-image.mjs` / Gemini `nano-banana-2` / `nano-banana-2.1` or `gpt-image-2`), use the empirically verified **2K Multi-Plane Stage + Stickman Puppet Rig Architecture** in [`scripts/b6_b8_youtube_stage_engine.py`](../scripts/b6_b8_youtube_stage_engine.py).
+When an AI Agent on **Claude Code, Antigravity, OpenCode, or Codex** produces a new **B6 (Dynamic Meme)** or **B8 (Greek Mythology)** story via an external still-image API (e.g., Codex native image generation or [APIMart](recommended-api-providers.md) `scripts/apimart-image.mjs` with user choice of `gpt-image-2`, `nano-banana-2`, or `nano-banana-2.1`), use the empirically verified **2K Multi-Plane Stage + Stickman Puppet Rig Architecture** in [`scripts/b6_b8_youtube_stage_engine.py`](../scripts/b6_b8_youtube_stage_engine.py).
 
 ---
 
-## 1. Model & Prompt Selection (Empirical A/B Shootout Result)
+## 1. Model & Prompt Selection (Flexible Model Choice + Architectural Lock)
 
-1. **Default Image Model: `nano-banana-2.1` (`--size 2K` for Stages, `--size 1K --cutout` for Sprites)**:
-   - In blind head-to-head testing against `@RicksClips3000` (`B6.1–B6.4`) and `@HeyHistorically` (`B8.1`), **`nano-banana-2.1` scored `96/100` vs `82/100` (`gpt-image-2`) on 2D inked cel-shaded Greek worlds** and **`94/100` vs `85/100` on B6 matte-gouache street stages**.
-   - Generating full-bleed multi-character scenes with `gpt-image-2` causes severe oil/photo-bash background drift and mutates stickmen into `1:7` flesh-skinned Western comic-book humans.
+1. **Flexible Image Model Choice (`gpt-image-2`, `nano-banana-2`, or `nano-banana-2.1`; `--size 2K` Stages, `--size 1K --cutout` Sprites)**:
+   - Both **`gpt-image-2`** (`$0.0085/1K`, `$0.015/2K`, up to `15` reference slots; CLI fallback default if `--model` is omitted) and **`nano-banana-2` / `nano-banana-2.1`** (`$0.012/img`, up to `14` reference slots) are user-selectable and produce consistent results when stages and puppets stay strictly separated: keep person-free `--size 2K` matte-gouache stages separate from `--size 1K --cutout` closed-contour character sprites paired with bundled `--reference` sheets. Never generate full-bleed multi-character comic-book scenes in a single shot.
    - Always generate persistent wide stage backgrounds at **`2K` (`2752×1536` for `16:9` or `1536×2752` for `9:16`)** so `2.1x–2.25x` camera push-ins stay `1:1` native crisp with zero upscaling blur.
 2. **Mandatory Closed-Silhouette Sprite Prompt Rule (`ZERO Armholes / ZERO Limbs`)**:
    - Generate character torsos/tunics with **solid closed outer contours from collar straight to hem** (`"solid closed conical/trapezoid poncho-like tunic/coat silhouette with unbroken outer ink contour — STRICTLY NO armholes, NO sleeve openings, NO arms, NO hands, NO legs, NO feet"`).

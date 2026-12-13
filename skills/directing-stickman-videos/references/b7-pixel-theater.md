@@ -35,7 +35,7 @@ The user accepted **Fast Forward V11** on 2026-11-11 as the newer production/acc
 
 ### Sample-derived implementation defaults
 
-Use the bundled [pixel drawing primitives](../scripts/b7_pixel_primitives.py) (plus [`scripts/b7_pure_pixel_kit.py`](../scripts/b7_pure_pixel_kit.py) for `1px` Bresenham lines, integer pixel circles, `11×16` bitmap cursor and `NEAREST` sub-canvas zooms, and [`scripts/b7_reflective_ending.py`](../scripts/b7_reflective_ending.py) for the mechanical-key sky typewriter ending), rather than recreating the actor or choosing an ordinary bold font by eye. These defaults make the approved grammar executable; they are not a complete story renderer:
+Use the bundled [pixel drawing primitives](../scripts/b7_pixel_primitives.py) (plus [`scripts/b7_pure_pixel_kit.py`](../scripts/b7_pure_pixel_kit.py) for `1px` Bresenham lines, integer pixel circles, `11×16` bitmap cursor and `NEAREST` sub-canvas zooms, and [`scripts/b7_reflective_ending.py`](../scripts/b7_reflective_ending.py) for the mechanical-key sky typewriter ending), rather than recreating the actor or choosing an ordinary bold font by eye. **Anti-Single-Shot Lock:** every B7 film must stage at least 4 distinct `320×180 -> 6×` integer pixel scenes/macro inserts (combining character staging, surreal visual metaphors or macro interactive button/clock/mirror zooms) and close with the `EndingPlan` twilight sky typewriter + `write_ending_keys_wav` keystroke payoff — never deliver one static distant room hold. These defaults make the approved grammar executable; they are not a complete story renderer:
 
 | Component | Approved baseline, measured in logical pixels |
 | --- | --- |

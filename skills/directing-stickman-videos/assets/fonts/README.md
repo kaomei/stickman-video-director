@@ -21,3 +21,16 @@ The bundled face supports Latin, Cyrillic and Vietnamese hook copy. Uncovered sc
 - SHA-256: `dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180`.
 
 The project owner approved Archivo Black as B6’s default subtitle face on 2026-11-13 after a same-size/outline comparison with the earlier Arial Black sample. Preserve B6’s fixed caption size, baseline, outline and phrase timing. The historical sample still supplies the drawing/animation reference; this approved font change does not require a proprietary font for new stories.
+
+## B1/B2 upright chalkboard & colorful hand-drawn fallback fonts
+
+- Files: `ComicNeue-Regular.ttf` and `ComicNeue-Bold.ttf` — upright, rounded hand-lettered display/caption faces used as portable SIL OFL 1.1 fallbacks when macOS system `/System/Library/Fonts/Supplemental/Chalkboard.ttc` is unavailable (avoiding slanted cursive `Caveat.ttf` drift on Windows/Linux).
+- Files: `AmaticSC-Regular.ttf` and `AmaticSC-Bold.ttf` — SIL OFL 1.1 tall condensed hand-drawn display accents for stylized story cards.
+- Source: [Google Fonts / Comic Neue](https://github.com/crozynski/comicneue).
+- License: [SIL Open Font License 1.1](OFL-ComicNeue.txt).
+
+## B10 typography font
+
+- Files: `Poppins-SemiBold.ttf`, `Poppins-Bold.ttf`, and `Poppins-ExtraBold.ttf` — bundled geometric sans weights for B10 warm/dark animated titles and semantic captions (mirrored from `assets/b10/landscape-warm-v1/`).
+- Source: [Google Fonts / Poppins](https://github.com/itfoundry/Poppins).
+- License: [SIL Open Font License 1.1](OFL-Poppins.txt).

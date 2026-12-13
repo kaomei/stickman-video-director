@@ -220,7 +220,7 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
         const entrance = clamp((t - cue.start) / .16), ease = 1 - (1 - entrance) ** 3;
         ctx.globalAlpha *= entrance; ctx.translate(0, 12 * (1 - ease));
       }
-      ctx.font = `${p.style === 'B2' ? 500 : 600} ${captionLayout.font_size}px B1Caption`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.font = `${p.style === 'B1' ? 400 : p.style === 'B2' ? 500 : 600} ${p.style === 'B1' && p.width > p.height ? 28 : captionLayout.font_size}px B1Caption`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       if (/[\r\n]/.test(cue.text)) throw new Error('B captions allow at most one line; split the timed cue at a semantic boundary');
       const lines = wrap(ctx, p.style === 'B3' ? cue.text.toUpperCase() : cue.text, captionLayout.max_width);
       if (lines.length > 1) throw new Error('B captions allow at most one line; split the timed cue at a semantic boundary');
@@ -240,7 +240,7 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
         ctx.strokeStyle = p.style === 'B4' ? '#303234' : p.style === 'B3' ? '#111316' : '#FDFDFC';
         ctx.lineWidth = ['B3', 'B4'].includes(p.style) ? 3 : 7;
         if (p.style === 'B4') { ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 2; ctx.shadowOffsetY = 2; }
-        ctx.strokeText(s, cx, y); ctx.fillStyle = p.style === 'B4' ? '#f8f5ed' : p.style === 'B3' ? '#f4f5f5' : '#20231F'; ctx.fillText(s, cx, y);
+        ctx.strokeText(s, cx, y); ctx.fillStyle = p.style === 'B4' ? '#f8f5ed' : p.style === 'B3' ? '#f4f5f5' : p.style === 'B1' ? '#535353' : '#20231F'; ctx.fillText(s, cx, y);
         ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
       });
       ctx.textAlign = 'left'; ctx.restore();

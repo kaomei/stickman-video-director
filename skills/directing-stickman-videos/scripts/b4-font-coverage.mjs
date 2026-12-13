@@ -3,8 +3,9 @@ import fs from 'node:fs';
 // Inspect the selected font itself: OS font fallback must not silently change a language's treatment.
 export function requireB4Glyphs(file, text, label, style = 'B4') {
   const b = fs.readFileSync(file), tables = new Map();
-  for (let i = 0; i < b.readUInt16BE(4); i++) {
-    const at = 12 + 16 * i;
+  const sfnt = b.toString('ascii', 0, 4) === 'ttcf' ? b.readUInt32BE(12) : 0;
+  for (let i = 0; i < b.readUInt16BE(sfnt + 4); i++) {
+    const at = sfnt + 12 + 16 * i;
     tables.set(b.toString('ascii', at, at + 4), b.readUInt32BE(at + 8));
   }
   const cmap = tables.get('cmap');

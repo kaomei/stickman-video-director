@@ -15,8 +15,19 @@ SKILL_SCRIPTS = os.path.dirname(os.path.abspath(__file__))
 if SKILL_SCRIPTS not in sys.path:
     sys.path.insert(0, SKILL_SCRIPTS)
 from b7_pixel_primitives import (
-    BAYER, CREAM, INK, TEAL, WHITE, draw_actor, draw_caption, draw_label, make_pose, text_size, upscale,
+    BAYER, CREAM, GLYPHS, INK, TEAL, WHITE, draw_actor, draw_caption, draw_label, make_pose, text_size, upscale,
 )
+
+EXTENDED_GLYPHS = {
+    **GLYPHS,
+    ">": ["1000", "0100", "0010", "0001", "0010", "0100", "1000"],
+    "<": ["0001", "0010", "0100", "1000", "0100", "0010", "0001"],
+    "=": ["0000", "0000", "1111", "0000", "1111", "0000", "0000"],
+    "\"": ["101", "101", "000", "000", "000", "000", "000"],
+    ";": ["00", "01", "00", "00", "01", "01", "10"],
+    "(": ["01", "10", "10", "10", "10", "10", "01"],
+    ")": ["10", "01", "01", "01", "01", "01", "10"],
+}
 
 W, H, STAGE_H = 320, 180, 158
 

@@ -7,7 +7,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
-import { APIMART_SIGNUP_URL, cutoutOuterBackground, resolveApimartModel } from '../scripts/apimart-image.mjs';
+import { APIMART_SIGNUP_URL, cutoutOuterBackground, lockRegionOntoBefore, resolveApimartModel } from '../scripts/apimart-image.mjs';
+import { auditBStyleBreathingPace } from '../scripts/b-style-quality.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const SCRIPT = path.join(ROOT, 'scripts/apimart-image.mjs');
@@ -119,12 +120,18 @@ test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and 
   assert.match(rec, /B3 · Retro TV.*0` API calls/);
   assert.match(rec, /B7 · Pixel Theater.*0` API calls/);
   assert.match(rec, /B9 · Whiteboard Sketch.*0` API calls/);
+  assert.match(rec, /B10 · Slice of Life.*0` API calls/);
+  assert.match(rec, /gpt-image-2/);
+  assert.match(rec, /nano-banana-2/);
+  assert.match(rec, /sd-2\.0-mini/);
+  assert.match(rec, /kimi-k3\.1-pro/);
+  assert.match(rec, /stream: true/);
   for (const doc of [rec, play]) {
     assert.doesNotMatch(doc, /\/Users\/|\/Volumes\/|sk-[A-Za-z0-9_-]{12,}/);
   }
 });
 
-test('all B1-B9 primary style docs wire explicit bundled references or pure-code engines and pass portability audit', () => {
+test('all B1-B9 primary style docs wire explicit bundled references or pure-code engines and pass portability audit', async () => {
   const imageBackedChecks = [
     ['references/b1-minimal-handdrawn.md', '--reference assets/b1/character-acting-reference.png', 'assets/b1/character-acting-reference.png'],
     ['references/b2-colorful-handdrawn.md', '--reference assets/b2/approved-style-board.jpg', 'assets/b2/approved-style-board.jpg'],
@@ -157,11 +164,16 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
     'scripts/apimart-image.mjs',
     'scripts/b-audio-mixer.mjs',
     'scripts/b-code-motion-kit.mjs',
+    'scripts/b1-ui-kit.mjs',
+    'scripts/b4-lock-region.mjs',
+    'scripts/b5-caption-rig-kit.mjs',
+    'scripts/edge-tts-narrate.mjs',
     'scripts/b3_crt_engine.py',
     'scripts/b6_b8_plate_compositor.py',
     'scripts/b6_b8_youtube_stage_engine.py',
     'scripts/b7_pure_pixel_kit.py',
     'scripts/b8_cinema_presentation_engine.py',
+    'scripts/b9_sketch_kit.py',
   ];
   for (const scriptRel of crossPlatformScripts) {
     const full = path.join(ROOT, scriptRel);
@@ -169,4 +181,48 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
     const src = fs.readFileSync(full, 'utf8');
     assert.doesNotMatch(src, /\/Users\/|\/Volumes\/|sk-[A-Za-z0-9_-]{12,}/, `${scriptRel} leaked local path or secret`);
   }
+  for (const fontFile of ['ComicNeue-Regular.ttf', 'ComicNeue-Bold.ttf', 'OFL-ComicNeue.txt', 'Poppins-Bold.ttf', 'Poppins-SemiBold.ttf', 'Poppins-ExtraBold.ttf', 'AmaticSC-Regular.ttf', 'AmaticSC-Bold.ttf']) {
+    assert.ok(fs.existsSync(path.join(ROOT, 'assets/fonts', fontFile)), `Missing bundled font asset: ${fontFile}`);
+  }
+  assert.match(fs.readFileSync(path.join(ROOT, 'scripts/b-audio-mixer.mjs'), 'utf8'), /pcm_s16le/);
+  assert.equal(auditBStyleBreathingPace({ style: 'B1', shots: [{ id: 's1', start: 0, end: 2.5, layers: [{ type: 'text', from: 0.9 }] }] }, [{ word: 'go', start: 0.9, end: 1.1 }]).ok, true);
+  assert.equal(auditBStyleBreathingPace({ style: 'B1', shots: [{ id: 's1', start: 0, end: 2.5, layers: [{ id: 'a', type: 'image', from: 0.4 }, { id: 'b', type: 'image', from: 0.6 }, { id: 'c', type: 'image', from: 0.8 }, { id: 'd', type: 'image', from: 1.0 }] }] }).ok, false);
+  assert.equal(auditBStyleBreathingPace({ style: 'B1', shots: [{ id: 's1', start: 0, end: 2.5, layers: [{ id: 'hero', type: 'image', motion: { role: 'actor' }, path: 'hero.png', keys: [{ t: 0, x: 700 }, { t: 1.2, x: 720 }] }] }] }).ok, false);
+  const { wordAt, relWordAt } = await import('../scripts/b-code-motion-kit.mjs');
+  const sampleWords = [{ word: 'One', start: 0.25 }, { word: 'tab', start: 0.82 }, { word: 'pings.', start: 2.45 }];
+  assert.equal(wordAt(sampleWords, 'tab'), 0.82);
+  assert.equal(relWordAt(sampleWords, 0.20, 'pings'), 2.25);
+  const b5Kit = await import('../scripts/b5-caption-rig-kit.mjs');
+  for (const fn of ['drawB5CartoonGlove', 'drawB5NormalStickman', 'solveB5LimbIK', 'B5_NORMAL_ACTOR', 'drawB5PresenterRig']) {
+    assert.ok(b5Kit[fn], `Missing B5 arm-geometry export: ${fn}`);
+  }
+  const b6b8Doc = fs.readFileSync(path.join(ROOT, 'references/b6-b8-cross-platform-production.md'), 'utf8');
+  assert.match(b6b8Doc, /Flexible Image Model Choice/);
+});
+
+test('lockRegionOntoBefore isolates B4 state changes cleanly to the declared region with zero outside drift', async t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'b4-lock-region-test-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const makeImg = (bg, box) => {
+    const c = createCanvas(128, 72), ctx = c.getContext('2d');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 128, 72);
+    ctx.fillStyle = box; ctx.fillRect(72, 22, 28, 28);
+    return c.toBuffer('image/png');
+  };
+  const beforePath = path.join(dir, 'before.png');
+  const afterPath = path.join(dir, 'after.png');
+  const lockedPath = path.join(dir, 'locked.png');
+  fs.writeFileSync(beforePath, makeImg('#101216', '#20242A'));
+  fs.writeFileSync(afterPath, makeImg('#14171D', '#E0483E'));
+  await lockRegionOntoBefore(beforePath, afterPath, lockedPath, { region: { x: 640, y: 160, w: 400, h: 400 }, feather: 4 });
+  const beforeImg = await loadImage(fs.readFileSync(beforePath));
+  const lockedImg = await loadImage(fs.readFileSync(lockedPath));
+  const readCorner = img => {
+    const c = createCanvas(img.width, img.height), ctx = c.getContext('2d');
+    ctx.drawImage(img, 0, 0);
+    return [...ctx.getImageData(10, 10, 1, 1).data, ...ctx.getImageData(86, 36, 1, 1).data];
+  };
+  const bPix = readCorner(beforeImg), lPix = readCorner(lockedImg);
+  assert.deepEqual(bPix.slice(0, 4), lPix.slice(0, 4), 'Outside-region pixel must remain bit-identical to before image');
+  assert.ok(lPix[4] > 180 && lPix[5] < 100, 'Inside-region center pixel must adopt new state color');
 });
