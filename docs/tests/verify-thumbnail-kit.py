@@ -4,9 +4,8 @@ from pathlib import Path
 import re
 import struct
 
-root = Path(__file__).resolve().parents[1]
-source = (root / "README.en.md").read_text()
-assert source == (root / "README.md").read_text()
+root = Path(__file__).resolve().parents[2]
+source = (root / "README.md").read_text()
 start, end = "<!-- thumbnail-publishing-kit:start -->", "<!-- thumbnail-publishing-kit:end -->"
 assert source.count(start) == source.count(end) == 1
 kit = source.split(start, 1)[1].split(end, 1)[0]
@@ -80,7 +79,8 @@ roadmap_labels = {
     'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta',
 }
 for locale, roadmap in roadmap_labels.items():
-    filename = f'README.{locale}.md'
+    filename = 'README.md' if locale == 'en' else f'docs/i18n/README.{locale}.md'
+    prefix = '' if locale == 'en' else '../../'
     text = (root / filename).read_text()
     assert text.count(start) == text.count(end) == 1, filename
     finishing_link = text.split('<a id="style-gallery"></a>', 1)[0]
@@ -88,7 +88,7 @@ for locale, roadmap in roadmap_labels.items():
     localized = text.split(start, 1)[1].split(end, 1)[0]
     assert text.index('<a id="b2"></a>') < text.index(start) < text.index('<a id="faq"></a>'), filename
     assert re.findall(r'<img src="([^"]+)"', localized) == image_urls, filename
-    assert re.findall(r'<a href="([^"]+\.jpg)"', localized) == image_paths, filename
+    assert [p.removeprefix(prefix) for p in re.findall(r'<a href="([^"]+\.jpg)"', localized)] == image_paths, filename
     assert len(re.findall(r'^- \*\*([^*]+)\*\*:', localized, re.M)) == 5, filename
     assert len(re.findall(r'^### ', localized, re.M)) == 2, filename
     assert localized.count('<table width="100%">') == localized.count('</table>') == 2, filename

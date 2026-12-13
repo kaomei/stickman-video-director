@@ -4,7 +4,7 @@ from pathlib import Path
 import hashlib
 import re
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 skill = root / "skills/directing-stickman-videos"
 ref = (skill / "references/historical-cartoon.md").read_text()
 anchor = ref.split("```text\n", 1)[1].split("```", 1)[0]

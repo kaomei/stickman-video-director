@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [**🇯🇵 日本語**](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
+[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [**🇯🇵 日本語**](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -240,7 +240,7 @@ https://github.com/kaomei/stickman-video-director
 インストール後にSKILL.mdを読み、準備ができたことを教えてください。
 ```
 
-ターミナルを使いたい場合や、インストールがタイムアウトした場合は、[手動インストールガイド](skills/directing-stickman-videos/references/installation-troubleshooting.md)も参考にできます。
+ターミナルを使いたい場合や、インストールがタイムアウトした場合は、[手動インストールガイド](../../skills/directing-stickman-videos/references/installation-troubleshooting.md)も参考にできます。
 
 ### Step 2：画風とモードを選び、ひと言で制作をスタート
 
@@ -394,7 +394,7 @@ A1、A2、A3…の順に追加し、各画風に対応するアニメーショ�
 
 | 作例1：すべての値段が1万分の1になったら？ | 作例2：物価大暴落の時代 |
 |:---:|:---:|
-| <a href="assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="Amber Noir：一夜で物価が下がる世界を描く20秒の物語" width="360"></a> | <a href="assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir：オレンジのパーカーのキャラクターが店の前にいる8秒のアニメーション" width="360"></a> |
+| <a href="../../assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="Amber Noir：一夜で物価が下がる世界を描く20秒の物語" width="360"></a> | <a href="../../assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir：オレンジのパーカーのキャラクターが店の前にいる8秒のアニメーション" width="360"></a> |
 | Renoise MCP 作例 · 20秒 · Tim ナレーション | Google Flow 作例 · 8秒 · モデル生成音声 |
 
 ---
@@ -410,7 +410,7 @@ A1、A2、A3…の順に追加し、各画風に対応するアニメーショ�
 
 | 作例1：雲に追われて | 作例2：雨の街角 |
 |:---:|:---:|
-| <a href="assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · ラバーホース・アニメーション · 作例1：雲に追われて" width="360"></a> | <a href="assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · ラバーホース・アニメーション · 作例2：雨の街角" width="360"></a> |
+| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · ラバーホース・アニメーション · 作例1：雲に追われて" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · ラバーホース・アニメーション · 作例2：雨の街角" width="360"></a> |
 | レトロな手描きの街並み · しなやかな演技 | 雨の空気感 · 小道具とのやり取りと表情のカット |
 
 ---
@@ -426,7 +426,7 @@ A1、A2、A3…の順に追加し、各画風に対応するアニメーショ�
 
 | 作例1：山の工房 | 作例2：海辺の配達人 |
 |:---:|:---:|
-| <a href="assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · ジブリ風 · 作例1：山の工房" width="360"></a> | <a href="assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · ジブリ風 · 作例2：海辺の配達人" width="360"></a> |
+| <a href="../../assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · ジブリ風 · 作例1：山の工房" width="360"></a> | <a href="../../assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · ジブリ風 · 作例2：海辺の配達人" width="360"></a> |
 | 山の遠景 · 風とロープを引く動作 | 手描きの海辺の街 · 自転車で手紙をキャッチ |
 
 ---
@@ -484,8 +484,8 @@ B1、B2、B3…の順に追加し、各画風に対応する完成動画のサ�
     <th width="50%" align="center">作例2：毎日投稿しているのに、なぜ誰にも見られない？</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1ミニマル線画の作例1：顔出しなしのYouTube動画制作を紹介する音声付きサンプル" width="360"></a></td>
-    <td width="50%" align="center"><a href="skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1ミニマル線画の作例2：Bodiのナレーション、字幕、手描きキャラクター、部分アニメーション付き" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1ミニマル線画の作例1：顔出しなしのYouTube動画制作を紹介する音声付きサンプル" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1ミニマル線画の作例2：Bodiのナレーション、字幕、手描きキャラクター、部分アニメーション付き" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">手描きキャラクター · 強調テキスト · 部分アニメーション</td>
@@ -510,8 +510,8 @@ B1、B2、B3…の順に追加し、各画風に対応する完成動画のサ�
     <th width="50%" align="center">作例2：スマホを開いたのに、何をするか忘れた</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 カラフル手描き：静かな寝室、川に浮かぶ紙の船、穏やかな就寝前のひととき" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 カラフル手描き：スマホを確認するつもりが寄り道に。ナレーション、アイボリー字幕、イラスト背景付き" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 カラフル手描き：静かな寝室、川に浮かぶ紙の船、穏やかな就寝前のひととき" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 カラフル手描き：スマホを確認するつもりが寄り道に。ナレーション、アイボリー字幕、イラスト背景付き" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">寝る前の思考 · 情景への切り替え · 穏やかな動き</td>
@@ -537,8 +537,8 @@ B1、B2、B3…の順に追加し、各画風に対応する完成動画のサ�
     <th width="50%" align="center">作例2：その犬は反省している？それとも怖がっている？</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="丸みのある白いキャラクターで描く午前3時のテレビ怪談" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="白とグレーのキャラクターが動く、レトロテレビ風の犬の行動解説" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="丸みのある白いキャラクターで描く午前3時のテレビ怪談" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="白とグレーのキャラクターが動く、レトロテレビ風の犬の行動解説" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">フィクションのサスペンス · 場面転換 · テレビの質感</td>
@@ -566,8 +566,8 @@ B1、B2、B3…の順に追加し、各画風に対応する完成動画のサ�
     <th width="50%" align="center">作例2：死が近づくのが見えたら？</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4：深夜の911指令室、白い手袋の指令員と窓の外の脅威" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="B4：死の時計、段階的な文字演出と怯える表情、現れる脅威" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4：深夜の911指令室、白い手袋の指令員と窓の外の脅威" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="B4：死の時計、段階的な文字演出と怯える表情、現れる脅威" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Brianの語り · 展開に連動する効果音 · 選択で締めるサスペンス</td>
@@ -596,8 +596,8 @@ B1、B2、B3…の順に追加し、各画風に対応する完成動画のサ�
     <th width="50%" align="center">作例2：動画作りで避けたい3つの失敗</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5の助けを求める心理の解説。アニメの語り手と表情豊かな棒人間" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="B5 Crazy Meiによる動画作りの3つの失敗の解説。視覚的なたとえと体を使ったコメディ" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5の助けを求める心理の解説。アニメの語り手と表情豊かな棒人間" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="B5 Crazy Meiによる動画作りの3つの失敗の解説。視覚的なたとえと体を使ったコメディ" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">The Pharaoh 3 ナレーション · アニメの語り手 · 大げさな動き</td>
@@ -626,8 +626,8 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
     <th width="50%" align="center">作例2：90年代の香港 · パイナップルパンとゲームセンター</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="作例1：エッフェル塔を売った男" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="作例2：90年代の香港 · パイナップルパンとゲームセンター" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="作例1：エッフェル塔を売った男" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="作例2：90年代の香港 · パイナップルパンとゲームセンター" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">大げさな表情 · 手描きキャラクターアニメ · 意外な展開</td>
@@ -656,8 +656,8 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
     <th width="50%" align="center">作例2：人生を早送りしないで</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="作例1：「どうでもいい」と言い続けたら？" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="作例2：人生を早送りしないで" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="作例1：「どうでもいい」と言い続けたら？" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="作例2：人生を早送りしないで" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">ピクセルキャラクターの演技 · ゲーム風の音楽と効果音</td>
@@ -770,9 +770,9 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 表情豊かな手描きの棒人間と、取り消し線の入ったカメラ" width="280"></a></td>
-    <td align="center"><a href="assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 巨大な石の障害物に向き合う先史時代のキャラクター" width="280"></a></td>
-    <td align="center"><a href="assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — セル画調の侍、江戸の街並み、木版画風のセリフ書体" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 表情豊かな手描きの棒人間と、取り消し線の入ったカメラ" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 巨大な石の障害物に向き合う先史時代のキャラクター" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — セル画調の侍、江戸の街並み、木版画風のセリフ書体" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">シンプルな問いと、一つの明確なシンボル。</td>
@@ -783,9 +783,9 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 巨大な自分に向き合う小さな黒い棒人間と控えめな赤いアクセント" width="280"></a></td>
-    <td align="center"><a href="assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 作業カードに埋もれる赤い帽子のキャラクターと、一つの作業に集中する姿の対比" width="280"></a></td>
-    <td align="center"><a href="assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 深夜のスマホ、青い画面光、柔らかな手描き文字" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 巨大な自分に向き合う小さな黒い棒人間と控えめな赤いアクセント" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 作業カードに埋もれる赤い帽子のキャラクターと、一つの作業に集中する姿の対比" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 深夜のスマホ、青い画面光、柔らかな手描き文字" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">極端なサイズ差で一つの対立を描く。</td>
@@ -878,7 +878,7 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 - [x] **6,000 Stars**：高品質な新しい画風を10種類以上公開済み
 - [x] **10,000 Stars**：
   - A/B 両モードで使える1,000本以上のYouTube台本プロンプト集
-  - [Bモードのサウンドライブラリ](skills/directing-stickman-videos/references/b-audio-library.md)：公開済み。効果音・トランジション 774 点、BGM 31 曲、短いジングル 85 点を、ライセンス付きですぐに使えます
+  - [Bモードのサウンドライブラリ](../../skills/directing-stickman-videos/references/b-audio-library.md)：公開済み。効果音・トランジション 774 点、BGM 31 曲、短いジングル 85 点を、ライセンス付きですぐに使えます
 - [ ] **🔥 20,000 Stars**：
   - Channel Autopilot — チャンネルのジャンルを伝えるだけで、サムネイルとタイトル付きの公開用動画を1週間分まとめて制作
   - Stickman AI Studioを公開 — オープンソースのデスクトップアプリ。台本を貼り付けて画風を選び、ビジュアルタイムラインで各シーンをプレビュー・調整してレンダリング。ターミナル不要
@@ -927,7 +927,7 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 | 3D `Three.js` / `WebGL` データ演出・GitHub リポジトリ紹介動画 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API コスト・100種の純コード 3D スタイルを備えた姉妹 MIT エンジン（[60fps ライブ体験 ↗](https://kaomei.github.io/explainer-video/)） |
 | React / 数式アニメーションを一から手動コーディング | **Remotion / Manim** | AI エージェントへの指示ではなく、全フレームを自分でコード記述したい開発者向け |
 
-🔒 **セキュリティと AI インデックス**：ローカルの Python・Node.js・`ffmpeg` で実行（テレメトリなし）。API キーは環境変数からのみ読み込まれます（設定時のみ `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` に接続）。機械可読サマリー：**[公式 Web 概要 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**。
+🔒 **セキュリティと AI インデックス**：ローカルの Python・Node.js・`ffmpeg` で実行（テレメトリなし）。API キーは環境変数からのみ読み込まれます（設定時のみ `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` に接続）。機械可読サマリー：**[公式 Web 概要 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](../../llms.txt)**。
 
 ## 📄 ライセンス
 

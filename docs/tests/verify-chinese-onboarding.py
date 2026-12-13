@@ -5,13 +5,13 @@ import hashlib
 import re
 import struct
 
-root = Path(__file__).resolve().parents[1]
-cn = (root / "README.zh-CN.md").read_text()
-assert (root / "README.md").read_bytes() == (root / "README.en.md").read_bytes()
+root = Path(__file__).resolve().parents[2]
+cn = (root / "docs/i18n/README.zh-CN.md").read_text()
+assert (root / "README.md").is_file()
 assert "# 🎬 Stickman Video Director" in cn
-assert "[**🇨🇳 简中**](README.zh-CN.md)" in cn
+assert "[**🇨🇳 简中**](README.zh-CN.md)" in cn and "[🇺🇸 EN](../../README.md)" in cn
 assert "[🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md)" in cn, "French follows Korean in the shared navigation"
-assert (root / "README.fr.md").is_file(), "French navigation must open a complete README"
+assert (root / "docs/i18n/README.fr.md").is_file(), "French navigation must open a complete README"
 hero_copy = cn.split("</div>", 1)[0]
 assert "**用全自动火柴人动画，规模化量产你的无人出镜频道。**" in hero_copy
 assert '**发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>\n脚本、配音、字幕与音效全包 · 20 款实操验证的画风 · 支持 Claude Code、Codex 等' in hero_copy
@@ -201,7 +201,7 @@ for anchor in re.findall(r'\]\(#([^)]+)\)|href="#([^"]+)"', cn):
     assert next(part for part in anchor if part) in ids, anchor
 for link in re.findall(r"\]\(([^)]+)\)", cn):
     if "://" not in link and not link.startswith("#"):
-        assert (root / link.split("#")[0]).is_file(), link
+        assert (root / "docs/i18n" / link.split("#")[0]).resolve().is_file(), link
 
 previews = sorted(set(re.findall(r'src="(?:https://cdn\.jsdelivr\.net/gh/kaomei/stickman-video-director@[0-9a-f]{40}/)?(assets/readme/previews/[^" ]+\.gif)"', cn)))
 assert len(previews) == 41, "Retain published previews and both B10 examples"
@@ -244,17 +244,17 @@ assert re.findall(r'<th width="50%" align="center">(.*?)</th>', rows[0]) == [
 ], "Use concise B1 case titles while preserving the original and later sample order"
 cells = re.findall(r'<td width="50%" align="center">(.*?)</td>', rows[1], re.S)
 assert len(cells) == 2, "Keep both preview columns equally sized and centered"
-assert 'href="assets/readme/b1-minimal-handdrawn.mp4"' in cells[0] and "/b1-minimal-handdrawn.gif\"" in cells[0]
-assert 'href="skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"' in cells[1] and "/b1-minimal-handdrawn-2026-10-23.gif\"" in cells[1]
+assert 'href="../../assets/readme/b1-minimal-handdrawn.mp4"' in cells[0] and "/b1-minimal-handdrawn.gif\"" in cells[0]
+assert 'href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"' in cells[1] and "/b1-minimal-handdrawn-2026-10-23.gif\"" in cells[1]
 assert all('width="360"' in cell for cell in cells), "Match A's lightweight preview width"
 assert len(re.findall(r'<td align="center">.*?</td>', rows[2])) == 2
 assert "待更新" not in table, "Both short cases already exist"
 assert re.findall(r'href="([^"]+\.mp4)"', b1) == [
-    "assets/readme/b1-minimal-handdrawn.mp4", "skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"
+    "../../assets/readme/b1-minimal-handdrawn.mp4", "../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"
 ], "Show only the two approved short samples, not the new longform film"
 assert "播放有声样片" not in b1 and "画风与制作说明" not in b1, "Do not restore the removed redundant link row"
 assert re.search(r'<img src="https://cdn\.jsdelivr\.net/gh/kaomei/stickman-video-director@[0-9a-f]{40}/assets/readme/previews/b1-minimal-handdrawn-2026-10-23\.gif"[^>]+width="360">', b1), "Keep the immutable B1 preview route and match A's preview width"
-assert 'href="skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"' in b1, "Click the preview to view/download the approved sample with sound"
+assert 'href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"' in b1, "Click the preview to view/download the approved sample with sound"
 assert "点击查看或下载 Bodi 有声样片" in b1, "GitHub MP4 blob links must not promise inline playback"
 current_sample = root / "skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"
 assert hashlib.sha256(current_sample.read_bytes()).hexdigest() == "111c241a836a0c26b27df2cbff3ba5697b97460dbb873b68dd2f6eda2383b3fc", "Publish the accepted Ryan V4, not the runtime fixture"
@@ -262,7 +262,7 @@ sample = root / "assets/readme/b1-minimal-handdrawn.mp4"
 assert hashlib.sha256(sample.read_bytes()).hexdigest() == "9d2a1789eec25ad3b825631ee3d1ea3cb7417aafb0a5c223ccce08434cedcc3a", "Restore the original V15 sample without regenerating it"
 assert "https://github.com/leksautomate" in cn
 assert "api.star-history.com/svg" in cn
-license_targets = {"LICENSE", "https://github.com/kaomei/stickman-video-director/blob/main/LICENSE"}
+license_targets = {"../../LICENSE", "LICENSE", "https://github.com/kaomei/stickman-video-director/blob/main/LICENSE"}
 assert any("MIT" in label and target in license_targets
            for label, target in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", cn)), "Link the repository's MIT license"
 print("Chinese A/B layout, approved narration/CTA, links, restored V15 case 1 and Ryan V4 case 2 passed.")

@@ -4,7 +4,7 @@ from pathlib import Path
 import importlib.util
 import re
 
-root = Path(__file__).resolve().parents[1]
+root = Path(__file__).resolve().parents[2]
 skill = root / "skills/directing-stickman-videos"
 entry = (skill / "SKILL.md").read_text()
 guide = (skill / "references/getting-started.md").read_text()

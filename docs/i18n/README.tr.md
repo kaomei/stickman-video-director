@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [**🇹🇷 TR**](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
+[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [**🇹🇷 TR**](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 🎬 Stickman Video Director
 
@@ -240,7 +240,7 @@ https://github.com/kaomei/stickman-video-director
 Kurulum tamamlandığında SKILL.md dosyasını oku ve hazır olduğunu söyle.
 ```
 
-Terminali tercih ediyorsanız veya kurulum zaman aşımına uğrarsa [manuel kurulum kılavuzuna](skills/directing-stickman-videos/references/installation-troubleshooting.md) göz atabilirsiniz.
+Terminali tercih ediyorsanız veya kurulum zaman aşımına uğrarsa [manuel kurulum kılavuzuna](../../skills/directing-stickman-videos/references/installation-troubleshooting.md) göz atabilirsiniz.
 
 ### Step 2: Stili ve modu seçin, tek bir istekle üretime başlayın
 
@@ -394,7 +394,7 @@ Uyandığınızda her şey on bin kat ucuzlamış olsa? Görsel ilham, YouTube�
 
 | Örnek 1: Ya her şey 10.000 kat daha ucuz olsaydı? | Örnek 2: Fiyatların Çöktüğü Çağ |
 |:---:|:---:|
-| <a href="assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="Amber Noir: fiyatların bir gecede düştüğü dünyayı anlatan 20 saniyelik hikâye" width="360"></a> | <a href="assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir: turuncu kapüşonlu karakterin bir mağaza önündeki 8 saniyelik animasyon sahnesi" width="360"></a> |
+| <a href="../../assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="Amber Noir: fiyatların bir gecede düştüğü dünyayı anlatan 20 saniyelik hikâye" width="360"></a> | <a href="../../assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir: turuncu kapüşonlu karakterin bir mağaza önündeki 8 saniyelik animasyon sahnesi" width="360"></a> |
 | Renoise MCP örneği · 20 saniye · Anlatım: Tim | Google Flow örneği · 8 saniye · Modelin ürettiği ses |
 
 ---
@@ -410,7 +410,7 @@ Uyandığınızda her şey on bin kat ucuzlamış olsa? Görsel ilham, YouTube�
 
 | Örnek 1: Peşindeki bulut | Örnek 2: Yağmurlu bir sokak |
 |:---:|:---:|
-| <a href="assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Rubber Hose Animation · Örnek 1: Peşindeki bulut" width="360"></a> | <a href="assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · Rubber Hose Animation · Örnek 2: Yağmurlu bir sokak" width="360"></a> |
+| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Rubber Hose Animation · Örnek 1: Peşindeki bulut" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · Rubber Hose Animation · Örnek 2: Yağmurlu bir sokak" width="360"></a> |
 | Retro el çizimi sokaklar · Esnek karakter oyunculuğu | Yağmur atmosferi · Nesne etkileşimi ve tepki çekimleri |
 
 ---
@@ -426,7 +426,7 @@ Masmavi gökyüzü ve deniz, yükselen kümülüs bulutları ve güneşin ısıt
 
 | Örnek 1: Dağ Atölyesi | Örnek 2: Sahil Kuryesi |
 |:---:|:---:|
-| <a href="assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · Ghibli Esintili · Örnek 1: Dağ Atölyesi" width="360"></a> | <a href="assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Ghibli Esintili · Örnek 2: Sahil Kuryesi" width="360"></a> |
+| <a href="../../assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · Ghibli Esintili · Örnek 1: Dağ Atölyesi" width="360"></a> | <a href="../../assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Ghibli Esintili · Örnek 2: Sahil Kuryesi" width="360"></a> |
 | Geniş dağ manzarası · Rüzgâr ve ip çekme | Boyalı sahil sokakları · Bisiklet ve havada yakalanan mektup |
 
 ---
@@ -484,8 +484,8 @@ Bir arkadaşınız anlatırken çiziyormuş gibi. İfadeli yüzler, siyah çizgi
     <th width="50%" align="center">Örnek 2: Her gün paylaşıyorsun: neden kimse izlemiyor?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 örnek 1: yüzünü göstermeden YouTube videosu üretme konulu sesli örneği izleyin veya indirin" width="360"></a></td>
-    <td width="50%" align="center"><a href="skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 örnek 2: Bodi seslendirmesi, altyazı, el çizimi karakterler ve mikro animasyon içeren sesli örneği izleyin veya indirin" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 örnek 1: yüzünü göstermeden YouTube videosu üretme konulu sesli örneği izleyin veya indirin" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 örnek 2: Bodi seslendirmesi, altyazı, el çizimi karakterler ve mikro animasyon içeren sesli örneği izleyin veya indirin" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">El çizimi karakterler · Vurgulu metin · Mikro animasyon</td>
@@ -510,8 +510,8 @@ Uyumaya çalıştıkça zihniniz neden daha çok konuşur? YouTube’daki [@Psyc
     <th width="50%" align="center">Örnek 2: Telefonun kilidini açtın — ama nedenini unuttun</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 Renkli El Çizimi: sessiz bir yatak odası, nehirde bir kâğıt kayık ve daha huzurlu bir uyku öncesi anı" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 Renkli El Çizimi: telefona bakarken dikkatin dağılması; anlatım, fildişi altyazılar ve çizimli sahneler" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 Renkli El Çizimi: sessiz bir yatak odası, nehirde bir kâğıt kayık ve daha huzurlu bir uyku öncesi anı" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 Renkli El Çizimi: telefona bakarken dikkatin dağılması; anlatım, fildişi altyazılar ve çizimli sahneler" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Uyku öncesi düşünceler · Ortam kesmeleri · Yumuşak hareketler</td>
@@ -537,8 +537,8 @@ Gece yarısı ilginç bir yayına rastlamak gibi. YouTube’daki [@BradikininVid
     <th width="50%" align="center">Örnek 2: Köpeğin pişman mı, yoksa korkuyor mu?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="Yuvarlak beyaz karakterlerle gece 3’te açılan TV hakkında kurgu gizem" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="Beyaz-gri karakterler ve yerel animasyonla köpek davranışı açıklaması" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="Yuvarlak beyaz karakterlerle gece 3’te açılan TV hakkında kurgu gizem" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="Beyaz-gri karakterler ve yerel animasyonla köpek davranışı açıklaması" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Kurgusal gerilim · Sahne geçişleri · TV dokusu</td>
@@ -566,8 +566,8 @@ Bir geri sayım. Gece gelen bir telefon. Asla çiğnememeniz gereken bir kural. 
     <th width="50%" align="center">Örnek 2: Ölümün geldiğini görebilseydin?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4: beyaz eldivenli 911 operatörü, gece çağrısı ve pencere dışındaki tehdit" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="B4: ölüm saati, gruplu yazı, korkmuş yüz ve beliren tehdit" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4: beyaz eldivenli 911 operatörü, gece çağrısı ve pencere dışındaki tehdit" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="B4: ölüm saati, gruplu yazı, korkmuş yüz ve beliren tehdit" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Brian anlatımı · Öyküyle senkron efektler · Gerilimli final seçimi</td>
@@ -596,8 +596,8 @@ Sevdiğiniz avatarı kanalınızın sunucusuna dönüştürün; tanınmış kara
     <th width="50%" align="center">Örnek 2: Video yaparken bu üç hatayı bırakın</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5: yardım isteme üzerine, animasyon sunucu ve ifadeli çöp adamlarla anlatım" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="B5: Crazy Mei üç video hatasını görsel metaforlar ve fiziksel komediyle anlatıyor" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5: yardım isteme üzerine, animasyon sunucu ve ifadeli çöp adamlarla anlatım" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="B5: Crazy Mei üç video hatasını görsel metaforlar ve fiziksel komediyle anlatıyor" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">The Pharaoh 3 seslendirmesi · Animasyonlu sunucu · Abartılı hareketler</td>
@@ -626,8 +626,8 @@ Abartılı meme ifadeleri, serbest el çizgileri ve yumuşak renkler, sıra dı�
     <th width="50%" align="center">Örnek 2: 1990’lar Hong Kong’u · Çörek ve atari</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Örnek 1: Eyfel Kulesi’ni satan adam" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Örnek 2: 1990’lar Hong Kong’u · Çörek ve atari" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Örnek 1: Eyfel Kulesi’ni satan adam" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Örnek 2: 1990’lar Hong Kong’u · Çörek ve atari" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Abartılı ifadeler · El çizimi karakter animasyonu · Öyküde sürprizler</td>
@@ -656,8 +656,8 @@ Küçük pikseller, büyük sonuçlar. Beyaz çöp adamlar günlük seçimleri k
     <th width="50%" align="center">Örnek 2: Hayatını hızlı ileri sarma</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="Örnek 1: Sürekli “fark etmez” dersen ne olur?" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="Örnek 2: Hayatını hızlı ileri sarma" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="Örnek 1: Sürekli “fark etmez” dersen ne olur?" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="Örnek 2: Hayatını hızlı ileri sarma" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Piksel karakter animasyonu · Oyun esintili müzik ve ses efektleri</td>
@@ -770,9 +770,9 @@ Hem **Model Engine hem de Code Engine** için entegre bir son dokunuş paketi: v
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — etkileyici yüz ifadeli el çizimi çöp adam ve üzeri çizilmiş kamera" width="280"></a></td>
-    <td align="center"><a href="assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — dev bir taş engelle karşılaşan tarih öncesi karakter" width="280"></a></td>
-    <td align="center"><a href="assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — cel shading samuray, Edo sokağı ve ahşap baskı esintili serif yazılar" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — etkileyici yüz ifadeli el çizimi çöp adam ve üzeri çizilmiş kamera" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — dev bir taş engelle karşılaşan tarih öncesi karakter" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — cel shading samuray, Edo sokağı ve ahşap baskı esintili serif yazılar" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">Basit bir soru ve tek, net bir simge.</td>
@@ -783,9 +783,9 @@ Hem **Model Engine hem de Code Engine** için entegre bir son dokunuş paketi: v
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — devasa benliğiyle yüzleşen minik siyah çöp adam ve ölçülü kırmızı vurgu" width="280"></a></td>
-    <td align="center"><a href="assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — iş akışı kartları altında kalan kırmızı bereli karaktere karşı tek ve net bir görev" width="280"></a></td>
-    <td align="center"><a href="assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — gece geç saatte telefon kaydırma, mavi ekran ışığı ve yumuşak el yazısı" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — devasa benliğiyle yüzleşen minik siyah çöp adam ve ölçülü kırmızı vurgu" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — iş akışı kartları altında kalan kırmızı bereli karaktere karşı tek ve net bir görev" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — gece geç saatte telefon kaydırma, mavi ekran ışığı ve yumuşak el yazısı" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">Aşırı ölçek farkıyla anlatılan tek çatışma.</td>
@@ -878,7 +878,7 @@ Kendiniz kod yazmanız veya üst düzey bir GPU satın almanız gerekmez. A modu
 - [x] **6,000 Stars**: 10’dan fazla yüksek kaliteli yeni görsel stil yayımlandı
 - [x] **10,000 Stars**:
   - A ve B modları için ortak 1,000’den fazla YouTube senaryosu istemi
-  - [B ses kütüphanesi](skills/directing-stickman-videos/references/b-audio-library.md): şimdiden kullanılabilir — 774 efekt/geçiş, 31 müzik ve 85 kısa jingle; lisanslı ve kullanıma hazır
+  - [B ses kütüphanesi](../../skills/directing-stickman-videos/references/b-audio-library.md): şimdiden kullanılabilir — 774 efekt/geçiş, 31 müzik ve 85 kısa jingle; lisanslı ve kullanıma hazır
 - [ ] **🔥 20,000 Stars**:
   - Channel Autopilot — kanalınızın konusunu verin; küçük resimleri ve başlıklarıyla bir haftalık yayına hazır videoyu tek seferde alın
   - Stickman AI Studio’nun açılışı — açık kaynaklı bir masaüstü uygulaması: senaryoyu yapıştırın, stili seçin, her sahneyi görsel zaman çizelgesinde önizleyip düzenleyin ve render alın. Terminal gerekmez
@@ -927,7 +927,7 @@ Bir stil fikriniz mi var veya öne çıkmak mı istiyorsunuz? [Telegram toplulu�
 | 3D `Three.js` / `WebGL` veri dünyaları ve tek komutla GitHub lansman videoları | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `0$` API maliyetli 100 saf kod 3D stiline sahip kardeş MIT motoru ([Canlı 60fps Stüdyo ↗](https://kaomei.github.io/explainer-video/)) |
 | Sıfırdan elle özel React / matematik animasyonları kodlamak | **Remotion / Manim** | Bir Agent Skill yönlendirmek yerine her kareyi doğrudan kodlamak isteyen geliştiriciler için idealdir |
 
-🔒 **Güvenlik ve YZ Dizini**: Python, Node.js ve `ffmpeg` ile yerel olarak çalışır (telemetri yok); API anahtarları yalnızca ortam değişkenlerinden okunur (yalnızca yapılandırıldığında `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com`). Makinece okunabilir özet: **[Resmî Web Özeti ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](llms.txt)**.
+🔒 **Güvenlik ve YZ Dizini**: Python, Node.js ve `ffmpeg` ile yerel olarak çalışır (telemetri yok); API anahtarları yalnızca ortam değişkenlerinden okunur (yalnızca yapılandırıldığında `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com`). Makinece okunabilir özet: **[Resmî Web Özeti ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](../../llms.txt)**.
 
 ## 📄 Lisans
 

@@ -10,7 +10,7 @@ parser.add_argument("--scope", choices=("integrated", "a", "published"), default
                     help="Use a only for the A-only candidate; default checks the integrated repository.")
 parser.add_argument("--repo", type=Path, help="Repository to inspect (defaults to this script's repository).")
 args = parser.parse_args()
-root = (args.repo or Path(__file__).resolve().parents[1]).resolve()
+root = (args.repo or Path(__file__).resolve().parents[2]).resolve()
 skill = root / "skills/directing-stickman-videos"
 entry = (skill / "SKILL.md").read_text()
 guide = skill / "references/getting-started.md"
@@ -76,7 +76,7 @@ assert direction_text.count(revised_a5) == 1, "Missing owner-directed A5 baselin
 for anchor in ("one current pose per limb", "a moving arm replaces its previous pose rather than adding another arm",
                "bright red beanie (smooth rounded knit, no pom-pom) and a yellow t-shirt"):
     assert anchor in direction_text, f"Missing A character anchor: {anchor}"
-assert (root / "tests/verify-ab-preservation.py").is_file()
+assert (root / "docs/tests/verify-ab-preservation.py").is_file()
 for target in ("assets/a7/reference-manifest.json", "assets/a7/validated-workflow.json"):
     assert f"({target})" in entry, f"Missing A7 approved material route: {target}"
 
@@ -102,8 +102,8 @@ for style, english, chinese, *guidance in choices:
     thumbnail = skill / "assets/style-previews" / f"{style.lower()}.jpg"
     assert thumbnail.is_file() and thumbnail.stat().st_size > 0, style
     for filename, separator, title in (
-        ("README.en.md", ": ", english),
-        ("README.zh-CN.md", "：", chinese),
+        ("README.md", ": ", english),
+        ("docs/i18n/README.zh-CN.md", "：", chinese),
     ):
         assert f"### {style}{separator}{title.strip()}" in (root / filename).read_text().splitlines(), style
 assert "scripts/character-explainer.mjs" in guide_text
@@ -129,8 +129,8 @@ scripts = json.loads((skill / "package.json").read_text())["scripts"]
 assert not {"preinstall", "install", "postinstall"}.intersection(scripts), "Welcome is not an install-time executable hook"
 
 # Installation instructions ask the installing assistant to load the real entry.
-cn = (root / "README.zh-CN.md").read_text()
-catalog_base = "https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md"
+cn = (root / "docs/i18n/README.zh-CN.md").read_text()
+catalog_base = "https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md"
 public_links = set(re.findall(r"\]\((https://[^)]+)\)", guide.read_text()))
 for catalog in ("a-styles", "b-styles"):
     assert f"{catalog_base}#{catalog}" in public_links, f"Missing public style catalog: {catalog}"
@@ -139,10 +139,10 @@ for catalog in ("a-styles", "b-styles"):
 # Localize the destination, not just the label; all published editions now have
 # complete catalogs. This checks the instruction data, not live model behavior.
 catalog_routing = guide_text.split("### Choose the public catalog language\n", 1)[1].split("Adapt this Chinese example", 1)[0]
-catalog_rows = re.findall(r"^\| ([a-z]{2}) \| [^|]+ \| \[(README\.[^\]]+\.md)\]\((https://[^)]+)\) \|$", catalog_routing, re.M)
-expected_catalogs = {"en": "README.en.md", "zh": "README.zh-CN.md", "ja": "README.ja.md",
-                     "ko": "README.ko.md", "fr": "README.fr.md", "pt": "README.pt-BR.md",
-                     "tr": "README.tr.md", "id": "README.id.md", "es": "README.es.md"}
+catalog_rows = re.findall(r"^\| ([a-z]{2}) \| [^|]+ \| \[([^\]]+\.md)\]\((https://[^)]+)\) \|$", catalog_routing, re.M)
+expected_catalogs = {"en": "README.md", "zh": "docs/i18n/README.zh-CN.md", "ja": "docs/i18n/README.ja.md",
+                     "ko": "docs/i18n/README.ko.md", "fr": "docs/i18n/README.fr.md", "pt": "docs/i18n/README.pt-BR.md",
+                     "tr": "docs/i18n/README.tr.md", "id": "docs/i18n/README.id.md", "es": "docs/i18n/README.es.md"}
 assert len(catalog_rows) == len(expected_catalogs)
 assert {language: filename for language, filename, _ in catalog_rows} == expected_catalogs
 for language, filename, url in catalog_rows:
@@ -152,15 +152,15 @@ for language, filename, url in catalog_rows:
         assert f'<a id="{catalog}"></a>' in readme, (language, catalog)
 for requirement in ("en-GB", "fr-CA", "pt-PT", "Do not use the host locale instead of a clear conversation language",
                     "An explicit request to view a particular README edition", "For an unsupported language",
-                    "use `README.en.md`", "do not copy its destinations unchanged into other languages"):
+                    "use `README.md`", "do not copy its destinations unchanged into other languages"):
     assert requirement in catalog_routing, requirement
 for catalog in ("a-styles", "b-styles"):
-    assert f"https://github.com/kaomei/stickman-video-director/blob/main/README.en.md#{catalog}" in public_links
+    assert f"https://github.com/kaomei/stickman-video-director/blob/main/README.md#{catalog}" in public_links
 assert "catalogs currently live in the Chinese README" not in guide_text
 install = cn.split("```text\n", 1)[1].split("```", 1)[0]
 assert "https://github.com/kaomei/stickman-video-director" in install
 assert "安装成功后读取 SKILL.md" in install
-assert (root / "tests/scenarios/first-use-guidance.md").is_file()
+assert (root / "docs/tests/scenarios/first-use-guidance.md").is_file()
 
 # Chinese-facing welcome uses the approved bilingual names, not retired labels.
 welcome = guide_text.split("### 欢迎使用火柴人视频 Skill\n", 1)[1].split("### Adapt instead of replaying the README", 1)[0]

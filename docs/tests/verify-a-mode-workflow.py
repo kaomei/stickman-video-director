@@ -15,7 +15,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--scope', choices=('integrated', 'a', 'published'), default='published')
 parser.add_argument('--repo', type=Path, help='Repository to inspect (default: this repository)')
 args = parser.parse_args()
-root = (args.repo or Path(__file__).resolve().parents[1]).resolve()
+root = (args.repo or Path(__file__).resolve().parents[2]).resolve()
 skill = root / 'skills/directing-stickman-videos'
 refs = skill / 'references'
 

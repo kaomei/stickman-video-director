@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-skill = Path(__file__).resolve().parents[1] / "skills/directing-stickman-videos"
+skill = Path(__file__).resolve().parents[2] / "skills/directing-stickman-videos"
 assets = skill / "assets/b1"
 manifest = json.loads((assets / "approved-baseline.json").read_text())
 assert manifest["schema"] == "b1-reference-evidence-v1"

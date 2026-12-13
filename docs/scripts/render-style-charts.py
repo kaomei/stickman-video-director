@@ -73,7 +73,7 @@ def main():
     args = parser.parse_args()
     regular_font = ImageFont.truetype(args.regular_font, 23)
     bold_font = ImageFont.truetype(args.bold_font, 25)
-    skill = Path(__file__).resolve().parents[1] / "skills/directing-stickman-videos"
+    skill = Path(__file__).resolve().parents[2] / "skills/directing-stickman-videos"
     picker = (skill / "references/style-selection.md").read_text(encoding="utf-8")
     choices = re.findall(r"^\| ([AB]\d+)" + r" \| ([^|]+)" * 6 + r" \|$", picker, re.M)
     if not choices:

@@ -17,7 +17,7 @@ parser.add_argument("--scope", choices=("integrated", "a", "published"), default
                     help="Package scope (visual/history preservation is identical in both scopes).")
 parser.add_argument("--repo", type=Path, help="Repository to inspect (defaults to this script's repository).")
 args = parser.parse_args()
-root = (args.repo or Path(__file__).resolve().parents[1]).resolve()
+root = (args.repo or Path(__file__).resolve().parents[2]).resolve()
 skill = root / "skills/directing-stickman-videos"
 references = skill / "references"
 

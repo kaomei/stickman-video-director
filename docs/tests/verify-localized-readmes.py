@@ -8,17 +8,25 @@ from pathlib import Path
 import re
 import sys
 
-root = Path(__file__).resolve().parents[1]
-cn = (root / "README.zh-CN.md").read_text()
+root = Path(__file__).resolve().parents[2]
+def norm_rel(url):
+    return url[6:] if url.startswith("../../") else url
+
+
+def mp4s(txt):
+    return [norm_rel(u) for u in re.findall(r'<a href="([^"]+\.mp4)">', txt)]
+
+
+cn = (root / "docs/i18n/README.zh-CN.md").read_text()
 source = (root / "README.md").read_text()
 navigation = (
     ("en", "🇺🇸 EN"), ("zh-CN", "🇨🇳 简中"), ("ja", "🇯🇵 日本語"),
     ("ko", "🇰🇷 한국어"), ("fr", "🇫🇷 FR"), ("pt-BR", "🇧🇷 PT-BR"),
     ("tr", "🇹🇷 TR"), ("id", "🇮🇩 ID"), ("es", "🇪🇸 ES"),
 )
-expected_files = {"README.md", *(f"README.{locale}.md" for locale, _ in navigation)}
-assert {p.name for p in root.glob("README*.md")} == expected_files
-assert source == (root / "README.en.md").read_text(), "Default homepage must match English"
+expected_files = {"README.md", *(f"docs/i18n/README.{locale}.md" for locale, _ in navigation if locale != "en")}
+assert {p.name for p in root.glob("README*.md")} == {"README.md"}
+assert {f"docs/i18n/{p.name}" for p in (root / "docs/i18n").glob("README.*.md")} == expected_files - {"README.md"}
 b3_boundaries = (root / "skills/directing-stickman-videos/references/mode-execution-boundaries.md").read_text()
 assert "Follow its Bodi voice" not in b3_boundaries, "B3 sample voice must not become a provider requirement"
 assert all(phrase in b3_boundaries for phrase in (
@@ -89,7 +97,7 @@ approved_localized_hero = {
 }
 
 def images(text):
-    return re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', text)
+    return [norm_rel(u) for u in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', text)]
 
 def anchors(text):
     return re.findall(r'<a id="([^"]+)"></a>', text)
@@ -178,7 +186,7 @@ for name in selected:
     text = path.read_text()
     top = text.split("</div>", 1)[0]
     hero_blocks = [block.strip() for block in top.split("\n\n") if block.strip()]
-    is_english = name in ("README.md", "README.en.md")
+    is_english = (name == "README.md")
     assert len(hero_blocks) == 10, (name, "localized hero, flow, navigation and Star CTA")
     assert hero_blocks[2] == "# 🎬 Stickman Video Director", (name, "shared product title")
     subtitle = hero_blocks[3]
@@ -188,14 +196,14 @@ for name in selected:
         assert tuple(hero_blocks[5:8]) == english_intro, (name, "approved English introduction")
         assert hero_blocks[8] == '[Quickstart](#quick-start) · [X Guide](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)', (name, "approved English navigation labels")
     else:
-        locale = name[7:-3]
+        locale = Path(name).name[7:-3]
         assert tuple(hero_blocks[index] for index in (3, 5, 6, 7, 8, 9)) == approved_localized_hero[locale], (name, "exact approved localized hero copy")
     assert "20" in hero_blocks[5], (name, "actual published style count in introduction")
     assert hero_blocks[9].startswith(("⭐ *", "*⭐ ")) and hero_blocks[9].endswith("*"), (name, "italic Star CTA")
     assert "Styles-" not in top and "img.shields.io/badge/Styles" not in top, (name, "removed Styles badge")
-    active = "en" if name == "README.md" else name[7:-3]
+    active = "en" if is_english else Path(name).name[7:-3]
     expected_nav = " · ".join(
-        f"[{'**' + label + '**' if locale == active else label}](README.{locale}.md)"
+        f"[{'**' + label + '**' if locale == active else label}]({'README.md' if (active == 'en' and locale == 'en') else ('docs/i18n/README.' + locale + '.md' if active == 'en' else ('../../README.md' if locale == 'en' else 'README.' + locale + '.md'))})"
         for locale, label in navigation
     )
     assert expected_nav in text, (name, "navigation order and active language")
@@ -233,11 +241,11 @@ for name in selected:
     shared_deliverables = re.findall(r"^  - (.+)$", milestone_blocks[3], re.M)
     assert all(mode in shared_deliverables[0] for mode in ("A", "B")), (name, "script prompts shared by A and B")
     assert "B" in shared_deliverables[1], (name, "SFX and sound transitions scoped to B")
-    assert "](skills/directing-stickman-videos/references/b-audio-library.md)" in shared_deliverables[1], (name, "bundled sound library guide")
+    assert f"]({'../../' if not is_english else ''}skills/directing-stickman-videos/references/b-audio-library.md)" in shared_deliverables[1], (name, "bundled sound library guide")
     assert not re.match(r"\[[xX ]\]\s", shared_deliverables[1]), (name, "no redundant nested sound-library checkbox")
     assert "Content" not in shared_deliverables[1], (name, "no unconditional Content ID guarantee")
-    studio_name = "Stickman AI 视频工作台" if name == "README.zh-CN.md" else "Stickman AI Studio"
-    autopilot_name = "频道自动驾驶" if name == "README.zh-CN.md" else "Channel Autopilot"
+    studio_name = "Stickman AI 视频工作台" if active == "zh-CN" else "Stickman AI Studio"
+    autopilot_name = "频道自动驾驶" if active == "zh-CN" else "Channel Autopilot"
     assert autopilot_name in milestone_blocks[4], (name, "20,000-Star batch production deliverable")
     assert studio_name in milestone_blocks[4], (name, "20,000-Star studio deliverable")
     assert "api.star-history.com/svg" in roadmap, (name, "chart after roadmap and before styles")
@@ -299,11 +307,11 @@ for name in selected:
     a7 = section(text, "a7", '<a id="a8"></a>')
     assert len(re.findall(r"^- \*\*", a7, re.M)) == 2, (name, "A7 highlights and use cases")
     a7_videos = ["assets/readme/style-7-rubber-hose.mp4", "assets/readme/style-7-rubber-hose-2.mp4"]
-    assert re.findall(r'<a href="([^"]+\.mp4)">', a7) == a7_videos, (name, "A7 approved showcase pair")
+    assert mp4s(a7) == a7_videos, (name, "A7 approved showcase pair")
     assert all((root / video).is_file() for video in a7_videos), (name, "A7 videos exist")
     a6 = section(text, "a6", '<a id="a7"></a>')
     assert len(re.findall(r"^- \*\*", a6, re.M)) == 2, (name, "A6 advantages and use cases")
-    assert re.findall(r'<a href="([^"]+\.mp4)">', a6) == list(a6_videos), name
+    assert mp4s(a6) == list(a6_videos), name
     assert all(provider in a6 for provider in ("Renoise MCP", "Google Flow", "Tim", "@IfverseTales")), name
     assert "Tested Flow workflow:" not in text and "Click either GIF" not in text, name
     assert "Veo 3.1 Fast" not in a6, (name, "operational model guidance stays in Skill")
@@ -312,7 +320,7 @@ for name in selected:
     a8 = section(text, "a8", '<a id="a9"></a>')
     assert len(re.findall(r"^- \*\*", a8, re.M)) == 2, (name, "A8 highlights and use cases")
     a8_videos = ["assets/readme/style-8-graphic-novel-2.mp4", "assets/readme/style-8-graphic-novel.mp4"]
-    assert re.findall(r'<a href="([^"]+\.mp4)">', a8) == a8_videos, (name, "A8 approved showcase pair")
+    assert mp4s(a8) == a8_videos, (name, "A8 approved showcase pair")
     assert all((root / video).is_file() for video in a8_videos), (name, "A8 videos exist")
     a8_previews = images(a8)
     a8_preview_pattern = re.escape(pinned) + r"([a-f0-9]{40})/assets/readme/previews/"
@@ -377,26 +385,26 @@ for name in selected:
     ], (name, "B8 approved video links")
     b2 = section(text, "b2", '<!-- b3:section:start -->')
     assert len(re.findall(r"^- \*\*", b2, re.M)) == 2, (name, "B2 advantages and use cases")
-    assert re.findall(r'<a href="([^"]+\.mp4)">', b2) == ["assets/readme/b2-colorful-sleep.mp4", "assets/readme/b2-colorful-phone-weather.mp4"], (name, "approved B2 pair in requested order")
+    assert mp4s(b2) == ["assets/readme/b2-colorful-sleep.mp4", "assets/readme/b2-colorful-phone-weather.mp4"], (name, "approved B2 pair in requested order")
     assert b2.count('<th width="50%"') == 2 and b2.count('width="360"') == 2, (name, "paired B2 gallery")
     assert "Fola" in b2, (name, "B2 narrator credit")
     assert "Renoise" not in b2 and not re.search(r"^Click a GIF", text, re.M), (name, "no unnecessary helper copy")
-    for video in re.findall(r'<a href="([^"]+\.mp4)">', b2):
+    for video in mp4s(b2):
         assert (root / video).is_file(), (name, video)
     b3 = section(text, "b3", '<!-- b3:section:end -->')
     assert len(re.findall(r"^- \*\*", b3, re.M)) == 2, (name, "B3 advantages and use cases")
-    assert re.findall(r'<a href="([^"]+\.mp4)">', b3) == ["assets/readme/b3-tv-night-signal.mp4", "assets/readme/b3-tv-dog.mp4"], (name, "user-selected Desktop B3.1 then B33.2")
+    assert mp4s(b3) == ["assets/readme/b3-tv-night-signal.mp4", "assets/readme/b3-tv-dog.mp4"], (name, "user-selected Desktop B3.1 then B33.2")
     assert b3.count('<th width="50%"') == 2 and b3.count('width="360"') == 2, (name, "paired B3 gallery")
     assert "Bodi" in b3, (name, "B3 narrator credit")
     assert all(token not in b3 for token in ("Renoise", "Fola", "Click a GIF", "@CrazyKaomei")), (name, "no unrelated dependencies, voice, helper copy or watermark")
-    for video in re.findall(r'<a href="([^"]+\.mp4)">', b3):
+    for video in mp4s(b3):
         assert (root / video).is_file(), (name, video)
     b4 = section(text, "b4", '<!-- b4:section:end -->')
-    assert re.findall(r'<a href="([^"]+\.mp4)">', b4) == ["assets/readme/b4-dispatch.mp4", "assets/readme/b4-death-clock.mp4"], name
+    assert mp4s(b4) == ["assets/readme/b4-dispatch.mp4", "assets/readme/b4-death-clock.mp4"], name
     assert all(token in b4 for token in ("Brian", "@BeanieSurvives")), (name, "B4 identity, voice and reference")
     assert len(re.findall(r"^- \*\*", b4, re.M)) == 3, (name, "B4 visuals, sound and use cases")
     b5 = section(text, "b5", '<!-- b5:section:end -->')
-    assert re.findall(r'<a href="([^"]+\.mp4)">', b5) == ["assets/readme/b5-character-explainer.mp4", "assets/readme/b5-character-explainer-crazymei.mp4"], name
+    assert mp4s(b5) == ["assets/readme/b5-character-explainer.mp4", "assets/readme/b5-character-explainer-crazymei.mp4"], name
     assert len(re.findall(r"^- \*\*", b5, re.M)) == 3, name
     assert all(token in b5 for token in ("The Pharaoh 3", "Claire", "Crazy Mei")), name
     assert b5.count('<th width="50%"') == 2 and b5.count('width="360"') == 2, name
@@ -407,12 +415,12 @@ for name in selected:
     assert rights_terms[active] in introduction, (name, "inline localized rights reminder")
     assert '<a href=' not in introduction and '](' not in introduction, (name, "rights reminder is plain text")
     assert not any(old in b5 for old in ("Turn your favorite avatar into a stickman star.", "CREDITS.md", "22.8", "49.2", "Character-led")), name
-    for video in re.findall(r'<a href="([^"]+\.mp4)">', b5):
+    for video in mp4s(b5):
         assert (root / video).is_file(), (name, video)
     assert "Character Explainer Style" not in text, name
     b6 = section(text, "b6", '<!-- b6:section:end -->')
     b6_videos = ["assets/readme/b6-dynamic-meme-eiffel-16x9.mp4", "assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"]
-    assert re.findall(r'<a href="([^"]+\.mp4)">', b6) == b6_videos, (name, "approved B6 landscape pair")
+    assert mp4s(b6) == b6_videos, (name, "approved B6 landscape pair")
     assert b6.count('<th width="50%"') == 2 and b6.count('width="360"') == 2, (name, "paired B6 gallery")
     assert len(re.findall(r"^- \*\*", b6, re.M)) == 3, (name, "B6 visuals, motion and use cases")
     # The approved gallery uses story titles instead of duration/ratio labels.
@@ -444,7 +452,7 @@ for name in selected:
     assert portrait_terms[active] in b6, (name, "localized portrait preference")
     assert images(hero)[gallery_styles.index("b6")] == b6_previews[0], (name, "B6 homepage preview uses immutable CDN")
     assert images(b6) == b6_previews, (name, "B6 sample previews use immutable CDN")
-    for video in b6_videos:
+    for video in mp4s(b6):
         assert (root / video).is_file(), (name, video)
     if is_english:
         assert [int(number) for number in re.findall(r"^### A(\d+): ", text, re.M)] == list(range(1, 11)), name
@@ -625,7 +633,7 @@ for name in selected:
     assert all(token in b_intro for token in ("Codex", "<strong><code>gpt-image-2</code></strong>")), (name, "B showcase production source and configured image model")
     b1 = section(text, "b1", '<a id="b2"></a>')
     assert "Bodi" in b1
-    assert re.findall(r'<a href="([^"]+\.mp4)">', b1) == list(expected_videos), name
+    assert mp4s(b1) == list(expected_videos), name
     assert "3min" not in b1, "Keep the long promotional video out of the short-case gallery"
     # Resolve both Markdown and HTML links; language labels need not match.
     links = re.findall(r"\]\(([^)]+)\)", text) + re.findall(r'href="([^"]+)"', text)
@@ -635,9 +643,10 @@ for name in selected:
             assert link[1:] in known_ids, (name, "missing anchor", link)
         elif "://" not in link:
             target, _, fragment = link.partition("#")
-            assert (root / target).is_file(), (name, "missing file", link)
+            resolved = (path.parent / target).resolve()
+            assert resolved.is_file(), (name, "missing file", link)
             if fragment and target.endswith(".md"):
-                assert fragment in anchors((root / target).read_text()), (name, link)
+                assert fragment in anchors(resolved.read_text()), (name, link)
     alts = re.findall(r'<img\b[^>]*\balt="([^"]*)"', text)
     assert len(alts) == len(expected_images) and all(alt.strip() for alt in alts), name
     assert "api.star-history.com/svg" in text
