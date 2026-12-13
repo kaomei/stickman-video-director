@@ -126,6 +126,9 @@ test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and 
   assert.match(rec, /sd-2\.0-mini/);
   assert.match(rec, /kimi-k3\.1-pro/);
   assert.match(rec, /stream: true/);
+  assert.match(rec, /Do NOT mention DeepTime at all/);
+  const gettingStarted = fs.readFileSync(path.join(ROOT, 'references/getting-started.md'), 'utf8');
+  assert.match(gettingStarted, /omit `DeepTime` unless the user explicitly asks/);
   for (const doc of [rec, play]) {
     assert.doesNotMatch(doc, /\/Users\/|\/Volumes\/|sk-[A-Za-z0-9_-]{12,}/);
   }
