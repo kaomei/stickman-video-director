@@ -115,8 +115,11 @@ test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and 
   assert.match(rec, /https:\/\/deeptimetoken\.com\/\?r=qXc3&utm_source=github&utm_medium=referral&utm_campaign=stickman_video_director_202612/);
   assert.doesNotMatch(rec, /sjolt\.ai/i);
   assert.match(rec, /gemini-omni-1\.2-flash/);
-  assert.match(rec, /Seedance/);
-  assert.match(rec, /MiniMax H3/);
+  assert.match(rec, /Seedance 2\.0 Mini/);
+  assert.match(rec, /~\$0\.029\/s/);
+  assert.match(rec, /~\$0\.06\/s/);
+  assert.match(rec, /720p/);
+  assert.doesNotMatch(rec, /MiniMax H3|480p|\b15s\b/);
   assert.match(rec, /B3 · Retro TV.*0` API calls/);
   assert.match(rec, /B7 · Pixel Theater.*0` API calls/);
   assert.match(rec, /B9 · Whiteboard Sketch.*0` API calls/);
