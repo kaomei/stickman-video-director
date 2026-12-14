@@ -28,4 +28,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://kaomei.github.io/stickman-video-director/sitemap.xml
+Sitemap: https://doorlessai.github.io/stickman-video-director/sitemap.xml
