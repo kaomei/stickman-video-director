@@ -1,6 +1,6 @@
 # CrazyMei — primary B5 quality standard
 
-This is the user-produced, user-approved **Autopilot-Mode-16x9-A** finished composite, approved on 2026-11-02 with “这个版本可以”. Its SHA256 matches the installed CrazyMei skill's `references/baseline.md` and the existing B5 gallery copy. The existing B5.2 gallery publication was authorized separately on 2026-11-09 and delivered through [PR #89](https://github.com/kaomei/stickman-video-director/pull/89). It is not an outside creator's private source footage.
+This is the user-produced, user-approved **Autopilot-Mode-16x9-A** finished composite, approved on 2026-11-02 with “这个版本可以”. Its SHA256 matches the installed CrazyMei skill's `references/baseline.md` and the existing B5 gallery copy. The existing B5.2 gallery publication was authorized separately on 2026-11-09 and delivered through [PR #89](https://github.com/doorlessai/stickman-video-director/pull/89). It is not an outside creator's private source footage.
 
 - [Complete film](approved-sample.mp4): 1920×1080, 30 fps, 49.2 seconds. [Immutable media lock](baseline-lock.json).
 - [Study navigation](study-map.md) and [read-only choreography source for both native layouts](choreography-source/README.md) make the mechanisms inspectable without a separate CrazyMei installation.

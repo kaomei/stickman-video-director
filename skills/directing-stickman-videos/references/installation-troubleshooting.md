@@ -7,7 +7,7 @@ Requires Node.js/npm and Git. The installer asks which agent and installation sc
 需要 Node.js/npm 和 Git。安装器会询问要安装到哪个 Agent，以及安装范围。
 
 ```sh
-npx skills add kaomei/stickman-video-director --skill directing-stickman-videos
+npx skills add doorlessai/stickman-video-director --skill directing-stickman-videos
 ```
 
 ## Skip the README showcase videos / 跳过 README 展示视频
@@ -17,7 +17,7 @@ Use a sparse checkout to skip the README showcase videos and retrieve the Skill 
 通过稀疏检出跳过 README 展示视频，只检出 Skill 文件夹和仓库顶层文件。请使用 Git 2.25 或更新版本，在同一父目录执行以下命令。PowerShell 也适用。
 
 ```sh
-git clone --depth 1 --filter=blob:none --sparse https://github.com/kaomei/stickman-video-director.git stickman-video-director
+git clone --depth 1 --filter=blob:none --sparse https://github.com/doorlessai/stickman-video-director.git stickman-video-director
 git -C stickman-video-director sparse-checkout set skills/directing-stickman-videos
 npx skills add ./stickman-video-director --skill directing-stickman-videos
 ```
@@ -35,14 +35,14 @@ If installation reports a repository clone timeout, retry with a 20-minute clone
 ### macOS / Linux
 
 ```sh
-SKILLS_CLONE_TIMEOUT_MS=1200000 npx skills add kaomei/stickman-video-director --skill directing-stickman-videos
+SKILLS_CLONE_TIMEOUT_MS=1200000 npx skills add doorlessai/stickman-video-director --skill directing-stickman-videos
 ```
 
 ### Windows PowerShell
 
 ```powershell
 $env:SKILLS_CLONE_TIMEOUT_MS = "1200000"
-npx skills add kaomei/stickman-video-director --skill directing-stickman-videos
+npx skills add doorlessai/stickman-video-director --skill directing-stickman-videos
 ```
 
 ## Local clone fallback / 本地克隆备用方式
@@ -52,7 +52,7 @@ If the installer still times out, clone to a new local directory first, then ins
 如果安装器仍超时，可先克隆到一个新的本地目录，再从该路径安装。以下两条命令在同一父目录执行，PowerShell 也适用。
 
 ```sh
-git clone --depth 1 https://github.com/kaomei/stickman-video-director.git stickman-video-director
+git clone --depth 1 https://github.com/doorlessai/stickman-video-director.git stickman-video-director
 npx skills add ./stickman-video-director --skill directing-stickman-videos
 ```
 

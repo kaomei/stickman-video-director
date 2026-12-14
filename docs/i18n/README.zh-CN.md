@@ -6,7 +6,7 @@
 
 **用全自动火柴人动画，规模化量产你的无人出镜频道。**
 
-[![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/doorlessai/stickman-video-director?style=flat-square)](https://github.com/doorlessai/stickman-video-director/stargazers)
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **发一句话给 AI Agent，拿回一条完整的火柴人视频。**<br>
@@ -26,66 +26,66 @@
 <tr>
 <td width="50%" align="center">
 <b>A1-</b><strong>经典黑白风</strong><br>
-<a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="经典黑白风火柴人动画：黑底白线、动态科普" width="90%"></a>
+<a href="#a1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="经典黑白风火柴人动画：黑底白线、动态科普" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B1-</b><strong>极简线稿风</strong><br>
-<a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="极简线稿风火柴人视频：生动角色、重点文字与微动画" width="90%"></a>
+<a href="#b1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="极简线稿风火柴人视频：生动角色、重点文字与微动画" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A2-</b><strong>现代潮酷风</strong><br>
-<a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="现代潮酷风火柴人动画：红帽角色、科技光效" width="90%"></a>
+<a href="#a2"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="现代潮酷风火柴人动画：红帽角色、科技光效" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B2-</b><strong>彩色手绘风</strong><br>
-<a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="彩色手绘风：安静的卧室与沿河漂走的念头" width="90%"></a>
+<a href="#b2"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="彩色手绘风：安静的卧室与沿河漂走的念头" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A3-</b><strong>史前洞穴风</strong><br>
-<a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="史前洞穴风火柴人动画：洞穴故事、反转短片" width="90%"></a>
+<a href="#a3"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="史前洞穴风火柴人动画：洞穴故事、反转短片" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
 <b>B3-</b><strong>复古电视风</strong><br>
-<a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="复古电视风凌晨三点电视悬疑短片，圆润白色角色" width="90%"></a>
+<a href="#b3"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="复古电视风凌晨三点电视悬疑短片，圆润白色角色" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A4-</b><strong>治愈故事风</strong><br>
-<a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="治愈故事风火柴人动画：彩色场景、生活共鸣" width="90%"></a>
+<a href="#a4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="治愈故事风火柴人动画：彩色场景、生活共鸣" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B4-</b><strong>求生短剧风</strong><br>
-<a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · 求生短剧风" width="90%"></a>
+<a href="#b4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · 求生短剧风" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A5-</b><strong>历史卡通风</strong><br>
-<a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="历史卡通风火柴人动画：江户日本的武士故事" width="90%"></a>
+<a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="历史卡通风火柴人动画：江户日本的武士故事" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
 <b>B5-</b><strong>角色解说风</strong><br>
-<a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 角色解说：为什么不愿开口求助，个性主讲人与火柴人小剧场" width="90%"></a>
+<a href="#b5"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 角色解说：为什么不愿开口求助，个性主讲人与火柴人小剧场" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A6-</b><strong>暖金暗影风</strong><br>
-<a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="暖金暗影风火柴人动画：暖光与深邃暗影中的城市，主角身穿橙色连帽衫" width="90%"></a>
+<a href="#a6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="暖金暗影风火柴人动画：暖光与深邃暗影中的城市，主角身穿橙色连帽衫" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>动感 Meme 风</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · 动感 Meme 风" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · 动感 Meme 风" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -93,13 +93,13 @@
 <!-- a7:hero:start -->
 <td width="50%" align="center">
 <b>A7-</b><strong>橡皮管动画风</strong><br>
-<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 橡皮管动画风" width="90%"></a>
+<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 橡皮管动画风" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
 <b>B7-</b><strong>像素剧场风</strong><br>
-<a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · 像素剧场风" width="90%"></a>
+<a href="#b7"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · 像素剧场风" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
 </tr>
@@ -107,13 +107,13 @@
 <!-- a8:hero:start -->
 <td width="50%" align="center">
 <b>A8-</b><strong>吉卜力画风</strong><br>
-<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 吉卜力画风" width="90%"></a>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 吉卜力画风" width="90%"></a>
 </td>
 <!-- a8:hero:end -->
 <!-- b8:hero:start -->
 <td width="50%" align="center">
 <b>B8-</b><strong>希腊神话风</strong><br>
-<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · 希腊神话风" width="90%"></a>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · 希腊神话风" width="90%"></a>
 </td>
 <!-- b8:hero:end -->
 </tr>
@@ -121,13 +121,13 @@
 <!-- a9:hero:start -->
 <td width="50%" align="center">
 <b>A9-</b><strong>方块沙盒风</strong><br>
-<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风" width="90%"></a>
+<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
 <!-- b9:hero:start -->
 <td width="50%" align="center">
 <b>B9-</b><strong>白板图解风</strong><br>
-<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · 白板图解风" width="90%"></a>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · 白板图解风" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
 </tr>
@@ -135,13 +135,13 @@
 <!-- a10:hero:start -->
 <td width="50%" align="center">
 <b>A10-</b><strong>纸艺定格风</strong><br>
-<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 纸艺定格风" width="90%"></a>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 纸艺定格风" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
 <!-- b10:hero:start -->
 <td width="50%" align="center">
 <b>B10-</b><strong>生活哲思风</strong><br>
-<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 生活哲思风" width="90%"></a>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 生活哲思风" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
 </tr>
@@ -206,15 +206,15 @@
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime Logo" width="64"><br><strong>DeepTime</strong></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime Logo" width="64"><br><strong>DeepTime</strong></a></td>
 <td><p>DeepTime 提供国产主流 AI 模型按量计费 API，支持 Seedance（480p 低至约 $0.028/秒）、MiniMax H3 生成动画与火柴人片段，以及 DeepSeek、GLM、Kimi、Qwen 等模型。</p><p>限时福利：符合条件的充值享 1:1 赠金，<a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">领取最高 $15 API 额度</a>。</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart 项目赞助" width="110"></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart 项目赞助" width="110"></a></td>
 <td><p>感谢 APIMart 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.0085/张，1 美元可出图 115+ 张。Nano Banana 2 低至 $0.012/张，1 美元可出图 80+ 张，出图快且长期稳定。</p><p>图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过此<a href="https://go.apimart.ai/tw-stickman-video-director">注册链接</a>注册即可开用。</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
 <td><p>Renoise AI 是面向营销广告和自媒体创作者的一站式 AI 视频与图片创作平台。用大白话跟 Agent 说需求，它替你写提示词、拆分镜、批量出片，同一个角色或产品换了镜头也不走样。</p><p>网页和 iOS、安卓 App 都能直接创作，也能通过 MCP 接进 Claude、ChatGPT（Codex），在对话里生成素材和剪辑包装，无需剪辑软件，获得可发布的成片。<a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom">前往 Renoise 官网</a>探索模型与创作工具。</p></td>
 </tr>
 </table>
@@ -235,7 +235,7 @@
 
 ```text
 帮我安装这个 Skill:
-https://github.com/kaomei/stickman-video-director
+https://github.com/doorlessai/stickman-video-director
 
 安装成功后读取 SKILL.md，并告诉我你已就绪。
 ```
@@ -311,7 +311,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | A1.1 · 白底黑火柴人 | A1.2 · 黑底白火柴人 |
 |:---:|:---:|
-| <!-- demo:light:start --><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/light-theme-demo.gif" alt="A1.1 · 白底黑火柴人动态演示" width="360"><!-- demo:light:end --> | <!-- demo:dark:start --><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="A1.2 · 黑底白火柴人动态演示" width="360"><!-- demo:dark:end --> |
+| <!-- demo:light:start --><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/light-theme-demo.gif" alt="A1.1 · 白底黑火柴人动态演示" width="360"><!-- demo:light:end --> | <!-- demo:dark:start --><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="A1.2 · 黑底白火柴人动态演示" width="360"><!-- demo:dark:end --> |
 | 纯白画布 · 黑色人物 | 纯黑画布 · 白色人物 |
 
 ---
@@ -327,7 +327,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | A2.1 · 极简科技 | A2.2 · 彩色故事 |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="A2.1 · 极简科技风动态演示" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2b-demo.gif" alt="A2.2 · 彩色故事风动态演示" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="A2.1 · 极简科技风动态演示" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2b-demo.gif" alt="A2.2 · 彩色故事风动态演示" width="360"> |
 | 纯白空间 · 极淡网格 · 青蓝微光 | 彩色场景 · 电影光影 · 叙事氛围 |
 
 ---
@@ -343,7 +343,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 样片 1：人类的第一份工作是怎么来的？ | 样片 2：人类第一次发现火源 |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="人类的第一份工作是怎么来的？动态预览" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-community-fire.gif" alt="人类第一次发现火源——粉丝作品" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="人类的第一份工作是怎么来的？动态预览" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-community-fire.gif" alt="人类第一次发现火源——粉丝作品" width="360"> |
 | 史前故事 · 职场反转 | 火源主题 · 粉丝作品 |
 
 ---
@@ -359,7 +359,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 样片 1：通勤路上的消息焦虑 | 样片 2：把时间留给自己 |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-station.gif" alt="治愈故事风：地铁站里的消息焦虑" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="治愈故事风：露天咖啡座的休息时刻" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-station.gif" alt="治愈故事风：地铁站里的消息焦虑" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="治愈故事风：露天咖啡座的休息时刻" width="360"> |
 | 地铁站 · 行走跟拍 · 情绪近景 | 露天咖啡座 · 暖光树影 · 日常动作 |
 
 ---
@@ -376,7 +376,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 样片 1：江户日本 · 武士的日常 | 样片 2：古埃及 · 猫与木乃伊 |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan.gif" alt="历史卡通风：江户武士与街巷日常" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-egypt.gif" alt="历史卡通风：古埃及神庙、黑猫与木乃伊" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan.gif" alt="历史卡通风：江户武士与街巷日常" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-egypt.gif" alt="历史卡通风：古埃及神庙、黑猫与木乃伊" width="360"> |
 | 江户街巷 · 武士服饰 · 日常反差 | 彩色神庙 · 黑猫角色 · 历史趣事 |
 
 画风与提示词贡献：[Lawal Ridwan / @leksautomate](https://github.com/leksautomate)。
@@ -394,7 +394,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 样片 1：如果所有东西都便宜一万倍？ | 样片 2：物价大崩溃时代 |
 |:---:|:---:|
-| <a href="../../assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="暖金暗影风：物价一夜骤降的 20 秒故事" width="360"></a> | <a href="../../assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="暖金暗影风：橙色连帽衫角色在商店外的 8 秒动画" width="360"></a> |
+| <a href="../../assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="暖金暗影风：物价一夜骤降的 20 秒故事" width="360"></a> | <a href="../../assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="暖金暗影风：橙色连帽衫角色在商店外的 8 秒动画" width="360"></a> |
 | Renoise MCP 示例 · 20 秒 · Tim 旁白 | Google Flow 示例 · 8 秒 · 模型原生音频 |
 
 ---
@@ -410,7 +410,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 样片 1：乌云追逐 | 样片 2：雨中街头 |
 |:---:|:---:|
-| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 橡皮管动画风 · 样片 1：乌云追逐" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · 橡皮管动画风 · 样片 2：雨中街头" width="360"></a> |
+| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 橡皮管动画风 · 样片 1：乌云追逐" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · 橡皮管动画风 · 样片 2：雨中街头" width="360"></a> |
 | 复古手绘街景 · 弹性肢体表演 | 雨景氛围 · 道具互动与表情切镜 |
 
 ---
@@ -426,7 +426,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 样片 1：山地工坊 | 样片 2：海边信使 |
 |:---:|:---:|
-| <a href="../../assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · 吉卜力画风 · 样片 1：山地工坊" width="360"></a> | <a href="../../assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 吉卜力画风 · 样片 2：海边信使" width="360"></a> |
+| <a href="../../assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · 吉卜力画风 · 样片 1：山地工坊" width="360"></a> | <a href="../../assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 吉卜力画风 · 样片 2：海边信使" width="360"></a> |
 | 山地工坊远景 · 风势与拉绳动作 | 彩绘海岸街景 · 骑行与接信 |
 
 ---
@@ -442,7 +442,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 样片 1：屋顶风车 | 样片 2：蘑菇林点灯 |
 |:---:|:---:|
-| <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 方块沙盒风 · 样片 1：屋顶风车" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风 · 样片 2：蘑菇林点灯" width="360"></a> |
+| <a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 方块沙盒风 · 样片 1：屋顶风车" width="360"></a> | <a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 方块沙盒风 · 样片 2：蘑菇林点灯" width="360"></a> |
 | 暖色屋顶 · 手摇风车引水浇花 | 发光蘑菇林 · 能量方块点亮小路 |
 
 ---
@@ -458,7 +458,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 | 样片 1：他把乌云晾了起来 | 样片 2：雪夜里的飞信 |
 | :---: | :---: |
-| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 纸艺定格风 · 样片 1：他把乌云晾了起来"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 纸艺定格风 · 样片 2：雪夜里的飞信"></a> |
+| <a href="https://doorlessai.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 纸艺定格风 · 样片 1：他把乌云晾了起来"></a> | <a href="https://doorlessai.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 纸艺定格风 · 样片 2：雪夜里的飞信"></a> |
 | 暖色室内 · 夹云落雨，枯花展开 | 雪夜纸景 · 信封折成飞鸟 |
 
 <a id="b-styles"></a>
@@ -484,8 +484,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：每天发内容，为什么依旧没人看？</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 极简线稿风样片 1：点击查看或下载不露脸的 YouTube 视频创作有声样片" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 极简线稿风样片 2：点击查看或下载 Bodi 有声样片，含字幕、手绘角色与微动画" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 极简线稿风样片 1：点击查看或下载不露脸的 YouTube 视频创作有声样片" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 极简线稿风样片 2：点击查看或下载 Bodi 有声样片，含字幕、手绘角色与微动画" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">手绘角色 · 重点文字 · 微动画</td>
@@ -510,8 +510,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：手机解锁了，你却忘了要干什么</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 彩色手绘风：安静的卧室、河上的纸船与放松的睡前时刻" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 彩色手绘风：查看手机时的走神，配有旁白、米白字幕与插画场景" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 彩色手绘风：安静的卧室、河上的纸船与放松的睡前时刻" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 彩色手绘风：查看手机时的走神，配有旁白、米白字幕与插画场景" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">睡前思绪 · 场景切换 · 轻柔动效</td>
@@ -537,8 +537,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：你的狗是在认错，还是在害怕？</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="复古电视风凌晨三点电视悬疑短片，圆润白色角色" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="复古电视风狗狗行为科普，白灰角色与局部动画" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="复古电视风凌晨三点电视悬疑短片，圆润白色角色" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="复古电视风狗狗行为科普，白灰角色与局部动画" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">虚构悬疑 · 场景切换 · 电视质感</td>
@@ -566,8 +566,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：如果你能看见死亡倒计时？</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 凌晨接警悬疑：恐怖开场、白手套接线员与窗外异象" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="B4 死亡倒计时：分组问句、惊恐表情与逐渐浮现的威胁" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 凌晨接警悬疑：恐怖开场、白手套接线员与窗外异象" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="B4 死亡倒计时：分组问句、惊恐表情与逐渐浮现的威胁" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Brian 旁白 · 剧情同步音效 · 悬念互动结尾</td>
@@ -596,8 +596,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：做视频，别再踩这三个坑</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 角色解说：为什么不愿开口求助，个性主讲人与火柴人小剧场" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="B5 Crazy Mei 解说：三个视频创作误区，视觉比喻与物理喜剧" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="B5 角色解说：为什么不愿开口求助，个性主讲人与火柴人小剧场" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="B5 Crazy Mei 解说：三个视频创作误区，视觉比喻与物理喜剧" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">The Pharaoh 3 旁白 · 动画主讲 · 夸张动作</td>
@@ -626,8 +626,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：90 年代香港 · 菠萝包与街机</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="样片 1：卖掉埃菲尔铁塔的人" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="样片 2：90 年代香港 · 菠萝包与街机" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="样片 1：卖掉埃菲尔铁塔的人" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="样片 2：90 年代香港 · 菠萝包与街机" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">夸张表情 · 手绘角色动画 · 剧情反转</td>
@@ -656,8 +656,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：别快进你的人生</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="样片 1：总说“无所谓”，世界会变成什么样？" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="样片 2：别快进你的人生" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="样片 1：总说“无所谓”，世界会变成什么样？" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="样片 2：别快进你的人生" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">像素角色动画 · 游戏感配乐与音效</td>
@@ -684,8 +684,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：无昼之国</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="样片 1：迈达斯点金术" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="样片 2：无昼之国" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="样片 1：迈达斯点金术" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="样片 2：无昼之国" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Myrrdin 旁白 · 卡通人物动画 · 剧情音效</td>
@@ -714,8 +714,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
     <th width="50%" align="center">样片 2：一把伞，两个人</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="样片 1：补上半座桥" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="样片 2：一把伞，两个人" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="样片 1：补上半座桥" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="样片 2：一把伞，两个人" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">复制木板，拖过缺口，把接缝对齐桥墩。</td>
@@ -743,8 +743,8 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 <table width="100%">
   <tr><th width="50%">样片 1：深色夜景</th><th width="50%">样片 2：暖色生活</th></tr>
   <tr>
-    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="样片 1：深色夜景"></a></td>
-    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="样片 2：暖色生活"></a></td>
+    <td align="center"><a href="https://doorlessai.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="样片 1：深色夜景"></a></td>
+    <td align="center"><a href="https://doorlessai.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="样片 2：暖色生活"></a></td>
   </tr>
   <tr><td align="center">冷色光影 · 人物动作叙事 · 氛围配乐</td><td align="center">暖色生活场景 · 字幕微动画 · 同步音效</td></tr>
 </table>
@@ -770,9 +770,9 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 表情生动的手绘火柴人与打叉的相机" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 史前角色面对巨大的石块障碍" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — 赛璐璐风武士、江户街景与木版画风衬线字" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 表情生动的手绘火柴人与打叉的相机" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 史前角色面对巨大的石块障碍" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — 赛璐璐风武士、江户街景与木版画风衬线字" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">一个简单问题，一个清晰符号。</td>
@@ -783,9 +783,9 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 小小的黑色火柴人面对巨大的自己，辅以克制的红色点缀" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 红帽角色被工作流卡片淹没，与只专注一件事形成对照" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 深夜刷手机、蓝色屏幕光与柔和手写字" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 小小的黑色火柴人面对巨大的自己，辅以克制的红色点缀" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 红帽角色被工作流卡片淹没，与只专注一件事形成对照" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 深夜刷手机、蓝色屏幕光与柔和手写字" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">用悬殊的体型讲清一个冲突。</td>
@@ -871,7 +871,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ## ⭐ 迈向 20,000 Stars
 
-**每一颗 Star，都为下一次更新添一把火！** 我们正在一起打造一个免费、开源的工作室，帮助独立创作者运营不露脸频道，无需每月支付 50 美元的 SaaS 订阅费。[为项目点个 Star](https://github.com/kaomei/stickman-video-director)，一起解锁下一个里程碑。
+**每一颗 Star，都为下一次更新添一把火！** 我们正在一起打造一个免费、开源的工作室，帮助独立创作者运营不露脸频道，无需每月支付 50 美元的 SaaS 订阅费。[为项目点个 Star](https://github.com/doorlessai/stickman-video-director)，一起解锁下一个里程碑。
 
 - [x] **1,000 Stars**：已推出模型引擎 + 5 种核心画风
 - [x] **3,000 Stars**：已推出代码引擎，从脚本到成片自动完成
@@ -887,9 +887,9 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 <div align="center">
 <a href="https://www.star-history.com/?repos=kaomei%2Fstickman-video-director&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date">
-    <img src="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date" alt="kaomei/stickman-video-director 的 GitHub Star 增长曲线" width="800">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date">
+    <img src="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date" alt="doorlessai/stickman-video-director 的 GitHub Star 增长曲线" width="800">
   </picture>
 </a>
 </div>
@@ -918,21 +918,21 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 🔔 **在 X 上关注 [@AveryRunsAI](https://x.com/AveryRunsAI)，获取最新教程、视频制作流程、自动化工具与频道增长技巧。**
 
-🧊 **需要三维空间、数据可视化或产品发布短片？** 欢迎体验姊妹开源项目 **[Explainer Video](https://github.com/kaomei/explainer-video)** —— 100 套纯代码 `Three.js` / `WebGL` 动态模板，`$0` API 成本本地渲染（**[60fps 在线画廊 ↗](https://kaomei.github.io/explainer-video/)**）。
+🧊 **需要三维空间、数据可视化或产品发布短片？** 欢迎体验姊妹开源项目 **[Explainer Video](https://github.com/doorlessai/explainer-video)** —— 100 套纯代码 `Three.js` / `WebGL` 动态模板，`$0` API 成本本地渲染（**[60fps 在线画廊 ↗](https://doorlessai.github.io/explainer-video/)**）。
 
 | 创作场景 / 付费软件开源平替 | 推荐选择 | 核心原因 |
 | :--- | :--- | :--- |
 | 每月 `$50` 不露脸短视频 SaaS（`Autoshorts`、`InVideo AI`）的免费开源平替 | **本火柴人视频 Skill（`A` + `B`）** | MIT 免费开源，20 款稳定 2D 角色画风、20 秒有声样片确认门禁、内置 890+ 音效与配乐 |
 | 手绘白板动画软件（`VideoScribe`、`Doodly`）的免费开源平替 | **本火柴人视频 Skill（`B9` 白板）** | 纯代码逐笔手绘白板动画，本地 `ffmpeg` 直出高清 MP4（`0` 生图 API 调用） |
-| 3D `Three.js` / `WebGL` 数据视效与一行命令生成仓库发布大片 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | 姊妹 MIT 开源引擎，100 款纯代码 3D 模板、`$0` API 账单（[60fps 在线体验 ↗](https://kaomei.github.io/explainer-video/)） |
+| 3D `Three.js` / `WebGL` 数据视效与一行命令生成仓库发布大片 | **[Explainer Video](https://github.com/doorlessai/explainer-video)** | 姊妹 MIT 开源引擎，100 款纯代码 3D 模板、`$0` API 账单（[60fps 在线体验 ↗](https://doorlessai.github.io/explainer-video/)） |
 | 程序员从零手写定制 React / 数学几何动画代码 | **Remotion / Manim** | 适合希望全程自行编写组件代码、而非用一句话驱动 Agent 出片的开发场景 |
 
-🔒 **安全边界与 AI 索引**：本地调用 Python、Node.js 与 `ffmpeg` 渲染（零遥测上报）；可选第三方密钥仅从本地环境变量读取（仅在配置后按需访问 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com`）。AI 检索摘要：**[官方静态概览页 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](../../llms.txt)**。
+🔒 **安全边界与 AI 索引**：本地调用 Python、Node.js 与 `ffmpeg` 渲染（零遥测上报）；可选第三方密钥仅从本地环境变量读取（仅在配置后按需访问 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com`）。AI 检索摘要：**[官方静态概览页 ↗](https://doorlessai.github.io/stickman-video-director/)** · **[llms.txt](../../llms.txt)**。
 
 ## 📄 许可证
 
-本项目采用 [MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE) 开源，允许免费使用、修改、商用和分发。分发本项目或其重要部分时，请保留原有版权和许可声明。
+本项目采用 [MIT License](https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE) 开源，允许免费使用、修改、商用和分发。分发本项目或其重要部分时，请保留原有版权和许可声明。
 
 第三方音乐、音效等素材仍适用各自的许可证及署名要求，详见对应素材说明。
 
-项目按“现状”提供，不作任何担保；完整条款见 [LICENSE](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE)。
+项目按“现状”提供，不作任何担保；完整条款见 [LICENSE](https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE)。

@@ -30,19 +30,19 @@ Resolve the guidance language using the priority above, then select its README f
 
 | Guidance language code | Language | Public README |
 |---|---|---|
-| en | English | [README.md](https://github.com/kaomei/stickman-video-director/blob/main/README.md) |
-| zh | Chinese | [docs/i18n/README.zh-CN.md](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md) |
-| ja | Japanese | [docs/i18n/README.ja.md](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.ja.md) |
-| ko | Korean | [docs/i18n/README.ko.md](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.ko.md) |
-| fr | French | [docs/i18n/README.fr.md](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.fr.md) |
-| pt | Portuguese | [docs/i18n/README.pt-BR.md](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.pt-BR.md) |
-| tr | Turkish | [docs/i18n/README.tr.md](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.tr.md) |
-| id | Indonesian | [docs/i18n/README.id.md](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.id.md) |
-| es | Spanish | [docs/i18n/README.es.md](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.es.md) |
+| en | English | [README.md](https://github.com/doorlessai/stickman-video-director/blob/main/README.md) |
+| zh | Chinese | [docs/i18n/README.zh-CN.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md) |
+| ja | Japanese | [docs/i18n/README.ja.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ja.md) |
+| ko | Korean | [docs/i18n/README.ko.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ko.md) |
+| fr | French | [docs/i18n/README.fr.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.fr.md) |
+| pt | Portuguese | [docs/i18n/README.pt-BR.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.pt-BR.md) |
+| tr | Turkish | [docs/i18n/README.tr.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md) |
+| id | Indonesian | [docs/i18n/README.id.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md) |
+| es | Spanish | [docs/i18n/README.es.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.es.md) |
 
 Append `#a-styles` for the Model Engine catalog and `#b-styles` for the Code Engine catalog; these anchors are shared by every listed edition. Localize the visible link labels as well as choosing the right destination. For an unsupported language, keep the guidance and link labels in that language but use `README.md` for the catalog. Do not invent a translated filename or anchor, or silently fall back to Chinese.
 
-For example, English guidance links to [Model Engine styles and samples](https://github.com/kaomei/stickman-video-director/blob/main/README.md#a-styles) and [Code Engine styles and samples](https://github.com/kaomei/stickman-video-director/blob/main/README.md#b-styles), even on a Chinese-language host. The Chinese welcome below uses the Chinese edition because its guidance is Chinese; do not copy its destinations unchanged into other languages.
+For example, English guidance links to [Model Engine styles and samples](https://github.com/doorlessai/stickman-video-director/blob/main/README.md#a-styles) and [Code Engine styles and samples](https://github.com/doorlessai/stickman-video-director/blob/main/README.md#b-styles), even on a Chinese-language host. The Chinese welcome below uses the Chinese edition because its guidance is Chinese; do not copy its destinations unchanged into other languages.
 
 Adapt this Chinese example to the actual environment and installation status:
 
@@ -50,7 +50,7 @@ Adapt this Chinese example to the actual environment and installation status:
 
 给我一个话题、需求、文章链接或故事脚本，就可以开始。**不用先写好完整文案**，我会帮你整理内容，再按你选的模式往下做。一次安装即可使用下面两种模式。
 
-告诉我你想做什么，我会在聊天里展示画风和各自适合的题材。选好后回复编号（如 **A3** 或 **B1**）即可。想看完整样片，可以打开[模型引擎画风一览](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md#a-styles)或[代码引擎画风一览](https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md#b-styles)。
+告诉我你想做什么，我会在聊天里展示画风和各自适合的题材。选好后回复编号（如 **A3** 或 **B1**）即可。想看完整样片，可以打开[模型引擎画风一览](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md#a-styles)或[代码引擎画风一览](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md#b-styles)。
 
 #### A · Model Engine（模型引擎）：分镜与提示词，或由 Agent 连续制作
 

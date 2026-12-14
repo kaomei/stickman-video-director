@@ -127,7 +127,7 @@ def verify_next_style_teasers(text, name, gallery_styles, label):
 
 expected_images = images(cn)
 assert len(expected_images) == 70 and len(set(expected_images)) == 51
-pinned = "https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@"
+pinned = "https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@"
 b6_previews = [
     pinned + "7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/" + filename
     for filename in ("b6-dynamic-meme-eiffel-16x9.gif", "b6-dynamic-meme-hong-kong-v90-20s.gif")
@@ -165,18 +165,18 @@ a6_videos = (
 for video in a6_videos:
     assert (root / video).is_file(), video
 shared_links = (
-    "https://github.com/kaomei/stickman-video-director",
+    "https://github.com/doorlessai/stickman-video-director",
     "https://telegram.me/CrazyKaomei",
-    "https://github.com/kaomei/stickman-video-director/blob/main/LICENSE",
+    "https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE",
     "https://github.com/leksautomate",
     "https://x.com/AveryRunsAI/status/2124444676937621723",
     "https://x.com/AveryRunsAI/status/2124444676937621723?a=ONRkcoLggSVni_b78rQ&s=20",
     "https://x.com/AveryRunsAI",
     "https://flow.google.com/",
     "https://telegram.me/stickmanskill",
-    "https://github.com/kaomei/explainer-video",
-    "https://kaomei.github.io/explainer-video/",
-    "https://kaomei.github.io/stickman-video-director/",
+    "https://github.com/doorlessai/explainer-video",
+    "https://doorlessai.github.io/explainer-video/",
+    "https://doorlessai.github.io/stickman-video-director/",
     "https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom",
 )
 selected = sys.argv[1:] or sorted(expected_files)
@@ -269,7 +269,7 @@ for name in selected:
     }
     assert invitations[active] in community, (name, "preserved style/showcase lead and localized group invitation")
     assert "README" in community and "YouTube" in community, (name, "creator showcase destinations")
-    assert "https://github.com/kaomei/stickman-video-director/issues" not in community, (name, "Do not require a GitHub Issue for feedback")
+    assert "https://github.com/doorlessai/stickman-video-director/issues" not in community, (name, "Do not require a GitHub Issue for feedback")
     assert re.search(r"^🔔 \*\*.*\[@AveryRunsAI\]\(https://x\.com/AveryRunsAI\).*\*\*$", community, re.M), (name, "bold X follow line")
     assert "recent-updates" not in text, (name, "removed updates section")
     assert not re.search(r"monixin888|2109651037850325112", text, re.I), name
@@ -337,12 +337,12 @@ for name in selected:
     a10 = section(text, "a10", '<a id="b-styles"></a>')
     a10_stems = ["a10-paper-stop-motion-rain-cloud", "a10-paper-stop-motion-letter"]
     assert re.findall(r'<a href="([^"]+\.mp4)">', a10) == [
-        "https://kaomei.github.io/stickman-video-director/a10/" + stem + ".mp4" for stem in a10_stems
+        "https://doorlessai.github.io/stickman-video-director/a10/" + stem + ".mp4" for stem in a10_stems
     ], (name, "A10 showcase order and playable links")
     assert [url.rsplit("/", 1)[-1] for url in images(a10)] == [stem + ".gif" for stem in a10_stems]
     assert images(hero)[gallery_styles.index("a10")] == images(a10)[1]
     a9_names = ["style-9-voxel-sandbox-2", "style-9-voxel-sandbox"]
-    a9_release = "https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/"
+    a9_release = "https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.28/"
     assert re.findall(r'<a href="([^"]+\.mp4)">', a9) == [a9_release + stem + ".mp4" for stem in a9_names], name
     a9_previews = images(a9)
     assert len(a9_previews) == len(a9_names), (name, "A9 approved showcase pair")
@@ -358,13 +358,13 @@ for name in selected:
     b10 = section(text, "b10", '<a id="b11"></a>')
     assert [url.rsplit("/", 1)[-1] for url in images(b10)] == ["b10-dark-night-16x9-v5.gif", "b10-warm-dinner-16x9.gif"], name
     assert images(hero)[gallery_styles.index("b10")] == images(b10)[1], name
-    assert re.findall(r'<a href="([^"]+\.mp4)">', b10) == ["https://kaomei.github.io/stickman-video-director/b10/" + stem + ".mp4" for stem in ["b10-dark-night", "b10-warm-dinner"]], name
+    assert re.findall(r'<a href="([^"]+\.mp4)">', b10) == ["https://doorlessai.github.io/stickman-video-director/b10/" + stem + ".mp4" for stem in ["b10-dark-night", "b10-warm-dinner"]], name
     b9 = section(text, "b9", '<a id="b10"></a>')
     b9_images = images(b9)
     assert [url.rsplit("/", 1)[-1] for url in b9_images] == ["b9-bridge.gif", "b9-umbrella.gif"], name
     assert all(re.fullmatch(re.escape(pinned) + r"[0-9a-f]{40}/assets/readme/previews/[^/]+\.gif", url) for url in b9_images), name
     assert images(hero)[gallery_styles.index("b9")] == b9_images[0], name
-    b9_player = "https://kaomei.github.io/stickman-video-director/b9/"
+    b9_player = "https://doorlessai.github.io/stickman-video-director/b9/"
     assert re.findall(r'<a href="([^"]+\.mp4)">', b9) == [b9_player + "b9-bridge.mp4", b9_player + "b9-umbrella.mp4"], name
     b8 = section(text, "b8", '<a id="b9"></a>')
     b8_preview_names = ("b8-midas-approved-r3-v1.gif", "b8-greek-mythology.gif")
@@ -378,7 +378,7 @@ for name in selected:
         b8_pins.add(match[1])
     assert len(b8_pins) == 1, (name, "B8 previews use the same Git revision")
     assert images(hero)[gallery_styles.index("b8")] == b8_previews[0], (name, "B8 homepage uses the Midas preview")
-    b8_release = "https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/"
+    b8_release = "https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.24/"
     assert re.findall(r'<a href="([^"]+\.mp4)">', b8) == [
         b8_release + "b8-midas-approved-r3-v1.mp4",
         b8_release + "b8-kingdom-without-dawn.mp4",

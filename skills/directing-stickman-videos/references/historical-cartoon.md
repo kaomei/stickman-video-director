@@ -6,7 +6,7 @@ On A5 selection, read **A5 proactive character guidance** in [first-use guidance
 
 For general A5 work that needs recurring character consistency, recommend that users generate their own front/side/back character views and attach their confirmed references with the complete prompt for every clip in a supporting tool. This is advice only. Do not supply or automatically generate reference images, or make them a delivery gate. Additional reference work needs an explicit user request. Users can knowingly choose text-only.
 
-Visual concept and Roman era-pack contribution: [Lawal Ridwan / @leksautomate](https://github.com/leksautomate), via [History Stickman](https://github.com/kaomei/stickman-video-director/pull/41). Adapted to this project's Style 5 with owner-directed cross-era trials. The contributor's PR numbering is not the published style number.
+Visual concept and Roman era-pack contribution: [Lawal Ridwan / @leksautomate](https://github.com/leksautomate), via [History Stickman](https://github.com/doorlessai/stickman-video-director/pull/41). Adapted to this project's Style 5 with owner-directed cross-era trials. The contributor's PR numbering is not the published style number.
 
 ## Fixed drawing grammar
 

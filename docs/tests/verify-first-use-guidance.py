@@ -130,7 +130,7 @@ assert not {"preinstall", "install", "postinstall"}.intersection(scripts), "Welc
 
 # Installation instructions ask the installing assistant to load the real entry.
 cn = (root / "docs/i18n/README.zh-CN.md").read_text()
-catalog_base = "https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md"
+catalog_base = "https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md"
 public_links = set(re.findall(r"\]\((https://[^)]+)\)", guide.read_text()))
 for catalog in ("a-styles", "b-styles"):
     assert f"{catalog_base}#{catalog}" in public_links, f"Missing public style catalog: {catalog}"
@@ -146,7 +146,7 @@ expected_catalogs = {"en": "README.md", "zh": "docs/i18n/README.zh-CN.md", "ja":
 assert len(catalog_rows) == len(expected_catalogs)
 assert {language: filename for language, filename, _ in catalog_rows} == expected_catalogs
 for language, filename, url in catalog_rows:
-    assert url == f"https://github.com/kaomei/stickman-video-director/blob/main/{filename}", language
+    assert url == f"https://github.com/doorlessai/stickman-video-director/blob/main/{filename}", language
     readme = (root / filename).read_text()
     for catalog in ("style-gallery", "a-styles", "b-styles"):
         assert f'<a id="{catalog}"></a>' in readme, (language, catalog)
@@ -155,10 +155,10 @@ for requirement in ("en-GB", "fr-CA", "pt-PT", "Do not use the host locale inste
                     "use `README.md`", "do not copy its destinations unchanged into other languages"):
     assert requirement in catalog_routing, requirement
 for catalog in ("a-styles", "b-styles"):
-    assert f"https://github.com/kaomei/stickman-video-director/blob/main/README.md#{catalog}" in public_links
+    assert f"https://github.com/doorlessai/stickman-video-director/blob/main/README.md#{catalog}" in public_links
 assert "catalogs currently live in the Chinese README" not in guide_text
 install = cn.split("```text\n", 1)[1].split("```", 1)[0]
-assert "https://github.com/kaomei/stickman-video-director" in install
+assert "https://github.com/doorlessai/stickman-video-director" in install
 assert "安装成功后读取 SKILL.md" in install
 assert (root / "docs/tests/scenarios/first-use-guidance.md").is_file()
 

@@ -1,6 +1,6 @@
 # B5 accepted baselines — registry and review contract
 
-The Spider/Jensen historical integration retains its recorded local and 2026-11-10 publication approvals. CrazyMei has its own 2026-11-02 content approval and existing 2026-11-09 B5.2 gallery publication record ([PR #89](https://github.com/kaomei/stickman-video-director/pull/89)); it is the user-produced composite, not an outside private source. This local repair does not publish a new release. The package includes finished composites and implementation study references, not standalone source audio. This approval does not authorize new generation, paid use or publication of future user projects. Keep the existing Skill name and B5 code.
+The Spider/Jensen historical integration retains its recorded local and 2026-11-10 publication approvals. CrazyMei has its own 2026-11-02 content approval and existing 2026-11-09 B5.2 gallery publication record ([PR #89](https://github.com/doorlessai/stickman-video-director/pull/89)); it is the user-produced composite, not an outside private source. This local repair does not publish a new release. The package includes finished composites and implementation study references, not standalone source audio. This approval does not authorize new generation, paid use or publication of future user projects. Keep the existing Skill name and B5 code.
 
 ## Inspect the actual media, then the implementation
 

@@ -6,7 +6,7 @@
 
 **자동화된 스틱맨 애니메이션으로 얼굴 없는 유튜브 채널을 대량 양산하세요.**
 
-[![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/doorlessai/stickman-video-director?style=flat-square)](https://github.com/doorlessai/stickman-video-director/stargazers)
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **AI 에이전트에게 메시지 한 줄만 보내면, 완성된 스틱맨 영상이 돌아옵니다.**<br>
@@ -26,66 +26,66 @@
 <tr>
 <td width="50%" align="center">
 <b>A1-</b><strong>클래식 흑백 스타일</strong><br>
-<a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="클래식 흑백 스틱맨 애니메이션: 검은 배경과 흰 선으로 전달하는 지식·정보" width="90%"></a>
+<a href="#a1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="클래식 흑백 스틱맨 애니메이션: 검은 배경과 흰 선으로 전달하는 지식·정보" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B1-</b><strong>미니멀 라인 아트</strong><br>
-<a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="미니멀 손그림 스틱맨 영상: 생생한 표정, 핵심 문구, 부분 애니메이션" width="90%"></a>
+<a href="#b1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="미니멀 손그림 스틱맨 영상: 생생한 표정, 핵심 문구, 부분 애니메이션" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A2-</b><strong>모던 팝 스타일</strong><br>
-<a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="모던 팝 스틱맨 애니메이션: 빨간 비니 캐릭터와 테크 조명 연출" width="90%"></a>
+<a href="#a2"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="모던 팝 스틱맨 애니메이션: 빨간 비니 캐릭터와 테크 조명 연출" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B2-</b><strong>컬러 손그림</strong><br>
-<a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="컬러 손그림 스틱맨 영상: 조용한 침실과 강을 따라 떠가는 생각" width="90%"></a>
+<a href="#b2"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="컬러 손그림 스틱맨 영상: 조용한 침실과 강을 따라 떠가는 생각" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A3-</b><strong>선사시대 동굴 스타일</strong><br>
-<a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="선사시대 동굴 스틱맨 애니메이션: 동굴을 배경으로 한 반전 이야기" width="90%"></a>
+<a href="#a3"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="선사시대 동굴 스틱맨 애니메이션: 동굴을 배경으로 한 반전 이야기" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
 <b>B3-</b><strong>레트로 TV 스타일</strong><br>
-<a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="둥근 흰색 캐릭터로 표현한 새벽 3시 TV 미스터리" width="90%"></a>
+<a href="#b3"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="둥근 흰색 캐릭터로 표현한 새벽 3시 TV 미스터리" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A4-</b><strong>따뜻한 일상 이야기 스타일</strong><br>
-<a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="따뜻한 일상 스틱맨 애니메이션: 다채로운 배경과 공감 가는 순간" width="90%"></a>
+<a href="#a4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="따뜻한 일상 스틱맨 애니메이션: 다채로운 배경과 공감 가는 순간" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B4-</b><strong>서바이벌 스릴러</strong><br>
-<a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · 서바이벌 스릴러" width="90%"></a>
+<a href="#b4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · 서바이벌 스릴러" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A5-</b><strong>역사 카툰 스타일</strong><br>
-<a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="역사 카툰 스틱맨 애니메이션: 에도 시대 사무라이 이야기" width="90%"></a>
+<a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="역사 카툰 스틱맨 애니메이션: 에도 시대 사무라이 이야기" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
 <b>B5-</b><strong>캐릭터 해설</strong><br>
-<a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="도움 요청의 심리를 설명하는 B5 영상: 애니메이션 진행자와 표정이 풍부한 스틱맨" width="90%"></a>
+<a href="#b5"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="도움 요청의 심리를 설명하는 B5 영상: 애니메이션 진행자와 표정이 풍부한 스틱맨" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A6-</b><strong>Amber Noir</strong><br>
-<a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir 스틱맨 애니메이션: 따뜻한 조명과 깊은 그림자의 도시 속 주황색 후드티 캐릭터" width="90%"></a>
+<a href="#a6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir 스틱맨 애니메이션: 따뜻한 조명과 깊은 그림자의 도시 속 주황색 후드티 캐릭터" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Meme Story Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -93,13 +93,13 @@
 <!-- a7:hero:start -->
 <td width="50%" align="center">
 <b>A7-</b><strong>러버 호스 애니메이션</strong><br>
-<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 러버 호스 애니메이션" width="90%"></a>
+<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 러버 호스 애니메이션" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
 <b>B7-</b><strong>픽셀 시어터</strong><br>
-<a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · 픽셀 시어터" width="90%"></a>
+<a href="#b7"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · 픽셀 시어터" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
 </tr>
@@ -107,13 +107,13 @@
 <!-- a8:hero:start -->
 <td width="50%" align="center">
 <b>A8-</b><strong>지브리풍</strong><br>
-<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 지브리풍" width="90%"></a>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 지브리풍" width="90%"></a>
 </td>
 <!-- a8:hero:end -->
 <!-- b8:hero:start -->
 <td width="50%" align="center">
 <b>B8-</b><strong>그리스 신화</strong><br>
-<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · 그리스 신화" width="90%"></a>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · 그리스 신화" width="90%"></a>
 </td>
 <!-- b8:hero:end -->
 </tr>
@@ -121,13 +121,13 @@
 <!-- a9:hero:start -->
 <td width="50%" align="center">
 <b>A9-</b><strong>복셀 샌드박스</strong><br>
-<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스" width="90%"></a>
+<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
 <!-- b9:hero:start -->
 <td width="50%" align="center">
 <b>B9-</b><strong>Whiteboard Animation</strong><br>
-<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Whiteboard Animation" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
 </tr>
@@ -135,13 +135,13 @@
 <!-- a10:hero:start -->
 <td width="50%" align="center">
 <b>A10-</b><strong>종이 스톱모션</strong><br>
-<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 종이 스톱모션" width="90%"></a>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · 종이 스톱모션" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
 <!-- b10:hero:start -->
 <td width="50%" align="center">
 <b>B10-</b><strong>일상풍</strong><br>
-<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 일상풍" width="90%"></a>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · 일상풍" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
 </tr>
@@ -206,15 +206,15 @@
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 로고" width="64"><br><strong>DeepTime</strong></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 로고" width="64"><br><strong>DeepTime</strong></a></td>
 <td><p>DeepTime은 중국 주요 AI 모델을 종량제로 제공하는 API 플랫폼입니다. Seedance(480p 초당 약 $0.028부터)와 MiniMax H3로 애니메이션·스틱맨 영상을 생성하고, DeepSeek, GLM, Kimi, Qwen 등도 함께 활용할 수 있습니다.</p><p>기간 한정 혜택: 조건 충족 충전 시 1:1 동일 크레딧 지급 — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">최대 $15 보너스 API 크레딧 받기</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
 <td><p>이 프로젝트를 후원해 주신 APIMart에 감사드립니다! APIMart는 AI 이미지·영상 생성에 특화된 저가 API 플랫폼입니다. GPT-Image-2는 장당 $0.0085부터(1달러당 115장 이상), Nano Banana 2는 장당 $0.012부터(1달러당 80장 이상) 제공하며 빠른 생성 속도와 장기적인 안정성을 갖추고 있습니다.</p><p>하나의 비동기 API로 이미지와 영상을 모두 처리하며, 작업을 제출해 ID를 받고 콜백으로 결과를 가져옵니다. 수만 장을 일괄 생성해도 타임아웃이 없고, 모델을 바꿔도 코드를 변경할 필요가 없습니다. 월 요금 없는 종량제 방식 — 이 <a href="https://go.apimart.ai/tw-stickman-video-director">가입 링크</a>를 통해 등록하고 바로 시작하세요.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
 <td><p>Renoise AI는 마케팅·광고 담당자와 콘텐츠 크리에이터를 위한 올인원 AI 영상·이미지 제작 플랫폼입니다. 일상적인 말로 에이전트에게 원하는 것을 설명하면 프롬프트 작성, 장면 구성, 영상 일괄 생성까지 맡길 수 있습니다. 장면이 바뀌어도 같은 캐릭터나 제품의 일관성을 유지합니다.</p><p>웹과 iOS·Android 앱에서 바로 제작할 수 있으며, MCP를 통해 Claude나 ChatGPT(Codex)에도 연결할 수 있습니다. 대화 안에서 소재 생성부터 편집과 마무리까지 진행해, 별도의 편집 소프트웨어 없이 바로 게시할 수 있는 완성 영상을 얻을 수 있습니다. <a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom">Renoise 공식 사이트</a>에서 모델과 제작 도구를 살펴보세요.</p></td>
 </tr>
 </table>
@@ -235,7 +235,7 @@
 
 ```text
 이 Skill을 설치해 주세요:
-https://github.com/kaomei/stickman-video-director
+https://github.com/doorlessai/stickman-video-director
 
 설치 후 SKILL.md를 읽고 준비가 되었다고 알려 주세요.
 ```
@@ -311,7 +311,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | A1.1 · 흰 배경·검은 스틱맨 | A1.2 · 검은 배경·흰 스틱맨 |
 |:---:|:---:|
-| <!-- demo:light:start --><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/light-theme-demo.gif" alt="A1.1 · 흰 배경 위 검은 스틱맨 애니메이션" width="360"><!-- demo:light:end --> | <!-- demo:dark:start --><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="A1.2 · 검은 배경 위 흰 스틱맨 애니메이션" width="360"><!-- demo:dark:end --> |
+| <!-- demo:light:start --><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/light-theme-demo.gif" alt="A1.1 · 흰 배경 위 검은 스틱맨 애니메이션" width="360"><!-- demo:light:end --> | <!-- demo:dark:start --><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="A1.2 · 검은 배경 위 흰 스틱맨 애니메이션" width="360"><!-- demo:dark:end --> |
 | 흰 캔버스 · 검은 캐릭터 | 검은 캔버스 · 흰 캐릭터 |
 
 ---
@@ -327,7 +327,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | A2.1 · 미니멀 테크 | A2.2 · 컬러 스토리 |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="A2.1 · 미니멀 테크 스타일 애니메이션" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2b-demo.gif" alt="A2.2 · 영화 같은 컬러 배경의 스토리 애니메이션" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="A2.1 · 미니멀 테크 스타일 애니메이션" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2b-demo.gif" alt="A2.2 · 영화 같은 컬러 배경의 스토리 애니메이션" width="360"> |
 | 흰 공간 · 은은한 격자 · 청록 빛 | 컬러 배경 · 영화 같은 조명 · 이야기의 분위기 |
 
 ---
@@ -343,7 +343,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | 예시 1: 「인류 최초의 일자리는 어떻게 생겼을까?」 | 예시 2: 「인류가 처음 불을 발견한 날」 |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="「인류 최초의 일자리는 어떻게 생겼을까?」 애니메이션 미리보기" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-community-fire.gif" alt="불의 발견을 주제로 만든 커뮤니티 작품" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="「인류 최초의 일자리는 어떻게 생겼을까?」 애니메이션 미리보기" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-community-fire.gif" alt="불의 발견을 주제로 만든 커뮤니티 작품" width="360"> |
 | 선사시대 이야기 · 직장 풍자 | 불의 발견 · 커뮤니티 작품 |
 
 ---
@@ -359,7 +359,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | 예시 1: 출근길에도 신경 쓰이는 메시지 | 예시 2: 나를 위한 시간을 되찾기 |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-station.gif" alt="따뜻한 일상 이야기: 역에서 메시지 때문에 불안해하는 캐릭터" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="따뜻한 일상 이야기: 햇살 드는 야외 카페에서 쉬는 캐릭터" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-station.gif" alt="따뜻한 일상 이야기: 역에서 메시지 때문에 불안해하는 캐릭터" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="따뜻한 일상 이야기: 햇살 드는 야외 카페에서 쉬는 캐릭터" width="360"> |
 | 역 · 걷는 인물을 따라가는 카메라 · 감정 클로즈업 | 야외 카페 · 따뜻한 빛 · 일상의 몸짓 |
 
 ---
@@ -376,7 +376,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | 예시 1: 에도 시대 사무라이의 일상 | 예시 2: 고대 이집트의 고양이와 미라 |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan.gif" alt="역사 카툰: 에도 거리에서 살아가는 사무라이" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-egypt.gif" alt="역사 카툰: 고대 이집트 신전의 검은 고양이와 미라" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan.gif" alt="역사 카툰: 에도 거리에서 살아가는 사무라이" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-egypt.gif" alt="역사 카툰: 고대 이집트 신전의 검은 고양이와 미라" width="360"> |
 | 에도 거리 · 사무라이 의상 · 일상의 뜻밖의 순간 | 다채로운 신전 · 검은 고양이 · 역사 이야기 |
 
 스타일·프롬프트 기여: [Lawal Ridwan / @leksautomate](https://github.com/leksautomate).
@@ -394,7 +394,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | 예시 1: 모든 물건값이 1만 분의 1이 된다면? | 예시 2: 물가 대폭락의 시대 |
 |:---:|:---:|
-| <a href="../../assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="Amber Noir: 하룻밤 새 물가가 내려간 세상을 그린 20초 이야기" width="360"></a> | <a href="../../assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir: 주황색 후드티 캐릭터가 가게 밖에 있는 8초 애니메이션" width="360"></a> |
+| <a href="../../assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="Amber Noir: 하룻밤 새 물가가 내려간 세상을 그린 20초 이야기" width="360"></a> | <a href="../../assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Amber Noir: 주황색 후드티 캐릭터가 가게 밖에 있는 8초 애니메이션" width="360"></a> |
 | Renoise MCP 예시 · 20초 · Tim 내레이션 | Google Flow 예시 · 8초 · 모델 자체 생성 오디오 |
 
 ---
@@ -410,7 +410,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | 예시 1: 구름에게 쫓기다 | 예시 2: 비 오는 거리 |
 |:---:|:---:|
-| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 러버 호스 애니메이션 · 예시 1: 구름에게 쫓기다" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · 러버 호스 애니메이션 · 예시 2: 비 오는 거리" width="360"></a> |
+| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · 러버 호스 애니메이션 · 예시 1: 구름에게 쫓기다" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · 러버 호스 애니메이션 · 예시 2: 비 오는 거리" width="360"></a> |
 | 복고 손그림 거리 · 탄력 있는 캐릭터 연기 | 비 오는 분위기 · 소품 상호작용과 표정 컷 |
 
 ---
@@ -426,7 +426,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | 예시 1: 산속 공방 | 예시 2: 해안가의 배달원 |
 |:---:|:---:|
-| <a href="../../assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · 지브리풍 · 예시 1: 산속 공방" width="360"></a> | <a href="../../assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 지브리풍 · 예시 2: 해안가의 배달원" width="360"></a> |
+| <a href="../../assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · 지브리풍 · 예시 1: 산속 공방" width="360"></a> | <a href="../../assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · 지브리풍 · 예시 2: 해안가의 배달원" width="360"></a> |
 | 넓은 산 풍경 · 바람과 밧줄 당기기 | 손으로 그린 해안 거리 · 자전거와 편지 잡기 |
 
 ---
@@ -442,7 +442,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | 샘플 1: 옥상 풍차 | 샘플 2: 버섯 숲에 불을 켜다 |
 |:---:|:---:|
-| <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 복셀 샌드박스 · 샘플 1: 옥상 풍차" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스 · 샘플 2: 버섯 숲에 불을 켜다" width="360"></a> |
+| <a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · 복셀 샌드박스 · 샘플 1: 옥상 풍차" width="360"></a> | <a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · 복셀 샌드박스 · 샘플 2: 버섯 숲에 불을 켜다" width="360"></a> |
 | 노을빛 옥상 · 손잡이를 돌려 화단에 물을 댄다 | 빛나는 버섯 숲 · 에너지 블록이 길을 밝힌다 |
 
 ---
@@ -458,7 +458,7 @@ A1, A2, A3… 순서로 추가하며, 각 스타일에 해당하는 애니메이
 
 | 샘플 1: 비구름을 빨랫줄에 걸었다 | 샘플 2: 눈 오는 밤에 날아간 편지 |
 | :---: | :---: |
-| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 종이 스톱모션 · 샘플 1: 비구름을 빨랫줄에 걸었다"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 종이 스톱모션 · 샘플 2: 눈 오는 밤에 날아간 편지"></a> |
+| <a href="https://doorlessai.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · 종이 스톱모션 · 샘플 1: 비구름을 빨랫줄에 걸었다"></a> | <a href="https://doorlessai.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · 종이 스톱모션 · 샘플 2: 눈 오는 밤에 날아간 편지"></a> |
 | 따뜻한 실내 · 비구름이 시든 꽃에 물을 준다 | 눈 내린 종이 마을 · 봉투가 접혀 새가 된다 |
 
 <a id="b-styles"></a>
@@ -484,8 +484,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">예시 2: 매일 올리는데, 왜 아무도 안 볼까?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 미니멀 손그림 예시 1: 얼굴을 공개하지 않는 YouTube 영상 제작을 소개하는 음성 포함 샘플" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 미니멀 손그림 예시 2: Bodi 내레이션, 자막, 손그림 캐릭터, 부분 애니메이션이 담긴 음성 포함 샘플" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 미니멀 손그림 예시 1: 얼굴을 공개하지 않는 YouTube 영상 제작을 소개하는 음성 포함 샘플" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 미니멀 손그림 예시 2: Bodi 내레이션, 자막, 손그림 캐릭터, 부분 애니메이션이 담긴 음성 포함 샘플" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">손그림 캐릭터 · 핵심 문구 · 부분 애니메이션</td>
@@ -510,8 +510,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">예시 2: 잠금은 풀었는데, 뭘 하려던 건지 잊었다</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 컬러 손그림: 조용한 침실, 강 위의 종이배, 편안한 잠들기 전 순간" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 컬러 손그림: 휴대폰을 확인하다 딴길로 빠지는 이야기. 내레이션, 아이보리 자막, 일러스트 장면 포함" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 컬러 손그림: 조용한 침실, 강 위의 종이배, 편안한 잠들기 전 순간" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 컬러 손그림: 휴대폰을 확인하다 딴길로 빠지는 이야기. 내레이션, 아이보리 자막, 일러스트 장면 포함" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">잠들기 전 생각 · 풍경 컷 전환 · 부드러운 움직임</td>
@@ -537,8 +537,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">예시 2: 우리 개는 반성하는 걸까, 겁먹은 걸까?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="둥근 흰색 캐릭터로 표현한 새벽 3시 TV 미스터리" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="흰색·회색 캐릭터와 부분 애니메이션으로 설명하는 개의 행동" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="둥근 흰색 캐릭터로 표현한 새벽 3시 TV 미스터리" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="흰색·회색 캐릭터와 부분 애니메이션으로 설명하는 개의 행동" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">창작 서스펜스 · 장면 전환 · TV 질감</td>
@@ -566,8 +566,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">예시 2: 다가오는 죽음이 보인다면?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 한밤중 911 상황실, 흰 장갑 접수원과 창밖의 위협" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="B4 죽음의 시계, 단계적 글자 연출과 공포에 질린 표정, 나타나는 위협" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 한밤중 911 상황실, 흰 장갑 접수원과 창밖의 위협" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="B4 죽음의 시계, 단계적 글자 연출과 공포에 질린 표정, 나타나는 위협" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Brian 내레이션 · 전개에 맞춘 효과음 · 긴장감 있는 선택형 결말</td>
@@ -596,8 +596,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">예시 2: 영상 제작에서 피해야 할 세 가지 실수</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="도움 요청의 심리를 설명하는 B5 영상: 애니메이션 진행자와 표정이 풍부한 스틱맨" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="영상 제작의 세 가지 실수를 설명하는 B5 Crazy Mei 영상: 시각적 비유와 몸개그" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="도움 요청의 심리를 설명하는 B5 영상: 애니메이션 진행자와 표정이 풍부한 스틱맨" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="영상 제작의 세 가지 실수를 설명하는 B5 Crazy Mei 영상: 시각적 비유와 몸개그" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">The Pharaoh 3 내레이션 · 애니메이션 진행자 · 과장된 동작</td>
@@ -626,8 +626,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">예시 2: 1990년대 홍콩 · 파인애플번과 오락실</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="예시 1: 에펠탑을 판 남자" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="예시 2: 1990년대 홍콩 · 파인애플번과 오락실" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="예시 1: 에펠탑을 판 남자" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="예시 2: 1990년대 홍콩 · 파인애플번과 오락실" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">과장된 표정 · 손그림 캐릭터 애니메이션 · 반전 있는 이야기</td>
@@ -656,8 +656,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">예시 2: 인생을 빨리 감지 마세요</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="예시 1: 계속 “상관없어”라고 말하면 어떻게 될까?" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="예시 2: 인생을 빨리 감지 마세요" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="예시 1: 계속 “상관없어”라고 말하면 어떻게 될까?" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="예시 2: 인생을 빨리 감지 마세요" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">픽셀 캐릭터 애니메이션 · 게임 감성 음악과 효과음</td>
@@ -684,8 +684,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">예시 2: 새벽이 없는 왕국</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="예시 1: 미다스와 황금의 손길" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="예시 2: 새벽이 없는 왕국" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="예시 1: 미다스와 황금의 손길" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="예시 2: 새벽이 없는 왕국" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Myrrdin 내레이션 · 만화풍 캐릭터 애니메이션 · 이야기에 맞춘 효과음</td>
@@ -714,8 +714,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
     <th width="50%" align="center">샘플 2: 우산 하나에 두 사람</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="샘플 1: 다리의 나머지 반쪽 잇기" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="샘플 2: 우산 하나에 두 사람" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="샘플 1: 다리의 나머지 반쪽 잇기" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="샘플 2: 우산 하나에 두 사람" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">널빤지를 복사해 빈 곳으로 끌고 이음매를 교각에 맞춘다.</td>
@@ -743,8 +743,8 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 <table width="100%">
   <tr><th width="50%">샘플 1: 어두운 밤</th><th width="50%">샘플 2: 따뜻한 일상</th></tr>
   <tr>
-    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="샘플 1: 어두운 밤"></a></td>
-    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="샘플 2: 따뜻한 일상"></a></td>
+    <td align="center"><a href="https://doorlessai.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="샘플 1: 어두운 밤"></a></td>
+    <td align="center"><a href="https://doorlessai.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="샘플 2: 따뜻한 일상"></a></td>
   </tr>
   <tr><td align="center">차가운 색감의 빛과 그림자 · 인물 동작으로 전하는 이야기 · 분위기 음악</td><td align="center">따뜻한 일상 공간 · 은은한 자막 애니메이션 · 동기화 효과음</td></tr>
 </table>
@@ -770,9 +770,9 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 표정이 풍부한 손그림 스틱맨과 취소선이 그어진 카메라" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 거대한 돌 장애물에 맞서는 선사시대 캐릭터" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — 셀 셰이딩 사무라이, 에도 거리, 목판화풍 세리프 글자" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 표정이 풍부한 손그림 스틱맨과 취소선이 그어진 카메라" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 거대한 돌 장애물에 맞서는 선사시대 캐릭터" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — 셀 셰이딩 사무라이, 에도 거리, 목판화풍 세리프 글자" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">간단한 질문과 명확한 상징 하나.</td>
@@ -783,9 +783,9 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 거대한 자신과 마주한 작은 검은 스틱맨, 절제된 붉은 포인트" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 작업 카드에 파묻힌 빨간 모자 캐릭터와 한 가지 일에 집중하는 모습의 대비" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 심야 스마트폰 스크롤, 푸른 화면빛, 부드러운 손글씨" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 거대한 자신과 마주한 작은 검은 스틱맨, 절제된 붉은 포인트" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 작업 카드에 파묻힌 빨간 모자 캐릭터와 한 가지 일에 집중하는 모습의 대비" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 심야 스마트폰 스크롤, 푸른 화면빛, 부드러운 손글씨" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">극단적인 크기 차이로 보여주는 갈등 하나.</td>
@@ -871,7 +871,7 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ## ⭐ 20,000 Stars를 향한 여정
 
-**Star 하나하나가 다음 업데이트의 원동력입니다!** 월 50달러의 SaaS 구독 없이도 1인 크리에이터가 얼굴을 공개하지 않는 채널을 운영할 수 있도록, 무료 오픈 소스 스튜디오를 함께 만들고 있습니다. [프로젝트에 Star를 눌러](https://github.com/kaomei/stickman-video-director) 다음 마일스톤을 함께 열어 주세요.
+**Star 하나하나가 다음 업데이트의 원동력입니다!** 월 50달러의 SaaS 구독 없이도 1인 크리에이터가 얼굴을 공개하지 않는 채널을 운영할 수 있도록, 무료 오픈 소스 스튜디오를 함께 만들고 있습니다. [프로젝트에 Star를 눌러](https://github.com/doorlessai/stickman-video-director) 다음 마일스톤을 함께 열어 주세요.
 
 - [x] **1,000 Stars**: Model Engine + 5가지 핵심 스타일 출시
 - [x] **3,000 Stars**: 대본부터 완성 영상까지 자동으로 만드는 Code Engine 출시
@@ -887,9 +887,9 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 <div align="center">
 <a href="https://www.star-history.com/?repos=kaomei%2Fstickman-video-director&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date">
-    <img src="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date" alt="kaomei/stickman-video-director의 GitHub Star 증가 그래프" width="800">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date">
+    <img src="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date" alt="doorlessai/stickman-video-director의 GitHub Star 증가 그래프" width="800">
   </picture>
 </a>
 </div>
@@ -918,21 +918,21 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 🔔 **X에서 [@AveryRunsAI](https://x.com/AveryRunsAI)를 팔로우하고 최신 튜토리얼, 영상 제작 워크플로, 자동화 도구, 채널 성장 팁을 확인하세요.**
 
-🧊 **2D 캐릭터 대신 3D 월드, 데이터 시각화, 제품 런칭 영상이 필요하신가요?** 자매 오픈소스 프로젝트 **[Explainer Video](https://github.com/kaomei/explainer-video)**를 확인해 보세요 — API 비용 `$0`으로 렌더링하는 100가지 순수 코드 `Three.js` & `WebGL` 스타일(**[60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)**).
+🧊 **2D 캐릭터 대신 3D 월드, 데이터 시각화, 제품 런칭 영상이 필요하신가요?** 자매 오픈소스 프로젝트 **[Explainer Video](https://github.com/doorlessai/explainer-video)**를 확인해 보세요 — API 비용 `$0`으로 렌더링하는 100가지 순수 코드 `Three.js` & `WebGL` 스타일(**[60fps 라이브 스튜디오 ↗](https://doorlessai.github.io/explainer-video/)**).
 
 | 제작 목적 / 유료 툴 무료 오픈소스 대안 | 추천 선택 | 핵심 이유 |
 | :--- | :--- | :--- |
 | 월 `$50` 얼굴 없는 영상 SaaS(`Autoshorts`, `InVideo AI`) 무료 오픈소스 대안 | **Stickman Video Director (`A` + `B`)** | MIT 무료 라이선스, 일관된 20가지 2D 캐릭터 화풍, 20초 음성 미리보기 검수, 890개 이상 효과음·배경음 내장 |
 | 화이트보드 애니메이션 소프트웨어(`VideoScribe`, `Doodly`) 무료 대안 | **Stickman Video Director (`B9`)** | 순수 코드로 한 획씩 그리는 화이트보드 영상을 로컬 `ffmpeg`로 MP4 렌더링(이미지 API 호출 0회) |
-| 3D `Three.js` / `WebGL` 데이터 시각화 및 GitHub 저장소 런칭 영상 | **[Explainer Video](https://github.com/kaomei/explainer-video)** | `$0` API 비용의 100가지 순수 코드 3D 스타일 자매 MIT 엔진([60fps 라이브 스튜디오 ↗](https://kaomei.github.io/explainer-video/)) |
+| 3D `Three.js` / `WebGL` 데이터 시각화 및 GitHub 저장소 런칭 영상 | **[Explainer Video](https://github.com/doorlessai/explainer-video)** | `$0` API 비용의 100가지 순수 코드 3D 스타일 자매 MIT 엔진([60fps 라이브 스튜디오 ↗](https://doorlessai.github.io/explainer-video/)) |
 | React / 수학 애니메이션을 처음부터 직접 코딩 | **Remotion / Manim** | 에이전트 프롬프트 대신 개발자가 직접 모든 씬 코드를 작성할 때 적합 |
 
-🔒 **보안 및 AI 인덱스**: 로컬 Python, Node.js, `ffmpeg` 기반으로 실행되며(텔레메트리 없음), API 키는 환경 변수에서만 읽습니다(설정 시에만 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` 연결). 기계 판독 요약: **[공식 웹 개요 ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](../../llms.txt)**.
+🔒 **보안 및 AI 인덱스**: 로컬 Python, Node.js, `ffmpeg` 기반으로 실행되며(텔레메트리 없음), API 키는 환경 변수에서만 읽습니다(설정 시에만 `generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` 연결). 기계 판독 요약: **[공식 웹 개요 ↗](https://doorlessai.github.io/stickman-video-director/)** · **[llms.txt](../../llms.txt)**.
 
 ## 📄 라이선스
 
-[MIT License](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE)로 공개합니다. 무료 사용, 수정, 상업적 이용, 재배포가 가능합니다. 프로젝트 또는 주요 부분을 배포할 때는 저작권 표시와 라이선스 고지를 유지해 주세요.
+[MIT License](https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE)로 공개합니다. 무료 사용, 수정, 상업적 이용, 재배포가 가능합니다. 프로젝트 또는 주요 부분을 배포할 때는 저작권 표시와 라이선스 고지를 유지해 주세요.
 
 타사 음악, 효과음 및 기타 소재에는 각 소재의 라이선스와 출처 표기 요건이 적용됩니다. 해당 소재의 안내를 확인해 주세요.
 
-프로젝트는 어떠한 보증 없이 현 상태로 제공됩니다. 전체 조건은 [LICENSE](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE)를 확인해 주세요.
+프로젝트는 어떠한 보증 없이 현 상태로 제공됩니다. 전체 조건은 [LICENSE](https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE)를 확인해 주세요.

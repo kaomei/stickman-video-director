@@ -42,7 +42,7 @@ image_paths = [f"assets/readme/thumbnails/{slug}.jpg" for slug in (
     "a1-you-vs-you", "a2-busy-vs-better", "a4-3am-again",
 )]
 image_urls = [
-    "https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@"
+    "https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@"
     "ae1685ba812f9686463f319fe6f0d4eb7d581433/" + image_path
     for image_path in image_paths
 ]

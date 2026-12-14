@@ -75,7 +75,7 @@ assert "最终效果可能有所差异" in quick_start_intro
 assert "把以下内容发送给你的 AI 助手：" in quick_start_intro
 install = quick_start_intro.split("```text\n", 1)[1].split("```", 1)[0]
 assert "帮我安装这个 Skill:" in install
-assert "https://github.com/kaomei/stickman-video-director" in install
+assert "https://github.com/doorlessai/stickman-video-director" in install
 assert "安装成功后读取 SKILL.md" in install
 assert "A3" not in install, "Keep the shared installation separate from the Director example"
 assert max(map(len, install.splitlines())) <= 55, "Wrap installation instructions at readable phrase boundaries"
@@ -203,7 +203,7 @@ for link in re.findall(r"\]\(([^)]+)\)", cn):
     if "://" not in link and not link.startswith("#"):
         assert (root / "docs/i18n" / link.split("#")[0]).resolve().is_file(), link
 
-previews = sorted(set(re.findall(r'src="(?:https://cdn\.jsdelivr\.net/gh/kaomei/stickman-video-director@[0-9a-f]{40}/)?(assets/readme/previews/[^" ]+\.gif)"', cn)))
+previews = sorted(set(re.findall(r'src="(?:https://cdn\.jsdelivr\.net/gh/doorlessai/stickman-video-director@[0-9a-f]{40}/)?(assets/readme/previews/[^" ]+\.gif)"', cn)))
 assert len(previews) == 41, "Retain published previews and both B10 examples"
 for stem in ("style-9-voxel-sandbox", "style-9-voxel-sandbox-2", "b9-bridge", "b9-umbrella", "a10-paper-stop-motion-letter", "a10-paper-stop-motion-rain-cloud"):
     assert f"assets/readme/previews/{stem}.gif" in previews
@@ -253,7 +253,7 @@ assert re.findall(r'href="([^"]+\.mp4)"', b1) == [
     "../../assets/readme/b1-minimal-handdrawn.mp4", "../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"
 ], "Show only the two approved short samples, not the new longform film"
 assert "播放有声样片" not in b1 and "画风与制作说明" not in b1, "Do not restore the removed redundant link row"
-assert re.search(r'<img src="https://cdn\.jsdelivr\.net/gh/kaomei/stickman-video-director@[0-9a-f]{40}/assets/readme/previews/b1-minimal-handdrawn-2026-10-23\.gif"[^>]+width="360">', b1), "Keep the immutable B1 preview route and match A's preview width"
+assert re.search(r'<img src="https://cdn\.jsdelivr\.net/gh/doorlessai/stickman-video-director@[0-9a-f]{40}/assets/readme/previews/b1-minimal-handdrawn-2026-10-23\.gif"[^>]+width="360">', b1), "Keep the immutable B1 preview route and match A's preview width"
 assert 'href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"' in b1, "Click the preview to view/download the approved sample with sound"
 assert "点击查看或下载 Bodi 有声样片" in b1, "GitHub MP4 blob links must not promise inline playback"
 current_sample = root / "skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"
@@ -262,7 +262,7 @@ sample = root / "assets/readme/b1-minimal-handdrawn.mp4"
 assert hashlib.sha256(sample.read_bytes()).hexdigest() == "9d2a1789eec25ad3b825631ee3d1ea3cb7417aafb0a5c223ccce08434cedcc3a", "Restore the original V15 sample without regenerating it"
 assert "https://github.com/leksautomate" in cn
 assert "api.star-history.com/svg" in cn
-license_targets = {"../../LICENSE", "LICENSE", "https://github.com/kaomei/stickman-video-director/blob/main/LICENSE"}
+license_targets = {"../../LICENSE", "LICENSE", "https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE"}
 assert any("MIT" in label and target in license_targets
            for label, target in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", cn)), "Link the repository's MIT license"
 print("Chinese A/B layout, approved narration/CTA, links, restored V15 case 1 and Ryan V4 case 2 passed.")

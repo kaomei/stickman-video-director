@@ -6,7 +6,7 @@
 
 **Escala tu canal sin rostro con animaciones automatizadas de stickman.**
 
-[![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/doorlessai/stickman-video-director?style=flat-square)](https://github.com/doorlessai/stickman-video-director/stargazers)
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 **Manda un mensaje a tu agente de IA y recibe un video de stickman terminado.**<br>
@@ -26,66 +26,66 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 <tr>
 <td width="50%" align="center">
 <b>A1-</b><strong>Clásico blanco y negro</strong><br>
-<a href="#a1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="Animación clásica de stickman en blanco y negro: líneas blancas sobre negro para explicaciones dinámicas" width="90%"></a>
+<a href="#a1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="Animación clásica de stickman en blanco y negro: líneas blancas sobre negro para explicaciones dinámicas" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B1-</b><strong>Arte de línea minimalista</strong><br>
-<a href="#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="Video minimalista dibujado a mano: personajes expresivos, texto clave y animación sutil" width="90%"></a>
+<a href="#b1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="Video minimalista dibujado a mano: personajes expresivos, texto clave y animación sutil" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A2-</b><strong>Pop moderno</strong><br>
-<a href="#a2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="Animación pop moderna de stickman: personaje de gorro rojo con iluminación tecnológica" width="90%"></a>
+<a href="#a2"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="Animación pop moderna de stickman: personaje de gorro rojo con iluminación tecnológica" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B2-</b><strong>Dibujo a mano colorido</strong><br>
-<a href="#b2"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="Video colorido dibujado a mano: un dormitorio tranquilo y un pensamiento flotando por un río" width="90%"></a>
+<a href="#b2"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="Video colorido dibujado a mano: un dormitorio tranquilo y un pensamiento flotando por un río" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A3-</b><strong>Cueva prehistórica</strong><br>
-<a href="#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="Animación prehistórica de stickman en una cueva: historias cortas con un giro" width="90%"></a>
+<a href="#a3"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="Animación prehistórica de stickman en una cueva: historias cortas con un giro" width="90%"></a>
 </td>
 <!-- b3:hero:start -->
 <td width="50%" align="center">
 <b>B3-</b><strong>TV retro</strong><br>
-<a href="#b3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="misterio televisivo ficticio de las 3 AM estilo TV retro con personajes blancos redondeados" width="90%"></a>
+<a href="#b3"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="misterio televisivo ficticio de las 3 AM estilo TV retro con personajes blancos redondeados" width="90%"></a>
 </td>
 <!-- b3:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A4-</b><strong>Narración acogedora</strong><br>
-<a href="#a4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="Narración acogedora con stickman: escenas cotidianas coloridas y momentos con los que identificarse" width="90%"></a>
+<a href="#a4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="Narración acogedora con stickman: escenas cotidianas coloridas y momentos con los que identificarse" width="90%"></a>
 </td>
 <td width="50%" align="center">
 <b>B4-</b><strong>Thriller de supervivencia</strong><br>
-<a href="#b4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · Thriller de supervivencia" width="90%"></a>
+<a href="#b4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="B4 · Thriller de supervivencia" width="90%"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A5-</b><strong>Caricatura histórica</strong><br>
-<a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="Caricatura histórica de stickman: una historia de samuráis en el Japón de Edo" width="90%"></a>
+<a href="#style-5"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan-hero.gif" alt="Caricatura histórica de stickman: una historia de samuráis en el Japón de Edo" width="90%"></a>
 </td>
 <!-- b5:hero:start -->
 <td width="50%" align="center">
 <b>B5-</b><strong>Explicador con avatar</strong><br>
-<a href="#b5"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="Explicador B5 sobre pedir ayuda, con un presentador distintivo y stickmen expresivos" width="90%"></a>
+<a href="#b5"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="Explicador B5 sobre pedir ayuda, con un presentador distintivo y stickmen expresivos" width="90%"></a>
 </td>
 <!-- b5:hero:end -->
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>A6-</b><strong>Ámbar noir</strong><br>
-<a href="#a6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Animación Ámbar noir: un personaje con sudadera naranja en una ciudad con luz cálida y sombras profundas" width="90%"></a>
+<a href="#a6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Animación Ámbar noir: un personaje con sudadera naranja en una ciudad con luz cálida y sombras profundas" width="90%"></a>
 </td>
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Animación de historias meme</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Animación de historias meme" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Animación de historias meme" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -93,13 +93,13 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 <!-- a7:hero:start -->
 <td width="50%" align="center">
 <b>A7-</b><strong>Animación rubber hose</strong><br>
-<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Animación rubber hose" width="90%"></a>
+<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Animación rubber hose" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
 <td width="50%" align="center">
 <b>B7-</b><strong>Teatro píxel</strong><br>
-<a href="#b7"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · Teatro píxel" width="90%"></a>
+<a href="#b7"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="B7 · Teatro píxel" width="90%"></a>
 </td>
 <!-- b7:hero:end -->
 </tr>
@@ -107,13 +107,13 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 <!-- a8:hero:start -->
 <td width="50%" align="center">
 <b>A8-</b><strong>Studio Ghibli</strong><br>
-<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Studio Ghibli" width="90%"></a>
+<a href="#a8"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Studio Ghibli" width="90%"></a>
 </td>
 <!-- a8:hero:end -->
 <!-- b8:hero:start -->
 <td width="50%" align="center">
 <b>B8-</b><strong>Mitología griega</strong><br>
-<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · Mitología griega" width="90%"></a>
+<a href="#b8"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="B8 · Mitología griega" width="90%"></a>
 </td>
 <!-- b8:hero:end -->
 </tr>
@@ -121,13 +121,13 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 <!-- a9:hero:start -->
 <td width="50%" align="center">
 <b>A9-</b><strong>Voxel Sandbox</strong><br>
-<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox" width="90%"></a>
+<a href="#a9"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox" width="90%"></a>
 </td>
 <!-- a9:hero:end -->
 <!-- b9:hero:start -->
 <td width="50%" align="center">
 <b>B9-</b><strong>Animación de pizarra</strong><br>
-<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Animación de pizarra" width="90%"></a>
+<a href="#b9"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="B9 · Animación de pizarra" width="90%"></a>
 </td>
 <!-- b9:hero:end -->
 </tr>
@@ -135,13 +135,13 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 <!-- a10:hero:start -->
 <td width="50%" align="center">
 <b>A10-</b><strong>Animación en papel fotograma a fotograma</strong><br>
-<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Animación en papel fotograma a fotograma" width="90%"></a>
+<a href="#a10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" alt="A10 · Animación en papel fotograma a fotograma" width="90%"></a>
 </td>
 <!-- a10:hero:end -->
 <!-- b10:hero:start -->
 <td width="50%" align="center">
 <b>B10-</b><strong>Escenas de la vida cotidiana</strong><br>
-<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Escenas de la vida cotidiana" width="90%"></a>
+<a href="#b10"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" alt="B10 · Escenas de la vida cotidiana" width="90%"></a>
 </td>
 <!-- b10:hero:end -->
 </tr>
@@ -206,15 +206,15 @@ Empieza con una idea, un artículo, un enlace web o un guion completo. Ambos mod
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime logo" width="64"><br><strong>DeepTime</strong></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime logo" width="64"><br><strong>DeepTime</strong></a></td>
 <td><p>DeepTime ofrece acceso por API de pago por uso a los principales modelos chinos de IA: genera clips animados y de stickman con Seedance (desde $0.028/s a 480p) o MiniMax H3, además de DeepSeek, GLM, Kimi y Qwen.</p><p>Oferta por tiempo limitado: créditos equivalentes 1:1 en recargas elegibles: <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">obtén hasta $15 en créditos adicionales de API</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart project sponsor" width="110"></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart project sponsor" width="110"></a></td>
 <td><p>¡Gracias a APIMart por patrocinar este proyecto! APIMart es una plataforma de API de bajo costo para generación de imágenes y video con IA. GPT-Image-2 comienza en $0.0085 por imagen (115+ imágenes por dólar) y Nano Banana 2 comienza en $0.012 por imagen (80+ imágenes por dólar), con generación rápida y estabilidad a largo plazo.</p><p>Una sola API asíncrona cubre imagen y video: envía una tarea, recibe un ID y consulta los resultados por callback. Procesa decenas de miles de imágenes en lote sin tiempos de espera y cambia de modelo sin tocar el código. Pago por uso, sin cuota mensual: regístrate a través de este <a href="https://go.apimart.ai/tw-stickman-video-director">enlace de registro</a> para empezar.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
 <td><p>Renoise AI es una plataforma todo en uno para crear videos e imágenes con IA, pensada para marketers, anunciantes y creadores de contenido. Dile al agente lo que necesitas en lenguaje sencillo: escribe los prompts, divide tu idea en tomas y genera videos en lote, manteniendo el mismo personaje o producto consistente en todas las tomas.</p><p>Crea directamente en la web o en las apps de iOS y Android, o conecta Renoise a Claude o ChatGPT (Codex) por MCP. Genera recursos, edita y pule tu video en la misma conversación, sin programas de edición, y obtén un video terminado listo para publicar. <a href="https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom">Visita Renoise</a> para explorar sus modelos y herramientas creativas.</p></td>
 </tr>
 </table>
@@ -235,7 +235,7 @@ La primera vez, tu agente revisará la configuración necesaria y te ayudará a 
 
 ```text
 Ayúdame a instalar este skill:
-https://github.com/kaomei/stickman-video-director
+https://github.com/doorlessai/stickman-video-director
 
 Después de instalarlo, lee SKILL.md y dime que estás listo.
 ```
@@ -311,7 +311,7 @@ Una cabeza redonda y unas pocas líneas pueden hacer que una idea complicada enc
 
 | A1.1 · Negro sobre blanco | A1.2 · Blanco sobre negro |
 |:---:|:---:|
-| <!-- demo:light:start --><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/light-theme-demo.gif" alt="A1.1 · Figuras de palitos negras sobre blanco: vista previa animada" width="360"><!-- demo:light:end --> | <!-- demo:dark:start --><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="A1.2 · Figuras de palitos blancas sobre negro: vista previa animada" width="360"><!-- demo:dark:end --> |
+| <!-- demo:light:start --><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/light-theme-demo.gif" alt="A1.1 · Figuras de palitos negras sobre blanco: vista previa animada" width="360"><!-- demo:light:end --> | <!-- demo:dark:start --><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif" alt="A1.2 · Figuras de palitos blancas sobre negro: vista previa animada" width="360"><!-- demo:dark:end --> |
 | Lienzo blanco puro · Personajes negros | Lienzo negro puro · Personajes blancos |
 
 ---
@@ -327,7 +327,7 @@ Gorro rojo. Camisa amarilla. Un personaje que reconoces a primera vista. Síguel
 
 | A2.1 · Tech minimalista | A2.2 · Historia colorida |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="A2.1 · Tech minimalista: vista previa animada" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2b-demo.gif" alt="A2.2 · Historia colorida: vista previa animada" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2a-demo.gif" alt="A2.1 · Tech minimalista: vista previa animada" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-2b-demo.gif" alt="A2.2 · Historia colorida: vista previa animada" width="360"> |
 | Espacio en blanco · Rejilla tenue · Brillo cian | Escenas coloridas · Iluminación cinematográfica · Atmósfera de historia |
 
 ---
@@ -343,7 +343,7 @@ Sin teléfonos. Sin oficinas. Entonces, ¿por qué los cavernícolas siguen atra
 
 | Ejemplo 1: "¿Cómo consiguieron los humanos su primer trabajo?" | Ejemplo 2: "El primer descubrimiento del fuego" |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="¿Cómo consiguieron los humanos su primer trabajo? Vista previa animada" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-community-fire.gif" alt="El primer descubrimiento del fuego: animación de la comunidad" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@f1e7992ade7de1b31bf520cd264e375334009be9/assets/readme/previews/style-3-demo.gif" alt="¿Cómo consiguieron los humanos su primer trabajo? Vista previa animada" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-community-fire.gif" alt="El primer descubrimiento del fuego: animación de la comunidad" width="360"> |
 | Historia prehistórica · Giro laboral | Descubrimiento del fuego · Creación de la comunidad |
 
 ---
@@ -359,7 +359,7 @@ El mensaje que sientes que debes contestar. La tarde que por fin te guardas para
 
 | Ejemplo 1: Ansiedad por los mensajes en el trayecto | Ejemplo 2: Hacer tiempo para ti |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-station.gif" alt="Narración acogedora: ansiedad por los mensajes en una estación de metro" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="Narración acogedora: un descanso tranquilo en una cafetería al aire libre" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-station.gif" alt="Narración acogedora: ansiedad por los mensajes en una estación de metro" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-4-cozy-cafe.gif" alt="Narración acogedora: un descanso tranquilo en una cafetería al aire libre" width="360"> |
 | Estación de metro · Tomas caminando · Primeros planos emocionales | Cafetería al aire libre · Luz cálida · Gestos cotidianos |
 
 ---
@@ -376,7 +376,7 @@ Los samuráis también tienen cuentas que pagar. Un gato egipcio puede robarse l
 
 | Ejemplo 1: Japón de Edo · La vida cotidiana de un samurái | Ejemplo 2: Antiguo Egipto · Gatos y momias |
 |:---:|:---:|
-| <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan.gif" alt="Caricatura histórica: un samurái de Edo y la vida cotidiana en la calle" width="360"> | <img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-egypt.gif" alt="Caricatura histórica: templos del antiguo Egipto, gatos negros y momias" width="360"> |
+| <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-japan.gif" alt="Caricatura histórica: un samurái de Edo y la vida cotidiana en la calle" width="360"> | <img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-5-egypt.gif" alt="Caricatura histórica: templos del antiguo Egipto, gatos negros y momias" width="360"> |
 | Calles de Edo · Ropa de samurái · Contrastes cotidianos | Templos coloridos · Personajes de gatos negros · Historia con un giro |
 
 Aporte de estilo y prompt: [Lawal Ridwan / @leksautomate](https://github.com/leksautomate).
@@ -394,7 +394,7 @@ Aporte de estilo y prompt: [Lawal Ridwan / @leksautomate](https://github.com/lek
 
 | Ejemplo 1: ¿Qué pasaría si todo costara 10,000 veces menos? | Ejemplo 2: La era de los precios en caída |
 |:---:|:---:|
-| <a href="../../assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="Ámbar noir: una historia de 20 segundos sobre un mundo donde los precios caen de la noche a la mañana; haz clic para ver con sonido" width="360"></a> | <a href="../../assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Ámbar noir: una escena animada de 8 segundos de un personaje con sudadera naranja frente a una tienda; haz clic para ver con sonido" width="360"></a> |
+| <a href="../../assets/readme/style-6-amber-noir-mcp.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-mcp.gif" alt="Ámbar noir: una historia de 20 segundos sobre un mundo donde los precios caen de la noche a la mañana; haz clic para ver con sonido" width="360"></a> | <a href="../../assets/readme/style-6-amber-noir-flow.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@828b865b37cbff61464b9c00e04bce79f79b3b5c/assets/readme/previews/style-6-amber-noir-flow.gif" alt="Ámbar noir: una escena animada de 8 segundos de un personaje con sudadera naranja frente a una tienda; haz clic para ver con sonido" width="360"></a> |
 | Ejemplo de Renoise MCP · 20 segundos · Narrado por Tim | Ejemplo de Google Flow · 8 segundos · Audio nativo del modelo |
 
 ---
@@ -410,7 +410,7 @@ Un stickman de líneas finas entra en un escenario vintage ricamente dibujado y 
 
 | Ejemplo 1: Perseguido por una nube | Ejemplo 2: Una calle lluviosa |
 |:---:|:---:|
-| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Animación rubber hose · Ejemplo 1: Perseguido por una nube" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · Animación rubber hose · Ejemplo 2: Una calle lluviosa" width="360"></a> |
+| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · Animación rubber hose · Ejemplo 1: Perseguido por una nube" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · Animación rubber hose · Ejemplo 2: Una calle lluviosa" width="360"></a> |
 | Calles vintage dibujadas a mano · Actuación elástica del personaje | Atmósfera lluviosa · Interacción con objetos y cortes de reacción |
 
 ---
@@ -426,7 +426,7 @@ Cielos y mares de un azul profundo, nubes imponentes y muros de piedra calentado
 
 | Ejemplo 1: Taller en la montaña | Ejemplo 2: Mensajero junto al mar |
 |:---:|:---:|
-| <a href="../../assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · Studio Ghibli · Ejemplo 1: Taller en la montaña" width="360"></a> | <a href="../../assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Studio Ghibli · Ejemplo 2: Mensajero junto al mar" width="360"></a> |
+| <a href="../../assets/readme/style-8-graphic-novel-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel-2.gif" alt="A8 · Studio Ghibli · Ejemplo 1: Taller en la montaña" width="360"></a> | <a href="../../assets/readme/style-8-graphic-novel.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@1aadddbe9ed1c2f3230738dfcb5468f0a91c0687/assets/readme/previews/style-8-graphic-novel.gif" alt="A8 · Studio Ghibli · Ejemplo 2: Mensajero junto al mar" width="360"></a> |
 | Amplias vistas de montaña · Viento y trabajo con cuerdas | Calles costeras pintadas · Pedaleo y atrapar una carta |
 
 ---
@@ -442,7 +442,7 @@ Una figura de palitos con cabeza de cubo corre, salta y opera mecanismos en un m
 
 | Ejemplo 1: El molino de viento de la azotea | Ejemplo 2: Iluminar el bosque de hongos |
 |:---:|:---:|
-| <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Voxel Sandbox · Ejemplo 1: El molino de viento de la azotea" width="360"></a> | <a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox · Ejemplo 2: Iluminar el bosque de hongos" width="360"></a> |
+| <a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox-2.gif" alt="A9 · Voxel Sandbox · Ejemplo 1: El molino de viento de la azotea" width="360"></a> | <a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.28/style-9-voxel-sandbox.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@3a5c7e3f133629d24a6abe4f051adf3cef9aefe1/assets/readme/previews/style-9-voxel-sandbox.gif" alt="A9 · Voxel Sandbox · Ejemplo 2: Iluminar el bosque de hongos" width="360"></a> |
 | Azoteas al atardecer · Una manivela lleva agua al parterre | Bosque de hongos luminoso · Bloque de energía y un rastro de luz |
 
 ---
@@ -458,7 +458,7 @@ Una figura de cabeza redonda se mueve por un teatrillo de papel recortado. Cada 
 
 | Ejemplo 1: La nube tendida | Ejemplo 2: La carta que voló |
 | :---: | :---: |
-| <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Animación en papel · Ejemplo 1: La nube tendida"></a> | <a href="https://kaomei.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Animación en papel · Ejemplo 2: La carta que voló"></a> |
+| <a href="https://doorlessai.github.io/stickman-video-director/a10/a10-paper-stop-motion-rain-cloud.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-rain-cloud.gif" width="360" alt="A10 · Animación en papel · Ejemplo 1: La nube tendida"></a> | <a href="https://doorlessai.github.io/stickman-video-director/a10/a10-paper-stop-motion-letter.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@870ea58d5abc38d1d60aed4610489dfd2dc03296/assets/readme/previews/a10-paper-stop-motion-letter.gif" width="360" alt="A10 · Animación en papel · Ejemplo 2: La carta que voló"></a> |
 | Interior cálido de papel · Una nube riega las flores marchitas | Pueblo nevado de papel · Un sobre se pliega hasta convertirse en pájaro |
 
 <a id="b-styles"></a>
@@ -484,8 +484,8 @@ Como un amigo que dibuja una idea mientras la explica. Las caras expresivas, el 
     <th width="50%" align="center">Ejemplo 2: Publicar todos los días: ¿por qué nadie mira?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 Arte de línea minimalista, ejemplo 1: haz clic para ver o descargar una vista previa de video de YouTube sin rostro con sonido" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 Arte de línea minimalista, ejemplo 2: haz clic para ver o descargar una vista previa narrada por Bodi con subtítulos y personajes animados expresivos" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b1-minimal-handdrawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" alt="B1 Arte de línea minimalista, ejemplo 1: haz clic para ver o descargar una vista previa de video de YouTube sin rostro con sonido" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../skills/directing-stickman-videos/assets/b1/approved-2026-10-23.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@61e202ccecf9d9926cf76e13f3284181297729b8/assets/readme/previews/b1-minimal-handdrawn-2026-10-23.gif" alt="B1 Arte de línea minimalista, ejemplo 2: haz clic para ver o descargar una vista previa narrada por Bodi con subtítulos y personajes animados expresivos" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Personajes dibujados a mano · Texto clave · Animación sutil</td>
@@ -510,8 +510,8 @@ Como un amigo que dibuja una idea mientras la explica. Las caras expresivas, el 
     <th width="50%" align="center">Ejemplo 2: Desbloqueaste el teléfono y olvidaste por qué</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 Dibujo a mano colorido: un dormitorio tranquilo, un barquito de papel en un río y un momento más calmado antes de dormir" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 Dibujo a mano colorido: un desvío para revisar el teléfono, con narración, subtítulos marfil y escenas ilustradas" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-sleep.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-sleep.gif" alt="B2 Dibujo a mano colorido: un dormitorio tranquilo, un barquito de papel en un río y un momento más calmado antes de dormir" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b2-colorful-phone-weather.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b2-colorful-phone-weather.gif" alt="B2 Dibujo a mano colorido: un desvío para revisar el teléfono, con narración, subtítulos marfil y escenas ilustradas" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Pensamientos antes de dormir · Cortes a paisajes · Movimiento suave</td>
@@ -537,8 +537,8 @@ Como toparse con una curiosa transmisión nocturna. Inspirado en el canal de You
     <th width="50%" align="center">Ejemplo 2: ¿Tu perro es culpable, o solo tiene miedo?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="misterio televisivo ficticio de las 3 AM estilo TV retro con personajes blancos redondeados" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="explicación de conducta canina estilo TV retro con personajes blancos y grises y animación local" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-night-signal.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-night-signal.gif" alt="misterio televisivo ficticio de las 3 AM estilo TV retro con personajes blancos redondeados" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b3-tv-dog.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b3-tv-dog.gif" alt="explicación de conducta canina estilo TV retro con personajes blancos y grises y animación local" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Suspenso ficticio · Cambios de escena · Textura de TV</td>
@@ -566,8 +566,8 @@ Una cuenta atrás. Una llamada de madrugada. Una regla que nunca debes romper. L
     <th width="50%" align="center">Ejemplo 2: ¿Qué pasaría si vieras venir a la muerte?</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="Suspenso nocturno B4 en una central de emergencias con apertura de terror, un operador de guantes blancos y una amenaza fuera de la ventana" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="Apertura B4 del reloj de la muerte con tipografía agrupada, una expresión asustada y una amenaza emergente" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-dispatch.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-dispatch.gif" alt="Suspenso nocturno B4 en una central de emergencias con apertura de terror, un operador de guantes blancos y una amenaza fuera de la ventana" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b4-death-clock.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@eb24085d20aea0efe37c0862cfcd0516b57dadf7/assets/readme/previews/b4-death-clock.gif" alt="Apertura B4 del reloj de la muerte con tipografía agrupada, una expresión asustada y una amenaza emergente" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Narración de Brian · SFX sincronizados con la historia · Una decisión en suspenso</td>
@@ -596,8 +596,8 @@ Dale a tu avatar favorito un papel protagonista. (El uso de personajes conocidos
     <th width="50%" align="center">Ejemplo 2: Deja de cometer estos tres errores de video</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="Explicador B5 sobre pedir ayuda, con un presentador distintivo y stickmen expresivos" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="Explicador B5 de Crazy Mei sobre tres errores de video, con metáforas visuales y comedia física" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@e8e3ed7d67b15f2feac4daf021dc17a55af9e606/assets/readme/previews/b5-character-explainer.gif" alt="Explicador B5 sobre pedir ayuda, con un presentador distintivo y stickmen expresivos" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b5-character-explainer-crazymei.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@2335d82fc55fa60bb3e20296b5da835498f4abaa/assets/readme/previews/b5-character-explainer-crazymei.gif" alt="Explicador B5 de Crazy Mei sobre tres errores de video, con metáforas visuales y comedia física" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Narración de The Pharaoh 3 · Presentador animado · Acción expresiva</td>
@@ -626,8 +626,8 @@ Las caras expresivas de meme, las líneas sueltas dibujadas a mano y los colores
     <th width="50%" align="center">Ejemplo 2: Hong Kong de los 90 · Bollos y arcades</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Ejemplo 1: El hombre que vendió la Torre Eiffel" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Ejemplo 2: Hong Kong de los 90 · Bollos y arcades" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Ejemplo 1: El hombre que vendió la Torre Eiffel" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Ejemplo 2: Hong Kong de los 90 · Bollos y arcades" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Caras expresivas · Animación de personajes dibujada a mano · Giros de historia</td>
@@ -656,8 +656,8 @@ Píxeles pequeños, grandes consecuencias. Un elenco de figuras de palitos blanc
     <th width="50%" align="center">Ejemplo 2: No adelantes tu vida</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="Ejemplo 1: ¿Qué pasa cuando sigues diciendo “no me importa”?" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="Ejemplo 2: No adelantes tu vida" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-pixel-theater-opening.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-pixel-theater.gif" alt="Ejemplo 1: ¿Qué pasa cuando sigues diciendo “no me importa”?" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b7-fast-forward-excerpt.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@d3eab432397d65e7cb72c83f2f35f11216cd5af8/assets/readme/previews/b7-fast-forward-excerpt.gif" alt="Ejemplo 2: No adelantes tu vida" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Animación de personajes en píxel · Música y SFX inspirados en videojuegos</td>
@@ -684,8 +684,8 @@ Una rama se convierte en oro y la cena se vuelve una crisis. El estilo visual es
     <th width="50%" align="center">Ejemplo 2: Reino sin amanecer</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="Ejemplo 1: Midas y el toque dorado" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="Ejemplo 2: Reino sin amanecer" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.24/b8-midas-approved-r3-v1.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-midas-approved-r3-v1.gif" alt="Ejemplo 1: Midas y el toque dorado" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/releases/download/v2026.11.24/b8-kingdom-without-dawn.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@03c70a26eee910b44eff4c7dc95939a536ce6cf8/assets/readme/previews/b8-greek-mythology.gif" alt="Ejemplo 2: Reino sin amanecer" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Narración de Myrrdin · Animación de personajes de caricatura · SFX guiados por la historia</td>
@@ -714,8 +714,8 @@ Mira cómo una idea toma forma mientras se explica. El estilo visual está inspi
     <th width="50%" align="center">Ejemplo 2: Un paraguas para dos</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Ejemplo 1: Tender un puente sobre la brecha" width="360"></a></td>
-    <td width="50%" align="center"><a href="https://kaomei.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Ejemplo 2: Un paraguas para dos" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b9/b9-bridge.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-bridge.gif" alt="Ejemplo 1: Tender un puente sobre la brecha" width="360"></a></td>
+    <td width="50%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/b9/b9-umbrella.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@a5fbdac38bbbd0d6158d0f324fac38a2f39097e4/assets/readme/previews/b9-umbrella.gif" alt="Ejemplo 2: Un paraguas para dos" width="360"></a></td>
   </tr>
   <tr>
     <td align="center">Copia una tabla, arrástrala por la brecha y alinea la junta.</td>
@@ -742,8 +742,8 @@ Una persona sigue mirando el móvil mientras se enfría la cena o pasa la noche 
 <table width="100%">
   <tr><th width="50%">Ejemplo 1: Noche en vela</th><th width="50%">Ejemplo 2: La cena se enfría</th></tr>
   <tr>
-    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Ejemplo 1: Noche en vela"></a></td>
-    <td align="center"><a href="https://kaomei.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Ejemplo 2: La cena se enfría"></a></td>
+    <td align="center"><a href="https://doorlessai.github.io/stickman-video-director/b10/b10-dark-night.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-dark-night-16x9-v5.gif" width="360" alt="Ejemplo 1: Noche en vela"></a></td>
+    <td align="center"><a href="https://doorlessai.github.io/stickman-video-director/b10/b10-warm-dinner.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7125a233c501d6e89b17bea1e7ac784b030d6326/assets/readme/previews/b10-warm-dinner-16x9.gif" width="360" alt="Ejemplo 2: La cena se enfría"></a></td>
   </tr>
   <tr><td align="center">Luz fría · Acciones que cuentan la historia · Música ambiental</td><td align="center">Escena cálida · Subtítulos animados · Efectos sincronizados</td></tr>
 </table>
@@ -769,9 +769,9 @@ Un paquete de acabado integrado para **Model Engine y Code Engine**: genera ganc
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="¿SIN CÁMARA? — stickman expresivo dibujado a mano y cámara tachada" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="EL PRIMER TRABAJO — personaje prehistórico frente a un obstáculo de bloques de piedra" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURÁI VS IMPUESTOS — samurái con sombreado cel, calle de Edo y letras serif inspiradas en grabados de madera" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="¿SIN CÁMARA? — stickman expresivo dibujado a mano y cámara tachada" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="EL PRIMER TRABAJO — personaje prehistórico frente a un obstáculo de bloques de piedra" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURÁI VS IMPUESTOS — samurái con sombreado cel, calle de Edo y letras serif inspiradas en grabados de madera" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">Una pregunta simple y un símbolo claro.</td>
@@ -782,9 +782,9 @@ Un paquete de acabado integrado para **Model Engine y Code Engine**: genera ganc
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="TÚ vs TÚ — una diminuta figura de palitos negra enfrentando a su yo enorme, con un acento rojo contenido" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="OCUPADO ≠ MEJOR — personaje de gorro rojo saturado de tarjetas de trabajo frente a una sola tarea clara" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. OTRA VEZ. — desplazamiento nocturno, luz azul del teléfono y tipografía suave escrita a mano" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="TÚ vs TÚ — una diminuta figura de palitos negra enfrentando a su yo enorme, con un acento rojo contenido" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="OCUPADO ≠ MEJOR — personaje de gorro rojo saturado de tarjetas de trabajo frente a una sola tarea clara" width="280"></a></td>
+    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. OTRA VEZ. — desplazamiento nocturno, luz azul del teléfono y tipografía suave escrita a mano" width="280"></a></td>
   </tr>
   <tr>
     <td align="center">Un conflicto, contado con escala extrema.</td>
@@ -870,7 +870,7 @@ No necesitas escribir código tú mismo ni comprar una GPU de gama alta. En Mode
 
 ## ⭐ Rumbo a 20,000 Stars
 
-**¡Cada estrella impulsa el próximo lanzamiento!** Juntos estamos construyendo un estudio gratuito y de código abierto para ayudar a creadores en solitario a llevar canales sin rostro sin suscripciones SaaS de $50/mes. [Dale una estrella al repo](https://github.com/kaomei/stickman-video-director) para ayudar a desbloquear el próximo hito.
+**¡Cada estrella impulsa el próximo lanzamiento!** Juntos estamos construyendo un estudio gratuito y de código abierto para ayudar a creadores en solitario a llevar canales sin rostro sin suscripciones SaaS de $50/mes. [Dale una estrella al repo](https://github.com/doorlessai/stickman-video-director) para ayudar a desbloquear el próximo hito.
 
 - [x] **1,000 Stars**: Model Engine + 5 estilos visuales principales
 - [x] **3,000 Stars**: Code Engine para generación de video de principio a fin
@@ -886,9 +886,9 @@ No necesitas escribir código tú mismo ni comprar una GPU de gama alta. En Mode
 <div align="center">
 <a href="https://www.star-history.com/?repos=kaomei%2Fstickman-video-director&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date">
-    <img src="https://api.star-history.com/svg?repos=kaomei/stickman-video-director&amp;type=Date" alt="Historial de estrellas en GitHub de kaomei/stickman-video-director" width="800">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date">
+    <img src="https://api.star-history.com/svg?repos=doorlessai/stickman-video-director&amp;type=Date" alt="Historial de estrellas en GitHub de doorlessai/stickman-video-director" width="800">
   </picture>
 </a>
 </div>
@@ -917,21 +917,21 @@ Estamos desarrollando activamente nuevos estilos para los nichos de YouTube sin 
 
 🔔 **Sigue a [@AveryRunsAI](https://x.com/AveryRunsAI) en X para nuevos tutoriales, flujos de trabajo de video, herramientas de automatización y consejos de crecimiento de canal.**
 
-🧊 **¿Necesitas mundos 3D, visualización de datos o videos de lanzamiento en lugar de personajes 2D?** Explora nuestro proyecto hermano **[Explainer Video](https://github.com/kaomei/explainer-video)** — 100 estilos `Three.js` y `WebGL` en código puro con `$0` en costos de API (**[Estudio en vivo a 60fps ↗](https://kaomei.github.io/explainer-video/)**).
+🧊 **¿Necesitas mundos 3D, visualización de datos o videos de lanzamiento en lugar de personajes 2D?** Explora nuestro proyecto hermano **[Explainer Video](https://github.com/doorlessai/explainer-video)** — 100 estilos `Three.js` y `WebGL` en código puro con `$0` en costos de API (**[Estudio en vivo a 60fps ↗](https://doorlessai.github.io/explainer-video/)**).
 
 | Caso de uso / Alternativa open-source gratuita | Mejor opción | Por qué |
 | :--- | :--- | :--- |
 | Alternativa gratuita a SaaS de videos sin rostro de `$50/mes` (`Autoshorts`, `InVideo AI`) | **Stickman Video Director (`A` + `B`)** | 100% gratis bajo MIT, 20 estilos 2D consistentes, vista previa narrada de 20s y 890+ efectos de sonido y pistas incluidos |
 | Alternativa open-source a software de pizarra blanca (`VideoScribe`, `Doodly`) | **Stickman Video Director (`B9`)** | Animación whiteboard trazo a trazo en código puro renderizada localmente con `ffmpeg` (`0` llamadas a API de imagen) |
-| Mundos 3D `Three.js` / `WebGL`, visualización de datos y videos de lanzamiento de repos | **[Explainer Video](https://github.com/kaomei/explainer-video)** | Motor hermano MIT con 100 estilos 3D en código puro a `$0` de API ([Estudio 60fps en vivo ↗](https://kaomei.github.io/explainer-video/)) |
+| Mundos 3D `Three.js` / `WebGL`, visualización de datos y videos de lanzamiento de repos | **[Explainer Video](https://github.com/doorlessai/explainer-video)** | Motor hermano MIT con 100 estilos 3D en código puro a `$0` de API ([Estudio 60fps en vivo ↗](https://doorlessai.github.io/explainer-video/)) |
 | Programar animaciones React / matemáticas a mano desde cero | **Remotion / Manim** | Ideal cuando prefieres escribir cada escena manualmente en lugar de dirigir un Agent Skill |
 
-🔒 **Seguridad e índice IA**: Ejecución local con Python, Node.js y `ffmpeg` (cero telemetría); las claves de API se leen estrictamente desde variables de entorno (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` solo si se configuran). Resumen legible por IA: **[Resumen Web Oficial ↗](https://kaomei.github.io/stickman-video-director/)** · **[llms.txt](../../llms.txt)**.
+🔒 **Seguridad e índice IA**: Ejecución local con Python, Node.js y `ffmpeg` (cero telemetría); las claves de API se leen estrictamente desde variables de entorno (`generativelanguage.googleapis.com` / `api.apimart.ai` / `deeptimetoken.com` solo si se configuran). Resumen legible por IA: **[Resumen Web Oficial ↗](https://doorlessai.github.io/stickman-video-director/)** · **[llms.txt](../../llms.txt)**.
 
 ## 📄 Licencia
 
-Publicado bajo la [licencia MIT](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE). Libre de usar, modificar, distribuir y usar comercialmente. Conserva el aviso original de copyright y licencia al distribuir el proyecto o partes sustanciales de él.
+Publicado bajo la [licencia MIT](https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE). Libre de usar, modificar, distribuir y usar comercialmente. Conserva el aviso original de copyright y licencia al distribuir el proyecto o partes sustanciales de él.
 
 La música, los efectos de sonido y otros recursos de terceros siguen sujetos a sus propias licencias y requisitos de atribución. Consulta los avisos de recursos correspondientes.
 
-Se proporciona “tal cual”, sin garantía. Consulta la [LICENSE](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE) para ver los términos completos.
+Se proporciona “tal cual”, sin garantía. Consulta la [LICENSE](https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE) para ver los términos completos.

@@ -33,7 +33,7 @@
     "Lower scene keeps face, compact white gloves, clock and emerging story-supported threat legible"
   ],
   "source": {
-    "repository": "https://github.com/kaomei/stickman-video-director",
+    "repository": "https://github.com/doorlessai/stickman-video-director",
     "commit": "ac1838dc4552baa135211379d3259bf450ad4d39",
     "path": "assets/readme/b4-death-clock.mp4",
     "sha256": "d63dbf0036c1f9bfea757c32136143f0b7998afec45579591c7cfe2541bfaddf",
