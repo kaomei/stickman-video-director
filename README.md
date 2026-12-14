@@ -936,3 +936,5 @@ Released under the [MIT License](https://github.com/doorlessai/stickman-video-di
 Third-party music, sound effects, and other assets remain subject to their own licenses and attribution requirements. See the corresponding asset notices.
 
 Provided “as is,” without warranty. See [LICENSE](https://github.com/doorlessai/stickman-video-director/blob/main/LICENSE) for the full terms.
+
+ · [![Caporia capability audit](https://caporia.co/audit/70e0a64f-4866-4dba-a1c7-4426d3920f0a/badge.svg)](https://caporia.co/audit/70e0a64f-4866-4dba-a1c7-4426d3920f0a)
