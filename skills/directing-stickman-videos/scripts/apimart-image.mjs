@@ -19,6 +19,8 @@ const MODEL_ALIASES = {
   'nano-banana-2.1': { apiModel: 'gemini-nano-banana-2.1-ext', lowercaseRes: false, maxRefs: 14 },
   'gemini-nano-banana-2.1-ext': { apiModel: 'gemini-nano-banana-2.1-ext', lowercaseRes: false, maxRefs: 14 },
   'gemini-nano-banana-2.1': { apiModel: 'gemini-nano-banana-2.1', lowercaseRes: false, maxRefs: 14 },
+  'nano-banana-3': { apiModel: 'gemini-nano-banana-3', lowercaseRes: false, maxRefs: 14 },
+  'gemini-nano-banana-3': { apiModel: 'gemini-nano-banana-3', lowercaseRes: false, maxRefs: 14 },
   'gpt-image-2': { apiModel: 'gpt-image-2', lowercaseRes: true, maxRefs: 15 },
   'gpt-image-2-ext': { apiModel: 'gpt-image-2', lowercaseRes: true, maxRefs: 15 },
   'gpt-image-2-official': { apiModel: 'gpt-image-2-official', lowercaseRes: true, maxRefs: 16 },
@@ -184,7 +186,7 @@ export async function lockRegionOntoBefore(beforePath, afterInput, outPath, {
 export function resolveApimartModel(modelFlag = 'gpt-image-2', sizeFlag = '1K') {
   const entry = MODEL_ALIASES[modelFlag];
   if (!entry) {
-    throw new Error('Supported --model values: nano-banana-2, nano-banana-2.1, gpt-image-2');
+    throw new Error('Supported --model values: gpt-image-2, nano-banana-2, nano-banana-2.1, nano-banana-3');
   }
   const normalizedUpper = String(sizeFlag || '1K').toUpperCase();
   if (!['1K', '2K', '4K'].includes(normalizedUpper)) {
@@ -204,12 +206,12 @@ function printHelp() {
     'Usage:',
     '  node scripts/apimart-image.mjs --prompt "..." --output out.png --allow-network \\',
     '    [--prompt-file prompt.txt] [--reference ref.png ...] \\',
-    '    [--model gpt-image-2|nano-banana-2|nano-banana-2.1] [--aspect 16:9|9:16|1:1] [--size 1K|2K|4K] [--cutout] [--clean-holes] \\',
+    '    [--model gpt-image-2|nano-banana-2|nano-banana-2.1|nano-banana-3] [--aspect 16:9|9:16|1:1] [--size 1K|2K|4K] [--cutout] [--clean-holes] \\',
     '    [--lock-before before.png --lock-region x,y,w,h]',
     '',
     'Models & Pricing Highlights:',
-    '  - gpt-image-2 (default, $0.0085/img @ 1K, $0.015/img @ 2K): high-consistency B1/B2/B4/B5/B6/B8 asset generation',
-    '  - nano-banana-2 ($0.012/img, 80+ imgs/$1): fast alternative for 2D stickman & cel --reference style lock',
+    '  - gpt-image-2 (default & recommended primary, $0.0085/img @ 1K, $0.015/img @ 2K): prioritized for strongest B1/B2/B4/B5/B6/B8 --reference character/style fidelity & lowest cost',
+    '  - nano-banana-2 ($0.012/img, 80+ imgs/$1), nano-banana-2.1, nano-banana-3: optional alternatives when explicitly requested',
     '',
     'Environment: set APIMART_API_KEY (never paste secret keys in chat).',
     'Safety: requires explicit --allow-network after user authorization; writes <output>.request.json with zero automatic paid retries.',

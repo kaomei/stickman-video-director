@@ -33,6 +33,15 @@ test('resolveApimartModel maps friendly aliases to exact APIMart model IDs and r
   assert.equal(nb21.apiModel, 'gemini-nano-banana-2.1-ext');
   assert.equal(nb21.apiResolution, '1K');
 
+  const nb3 = resolveApimartModel('nano-banana-3', '1k');
+  assert.equal(nb3.apiModel, 'gemini-nano-banana-3');
+  assert.equal(nb3.apiResolution, '1K');
+  assert.equal(nb3.maxRefs, 14);
+
+  const defaultModel = resolveApimartModel();
+  assert.equal(defaultModel.apiModel, 'gpt-image-2');
+  assert.equal(defaultModel.apiResolution, '1k');
+
   const gpt2 = resolveApimartModel('gpt-image-2', '2K');
   assert.equal(gpt2.apiModel, 'gpt-image-2');
   assert.equal(gpt2.apiResolution, '2k');
@@ -125,6 +134,7 @@ test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and 
   assert.match(rec, /B9 · Whiteboard Sketch.*0` API calls/);
   assert.match(rec, /B10 · Slice of Life.*0` API calls/);
   assert.match(rec, /gpt-image-2/);
+  assert.match(rec, /prioritize `gpt-image-2`/i);
   assert.match(rec, /nano-banana-2/);
   assert.match(rec, /sd-2\.0-mini/);
   assert.match(rec, /kimi-k3\.1-pro/);
@@ -203,7 +213,7 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
     assert.ok(b5Kit[fn], `Missing B5 arm-geometry export: ${fn}`);
   }
   const b6b8Doc = fs.readFileSync(path.join(ROOT, 'references/b6-b8-cross-platform-production.md'), 'utf8');
-  assert.match(b6b8Doc, /Flexible Image Model Choice/);
+  assert.match(b6b8Doc, /Prioritize `gpt-image-2` by Default/);
 });
 
 test('lockRegionOntoBefore isolates B4 state changes cleanly to the declared region with zero outside drift', async t => {
