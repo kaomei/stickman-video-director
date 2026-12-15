@@ -40,7 +40,7 @@ When speech is wanted, propose a source-appropriate coherent voice profile after
 
 ## Narrative patterns: High-Completion 5-Stage Heartbeat Engine
 
-To break through the 60%+ video completion rate threshold, structure every script through this emotional heartbeat progression:
+To break through the 60%+ video completion rate threshold, structure every script through this emotional heartbeat progression (when drafting from a raw topic without supplied copy—especially in cold humor, history, science teardowns, mystery, philosophy, or brand autopsies—you may load [narrative-blueprints.md](narrative-blueprints.md) on demand and use its closest genre skeleton instead of forcing every genre into one lecture template, while honoring all style-specific overrides):
 
 1. **Stage 1: Golden Hook (黄金钩子)**
    - **Timing**: Flexible based on duration (in short 30s/60s videos, delivered rapidly within the first 2–5 seconds / `[0–3s]` of Clip 1; in 3–5min videos, establishes the premise across the first 5–15 seconds).

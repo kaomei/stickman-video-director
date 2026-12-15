@@ -29,7 +29,7 @@ Urgency, generation cost, client pressure, and requests to "pick normal settings
 
 ## Workflow
 
-1. Read `storyboard-template.md`, `style-catalog.md` and `voice-continuity.md`. Structure the narrative using the **5-Stage High-Completion Heartbeat Engine** (Golden Hook → Disrupting Assumptions → Unveiling Insider Secrets → Ultimate Truth Revelation → Elevation & Interactive Discussion), with timing dynamically scaled to the target duration and the style-specific exceptions below. Produce Phase A in the user's language, with exact VO when used in the approved narration language (English by default) and a reference translation where helpful.
+1. Read `storyboard-template.md`, `style-catalog.md` and `voice-continuity.md`. Structure the narrative using the **5-Stage High-Completion Heartbeat Engine** (Golden Hook → Disrupting Assumptions → Unveiling Insider Secrets → Ultimate Truth Revelation → Elevation & Interactive Discussion)—or, when the user provides only a raw topic without an existing script, load [narrative-blueprints.md](narrative-blueprints.md) on demand to pick one genre-matched arc—with timing dynamically scaled to the target duration and the style-specific exceptions below. Produce Phase A in the user's language, with exact VO when used in the approved narration language (English by default) and a reference translation where helpful.
 2. Request approval of the director's proposal if not already approved. Reuse equivalent current approval; do not repeat this gate or withhold prompts for a confirmed plan.
 3. If the user materially changes ratio, final duration, style, theme, narration, narrative scene structure or global direction, revise and confirm the affected part of Phase A. Preserve valid approvals elsewhere. Regrouping source jobs, trimming footage or adjusting joins within the approved story/runtime does not by itself require a new whole-plan approval.
 4. Only after approval of the current Phase A, read `omni-flash-prompt-contract.md` and produce Phase B.
@@ -48,7 +48,7 @@ For Style 4, read `cozy-storytelling.md` before planning and prompt assembly. De
 
 For Style 5, read `historical-cartoon.md` before planning and prompt assembly. Keep its drawing grammar fixed while changing the era pack. Confirm story-specific cast cards, setting, palette, props and exact narration in Phase A; repeat the full approved style and visible cast descriptions in every Phase B prompt. Its historical palette, music, physical-action pacing and story ending override generic three-color, mandatory-piano, device-count, no-idle and discussion-ending rules below. Apply the existing shared voice contract; do not apply this style's character rules to Styles 1–4.
 
-- Structure every script using the 5-stage high-completion flow:
+- Structure every script using the 5-stage high-completion flow (or a genre-matched skeleton from [narrative-blueprints.md](narrative-blueprints.md) when drafting from a topic-only brief without supplied copy, subject to style-specific overrides):
   1. **Golden Hook**: Instant curiosity trigger via a counter-intuitive question or visual paradox. Timing is flexible based on duration (e.g. within the first 2–5 seconds in short videos, up to 10–15s in long videos); never open with generic platitudes.
   2. **Disrupting Assumptions**: State what everyone thinks is true, then shatter it in one sentence to build cognitive conflict.
   3. **Unveiling Insider Secrets**: Pull back the curtain on hidden mechanics, counter-intuitive details, or the real obstacle.
