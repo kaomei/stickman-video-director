@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>Renoise AI 是面向营销广告和自媒体创作者的一站式 AI 视频与图片创作平台。用大白话跟 Agent 说需求，它替你写提示词、拆分镜、批量出片，同一个角色或产品换了镜头也不走样。</p><p>网页和 iOS、安卓 App 都能直接创作，也能通过 MCP 接进 Claude、ChatGPT（Codex），在对话里生成素材和剪辑包装，无需剪辑软件，获得可发布的成片。<a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">前往 Renoise 官网</a>探索模型与创作工具。</p></td>
+<td><p>想要真人实拍感画面、数字人口播或带货短片？把参考视频或需求丢给 Renoise AI，一个订阅调遍全球顶流视频大模型，超长单镜一次生成，角色全程一致。</p><p>Cutting Room 自动剪气口、配字幕音效，几小时的活几分钟搞定；网页、App 及 Claude Code、Codex（MCP）都能直接做，1080p 视频低至 ¥0.22/秒。<a href="https://compare.renoise.ai">对比主流平台单秒价格&nbsp;→</a></p><p>🔥 <strong>Advanced 年付首年限时 2.1 折，每天不到 ¥10，新会员热门模型不限量生成。</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">解锁无限生成 + 2.1 折&nbsp;→</a></p></td>
 </tr>
 </table>
 

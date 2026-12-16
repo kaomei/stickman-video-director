@@ -178,6 +178,7 @@ shared_links = (
     "https://doorlessai.github.io/explainer-video/",
     "https://doorlessai.github.io/stickman-video-director/",
     "https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612",
+    "https://compare.renoise.ai",
 )
 selected = sys.argv[1:] or sorted(expected_files)
 assert all(name in expected_files for name in selected), selected
@@ -549,7 +550,7 @@ for name in selected:
     assert partner_block.count('<tr>') == 3 and len(re.findall(r'<td\b', partner_block)) == 6, name
     assert 'sponsor-sjolt' not in partner_block and 'sjolt.ai' not in text.lower(), name
     assert partner_block.index('sponsor-deeptime') < partner_block.index('sponsor-apimart') < partner_block.index('sponsor-renoise'), name
-    assert re.findall(r'href="([^"]+)"', partner_block) == ['https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://go.apimart.ai/tw-stickman-video-director', 'https://go.apimart.ai/tw-stickman-video-director', 'https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612', 'https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612'], (name, "exact logo and CTA destinations")
+    assert re.findall(r'href="([^"]+)"', partner_block) == ['https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://go.apimart.ai/tw-stickman-video-director', 'https://go.apimart.ai/tw-stickman-video-director', 'https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612', 'https://compare.renoise.ai', 'https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612'], (name, "exact logo and CTA destinations")
     # GitHub rewrites relative images to its raw-file host, which failed to load
     # in the published README. Match the existing immutable CDN/Camo image path.
     partner_images = images(partner_block)
@@ -558,12 +559,11 @@ for name in selected:
         assert re.fullmatch(re.escape(pinned) + r"[a-f0-9]{40}/assets/sponsors/" + re.escape(asset), url), (name, "commit-pinned partner image", url)
         assert (root / "assets/sponsors" / asset).is_file(), (name, asset)
     renoise_row = re.findall(r'<tr>(.*?)</tr>', partner_block, re.S)[2]
-    assert renoise_row.count('<p>') == 2, (name, "two-paragraph Renoise introduction")
+    assert renoise_row.count('<p>') == 3, (name, "three-paragraph Renoise introduction")
     # Preserve the approved supplied copy; these checks do not substantiate its marketing claims.
     renoise_copy = re.search(r'<td>(.*?)</td>', renoise_row, re.S).group(1)
-    assert all(token in renoise_copy for token in ("iOS", "MCP", "Claude", "ChatGPT", "Codex")), (name, "localized Renoise coverage")
-    assert "Android" in renoise_copy or "安卓" in renoise_copy, (name, "Renoise Android app coverage")
-    assert all(token not in renoise_copy for token in ("40", "24", "Seedance", "Kling", "Wan", "GPT Image")), (name, "superseded Renoise model-count and rollout claims removed")
+    assert all(token in renoise_copy for token in ("Cutting Room", "MCP", "Claude Code", "Codex", "Advanced", "compare.renoise.ai")), (name, "localized Renoise coverage")
+    assert all(token not in renoise_copy for token in ("40+", "24h", "Seedance", "Kling", "Wan", "GPT Image")), (name, "superseded Renoise model-count and rollout claims removed")
     b5_second_images = [url for url in images(text) if url.endswith("/b5-character-explainer-crazymei.gif")]
     assert len(b5_second_images) == 1 and all(url.startswith(pinned) for url in b5_second_images), (name, "pin B5 second preview")
     apimart_row = re.findall(r'<tr>(.*?)</tr>', partner_block, re.S)[1]

@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>Renoise AI は、マーケティング・広告担当者やコンテンツクリエイター向けの、AI 動画・画像制作を一つにまとめたプラットフォームです。普段の言葉でエージェントに依頼するだけで、プロンプト作成、カット割り、動画の一括生成まで対応。カットが変わっても、同じキャラクターや商品の一貫性を保てます。</p><p>Web や iOS・Android アプリで直接制作できるほか、MCP 経由で Claude や ChatGPT（Codex）にも接続できます。会話の中で素材生成から編集・仕上げまで行えるため、編集ソフトを使わずに、そのまま公開できる動画が完成します。 <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">Renoise 公式サイト</a>でモデルと制作ツールをご覧ください。</p></td>
+<td><p>実写風映像、AIプレゼンター、商品広告が必要ですか？参考動画やアイデアを Renoise AI に入れるだけで、世界の主要動画AIモデルを1つの契約で利用でき、長尺ワンカットも一貫したキャラクターで生成できます。</p><p>Cutting Room が無音カット・字幕・効果音を数分で自動編集。Web・アプリ・Claude Code / Codex（MCP）に対応し、1080p 動画は秒単価 $0.033〜。<a href="https://compare.renoise.ai">Runway・OpenArt と秒単価を比較&nbsp;→</a></p><p>🔥 <strong>Advanced 年間プランが期間限定 79% OFF — 1日 $1.40 未満、新規会員は人気モデルが無制限生成。</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">無制限生成 + 79% OFF を解除&nbsp;→</a></p></td>
 </tr>
 </table>
 
