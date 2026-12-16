@@ -177,7 +177,7 @@ shared_links = (
     "https://github.com/doorlessai/explainer-video",
     "https://doorlessai.github.io/explainer-video/",
     "https://doorlessai.github.io/stickman-video-director/",
-    "https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom",
+    "https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612",
 )
 selected = sys.argv[1:] or sorted(expected_files)
 assert all(name in expected_files for name in selected), selected
@@ -549,7 +549,7 @@ for name in selected:
     assert partner_block.count('<tr>') == 3 and len(re.findall(r'<td\b', partner_block)) == 6, name
     assert 'sponsor-sjolt' not in partner_block and 'sjolt.ai' not in text.lower(), name
     assert partner_block.index('sponsor-deeptime') < partner_block.index('sponsor-apimart') < partner_block.index('sponsor-renoise'), name
-    assert re.findall(r'href="([^"]+)"', partner_block) == ['https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://go.apimart.ai/tw-stickman-video-director', 'https://go.apimart.ai/tw-stickman-video-director', 'https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom', 'https://renoise.ai/mcp?utm_source=crazykaomei-aini-202610&amp;utm_medium=xcom'], (name, "exact logo and CTA destinations")
+    assert re.findall(r'href="([^"]+)"', partner_block) == ['https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1', 'https://go.apimart.ai/tw-stickman-video-director', 'https://go.apimart.ai/tw-stickman-video-director', 'https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612', 'https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612'], (name, "exact logo and CTA destinations")
     # GitHub rewrites relative images to its raw-file host, which failed to load
     # in the published README. Match the existing immutable CDN/Camo image path.
     partner_images = images(partner_block)
