@@ -8,10 +8,12 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
 import { APIMART_SIGNUP_URL, cutoutOuterBackground, lockRegionOntoBefore, resolveApimartModel } from '../scripts/apimart-image.mjs';
+import { OPENSPEAKER_SIGNUP_URL, OPENSPEAKER_MCP_HTTP_URL, normalizeOpenSpeakerVoiceId } from '../scripts/openspeaker-tts.mjs';
 import { auditBStyleBreathingPace } from '../scripts/b-style-quality.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const SCRIPT = path.join(ROOT, 'scripts/apimart-image.mjs');
+const TTS_SCRIPT = path.join(ROOT, 'scripts/openspeaker-tts.mjs');
 
 test('APIMart adapter exposes canonical signup URL, pricing highlights, and offline --help', () => {
   assert.equal(APIMART_SIGNUP_URL, 'https://go.apimart.ai/tw-stickman-video-director');
@@ -122,6 +124,9 @@ test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and 
   assert.match(rec, /explicit user choice → selected style contract → available configured route/);
   assert.match(rec, /https:\/\/go\.apimart\.ai\/tw-stickman-video-director/);
   assert.match(rec, /https:\/\/deeptimetoken\.com\/\?r=qXc3&utm_source=github&utm_medium=referral&utm_campaign=stickman_video_director_202612/);
+  assert.match(rec, /https:\/\/openspeaker\.ai\/\?r=403259&s=stickman/);
+  assert.match(rec, /scripts\/openspeaker-tts\.mjs/);
+  assert.match(rec, /1,000,000 credits/);
   assert.doesNotMatch(rec, /sjolt\.ai/i);
   assert.match(rec, /gemini-omni-1\.2-flash/);
   assert.match(rec, /Seedance 2\.0 Mini/);
@@ -178,6 +183,7 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
 
   const crossPlatformScripts = [
     'scripts/apimart-image.mjs',
+    'scripts/openspeaker-tts.mjs',
     'scripts/b-audio-mixer.mjs',
     'scripts/b-code-motion-kit.mjs',
     'scripts/b1-ui-kit.mjs',
@@ -241,4 +247,45 @@ test('lockRegionOntoBefore isolates B4 state changes cleanly to the declared reg
   const bPix = readCorner(beforeImg), lPix = readCorner(lockedImg);
   assert.deepEqual(bPix.slice(0, 4), lPix.slice(0, 4), 'Outside-region pixel must remain bit-identical to before image');
   assert.ok(lPix[4] > 180 && lPix[5] < 100, 'Inside-region center pixel must adopt new state color');
+});
+
+test('OpenSpeaker exclusive TTS adapter validates prefixed voice IDs, --allow-network, env key, and receipt guard', t => {
+  assert.equal(OPENSPEAKER_SIGNUP_URL, 'https://openspeaker.ai/?r=403259&s=stickman');
+  assert.equal(OPENSPEAKER_MCP_HTTP_URL, 'https://mcp.openspeaker.ai/mcp');
+  assert.equal(normalizeOpenSpeakerVoiceId('elevenlabs_nPczCjzI2devNBz1zQrb'), 'elevenlabs_nPczCjzI2devNBz1zQrb');
+  assert.equal(normalizeOpenSpeakerVoiceId('nPczCjzI2devNBz1zQrb', 'elevenlabs'), 'elevenlabs_nPczCjzI2devNBz1zQrb');
+  assert.throws(() => normalizeOpenSpeakerVoiceId('nPczCjzI2devNBz1zQrb'), /must include a provider prefix/);
+
+  const helpRes = spawnSync(process.execPath, [TTS_SCRIPT, '--help'], { encoding: 'utf8' });
+  assert.equal(helpRes.status, 0, helpRes.stderr);
+  assert.match(helpRes.stdout, /https:\/\/openspeaker\.ai\/\?r=403259&s=stickman/);
+  assert.match(helpRes.stdout, /--allow-network/);
+  assert.match(helpRes.stdout, /1,000,000 credits/);
+
+  const noNet = spawnSync(process.execPath, [TTS_SCRIPT, '--voice-id', 'elevenlabs_abc', '--text', 'hi', '--output', 'vo.mp3'], {
+    encoding: 'utf8',
+    env: { ...process.env, OPENSPEAKER_API_KEY: 'fixture-unused' },
+  });
+  assert.notEqual(noNet.status, 0);
+  assert.match(noNet.stderr, /Network disabled; require explicit --allow-network/);
+
+  const envNoKey = { ...process.env };
+  delete envNoKey.OPENSPEAKER_API_KEY;
+  const noKey = spawnSync(process.execPath, [TTS_SCRIPT, '--voice-id', 'elevenlabs_abc', '--text', 'hi', '--output', 'vo.mp3', '--allow-network'], {
+    encoding: 'utf8',
+    env: envNoKey,
+  });
+  assert.notEqual(noKey.status, 0);
+  assert.match(noKey.stderr, /Set OPENSPEAKER_API_KEY in the environment/);
+
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'openspeaker-receipt-guard-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const out = path.join(dir, 'vo.mp3');
+  fs.writeFileSync(`${out}.request.json`, '{"status":"polling"}');
+  const dup = spawnSync(process.execPath, [TTS_SCRIPT, '--voice-id', 'elevenlabs_abc', '--text', 'hi', '--output', out, '--allow-network'], {
+    encoding: 'utf8',
+    env: { ...process.env, OPENSPEAKER_API_KEY: 'fixture-unused' },
+  });
+  assert.notEqual(dup.status, 0);
+  assert.match(dup.stderr, /Output or prior request receipt exists/);
 });
