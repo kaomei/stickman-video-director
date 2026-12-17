@@ -214,6 +214,10 @@
 <td><p>이 프로젝트를 후원해 주신 APIMart에 감사드립니다! APIMart는 AI 이미지·영상 생성에 특화된 저가 API 플랫폼입니다. GPT-Image-2는 장당 $0.0085부터(1달러당 115장 이상), Nano Banana 2는 장당 $0.012부터(1달러당 80장 이상) 제공하며 빠른 생성 속도와 장기적인 안정성을 갖추고 있습니다.</p><p>하나의 비동기 API로 이미지와 영상을 모두 처리하며, 작업을 제출해 ID를 받고 콜백으로 결과를 가져옵니다. 수만 장을 일괄 생성해도 타임아웃이 없고, 모델을 바꿔도 코드를 변경할 필요가 없습니다. 월 요금 없는 종량제 방식 — 이 <a href="https://go.apimart.ai/tw-stickman-video-director">가입 링크</a>를 통해 등록하고 바로 시작하세요.</p></td>
 </tr>
 <tr>
+<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/?r=403259&amp;s=stickman"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@bb67f6a9bffb8868d04c8a8130c9253488cc86a6/assets/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
+<td><p>OpenSpeaker는 크리에이터와 AI 에이전트를 위한 합리적인 멀티 프로바이더 AI 보이스오버·오디오 API입니다. 단일 통합 API 또는 MCP 서버(Claude Code / Codex / Cursor 지원)로 ElevenLabs, MiniMax, Fish Audio, Vbee, Edge 음성을 호출하고 타임스탬프가 정렬된 SRT 자막을 기본 출력합니다.</p><p>월 구독 없이 쓴 만큼만 내는 종량제로, <strong>$5에 1,000,000 크레딧부터 시작</strong>할 수 있습니다. <a href="https://openspeaker.ai/?r=403259&amp;s=stickman">OpenSpeaker 시작하기&nbsp;→</a></p></td>
+</tr>
+<tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
 <td><p>실사 영상, AI 아바타 토킹 영상이나 제품 광고가 필요하신가요? 참고 영상이나 아이디어를 Renoise AI에 넣으면 하나의 구독으로 글로벌 최상위 AI 영상 모델을 호출하고, 롱테이크 원샷과 일관된 캐릭터를 생성합니다.</p><p>Cutting Room이 호흡 컷 편집, 자막과 효과음을 몇 분 만에 자동 완성합니다. 웹·모바일 및 Claude Code / Codex(MCP)를 지원하며 1080p 영상은 초당 $0.033부터 시작합니다.</p><p>🔥 <strong>Advanced 연간 플랜 기간 한정 79% 할인 — 하루 $1.40 미만, 신규 회원 인기 모델 무제한 생성.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">무제한 생성 + 79% 할인 받기&nbsp;→</a></p></td>
 </tr>
