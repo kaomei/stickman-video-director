@@ -56,7 +56,7 @@ function nativeProof(report, mutate = () => {}) {
     } else if (kind === 'greek') {
       const artifact = {path: output.file, sha256: output.sha256};
       return record(kind, {ok: true, errors: []}, undefined,
-        {kind: 'b8_encoded_film', range: [0, output.duration], shot_digests: {'shot-1': 'native-shot-fingerprint'}, artifacts: [artifact], technical: {ok: true}, quality_review: {version: 1, stage: 'film', width: output.width, height: output.height, items: ['cast_style', 'composition', 'arm_direction', 'spatial_motion'].map(check => ({check, shot_id: check === 'cast_style' ? '__cast__' : 'shot-1', character_ids: ['hero'], status: 'accepted', reviewer: 'test-fixture', notes: 'Test-only recorded native check.', evidence: [artifact]}))}, visual_review: 'recorded_pass', actual_listening: 'recorded_pass', user_acceptance: 'pending'});
+        {kind: 'b8_encoded_film', range: [0, output.duration], shot_digests: {'shot-1': 'native-shot-fingerprint'}, artifacts: [artifact], technical: {ok: true}, quality_review: {version: 2, stage: 'film', width: output.width, height: output.height, items: ['cast_style', 'composition', 'shot_language', 'arm_direction', 'spatial_motion', 'causal_readability'].map(check => ({check, shot_id: check === 'cast_style' ? '__cast__' : check === 'causal_readability' ? '__film__' : 'shot-1', character_ids: ['hero'], asset_ids: [], status: 'accepted', reviewer: 'test-fixture', notes: 'Test-only recorded native check.', evidence: [artifact]}))}, visual_review: 'recorded_pass', actual_listening: 'recorded_pass', user_acceptance: 'pending'});
     } else if (kind === 'scene-storytelling') {
       const observed = (observation = 'Synthetic fixture only: a drawn hand reaches the phone, then it rests on the table.', start = 0, end = output.duration) => ({start, end, observation});
       const proof = (observation, start, end) => ({...output, ...observed(observation, start, end), speed: 1});
@@ -288,6 +288,16 @@ test('pending-style native coverage and B9 encoded hash remain actual inner requ
   assert.throws(() => checkCompleteness(pixel), /ending/);
   const greek = complete('B8', (_kind, native) => {native.review.quality_review.items[1].status = 'not_applicable';});
   assert.throws(() => checkCompleteness(greek), /pending\/failed/);
+  for(const check of ['shot_language','causal_readability','old_version']) {
+    const incomplete=complete('B8', (_kind,native)=>{
+      const q=native.review.quality_review;
+      if(check==='old_version') q.version=1;
+      else q.items=q.items.filter(r=>r.check!==check);
+    });
+    assert.throws(()=>checkCompleteness(incomplete),/visual review v2/);
+  }
+  const short=complete('B8', (_k,n)=>{n.review.kind='b8_encoded_sample';n.review.quality_review.stage='sample';});
+  assert.throws(()=>checkCompleteness(short),/encoded film review/);
   const sketch = complete('B9', (_kind, native) => {delete native.review.output_sha256;});
   assert.throws(() => checkCompleteness(sketch), /another output/);
 });

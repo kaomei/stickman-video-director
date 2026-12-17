@@ -1,5 +1,11 @@
 # B10 · 生活哲思风 — installed production workflow
 
+Use [the sample caption check](b-caption-simulation.md) with the native layout, palette and actual timeline. For new code use `scripts/b10_captions.py` and review entry, settle and the full semantic text.
+
+开工先读[动作检查 B10](b-action-review.md)。先试[窗口动作例程](../examples/b10-window/README.md)，移植走停、接触和反应方法。
+
+Give each caption, action, sound and music cue a stable ID before rendering. Reuse those IDs in the native review and final plans. State the calculated frame count, retained frame numbers and actual playback coverage separately. Keep the original order of the approved script.
+
 B10 is a project-local production module of this Skill, not another installation. Read [production](b10-scene-storytelling.md), the mandatory [performance/gait contract](b10-performance-direction.md), [acceptance](b10-scene-storytelling-acceptance.md) and [reference index](../assets/b10/reference-index.json). Choose a palette appropriate to the story; dark/cool and warm-life are equal existing reference branches, not an exhaustive palette list. Honor an existing choice rather than asking again. Defaults: no narration; semantic animated captions, music, Foley and ambience.
 
 ## Inputs and available execution

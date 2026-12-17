@@ -74,6 +74,11 @@
       "path": "portrait-arm-direction-board.jpg",
       "role": "portrait_arm_direction_board",
       "sha256": "f54e721711141d980dda20b72b9a67b322ac477369fecda363dabd4bf4829187"
+    },
+    {
+      "path": "dawn-s04-s08-motion-v1.mp4",
+      "role": "dawn_action_continuity_reference",
+      "sha256": "a84642fc335d72d3dbe1437130f704ffc7d64249bf6d675c56ebb1dbad8b3703"
     }
   ],
   "portrait_visual_feedback": {
@@ -101,5 +106,20 @@
       12.2
     ],
     "method": "Frames extracted from the actual encoded V5 film with ffmpeg, resized and arranged as QA boards; no image generation or video rerender."
+  },
+  "dawn_motion_feedback": {
+    "date": "2026-12-15",
+    "quote": "是的，这种可以",
+    "version": "dawn-s04-s08-motion-v1.mp4",
+    "sha256": "a84642fc335d72d3dbe1437130f704ffc7d64249bf6d675c56ebb1dbad8b3703",
+    "scope": "仅横屏第 4–8 镜加强版的动作编排和运镜，保留原画风基准。",
+    "fps": 60,
+    "frame_count": 466,
+    "review_points_seconds": [
+      2.4,
+      5.2,
+      6.1,
+      6.6
+    ]
   }
 }

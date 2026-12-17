@@ -1,5 +1,7 @@
 # B6 after installation: make the requested film
 
+先看所选模式的 `source_policy`。用生图模型制作的素材必须保留[结果与参考图记录](b-art-results.md)，再按当前模式核对画面。
+
 The user's outcome is a new film at the demonstrated drawing/animation quality. A gallery, prompt collection, copied asset folder or successful re-encode of V90 is not that outcome. Treat the Skill as an agent-operated production workflow: the user supplies the topic/story, duration and format; the agent performs planning, asset preparation, binding, animation, sound, inspection and delivery. Do not ask the user to fill project JSON or manually assemble the engine.
 
 ## Default route
@@ -26,6 +28,14 @@ The agent handles environment setup as well: Node 20+, FFmpeg/FFprobe, the Skill
 It creates `project.json`, `story.json`, `captions.json`, `scene.py`, `formats/landscape.json`, standalone `run.py`, `motion_review.py`, `caption_renderer.py`, `b6_space.py`, `b6_puppet.py`, trusted `b6_asset_roles.py`, portable `b6_actions.py`/`b6_iteration.py`/`b6_character_preflight.py`, empty `characters.json`/`characters/` and a locked `quality-target.json` with a project-local reference movie. `engine/` contains the full locked source/art/font/rig package. `--ratio 9:16` or `both` creates separate native plan slots, not an automatic portrait conversion. Initialization creates no finished scene, voice, synthetic approval or paid call. The agent continues authoring; initialization is never the deliverable.
 
 `--example hong-kong-v90` is solely the explicitly requested unchanged 20-second reproduction route; its report says `purpose: example-reproduction`, never a new-story success. `--example blocking-calibration` explicitly selects the retired six-second diagnostic renderer. Its frames/previews carry a visible diagnostic label and its `approve`/`render` commands are permanently disabled by renderer identity. Changing `stage`, deleting `technical_fixture` or adding review notes cannot promote it. **Never use a copied test, old film or reference shot as the requested new B6 story.**
+
+### Keep painting and camera direction separate
+
+For a B6 request with an additional motion reference, inspect the motion privately. Write down the camera path, relative travel of near and far landmarks, occlusion timing, focus change, anticipation and release. Send these observations to the scene animator. Keep motion stills, channel lighting, weather, genre and palette out of image prompts and attachments unless the user also specifically asks for that appearance.
+
+Use the installed V44 street and interior paintings returned by \`art-brief --style B6 --asset plate\` for new locations and painted objects. Use the V21b character design for \`--asset character\`. Match the mark, scale, light and material while designing the requested world. In \`project.json\`, register each image-model original under \`art_results\` with its role, path and receipt. Keep the original bytes as story inputs even if the actor uses fitted parts. Earlier standalone projects keep their own renderer and receipts. When changing their art, retain provenance for valid unchanged parts and apply the current role check to new results.
+
+Before a full preview, compare the actual first exterior and interior compositions and the widest and closest actor frames against V44. Check dry ink, garment taper, head proportions, shadows under the chin and feet, and sufficient separation from the background. Compare arm strokes at equal head width. Fix mismatches at the source. Then check depth in motion with a visible foreground crossing, a midground destination and a slower background feature. Shot counts or a successful decode cannot establish either match.
 
 ### Media roles before authoring
 

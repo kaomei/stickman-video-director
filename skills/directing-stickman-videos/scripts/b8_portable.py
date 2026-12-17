@@ -17,7 +17,7 @@ from urllib.parse import quote
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 RUNTIME_MODULES = ('b8_workflow.py', 'b8_scene.py', 'b8_drawing_jobs.py',
-                   'b8_visual_review.py', 'b8_captions.py', 'b8_portable.py')
+                   'b8_visual_review.py', 'b8_art_source.py', 'b8_captions.py', 'b8_portable.py')
 FONT_FILES = ('NotoSans.ttf', 'OFL-NotoSans.txt')
 RUNTIME_MANIFEST = 'runtime-manifest.json'
 
@@ -261,6 +261,10 @@ def _audit_project(filename, data):
                 raise ValueError(key + ': SHA256 required')
             add(media['path'], key, media['sha256'])
     caption = data.get('caption_style', {})
+    if caption.get('preset')=='midas-v2' and data.get('captions'):
+        if not caption.get('masks'): raise ValueError('Freeze Midas caption masks with proposal first')
+        for mask in caption['masks'].values():
+            add(mask['path'],'rendered cue mask',mask['sha256'])
     if caption.get('font'):
         if not caption.get('font_sha256'):
             raise ValueError('Caption font SHA256 required')
@@ -319,6 +323,8 @@ def deliver(project, output, film=None, review=None):
     """
     filename, data = _project(project)
     base = filename.parent
+    if data.get('test_only') or (base/'simulation.json').exists():
+        raise ValueError('Test-only projects cannot be delivered')
     destination = pathlib.Path(output).absolute()
     if destination.is_symlink() or destination.exists():
         raise ValueError('Delivery folder exists; choose a new directory')
@@ -329,6 +335,10 @@ def deliver(project, output, film=None, review=None):
     runtime_check = verify_runtime(base)
     if not runtime_check['ok']:
         raise ValueError('Project runtime is not self-contained: ' + '; '.join(runtime_check['errors']))
+    from b8_art_source import errors as source_errors
+    issues = source_errors(data, base, production=film is not None, require_board=film is not None)
+    if issues:
+        raise ValueError('\n'.join(issues))
     inputs, historical = _audit_project(filename, data)
     film = _selection(base, film, 'film')
     review = _selection(base, review, 'review report')

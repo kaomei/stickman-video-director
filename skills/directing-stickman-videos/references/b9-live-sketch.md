@@ -1,12 +1,16 @@
 # B9 · 白板图解风 · Whiteboard Animation
 
+Use `paint_b9_caption(image, text)` for new native exports. It applies the original pen paths and compensates for antialiasing when resizing the ink to the final frame. Compare [decoded caption crops](b-caption-simulation.md) and keep captions separate from live writing.
+
+开工先读[动作检查 B9](b-action-review.md)。先画出完整的一个想法，手写小字紧贴所指物。笔尖沿线条前进，编辑时才换箭头。松手撤框留白，下一层意思可以另起一页。鼠标操作只服务故事。同画幅看成片与样片的主轮廓、细节、字和落笔。长短笔段按弧长推进，保留自然转折。查看 pen_review 提示后再对照原图，勿整页等比压细。
+
 Use for the user's selected B9 / 白板图解风 / Whiteboard Animation. This is one style with native 16:9 and 9:16 layouts, not two styles. Read this guide, [six-part acceptance](b9-live-sketch-acceptance.md) and the [approved reference index](../assets/b9/reference-index.json); inspect the exact V29 landscape and V30 portrait drawing processes before planning. Their accepted effect is the target for capable code agents such as Codex and Claude Code, not merely successful encoding. Genuine tool limitations must be stated; they do not establish sample equivalence or waive a required check.
 
 The two current gallery films demonstrate mouse editing at normal speed. In [Bridging the Gap](../assets/b9/b9-bridge.mp4), follow the copied plank from paste to alignment. In [One Umbrella for Two](../assets/b9/b9-umbrella.mp4), follow the grouped umbrella through dragging and resizing.
 
 ## Visual identity and explanatory method
 
-- White canvas, organic fine black pen lines, simple expressive round-headed stick figures, handwritten labels and restrained red/gray emphasis. Match visible pen ends, irregularity, face/contour shapes and apparent line weight to the approved references; one width parameter is insufficient.
+- White canvas, organic black pen contours with lighter internal detail, simple expressive round-headed stick figures, handwritten labels and restrained red/gray emphasis. Match visible pen ends, irregularity, face/contour shapes and apparent line weight to the approved references; one width parameter is insufficient.
 - The drawing process is the main action: authored strokes grow along their actual paths with semantic onset, within-stroke speed changes, pen lifts and deliberate pauses. Apply the single-pen scheduling rule below across the entire current canvas. Do not scan/reveal a finished picture or animate a completed icon as a substitute for drawing.
 - Build one coherent explanation across adjacent semantic beats when appropriate. Retain useful ink, then add the action, support, comparison, cause and result. New content must explain something; ink count, filled space and continuous decorative lines do not prove richness.
 - Independently draw new story/shot objects. Reuse renderer code, curve algorithms, pen grammar and lettering methods; do not move completed people, phones, beds, brains or icons from another shot/story into the new shot. A same-script ratio adaptation may recompose that shot's original editable strokes and rerender its authored events.
@@ -35,6 +39,8 @@ Record the object, semantic reason, interval, expected change and continuation a
 For each new complete B9 film/test, plan at least one **actual, meaningful editor-like drag**: show the completed source object → cursor/selection acquire it → move that same object continuously through visible intermediate positions → land/align → release the UI and keep the result. Moving a freshly drawn label/component into its causal layout is suitable; unrelated wobbling is not. Short partial revisions need only preserve/review the relevant established operations; this does not authorize extra production.
 
 The displacement and selection/drag/release timing must be perceptible at the delivered viewing size. Record source, intermediate and destination coordinates/bounds, cursor ownership and frame times. Compare the readable operation with a corresponding V29/V30 passage (for example, V29 component placement around 21.77–22.44s), without copying its objects or mechanically copying its duration. A selection flash, a box straightening in place, a tap or bounded erase alone **does not satisfy this drag requirement**. The Ctrl+Z v1 test's successes box only straightened/released; it did not move the owner and cannot be counted as an editor drag.
+
+Compare the cursor during contact with the plank in *Bridging the Gap*. Use the white arrow with its dark contour and a thin outer halo from `draw_cursor`. Check the tip directly on dark ink and in open space at both delivery size and a small playback size. Keep all eight square controls visible and center the resize cursor on the grabbed handle. Check the encoded drag for contrast where the pointer crosses dense strokes. Preserve the thin pen weight when adjusting controls.
 
 Pause writing while acquiring, dragging, landing and releasing the selected object. Keep selection/handles/cursor attached throughout; move dependent labels/arrows with the owner or deliberately reconnect them afterward. No duplicated stationary original, teleport, disappearing/reappearing replacement or lingering UI. Do not add a human hand or cursor to all drawing merely to imitate editing; the actual selection, translation and release must carry the effect.
 
@@ -100,7 +106,7 @@ Apply the [acceptance contract](b9-live-sketch-acceptance.md) to **each actual e
 
 ## Default audiovisual completeness
 
-Selecting B9 automatically requires the [B1–B9 final delivery completeness gate](b-delivery-completeness.md) together with the existing B9 style/creative gates. Produce sample-directed captions, causal SFX and suitable background music by default, then verify each in the actual final MP4. Missing components, unchecked review or unavailable tools block a complete/pass claim. Sidecar captions, downloaded audio or successful encoding are insufficient. Keep the single-pen drawing/edit-drag process, static gray handwritten semantic captions, restrained action cues, and the existing automatic Tiptoes mix plus written permission/credit notice. Document explicit user exemptions and narrative local silence under the shared gate; production difficulty is not an exemption.
+Selecting B9 automatically requires the [B1–B10 final delivery completeness gate](b-delivery-completeness.md) together with the existing B9 style/creative gates. Produce sample-directed captions, causal SFX and suitable background music by default, then verify each in the actual final MP4. Missing components, unchecked review or unavailable tools block a complete/pass claim. Sidecar captions, downloaded audio or successful encoding are insufficient. Keep the single-pen drawing/edit-drag process, static gray handwritten semantic captions, restrained action cues, and the existing automatic Tiptoes mix plus written permission/credit notice. Document explicit user exemptions and narrative local silence under the shared gate; production difficulty is not an exemption.
 
 ```sh
 node scripts/b-delivery-completeness.mjs init --style B9 --ratio 16:9 --media /absolute/candidate.mp4 --output /absolute/completeness-review.json

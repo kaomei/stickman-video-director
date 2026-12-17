@@ -19,7 +19,7 @@ def scope(plan, shots):
     return sorted(cast), sorted(a for a in assets if plan.get('assets', {}).get(a, {}).get('character_id'))
 
 
-def template(plan, shots, stage):
+def template(plan, shots, stage, interval=None):
     portrait = plan['height'] > plan['width']
     criteria = {
         'cast_style': 'Compare all visible identities with the shared B8 cast board: contours, head/body proportions, face/hand simplification, skin and costume continuity.',
@@ -27,7 +27,7 @@ def template(plan, shots, stage):
         'arm_direction': 'Check character-relative left/right, natural wrist/elbow return to the body, grip/thumb direction, sleeve/skin and occlusion across contact and cuts; explain when no arm is visible.',
         'spatial_motion': (
             'Inspect actual encoded motion and stops: common camera/ground registration, feet and shadows, '
-            'hand-object support and motivated background movement. Reject unintended patch edges around the feet, '
+            'hand-object support and motivated background movement. Inspect the largest in-shot step and the approach, release and settle at 1x, then frame-step each alert. Check whether the camera reveals new information and the registered target reacts after arrival. Reject unintended patch edges around the feet, '
             'overlays hiding foot contact and supports out of perspective. Record the affected time. A stable hold is valid.'
         ),
         'shot_language': (
@@ -46,7 +46,19 @@ def template(plan, shots, stage):
     rows = [{'check': 'cast_style', 'shot_id': '__cast__', 'character_ids': cast, 'asset_ids': assets}]
     for shot in shots:
         for check in ['composition', 'shot_language'] + (['arm_direction'] if stage != 'proposal' else []) + (['spatial_motion'] if stage in ('sample', 'film') else []):
-            rows.append({'check': check, 'shot_id': str(shot['id'])})
+            row = {'check': check, 'shot_id': str(shot['id'])}
+            if check == 'composition' and shot.get('characters') and stage in ('proposal','keyposes'):
+                row['compare_cast'] = {cid: {'silhouette_and_proportions': '', 'shoulders_arms_and_hands': ''}
+                                       for cid in shot['characters']}
+            rows.append(row)
+    if stage in ('sample', 'film'):
+        from b8_scene import motion_alerts
+        index = {str(s['id']): s for s in shots}
+        for row in rows:
+            if row['check'] == 'spatial_motion':
+                flags = motion_alerts(plan, index[row['shot_id']], interval)
+                if flags:
+                    row['motion_alerts'] = [dict(a, disposition='pending', observation='') for a in flags]
     if stage == 'film':
         rows.append({'check': 'causal_readability', 'shot_id': '__film__'})
     for row in rows:
@@ -55,7 +67,7 @@ def template(plan, shots, stage):
             'scope': 'Recorded human/agent visual inspection only; encoding does not fill these checks or grant user acceptance.', 'items': rows}
 
 
-def errors(review, plan, shots, stage, artifacts):
+def errors(review, plan, shots, stage, artifacts, interval=None):
     """Artifacts are verified by the caller. Evidence must bind to those exact bytes."""
     if not isinstance(review, dict) or review.get('version') != VERSION:
         return ['Missing/current-version quality_review required; export and inspect this stage']
@@ -65,7 +77,7 @@ def errors(review, plan, shots, stage, artifacts):
     if not isinstance(rows, list) or any(not isinstance(row, dict) for row in rows):
         return ['quality_review.items must contain review records']
     allowed = {(a.get('path'), a.get('sha256')) for a in artifacts if isinstance(a, dict)}
-    required = template(plan, shots, stage)['items']
+    required = template(plan, shots, stage, interval)['items']
     result = []
     for expected in required:
         key = (expected['check'], expected['shot_id'])
@@ -74,6 +86,26 @@ def errors(review, plan, shots, stage, artifacts):
         if len(found) != 1:
             result.append(label + ': missing/duplicate quality review'); continue
         row = found[0]
+        for flag in expected.get('motion_alerts', []):
+            candidates = row.get('motion_alerts')
+            matches = [a for a in candidates if isinstance(a, dict) and
+                       all(a.get(k) == flag[k] for k in ('layer','frames','at','distance_px'))] if isinstance(candidates, list) else []
+            if (len(matches) != 1 or matches[0].get('disposition') != 'intentional'
+                    or not isinstance(matches[0].get('observation'), str) or not matches[0]['observation'].strip()):
+                result.append(f"{label}: inspect {flag['layer']} frames {flag['frames']} "
+                              f"at {flag['at']}s ({flag['distance_px']}px). Repair unmotivated jumps "
+                              "or document the intentional motion in the encoded pair.")
+        if 'compare_cast' in expected:
+            compared = row.get('compare_cast')
+            for cid, fields in expected['compare_cast'].items():
+                observations = compared.get(cid) if isinstance(compared, dict) else None
+                if not isinstance(observations, dict) or any(not isinstance(observations.get(k), str)
+                        or observations[k].strip().lower() in ('', 'ok', 'pass', 'accepted', 'n/a', '通过') for k in fields):
+                    result.append(label + ': compare actual silhouette, shoulders and arms with the identity sheet for ' + cid)
+            pictures = {pathlib.Path(str(e.get('path'))).name for e in (row.get('evidence') or []) if isinstance(e,dict)}
+            board = 'director-board.jpg' if stage == 'proposal' else 'keypose-board.jpg'
+            if not {board, 'cast-style-board.jpg'} <= pictures:
+                result.append(label + ': include the current cast-style-board and ' + board)
         if key[0] == 'cast_style':
             for field in ('character_ids', 'asset_ids'):
                 if not isinstance(row.get(field), list) or not set(expected[field]).issubset(set(row[field])):

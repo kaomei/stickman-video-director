@@ -1,6 +1,6 @@
 # Automatic music sourcing, license verification and credits
 
-Background music is included by default in new B1–B9 previews and films under the [completeness gate](b-delivery-completeness.md). Automatically select, verify and mix music across all B styles during planning and finished-video production. This shared B workflow does not depend on B9 publication; A retains its own sound and output contract. Run this workflow without a separate reminder. Preserve the selected style's audio direction and explicit user choices; music matching a sample's mood does not require copying its recording. This workflow grants no permission to publish, spend money, contact an artist or change approved audio.
+Background music is included by default in new B1–B10 previews and films under the [completeness gate](b-delivery-completeness.md). Automatically select, verify and mix music across all B styles during planning and finished-video production. This shared B workflow does not depend on B9 publication; A retains its own sound and output contract. Run this workflow without a separate reminder. Preserve the selected style's audio direction and explicit user choices; music matching a sample's mood does not require copying its recording. This workflow grants no permission to publish, spend money, contact an artist or change approved audio.
 
 ## Select and verify before use
 

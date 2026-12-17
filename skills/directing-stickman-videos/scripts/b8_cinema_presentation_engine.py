@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Portable B8 Cinema Presentation & Code-Animation Engine (`60fps`).
 
-Implements the benchmark-verified 6-Beat Cinema Presentation Structure and unified
+New B8 projects use verified whole-pose character images only. Face and limb
+helpers below are for legacy replay. Six example beats illustrate the
 B-tier clothed-stickman rendering rules from `@HeyHistorically` (`希腊神话1/2`, `B8.1`, `B8.2`):
 1. `0%` flat-floor horizontal scissor-leg stick-walking — stage movement through edit cuts
    (`World-Before-Faces -> Tip-Registered Macro Contact -> Tight Chest-Up MCU/CU ->
@@ -130,7 +131,7 @@ def extend_offscreen_stick_arm(
     stroke_rgb: tuple[int, int, int] = (32, 14, 12),
     stroke_width: int = 50,
 ) -> Image.Image:
-    """Extend a macro stickman arm cleanly leftward so it always enters from off-screen (`x < 0`)."""
+    """Legacy replay only. Reframe or request a complete model pose for new shots."""
     ext = Image.new("RGBA", (im_src.width + pad_left, im_src.height), (0, 0, 0, 0))
     ext.alpha_composite(im_src, (pad_left, 0))
     arm_lay = Image.new("RGBA", ext.size, (0, 0, 0, 0))

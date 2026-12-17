@@ -2,6 +2,7 @@ import {hashFile as sha} from './file-sha256.mjs';
 // New B5 stories: source/approval evidence and render checks, not likeness certification.
 import fs from 'node:fs';
 import path from 'node:path';
+import {verifyArt} from './b-art-result.mjs';
 import {validateVisualPlan} from './b5-visual-review.mjs';
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 const text = x => typeof x === 'string' && x.trim().length > 0;
@@ -59,6 +60,11 @@ export function validateB5Production({dir, c}, pack) {
     need(approvedRigReuse || (raster && s.type !== 'original_code'), 'new real-person/complex-character presenter must be supplied/generated raster artwork, not SVG/Canvas/code-drawn face');
   }
   if (s.type === 'image_tool') need(text(s.tool) && text(s.model) && text(s.prompt), 'record actual available image tool/model and final prompt; no Codex-only requirement');
+  if (s.type === 'image_tool') {
+    need(text(s.art_receipt),'attach the saved presenter image result as source.art_receipt');
+    verifyArt({project:scene,receipt:s.art_receipt,style:'B5',asset:'character',image:file,prompt:s.prompt,
+      references:Array.isArray(s.references)?s.references.map(ref=>ref.sha256):[]});
+  }
   if (s.type === 'approved_reuse') need(text(s.origin), 'record the accepted asset origin');
   need(Array.isArray(s.references), 'record identity/style references (empty only if none were actually supplied)');
   for (const ref of s.references) { need(['identity', 'style'].includes(ref.role), 'label reference role'); lockedFile(scene, ref); }

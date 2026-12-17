@@ -42,7 +42,7 @@ function sampleTimes(shot, end, fps, indexed) {
   return [...times].sort((a, b) => a - b);
 }
 function pixels(draw, time, options, expected) {
-  const data = Buffer.from(draw(time, options).data());
+  const data = Buffer.from(draw(time, {...options, cleanScene: true}).data());
   if (data.length !== expected) fail('renderer returned unexpected pixel dimensions');
   return data;
 }

@@ -700,7 +700,7 @@ def render_scene(size,actors,paper=None,background=None,frame_index=0,foreground
     _need(all(a.frame_index==frame_index for a in actors),'Actor frame index mismatch')
     canvas=np.zeros((h,w,4),np.float32) if background is None else _rgba(background,size).astype(np.float32)/255.
     # Canvas uses straight RGB and alpha. Compositing updates all visible mattes.
-    visible={};raw={};arm_rows=[];leg_rows=[];neck_rows=[];cuff_masks={};cuff_body={};arm_specs={};hand_layers=[]
+    visible={};raw={};arm_rows=[];leg_rows=[];neck_rows=[];head_bounds={};cuff_masks={};cuff_body={};arm_specs={};hand_layers=[]
     pending={};layer_order=0
     def composite(image,key=None,original_order=None,occlusion_key=None):
         nonlocal canvas
@@ -774,6 +774,8 @@ def render_scene(size,actors,paper=None,background=None,frame_index=0,foreground
             composite(layer);cuff_body[key]=layer[:,:,3]
         head_asset=v.head if a.head_variant is None else v.heads[a.head_variant]
         head=_warp(head_asset.image,_head_placement(a)@head_asset.image_to_local,size)
+        # Clipped screen extent, before foreground occlusion. For composition review only.
+        head_bounds[a.actor_id]=Image.fromarray(head[:,:,3]).getbbox()
         composite(head)
         if v.neck_attachment is not None:neck_rows.append(_neck_screen_evidence(a,size,body,head))
     prop_masks={};prop_art_hashes={};prop_rows=[];grip_rows=[]
@@ -870,7 +872,7 @@ def render_scene(size,actors,paper=None,background=None,frame_index=0,foreground
         code=(zlib.crc32(key.encode())&0x7fffffff) or 1
         _need(code not in id_codes.values(),'Part ID hash collision')
         id_codes[key]=code;id_image[mask>32]=code
-    qa={'schema':'b6-puppet-render/1','frame_index':frame_index,'errors':errors,'actors':[{'actor_id':a.actor_id,'character_id':a.character.character_id,'package_fingerprint':a.character.fingerprint,'view_id':a.view.view_id,'art_hashes':dict(a.character.art_hashes),'head_variant':a.head_variant,'head_angle_deg':a.head_angle_deg,'head_anchor':a.view.head_anchor.tolist()} for a in actors], 'arms':arm_rows,'legs':leg_rows,'neck_records':neck_rows,'contact_errors':[r['error_px'] for r in grip_rows],'arm_records':arm_rows,'leg_records':leg_rows,'contact_records':grip_rows,'limb_ids':sorted(limb_masks),'arm_ids':sorted(r['limb_id'] for r in arm_rows),'leg_ids':sorted(r['limb_id'] for r in leg_rows),'part_id_codes':id_codes,'mask_sha256':{k:_sha(v.tobytes()) for k,v in parts.items()},'limb_mask_sha256':{k:_sha(v.tobytes()) for k,v in limb_masks.items()},'beauty_sha256':_sha(np.asarray(beauty).tobytes()),'id_sha256':_sha(id_image.tobytes()),'prop_art_sha256':prop_art_hashes.get('paper') if paper is not None and len(prop_frames)==1 and prop_frames[0].prop_id=='paper' else None,'props':prop_rows,'prop_art_hashes':prop_art_hashes,'foreground_occlusion_declared':foreground is not None,'visual_review_required':True,'pixel_evidence':pixel_rows}
+    qa={'schema':'b6-puppet-render/1','frame_index':frame_index,'errors':errors,'actors':[{'actor_id':a.actor_id,'character_id':a.character.character_id,'package_fingerprint':a.character.fingerprint,'view_id':a.view.view_id,'art_hashes':dict(a.character.art_hashes),'head_variant':a.head_variant,'head_angle_deg':a.head_angle_deg,'head_anchor':a.view.head_anchor.tolist(),'head_screen_bounds':head_bounds[a.actor_id]} for a in actors], 'arms':arm_rows,'legs':leg_rows,'neck_records':neck_rows,'contact_errors':[r['error_px'] for r in grip_rows],'arm_records':arm_rows,'leg_records':leg_rows,'contact_records':grip_rows,'limb_ids':sorted(limb_masks),'arm_ids':sorted(r['limb_id'] for r in arm_rows),'leg_ids':sorted(r['limb_id'] for r in leg_rows),'part_id_codes':id_codes,'mask_sha256':{k:_sha(v.tobytes()) for k,v in parts.items()},'limb_mask_sha256':{k:_sha(v.tobytes()) for k,v in limb_masks.items()},'beauty_sha256':_sha(np.asarray(beauty).tobytes()),'id_sha256':_sha(id_image.tobytes()),'prop_art_sha256':prop_art_hashes.get('paper') if paper is not None and len(prop_frames)==1 and prop_frames[0].prop_id=='paper' else None,'props':prop_rows,'prop_art_hashes':prop_art_hashes,'foreground_occlusion_declared':foreground is not None,'visual_review_required':True,'pixel_evidence':pixel_rows}
     return RenderResult(beauty,limb_masks,parts,id_image,qa)
 
 def validate_render_result(result,expected_actor_ids=None):

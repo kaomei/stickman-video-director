@@ -1,5 +1,7 @@
 # B1–B6 · Installed production workflow
 
+Follow [the current B reference and delivery commands](b-style-check.md) for the selected style. Use `art-brief` for supported generated artwork and pass the actual reference images. Bind the comparison, declared scope and completed record to the intended file with `autopilot.mjs verify-delivery`. Keep ordinary B5 previews on the single actual-review path.
+
 Use this guide when starting a B-style story after installation or resuming a project without its old chat. The goal is a new film that meets the selected style's actual reference effect. These are routes within one installed Skill. Shared production requirements do not make their artwork, animation, captions, sound or review schemas interchangeable.
 
 ## Find the selected style's three entries

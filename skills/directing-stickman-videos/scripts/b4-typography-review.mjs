@@ -1,5 +1,6 @@
 // Current-media diagnostics and recorded independent review are separate gates.
 // Reviewer identity, actual viewing and aesthetic judgment remain declarations.
+import {bStyleCaptionLayout} from './b-style-portrait.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -136,7 +137,7 @@ export function planB4Typography(p) {
   }
   for (const c of cues) {
     const a=Math.max(0,Math.ceil(c.start*p.fps-EPS)), z=Math.ceil(c.end*p.fps-EPS)-1, settled=Math.min(z,a+Math.max(2,Math.ceil(.16*p.fps)));
-    add({id:c.id,layer_ids:[c.id],region:{x:60,y:Math.max(0,h-118),w:1160,h:Math.min(h,118)},times:{entry:a/p.fps,mid:(a+1)/p.fps,settled:settled/p.fps,hold:z/p.fps},intent:'Read the complete timed semantic cue: '+c.text,treatment:'Restrained whole-cue alpha/lift entrance, followed by a stable readable hold.'},'caption',[c.id],[c.start,c.end],cues,!!captionGroups);
+    add({id:c.id,layer_ids:[c.id],region:{x:60,y:Math.max(0,Math.min(h-118,bStyleCaptionLayout(p).y-58)),w:1160,h:Math.min(h,118)},times:{entry:a/p.fps,mid:(a+1)/p.fps,settled:settled/p.fps,hold:z/p.fps},intent:'Read the complete timed semantic cue: '+c.text,treatment:'Restrained whole-cue alpha/lift entrance, followed by a stable readable hold.'},'caption',[c.id],[c.start,c.end],cues,!!captionGroups);
   }
   return {schema:1,status:'planned',author_id:typography?.author_id ?? null,width:p.width,height:p.height,fps:p.fps,scope_start:0,scope_end,registry,captions:cues,moments,caption_diagnostics,...(p.height>p.width?{viewing_profile:'portrait-phone'}:{}),limits:LIMITS};
 }

@@ -1,4 +1,6 @@
+import {testState} from './b-simulation.mjs';
 import {hashFile} from './file-sha256.mjs';
+import {checkWordCues} from './b-word-cues.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -11,6 +13,7 @@ import {B4_HOOK, B4_PORTRAIT, portraitHook, planB4Opening} from './b4-opening.mj
 import {planB4Typography} from './b4-typography-review.mjs';
 import {planB4Picture} from './b4-picture-review.mjs';
 import {referenceInputs} from './b-style-reference-review.mjs';
+import {verifyArt} from './b-art-result.mjs';
 import {assertB4StoryAsset} from './b4-asset-origin.mjs';
 import {canonicalJson} from './canonical-json.mjs';
 
@@ -114,6 +117,7 @@ export function loadProject(file, {seconds} = {}) {
   // Exclude this one administrative field, keeping every unknown metadata key.
   // Normalize the loaded object too: downstream caption/shot plans hash JSON.
   const p = canonical ? JSON.parse(canonicalJson(source)) : source;
+  testState(file,p);
   if (canonical && p.metadata && typeof p.metadata === 'object' && !Array.isArray(p.metadata)) {
     delete p.metadata.working_note;
     if (!Object.keys(p.metadata).length) delete p.metadata;
@@ -138,6 +142,9 @@ export function loadProject(file, {seconds} = {}) {
   if (seconds !== undefined) number(seconds, 'preview length', 0.001, 60);
   const rangeEnd = Math.min(duration, seconds ?? duration);
   const scoped = seconds !== undefined;
+  if (p.captionProfile != null && p.captionProfile !== 'sample-v2') throw Error('Unknown captionProfile');
+  if (p.style === 'B4' && p.captionProfile === 'sample-v2' && (p.captionFont || (p.captionSize != null && p.captionSize !== (p.height>p.width?60:38))) &&
+      !(p.caption_override?.reason?.trim() && p.caption_override?.user_approval?.trim())) throw Error('B4 caption preset changed. Restore defaults or document an approved override');
   if (p.captionSize !== undefined) number(p.captionSize, 'caption size', 20, ['B1', 'B2', 'B3'].includes(p.style) && p.height > p.width ? 96 : 64);
   if (!Array.isArray(p.shots) || !p.shots.length) throw new Error('Shots required');
   const shots = scoped ? p.shots.filter(s => s.start < rangeEnd).map(s => {
@@ -182,7 +189,14 @@ export function loadProject(file, {seconds} = {}) {
       for (const k of ['x', 'y', 'w', 'h', 'size', 'angle', 'alpha', 'progress', 'lineWidth', 'pivotX', 'pivotY', 'scaleX', 'scaleY']) if (l[k] !== undefined) number(l[k], k, -10000, 10000);
       if (l.w !== undefined && l.w <= 0 || l.size !== undefined && l.size <= 0) throw new Error('Layer dimensions must be positive');
       if (l.type === 'shadow') { number(l.w, 'shadow width', 1, 10000); number(l.h, 'shadow height', 1, 10000); }
-      if (l.type === 'image') { const f = mediaPath(base, l.path); if (!/\.(png|jpe?g)$/i.test(f)) throw new Error('Only PNG/JPEG image layers'); if(p.style==='B4')assertB4StoryAsset(f); assets.add(f); }
+      if (l.type === 'image') { const f = mediaPath(base, l.path); if (!/\.(png|jpe?g)$/i.test(f)) throw new Error('Only PNG/JPEG image layers'); if(p.style==='B4')assertB4StoryAsset(f);
+        if (l.art_receipt || ['image_model','image_tool'].includes(l.source?.type || l.source)) {
+          if(!l.art_receipt || !l.art_role)throw Error('Generated layer requires art_role and art_receipt');
+          const checked=verifyArt({style:p.style,asset:l.art_role,image:f,project:base,receipt:l.art_receipt});
+          for (const input of checked.inputs) assets.add(input);
+        }
+        assets.add(f);
+      }
       if (l.type === 'pose') { if (p.style !== 'B1') throw new Error('B1 pose atlas cannot be used in another style; author story-specific image layers'); number(l.pose, 'pose', 0, 2); if (!Number.isInteger(l.pose)) throw new Error('Integer pose index required'); assets.add(mediaPath(base, '@b1/character-pose-sheet-v6.png')); }
       if (l.type === 'text' && (typeof l.text !== 'string' || !l.text.trim() || l.text.length > 400)) throw new Error('Text layer must be 1–400 characters');
       if (l.type === 'line' && (!Array.isArray(l.points) || l.points.length < 2 || l.points.some(pt => !Array.isArray(pt) || pt.length !== 2 || pt.some(n => !Number.isFinite(n))))) throw new Error('Line requires finite [x,y] points');
@@ -219,6 +233,11 @@ export function loadProject(file, {seconds} = {}) {
   const b4 = (p.style === 'B4' ? prepareB4 : prepareAudioTracks)({...p, sfx}, {base, duration, rangeEnd, assets, mediaPath, probe});
   const timeline = {...p, ...(scoped && p.style === 'B4' && p.typography !== undefined ? {typography: scopeB4Typography(p, rangeEnd)} : {}), ...(scoped && p.style === 'B4' && p.picture_motion !== undefined ? {picture_motion: scopeB4Picture(p, rangeEnd)} : {}), shots, captions, sfx, ...b4};
   const project = {...timeline, file, base, voicePath, voiceDuration, voiceTrimStart, lead, tail, duration, rangeEnd};
+  if(['B1','B2'].includes(p.style)){
+    const timingFile=p.word_cues?mediaPath(base,p.word_cues.file):null;
+    if(timingFile) assets.add(timingFile);
+    project.word_cue_review=checkWordCues(project,timingFile?json(timingFile):null);
+  }
   project.motion_intervals = prepareBStyleQuality(project, {root: ROOT, hashFile, mediaPath});
   if (p.style === 'B4') { planB4Opening(project, {hashFile, mediaPath}); planB4Typography(project); planB4Picture(project); }
   for (const f of Object.values(fontPaths(project))) { if (!fs.existsSync(f)) throw new Error(`Missing font: ${f}`); assets.add(f); }
@@ -226,7 +245,7 @@ export function loadProject(file, {seconds} = {}) {
   if (p.style === 'B4' && portraitHook(project) && hashFile(fontPaths(project).cinematic) !== B4_PORTRAIT.font_sha256) throw new Error('B4 portrait: bundled poster font changed; restore Anton instead of silently substituting it');
   if (['B1', 'B2', 'B3'].includes(p.style)) for (const f of referenceInputs(p.style, project)) assets.add(f);
   const inputs = [...assets].sort().map(f => ({path: f, sha256: hashFile(f)}));
-  const engine = ['autopilot-core.mjs', 'autopilot-render.mjs', 'b3-graphics.mjs', 'b-style-quality.mjs', 'b-style-motion-geometry.mjs', 'b-style-portrait.mjs', 'b-style-portrait-paint.mjs', 'b4-runtime.mjs', ...(['B1', 'B2', 'B3'].includes(p.style) ? ['b-style-reference-review.mjs', 'canonical-json.mjs', 'b4-font-coverage.mjs'] : []), ...(p.style === 'B3' ? ['b3-semantic-motion.mjs'] : []), ...(p.style === 'B4' ? ['b4-style-lock.mjs', 'b4-opening-audio-check.mjs', 'b4-opening.mjs', 'b4-opening-visual-check.mjs', 'b4-typography-review.mjs', 'b4-picture-review.mjs', 'b4-font-coverage.mjs', 'b4-asset-origin.mjs'] : [])].map(f => hashFile(path.join(ROOT, 'scripts', f)));
+  const engine = ['autopilot-core.mjs','b-simulation.mjs','b-art-result.mjs',...(['B1','B2'].includes(p.style)?['b-word-cues.mjs']:[]), 'autopilot-render.mjs', 'b3-graphics.mjs', 'b-style-quality.mjs', 'b-style-motion-geometry.mjs', 'b-style-portrait.mjs', 'b-style-portrait-paint.mjs', 'b4-runtime.mjs', ...(['B1', 'B2', 'B3'].includes(p.style) ? ['b-style-reference-review.mjs', 'canonical-json.mjs', 'b4-font-coverage.mjs'] : []), ...(p.style === 'B3' ? ['b3-semantic-motion.mjs'] : []), ...(p.style === 'B4' ? ['b4-style-lock.mjs', 'b4-opening-audio-check.mjs', 'b4-opening.mjs', 'b4-opening-visual-check.mjs', 'b4-typography-review.mjs', 'b4-picture-review.mjs', 'b4-font-coverage.mjs', 'b4-asset-origin.mjs'] : [])].map(f => hashFile(path.join(ROOT, 'scripts', f)));
   return {...project, inputs, fingerprint: sha(JSON.stringify({project: timeline, rangeEnd, inputs, engine}))};
 }
 export function outputDir(p) {

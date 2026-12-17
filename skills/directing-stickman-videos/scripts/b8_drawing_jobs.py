@@ -171,17 +171,21 @@ def build_jobs(d, base, anchor):
             if cid not in cast:
                 raise ValueError('Unknown drawn character: ' + str(cid))
             character = cast[cid]
+            personal = _references(base, character.get('references', []))
+            if not set(personal).difference(shared):
+                raise ValueError('Attach a separate identity sheet before planning poses for ' + str(cid))
             states = _shot_states(shot, 'cel', cid)
             if states is None:
                 states = _states(character.get('drawing_states'))
             if states is None:
                 states = _fallback_states(shot, _contacts(shot, character=cid))
             jobs.append({'id': sid + '-' + cid, 'shot': shot['id'], 'kind': 'cel', 'character_id': cid,
-                         'reference_paths': _unique(shared + _references(base, character.get('references', []))),
+                         'reference_paths': _unique(shared + personal), 'output_state': 'brief_only',
+                         'source_required': 'image_model or verified crop of the matching approved pose',
                          'identity': copy.deepcopy(character['identity']), 'regions': copy.deepcopy(character['regions']),
                          'prompt': anchor + '\nIDENTITY: ' + _text(character['identity']) +
                                    '\nREGIONS: ' + _text(character['regions']) +
-                                   '\nARM DIRECTION: Use character-relative left/right; draw palm, wrist and forearm returning naturally to this body, with consistent thumb, sleeve, skin and support. Check against the full character; do not blindly mirror. For an authored full-body view draw the complete head-to-feet pose; a close-up may intentionally continue beyond frame.' + context +
+                                   '\nARM DIRECTION: Use character-relative left/right. Keep the approved arm length and hand silhouette, continuous from shoulder to grip. For Olympians preserve a narrow black line and a small white ball hand without fingers or sleeves. Check against the full character; do not blindly mirror. For an authored full-body view draw the complete head-to-feet pose; a close-up may intentionally continue beyond frame.' + context +
                                    '\nORDERED DRAWN STATES: ' + _text(states),
                          'states_to_draw': states, 'tool_call_started': False})
         background_states = _shot_states(shot, 'background', 'background')

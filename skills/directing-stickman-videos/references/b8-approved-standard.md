@@ -1,5 +1,7 @@
 # B8 已认可默认标准：选一次 B8 就沿用
 
+执行[人物来源核对](b-art-results.md)。涉及人物的提案、关键姿势和换姿都要能追溯到对应的原图。先对照人物板检查轮廓、肩臂、手和接触，再记录审看结论。技术检查不替代审看或用户确认。
+
 本标准属于现有 `directing-stickman-videos` 的 B8 路线。用户选 B8 后自动采用下列画风和制作方法；不再询问是否使用这套画风，不让用户反复指出同类错误。新的故事、角色身份与分镜仍按[导演提案板](b8-director-proposal-board.md)确认；沿用有效批准，不为固定画风另开审批。明确的用户改风格指令优先。
 
 ## 开工先看实际基准
@@ -7,13 +9,14 @@
 基准包：`assets/b8/approved-midas-r3-v1/`，路径相对于 Skill 根目录。
 
 - [已认可 20 秒试片](../assets/b8/approved-midas-r3-v1/midas-b8-r3-full-v1.mp4)：看实际时间中的接触、变化、反应、切镜与停顿。
+- [《把黎明送回天空》第 4–8 镜动作参考](../assets/b8/approved-midas-r3-v1/dawn-s04-s08-motion-v1.mp4)（横屏，7.77 秒）：先静音原速看片中手、火种、镜头和远景如何接力。下表时间从此片段开头算起。只参考动作编排，原有角色与画风标准沿用。新故事按情节安排停顿和动作，不套用抛火种的情节、时长或配音。
 - [人物画风板](../assets/b8/approved-midas-r3-v1/character-style-board.jpg)：看全身、前后视角、表情与手腕的共同画法。
 - [实际编码逐镜板](../assets/b8/approved-midas-r3-v1/shot-language-board.jpg)及[接触过程板](../assets/b8/approved-midas-r3-v1/contact-sequence-board.jpg)：查看景别、场景、接触阶段与结果。
 - [Midas 原生竖屏 V5 实片](../assets/b8/approved-midas-r3-v1/midas-b8-portrait-v5.mp4)：查看目标为 9:16 时的可见动作、全身反应、饮酒手臂方向与共同空间运动。
 - 竖屏实片抽帧的[开场接触板](../assets/b8/approved-midas-r3-v1/portrait-opening-contact-board.jpg)、[全身构图板](../assets/b8/approved-midas-r3-v1/portrait-fullbody-board.jpg)及[手臂方向板](../assets/b8/approved-midas-r3-v1/portrait-arm-direction-board.jpg)：与完整视频一起看，不以板图替代运动检查。
 - [指纹与反馈范围](../assets/b8/approved-midas-r3-v1/reference-manifest.json)：本版本原片 SHA-256 为 `30a056a2c8c6aead01a0ef295eefaa475781f4421265df32e28d177a3dbc15de`。
 - **奥林匹斯众神火柴人标准人设与三视图包（原版 B 档着装火柴人，`assets/b8/olympian-pantheon-v1/`）**：
-  - [众神火柴人总览板](../assets/b8/olympian-pantheon-v1/olympian-pantheon-board.jpg)（头+发须约占身高 `36%–38%`、简化白面具脸、赛璐珞雕塑发须、差异化无袖及膝希腊长袍、原生单笔黑细线火柴人四肢与小白圆手，杜绝白肉管卡通手脚与头重脚轻拼接感）
+  - [众神火柴人总览板](../assets/b8/olympian-pantheon-v1/olympian-pantheon-board.jpg)（新设定的中立站姿可参考头发连头约占身高，既有整姿优先维持本人比例，不按数字拉伸或改须。参考值为 `36%–38%`、简化白面具脸、赛璐珞雕塑发须、差异化无袖及膝希腊长袍、原生单笔黑细线火柴人四肢与小白圆手，杜绝白肉管卡通手脚与头重脚轻拼接感）
   - **宙斯 Zeus**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/zeus-palace-sheet.jpg) · [纯底三态动作板](../assets/b8/olympian-pantheon-v1/zeus-action-sheet.jpg)
   - **海神波塞冬 Poseidon**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/poseidon-palace-sheet.jpg) · [纯底双态设定板](../assets/b8/olympian-pantheon-v1/poseidon-states-sheet.jpg)
   - **冥王哈迪斯 Hades**：[宫殿 FRONT/3/4 设定图](../assets/b8/olympian-pantheon-v1/hades-palace-sheet.jpg) · [纯底正/3/4/背完整三视图](../assets/b8/olympian-pantheon-v1/hades-turnaround-3view.jpg)
@@ -32,6 +35,8 @@
 | [逐镜板](../assets/b8/approved-midas-r3-v1/shot-language-board.jpg)：花园、宫内、宴厅与柱廊 | 环境按前中后景分层，光线有方向、材质有纹理、主体与环境清楚分离；依故事改变空间和色彩 | 景别与场景有信息和空间关系，画面具有参考的层次；不靠全片统一金色滤镜替代质感 |
 | 横屏 0–4.65 秒：环境建立→触叶细节→表情反应→金枝结果 | 按信息组织全景、接触插镜、结果与人物反应，运镜有目的且能收稳，表情和道具状态承担动作 | 每次切镜推进信息或情绪；接触、变化、结果与反应可读，避免重复同一桌边伸指 |
 | 横屏 0.70–2.10、4.65–5.85、9.20–10.05 秒的接触过程 | 预绘完整掌—腕—前臂或完整持物人物，代码编排姿势、遮挡与接触起点的材质变化；复杂移动用合理切镜连接 | 首次接触时机、腕肘归属、支撑与材质传播成立；省略移动仍保持物体身份、持有者和结果连续 |
+| 《黎明》2.40 秒托举，5.20 秒蓄力，6.10 秒附近抛出 | 按受力顺序绘制完整姿势。让重心先变，再带动肩、肘和手腕，物体离手后身体收势。衣摆随身体稍晚停下 | 静音原速能看清发力、分离和收势。逐帧核对脚底、掌心与道具，避免整个人平移或道具提前飞走 |
+| 《黎明》6.60 秒起，火种飞过树冠，神殿与山城先后受光 | 当动作延伸到远处时，镜头跟随注意对象，借前景揭示落点。按距离安排环境响应，云、树叶按各自节奏运动 | 观众能指出触发动作、先变化的地点和最后的结果。镜头收稳后结果仍看得清。安静的反应镜保留停顿 |
 | [竖屏 V5 开场板](../assets/b8/approved-midas-r3-v1/portrait-opening-contact-board.jpg)：0–0.70 秒建立镜与之后的叶片插镜 | 固定镜头保持空间稳定；有机位运动时按共同空间变换独立层，局部风动使用有支点的独立叶片层 | 地面、人物脚底与物体配准；背景和树叶不因单独滑动底图而漂移 |
 | [竖屏全身板](../assets/b8/approved-midas-r3-v1/portrait-fullbody-board.jpg)与[手臂方向板](../assets/b8/approved-midas-r3-v1/portrait-arm-direction-board.jpg) | 从构图与原画阶段原生设计 9:16；全身镜画全、接触特写保留必要信息，手臂按身体自身左右设计 | 不露半身素材平底，全身头脚与字幕留位完整；饮酒等近景的手、腕、肘能自然回接同一身体 |
 

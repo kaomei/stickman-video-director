@@ -385,7 +385,14 @@ function checkStyleAcceptance(report, info) {
       requireThat(Array.isArray(nativeReview.artifacts) && nativeReview.artifacts.some(item => item.sha256 === report.output.sha256 && /\.(mp4|mov)$/i.test(item.path)), `${label}: B8 report has no current encoded output`);
       requireThat(Math.abs(nativeReview.range?.[1] - nativeReview.range?.[0] - info.duration) < .15, `${label}: B8 native scope mismatch`);
       const rows = nativeReview.quality_review.items, shots = Object.keys(nativeReview.shot_digests || {});
-      requireThat(nativeReview.quality_review.version === 1 && shots.length > 0 && Array.isArray(rows) && rows.filter(row => row.check === 'cast_style' && row.shot_id === '__cast__').length === 1 && shots.every(id => ['composition', 'arm_direction', 'spatial_motion'].every(key => rows.filter(row => row.check === key && row.shot_id === id).length === 1)), `${label}: B8 native style checks missing`);
+      // Match b8_visual_review.template for encoded samples and full films.
+      const film=nativeReview.kind==='b8_encoded_film';
+      requireThat(film || report.delivery_classification!=='final_delivery', label+': B8 final delivery needs the encoded film review');
+      const once=(check,shot)=>rows.filter(r=>r.check===check && r.shot_id===shot).length===1;
+      requireThat(nativeReview.quality_review.version===2 && shots.length>0 && Array.isArray(rows) &&
+        once('cast_style','__cast__') && (!film || once('causal_readability','__film__')) &&
+        shots.every(id=>['composition','shot_language','arm_direction','spatial_motion'].every(key=>once(key,id))),
+        label+': B8 native style checks missing or stale, use visual review v2');
       for (const row of rows) {
         const maySkip = row.check === 'arm_direction' || (row.check === 'cast_style' && Array.isArray(row.character_ids) && row.character_ids.length === 0);
         requireThat(row.status === 'accepted' || (row.status === 'not_applicable' && maySkip), `${label}: B8 native check pending/failed`);
@@ -442,6 +449,7 @@ export function createCompletenessTemplate({style, ratio, media}) {
     full_scope_review: {verdict: 'not_checked', ranges: []},
     components: Object.fromEntries(components.map(name => [name, {
       verdict: 'not_checked', plan: {file: '', sha256: ''}, items: [],
+      ...(name==='captions' ? {comparison:{file:'',sha256:'',appearance:'',phrasing:'',timing:'',warning_review:''}} : {}),
       all_planned_items_checked: false, rendered_in_candidate: false,
       encoded_review: {verdict: 'not_checked', observation: ''},
       user_override: null, ...(name === 'music' ? {intentional_silence: []} : {})
@@ -526,7 +534,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       const template = createCompletenessTemplate({style: option('--style'), ratio: option('--ratio'), media: option('--media')});
       fs.mkdirSync(path.dirname(out), {recursive: true}); fs.writeFileSync(out, JSON.stringify(template, null, 2) + '\n');
       console.log(JSON.stringify({template: out, status: 'not_checked'}));
-    } else if (command === 'check' && args[0]) console.log(JSON.stringify(checkCompleteness(read(path.resolve(args[0]))), null, 2));
+    } else if (command === 'check' && args[0]) console.log(JSON.stringify({...checkCompleteness(read(path.resolve(args[0]))),record_only:true,delivery_ready:false,next:'Use autopilot.mjs verify-delivery to bind the intended file, scope and comparison.'}, null, 2));
     else throw Error('Usage: init --style B1..B10 --ratio 16:9|9:16 --media FILE --output FILE | check REVIEW_JSON');
   } catch (error) { console.error(error.message); process.exitCode = 1; }
 }

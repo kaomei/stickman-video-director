@@ -2,6 +2,7 @@
 // Provides 2-bone IK limbs, multi-expression head/torso rigs, multi-plane parallax camera,
 // fingertip material-transformation wipes, particle emitters, and safe FFmpeg encoding + BGM/SFX muxing.
 import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { createCanvas, GlobalFonts } from '@napi-rs/canvas';
@@ -381,14 +382,17 @@ export function drawB2SubLabel(ctx, text, x, y, { size = 24, color = '#5D554C', 
   ctx.restore();
 }
 
-export function drawB2CaptionPill(ctx, text, { cx = 640, cy = 666, fontSize = 27 } = {}) {
+let b2Font;
+export function drawB2CaptionPill(ctx, text, { cx = 640, cy = 652, fontSize = 39 } = {}) {
   if (!text) return;
   ctx.save();
-  ctx.font = `600 ${fontSize}px "NotoSans", sans-serif`;
+  b2Font ||= GlobalFonts.registerFromPath(fileURLToPath(new URL('../assets/fonts/Poppins-Bold.ttf',import.meta.url)),'B2Pill');
+  if(!b2Font)throw Error('Missing B2 Poppins Bold');
+  ctx.font = `700 ${fontSize}px B2Pill`;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   const width = ctx.measureText(text).width;
-  const paddingX = 22, boxHeight = Math.round(fontSize * 1.78);
+  const paddingX = 22, boxHeight = Math.round(fontSize * 1.69);
   ctx.fillStyle = 'rgba(249, 246, 236, 0.95)';
   ctx.strokeStyle = 'rgba(182, 173, 155, 0.68)';
   ctx.lineWidth = 1.5;
@@ -396,30 +400,19 @@ export function drawB2CaptionPill(ctx, text, { cx = 640, cy = 666, fontSize = 27
   ctx.roundRect(cx - width / 2 - paddingX, cy - boxHeight / 2, width + paddingX * 2, boxHeight, 10);
   ctx.fill();
   ctx.stroke();
-  ctx.fillStyle = '#231F1D';
-  ctx.fillText(text, cx, cy + 1);
+  ctx.fillStyle = '#38382f';
+  ctx.fillText(text, cx, cy);
   ctx.restore();
 }
 
-// Resolve spoken word onset timestamp from words.json for strict voice-led element triggering.
-export function wordAt(words, match, { fromTime = 0, occurrence = 0 } = {}) {
-  if (!Array.isArray(words) || !words.length) throw new Error(`wordAt(${match}): non-empty words array required`);
-  const cleanMatch = String(match).toLowerCase().replace(/[^a-z0-9']+/g, '');
-  let hits = 0;
-  for (const w of words) {
-    if (Number(w.start) < fromTime - 0.001) continue;
-    const wc = (w.clean || String(w.word || '')).toLowerCase().replace(/[^a-z0-9']+/g, '');
-    if (wc === cleanMatch) {
-      if (hits === occurrence) return +Number(w.start).toFixed(3);
-      hits++;
-    }
-  }
-  throw new Error(`wordAt: word "${match}" (fromTime=${fromTime}, occ=${occurrence}) not found in words.json`);
-}
+export {wordAt,relWordAt} from './b-word-cues.mjs';
 
-export function relWordAt(words, shotStart, match, opts = {}) {
-  const abs = wordAt(words, match, { fromTime: opts.fromTime ?? shotStart, occurrence: opts.occurrence ?? 0 });
-  return +Math.max(0, abs - shotStart + (opts.offset ?? 0)).toFixed(3);
+// Camera motion and local action share the same space. Compose captions after this call.
+export function withB2Action(ctx,img,t,{duration,zoom=1.055,panX=0,panY=0,width=1280,height=720},drawAction) {
+  if (![duration,zoom,panX,panY,width,height,t].every(Number.isFinite) || duration<=0 || zoom<1 ||
+      Math.abs(panX)>width*(zoom-1)/2 || Math.abs(panY)>height*(zoom-1)/2) throw Error('B2 camera would expose a plate edge');
+  const p=clamp(t/duration), u=p*p*(3-2*p);
+  withPlateCamera(ctx,img,1+(zoom-1)*u,panX*u,panY*u,()=>drawAction(t),width,height);
 }
 
 export function handArrow(ctx, x1, y1, cx, cy, x2, y2, p = 1, color = '#2B2622', lw = 2.6) {
@@ -493,7 +486,7 @@ export function drawB2Stickman(ctx, {
   ctx.fillStyle = 'rgba(40, 32, 24, 0.10)';
   ctx.beginPath(); ctx.ellipse(0, 3, 28, 6, 0, 0, Math.PI * 2); ctx.fill();
 
-  ctx.strokeStyle = ink; ctx.lineWidth = 3.2; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
   for (const side of [-1, 1]) {
     const ph = walkPhase + (side === 1 ? 0 : Math.PI);
     const stride = Math.sin(ph) * 18 * walkAmp;
@@ -526,6 +519,7 @@ export function drawB2Stickman(ctx, {
   } else {
     ctx.beginPath();
     ctx.ellipse(gx - 6, -4, 1.9, 2.8, 0, 0, Math.PI * 2);
+    ctx.moveTo(gx + 7.9, -4);
     ctx.ellipse(gx + 6, -4, 1.9, 2.8, 0, 0, Math.PI * 2);
     ctx.fill();
   }
@@ -613,4 +607,19 @@ export async function renderCodeAnimation({
   muxVideoAndAudio(silentMp4, mixedAudio, outputMp4Path);
   fs.unlinkSync(silentMp4);
   return path.resolve(outputMp4Path);
+}
+
+// B3 people convey intent with pose and staging. Animals have their own anatomy.
+export function drawB3Silhouette(ctx, {head, neck, hip, arms, legs, radius = 38, width = 19, ink = '#F2F2EF'}) {
+  ctx.save();
+  ctx.fillStyle = ctx.strokeStyle = ink;
+  ctx.lineJoin = ctx.lineCap = 'round';
+  for (const [from, joints, weight] of [[neck, [hip], width * 1.6],
+    ...arms.map(chain => [neck, chain, width]), ...legs.map(chain => [hip, chain, width * 1.1])]) {
+    ctx.beginPath(); ctx.moveTo(...from); ctx.lineWidth = weight;
+    for (const pt of joints) ctx.lineTo(...pt);
+    ctx.stroke();
+  }
+  ctx.beginPath(); ctx.arc(...head, radius, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
 }

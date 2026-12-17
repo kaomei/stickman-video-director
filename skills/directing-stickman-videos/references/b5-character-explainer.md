@@ -1,5 +1,7 @@
 # B5 · 角色解说风 / Character Explainer
 
+先看所选模式的 `source_policy`。用生图模型制作的素材必须保留[结果与参考图记录](b-art-results.md)，再按当前模式核对画面。
+
 **Turn your favorite avatar into a stickman star.** Former local B6 / Animated Meme is now B5. This is a route in the existing Skill, not another installation. Select it explicitly; do not alias it to B1 or B4.
 
 ## Input and output

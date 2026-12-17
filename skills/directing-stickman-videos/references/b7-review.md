@@ -132,7 +132,7 @@ New projects always start pending. If output changes after review, keep the old 
 
 ## Default audiovisual completeness
 
-Selecting B7 automatically requires the [B1–B9 final delivery completeness gate](b-delivery-completeness.md) together with the existing B7 style/creative gates. Produce sample-directed captions, causal SFX and suitable background music by default, then verify each in the actual final MP4. Missing components, unchecked review or unavailable tools block a complete/pass claim. Sidecar captions, downloaded audio or successful encoding are insufficient. Keep the approved pixel font, native portrait short-caption rules, causal pixel Foley and reflective ending sound direction. Document explicit user exemptions and narrative local silence under the shared gate; production difficulty is not an exemption.
+Selecting B7 automatically requires the [B1–B10 final delivery completeness gate](b-delivery-completeness.md) together with the existing B7 style/creative gates. Produce sample-directed captions, causal SFX and suitable background music by default, then verify each in the actual final MP4. Missing components, unchecked review or unavailable tools block a complete/pass claim. Sidecar captions, downloaded audio or successful encoding are insufficient. Keep the approved pixel font, native portrait short-caption rules, causal pixel Foley and reflective ending sound direction. Document explicit user exemptions and narrative local silence under the shared gate; production difficulty is not an exemption.
 
 ```sh
 node scripts/b-delivery-completeness.mjs init --style B7 --ratio 16:9 --media /absolute/candidate.mp4 --output /absolute/completeness-review.json

@@ -23,7 +23,7 @@ function fixture(style = 'B1') {
 const shot = p => p.shots[0];
 const pixels = (draw, p, options) => new Uint8Array(draw(.5, options).getContext('2d').getImageData(0, 0, p.width, p.height).data);
 
-for (const [style, portraitSize, landscapeSize] of [['B1', 64, 34], ['B2', 72, 40], ['B3', 64, 34]]) {
+for (const [style, portraitSize, landscapeSize] of [['B1', 64, 28], ['B2', 72, 27], ['B3', 64, 34]]) {
   test(`${style} selects readable native portrait typography and preserves landscape defaults`, () => {
     const p = fixture(style), plan = planBStylePortrait(p), caption = bStyleCaptionLayout(p);
     assert.equal(plan.preset, 'b123-native-portrait-v1');

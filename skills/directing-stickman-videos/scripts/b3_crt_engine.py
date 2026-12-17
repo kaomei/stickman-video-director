@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
 True Analog CRT Broadcast Engine for B3 ('Night Signal' / Retro Television Pictogram Mode).
-Matches approved B3 retro-TV showcase films pixel-for-pixel:
+Standalone landscape example. The declarative CLI uses b3-graphics.mjs.
+Compare the final picture with the approved studies at playback size.
 - 2x Supersampled (2560x1440 -> 1280x720) anti-aliased geometric pictograms & Poppins ExtraBold typography
 - Pitch-black CRT background (#040608)
-- Full-frame per-channel RGB horizontal chromatic aberration (Blue -2.5px left, Red +2.5px right)
+- Full-frame per-channel RGB horizontal chromatic aberration (blue about 1.68px left, red about 1.65px right)
 - Dual-radius Gaussian phosphor bloom + subtle 2px horizontal scanlines + curved r=24 CRT bezel mask
 - 2-frame horizontal sync micro-twitch at scene cuts
 - Clinical emergency broadcast audio (60Hz shop_drone hum + mechanical relay clicks/sonar/sub-bass, ZERO music-box melody)

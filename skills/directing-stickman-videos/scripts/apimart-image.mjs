@@ -255,7 +255,7 @@ async function runCli(args) {
   };
 
   const promptFile = getVal('--prompt-file');
-  const prompt = promptFile ? fs.readFileSync(path.resolve(promptFile), 'utf8').trim() : getVal('--prompt');
+  let prompt = promptFile ? fs.readFileSync(path.resolve(promptFile), 'utf8').trim() : getVal('--prompt');
   const outArg = getVal('--output');
   if (!prompt || !outArg) throw new Error('Required --prompt (or --prompt-file) and --output');
   if (!/\.png$/i.test(outArg)) throw new Error('Output path must end with .png');
@@ -287,6 +287,11 @@ async function runCli(args) {
     }
     return resolved;
   });
+  let direction;
+  if (args.includes('--b-style') || args.includes('--asset')) {
+    const {artBrief}=await import('./b-art-direction.mjs');
+    ({prompt,direction}=artBrief({style:getVal('--b-style'),asset:getVal('--asset'),prompt,references:refs}));
+  }
   if (refs.length > resolvedModel.maxRefs) {
     throw new Error(`Model ${resolvedModel.requestedModel} supports at most ${resolvedModel.maxRefs} --reference images`);
   }
@@ -305,7 +310,7 @@ async function runCli(args) {
     aspect,
     size: resolvedModel.apiResolution,
     cutout,
-    reference_count: refs.length,
+    reference_count: refs.length, ...(direction ? {direction} : {}),
     requested_at: new Date().toISOString(),
     request_id: crypto.randomUUID(),
     status: 'submitted_or_unknown',

@@ -1,0 +1,658 @@
+{
+  "B1": {
+    "source_policy": {
+      "characters": "沿用获准的细线画法，按故事定格整姿。生图时带两张原始人物参考。",
+      "code": "允许图解、手绘线条、姿势调度和逐词揭示。",
+      "check": "检查脚底、抓握和物件接触。通用姿势演示不能直接交付。"
+    },
+    "appearance": "白纸浅格、手写层级、细线火柴人和少量强调色。",
+    "action": "固定人物整姿，依词时引导视线到实物落点。先确定要看清的原因和结果，再选局部、对照、数字或图标。换意思就换整幅插图或切到物件细节，默认不走路、不摆臂、不做关节动画。图示和标签按语音逐项揭示。不要照搬示例的图标排布。删掉装饰后，观众应能指出变化发生在哪里。引线终点要准，路径避开脸和四肢。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b1/approved-2026-10-23.mp4",
+        "sha256": "111c241a836a0c26b27df2cbff3ba5697b97460dbb873b68dd2f6eda2383b3fc"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b1/portrait-approved-2026-11-13.mp4",
+        "sha256": "1158501e08340f4b01a7ea0ad54da953ae83f1916d841233e8f5b11704d40c83"
+      }
+    ],
+    "repair": "人物跑偏时只重做该角色姿势，保留两张参考并核对头发、眼睛和触点。标签提前时修词时和片头偏移。",
+    "guides": [
+      "b1-minimal-handdrawn.md",
+      "b1-production-qa.md",
+      "b1-b2-b3-reference-acceptance.md"
+    ],
+    "artwork": [
+      {
+        "file": "assets/b1/character-acting-reference.png",
+        "sha256": "32c8c880de38f58cf46a9add665f253f0b4dc7aef65df27101695958cd9f6bd1",
+        "role": "character proportions"
+      },
+      {
+        "file": "assets/b1/approved-2026-10-23-motion-sheet.png",
+        "sha256": "7bb8664e837e44604387f258522fd2251bac5ddf7347ed02297f211dc45ced73",
+        "role": "acting and contact"
+      }
+    ],
+    "asset_prompts": {
+      "character": "Use the two reference images for the same fine ink weight and proportions. A slim, planted line figure with two short curved hair tufts and close vertical black oval eyes. Let the hips, shoulders, feet and grip carry the requested action. Keep the silhouette readable at small size. Preserve the requested isolation background. Exclude heavy outlines, thick limbs, gradients, reference props and lettering.",
+      "prop": "A small hand-drawn explainer object with delicate near-black contours and a restrained accent. Keep attachment and contact points legible. Leave labels and sequential reveals for the renderer."
+    },
+    "study": {
+      "channel": null,
+      "authority": "approved implementation",
+      "appearance": "白纸留白，头发和眉眼用细笔，桌面道具有结构。",
+      "action": "固定人物整姿，依词时引导视线到实物落点。先确定要看清的原因和结果，再选局部、对照、数字或图标。换意思就换整幅插图或切到物件细节，默认不走路、不摆臂、不做关节动画。",
+      "source": "assets/b1/approved-2026-10-23.mp4",
+      "times": [
+        0.6,
+        7.3,
+        20.8
+      ],
+      "art": "Keep negative space, tiny ink features, natural imperfect curves and a convincing weight shift. Reserve accent colour for the point of the shot."
+    }
+  },
+  "B2": {
+    "source_policy": {
+      "characters": "白圆头、点眼和单线四肢单独绘制。新房间和桌面空景生图时带纸张色板。",
+      "code": "用代码画人物、活动道具、箭头和字幕。空景与动作共享相机。",
+      "check": "人物烘进底图、拿 B1 人物代替或丢失纸色时返修对应层。"
+    },
+    "appearance": "先看无动作的单帧。大面积水彩薄洗，明暗随纸纤维起伏，少量留白，细墨线略微不齐。人物与桌面物件都应像同一支笔画出。用稳定坐姿、眼神与物件插镜。奶油纸底，低饱和局部色块，略不规则细墨线，白圆头、分开的点眼、细杆四肢。",
+    "action": "先看无动作的单帧。大面积水彩薄洗，明暗随纸纤维起伏，少量留白，细墨线略微不齐。人物与桌面物件都应像同一支笔画出。用稳定坐姿、眼神与物件插镜。分开画空景、物件、人物、指示符和字幕。按话意安排轻推、换景别与现场画出的箭头。交接时核对双方的手和同一件物品。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b2/public-showcases/b2-colorful-phone-weather.mp4",
+        "sha256": "b03f6c963f71639a146f1ea209140675306967468482efd1620580bf7d6aa2e6"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b2/public-showcases/b2-colorful-sleep.mp4",
+        "sha256": "ff918555b4a9d36596eea942f55b7d4e398210c496aa9cb919c7bb48aa78766e"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b2/portrait-approved-2026-11-13.mp4",
+        "sha256": "f119bcef6da34435c35c77487724410d8edf2018de36904307d430a203d4066d"
+      }
+    ],
+    "repair": "背景过于精致时保留同一画风板，减小色块和材质起伏。人物、物件和箭头分层处理，避免把脸或标记画进底图。",
+    "guides": [
+      "b2-colorful-handdrawn.md",
+      "b1-b2-b3-reference-acceptance.md"
+    ],
+    "artwork": [
+      {
+        "file": "assets/b2/approved-style-board.jpg",
+        "sha256": "6632fb3987b63f53f6eea8588e5c27e8d2531b9fd0b283d01a30e34ab44bda5d",
+        "role": "paper, palette, ink and framing"
+      }
+    ],
+    "asset_prompts": {
+      "plate": "Draw unoccupied environments for a modest, hand-painted stick-figure essay. Match the attached paper, human irregularity and scale. Use large simple shapes, a few slightly misregistered muted pigments and natural shadows. Keep people, active props, writing, diagrams, borders and subtitles off the plate. Avoid perfect geometry, digital gradients and glossy vector surfaces.",
+      "prop": "One isolated story object in the attached warm paper style. A thin slightly uneven dark-brown ink contour, sparse muted color and a clean contact edge. Keep the requested isolation background. Exclude people, faces, baked shadows on the table, labels, arrows and montage borders."
+    },
+    "study": {
+      "channel": "https://www.youtube.com/@PsychToonsHQ",
+      "authority": "inspiration only",
+      "appearance": "室内空间、纸上单物特写和室外想象可切换。纸色随环境变，轮廓仍是细墨线。",
+      "action": "先看无动作的单帧。大面积水彩薄洗，明暗随纸纤维起伏，少量留白，细墨线略微不齐。人物与桌面物件都应像同一支笔画出。用稳定坐姿、眼神与物件插镜。",
+      "source": "assets/b2/public-showcases/b2-colorful-sleep.mp4",
+      "times": [
+        0.6,
+        6.9,
+        13.2
+      ],
+      "art": "Fine wandering dry pen outlines and diluted watercolor sinking into fibrous paper, uneven pigment edges, quiet patches of bare paper. Vary the wash across a room, an object insert and a thought. Limit the detail to what helps the story."
+    }
+  },
+  "B3": {
+    "source_policy": {
+      "characters": "人物用无五官粗剪影，动物独立造型。保留原生 CRT 图形绘制。",
+      "code": "允许代码绘制、灰阶遮挡、局部光晕、色差与语义动作。",
+      "check": "先看干净动作，再按原尺寸核对发光边缘和黑位。噪点或全屏平移不能替代动作。"
+    },
+    "appearance": "黑场、圆头无五官白色人形、粗圆关节与有明暗层次的灰阶道具。白芯清晰，近处柔边、外圈光晕渐隐，左缘微冷右缘微暖。细扫描线不能压暗主体，字幕有光且字心清晰。",
+    "action": "首帧先交代完整空间，保留黑底和少量无五官剪影。只改变叙事需要的一个关系。外景先查遮挡与支撑，内景另切，禁止两个视点拼在一起。用剪影、局部特写和状态变化讲故事。分镜写明谁在看、看见什么。若连续多个意思都靠同一全景，检查能否改用主观视点、特写或远景。附着物跟随主体的同一时钟。动物保留独立造型。排除全片监控取景框、细线表情人及强套恐怖剧情。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b3/public-showcases/b3-tv-dog.mp4",
+        "sha256": "66c1c49ded3fc6e37d05e9d6e4d4c3aad3a77e117e36f23ee24bc3da14f7d1be"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b3/public-showcases/b3-tv-night-signal.mp4",
+        "sha256": "d9718e1c3d9c2322639cb4e4804abad0a8dac8ab73d30d4e2177e3cf7e34c178"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b3/portrait-approved-2026-11-13.mp4",
+        "sha256": "b0f54650e2c05137269d5e177447e1e0394c81945b5643da5c8c3ffcb2ec10ea"
+      }
+    ],
+    "lighting": "私有原片可用时优先对照其光效，再看公开的狗和夜间信号两片。同画幅参考负责构图和可读性。检查原尺寸编码画面的白边、灰色交叠、红色细节和暗底，再缩到手机尺寸复核。",
+    "repair": "先比较原尺寸的白芯、灰阶与暗底，再看手机尺寸。新建工程从强度 0.37 起步。原始参考的光晕强于两条公开样片。检查 television 仅合成一次，恢复字心。不要用整屏模糊或换生图模型修代码。",
+    "guides": [
+      "b3-television.md",
+      "b3-semantic-motion.md",
+      "b1-b2-b3-reference-acceptance.md"
+    ],
+    "study": {
+      "channel": "https://www.youtube.com/@BradikininVideos",
+      "authority": "inspiration only",
+      "appearance": "灰阶叠压清楚、局部白芯发光、外围黑；只在叙事需要时使用警示色和框线。",
+      "action": "首帧先交代完整空间，保留黑底和少量无五官剪影。只改变叙事需要的一个关系。外景先查遮挡与支撑，内景另切，禁止两个视点拼在一起。",
+      "source": "assets/b3/public-showcases/b3-tv-dog.mp4",
+      "times": [
+        0.6,
+        9.5,
+        18.4
+      ],
+      "original_sha256": "4bdb5d828dac75bc1e4b3dc50bf099d732ac10f86c92b585f488f434e6db355d"
+    }
+  },
+  "B4": {
+    "source_policy": {
+      "characters": "依照白手套角色原画和本故事内容制作，生图选择相关原画并附完整画风规范。",
+      "code": "允许局部状态切换、镜头和文字动画。",
+      "check": "拒用示例故事原图充当新图，分别复核构图、动作、文字与声音。"
+    },
+    "appearance": "暗色漫画分层插图、白手套和本画幅的开场海报。",
+    "action": "核对连续状态的局部改变、视线与手部方向。开头台词、正文和声音都要完整。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b4/public-showcases/b4-dispatch.mp4",
+        "sha256": "9f69521a561d2bd51cee972c33ab7ce9f5238ac680cd573139a870ef8434da2b"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b4/public-showcases/b4-death-clock.mp4",
+        "sha256": "d63dbf0036c1f9bfea757c32136143f0b7998afec45579591c7cfe2541bfaddf"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b4/portrait-opening-approved.mp4",
+        "sha256": "b1d78c6287d693b23fbe624002419ee17b9ec75d5849e0a34f010b6a0620a540"
+      }
+    ],
+    "repair": "手套、头部或暗部失真时选同视角锚点，仅重画偏移的状态。连续三秒检查主体变化及独立文字节奏。",
+    "guides": [
+      "b4-survival-storytelling.md",
+      "b4-asset-origin.md",
+      "b4-picture-animation.md",
+      "b4-typography-acceptance.md",
+      "b4-repeatability-check.md",
+      "b4-opening-direction.md",
+      "b4-audio-direction.md"
+    ],
+    "artwork": [
+      {
+        "file": "assets/b4/reference-01-motor-room.png",
+        "sha256": "23a4dd6c5d1141bfddacd381525a1d96e82be81b070b2d63acbc58d7a8fe13fa",
+        "role": "motor-room"
+      },
+      {
+        "file": "assets/b4/reference-02-rooftop.png",
+        "sha256": "ad1cfb7b30d9e1aa44130760781dce91c29febf4e2688a8362b9b5443466ffeb",
+        "role": "rooftop"
+      },
+      {
+        "file": "assets/b4/reference-03-driver.png",
+        "sha256": "364a80b28843e14b55addd3114aed9c113d91a56885d8cd25d46fc964a90fb9e",
+        "role": "driver"
+      },
+      {
+        "file": "assets/b4/reference-04-street.png",
+        "sha256": "5167ca2b1d904481feb0d6b8590c85c6a5e223dc8e9bca6943d6baf98dbff2d4",
+        "role": "street"
+      },
+      {
+        "file": "assets/b4/reference-05-opposite-rooftop.png",
+        "sha256": "80a33dd11c830525e475ef8d1ffb62c5fd47131b14af01edf59dd1137ff71769",
+        "role": "opposite-rooftop"
+      }
+    ],
+    "asset_prompts": {
+      "scene": "Use the attached approved drawing samples for line, lighting and simplified hands. Preserve the current cast and continuous geography. Use round white heads with small dot eyes, slim single-line black bodies and compact rounded white gloves continuously connected at the wrist. Show the requested action and camera angle. Preserve any explicitly specified costume.",
+      "plate": "Paint an unoccupied thriller environment in the attached drawing style with distinct spatial planes, fine ink and simple cel shadows. Leave the action corridor clear. Keep cast, lettering and overlays out of the artwork."
+    },
+    "style_lock": {
+      "file": "assets/b4/style-lock.txt",
+      "sha256": "a724ce29b03624c13e70a8ae5a8c8209e83a48b697b28244263d3eefa0193795"
+    },
+    "study": {
+      "channel": "https://www.youtube.com/@BeanieSurvives",
+      "authority": "inspiration only",
+      "appearance": "以空间明暗衬白面和小手套，关键物件颜色有对比。拒绝写实手、渲染感皮肤和满屏发亮。",
+      "action": "先建立威胁，再让局部状态改变，最后给后果留阅读时间。看手掌是否真的接触同一物件。",
+      "source": "assets/b4/public-showcases/b4-death-clock.mp4",
+      "times": [
+        0.6,
+        9.6,
+        18.7
+      ],
+      "art": "Keep the subject clear against a restrained, graphic layer of environmental light. One readable visual contradiction, simple ink, crisp contact silhouettes and negative space for typography. Avoid glossy 3D lighting."
+    }
+  },
+  "B5": {
+    "source_policy": {
+      "characters": "真人或复杂主持人须用实际生图、用户素材或获准原件。确认静态形象后再动画。",
+      "code": "允许简笔原创主持人和已核准的旧绑定，禁止用代码重画真人或复杂人物。",
+      "check": "核对本人身份、线条与动作回位。缺素材时保留待补状态。"
+    },
+    "appearance": "衬纸、固定主持人身份与手势，左侧独立角色和事件为主。",
+    "action": "双手通常在画外，口型和眨眼独立驱动。先用空手势表，在确需提示的转折处加一次短手势再收回。不要逐词举手。主持人平时放下双手，跟随实际关键词做短动作后回落。核对手势是否出现在成片，以及视线、口型、递接和字幕遮挡。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b5/local-baselines/mei-event-relay/approved-sample.mp4",
+        "sha256": "de2d3b0e22ddebb213d9b58cb787479ad5c53f96f87b80d17542c6bcf894aa9b"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b5/approved-sample.mp4",
+        "sha256": "d5b3d9495b10b58b27128fa531277e3558d8218ba692432c152dd4a0294ef4cc"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b5/local-baselines/crazymei/approved-sample.mp4",
+        "sha256": "42a6cb806e5329761ecf2754761300b6b11d46ea7fd0d9131b8c04cdc04e83ec",
+        "role": "CrazyMei primary action and drawing standard"
+      }
+    ],
+    "repair": "先看关键词前、动作峰值和回落。若手持续举起，修实际出图的姿势与关键词绑定，保留已认可脸、配音和舞台。",
+    "guides": [
+      "b5-first-preview.md",
+      "b5-accepted-baselines.md",
+      "b5-avatar-motion.md",
+      "b5-left-stage-motion.md",
+      "b5-mei-filled-example.md",
+      "b5-mei-original-prompt.md",
+      "b5-mei-scene-template.md"
+    ],
+    "asset_prompts": {
+      "character": "Use the sample only for the bold hand-inked line weight and expressive shapes. Never copy its character, words or account name. Retain the agreed host identity, head boundary, wardrobe, ink weight and relative scale. Create the requested isolated rig state. Keep the mouth and glove silhouette readable at delivery size and the shoulder connection stable. Keep hands low in the resting state. Omit stage text, watermark and rectangular backing.",
+      "prop": "One bold paper-stage illustration, consistent hand ink and clear silhouette. Retain the real grip edge and draw the requested physical state. Keep the host, captions and unrelated reference props out."
+    },
+    "artwork": [
+      {
+        "file": "assets/b5/reference/0000.png",
+        "sha256": "8ed070af0f8193a5dbd2697f3c034c103485ba0436934eed36c49467ed24047d",
+        "role": "Line treatment and staging only. Keep the approved host identity."
+      }
+    ],
+    "study": {
+      "channel": null,
+      "authority": "approved implementation",
+      "appearance": "右下角是稳定的讲述者，左侧主事件按原因逐拍交接，暖灰纸与红色关键词分工。",
+      "action": "双手通常在画外，口型和眨眼独立驱动。先用空手势表，在确需提示的转折处加一次短手势再收回。不要逐词举手。",
+      "source": "assets/b5/local-baselines/mei-event-relay/approved-sample.mp4",
+      "times": [
+        0.6,
+        5.7,
+        10.8
+      ],
+      "art": "Match the existing presenter sheet and limited ink palette. Preserve stage hierarchy and the sightline to the main event."
+    }
+  },
+  "B6": {
+    "source_policy": {
+      "characters": "使用审核过的绘制角色包。新角色按人物参考生成相应视图或分件，独立核对空景。",
+      "code": "用原生绑定控制表情、姿态、手臂、接触和镜头。",
+      "check": "检查角色包指纹、接缝和动作连续性。简单占位图不得用作正式人物。"
+    },
+    "appearance": "先对齐 V44 的大头表情、下巴连接、短衣身与深色线肢，再用 V90 核对工程。",
+    "action": "先排空间转场。远景定位、随前景掠过进入第二空间、反打或局部特写，结果镜用熟悉的地标接回。每个空间都要有独立构图，同一背景的裁放只算一个机位。动作、反应、反转保持因果和声画同步。地点由故事决定，原画只供核对画法。柜脚等固定接触点与地面共用相机投影，用 anchors 逐帧查相对滑移。手持物单独跟手。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b6/reference/eiffel-16x9.mp4",
+        "sha256": "677ca4b45197a9545e1c161f964ef5b5b0b47ea130b99d2121e40584f24ad5e9"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b6/reference/hong-kong-v90-20s.mp4",
+        "sha256": "b5d906f9eed6b72d93825306049d7a9b4e7475424de4cd262ab23f79d719484a"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b6/reference/eiffel-portrait-v44.mp4",
+        "sha256": "b0047f5889a7ca1fd47097d8c8b3db054ef412e2f4a7297d3fe04fc1083e5d79"
+      }
+    ],
+    "lighting": "画法与用光由埃菲尔 V44 决定。用原版室内和户外画稿对照中间调、受光边与阴影。运动参考只读运镜与节拍，不能据此添加霓虹、雨夜或其他材质。",
+    "repair": "先对照 V44 检查原画、角色与场景合成、远景与近景，再测试分层穿行和焦点变换。偏离先修素材，滤镜和增加镜数无效。检查角色预检、V44 表演与 35 项验收。",
+    "guides": [
+      "b6-installed-production.md",
+      "b6-motion-review.md",
+      "b6-sample-1-acceptance.md",
+      "b6-art-direction.md",
+      "b6-character-binding.md"
+    ],
+    "artwork": [
+      {
+        "file": "assets/b6/reference/approved-character-v21b.png",
+        "sha256": "1437e6ac129d6d8dbd38b38b6142a0c2e99552a8913989034a3fc2dbd9b2c7da",
+        "role": "character design study"
+      },
+      {
+        "file": "assets/b6/paint/hotel-panorama.png",
+        "sha256": "b1071cdd85f08ba06dd6137d6ddf4bf7b933d872b0f64387cf2d60b49b77ade8",
+        "role": "environment study"
+      },
+      {
+        "file": "assets/b6/paint/paris-panorama.png",
+        "sha256": "add28a0940ba591573103edf37ab0640346463e336bd424b5cf3d8a136bbb35f",
+        "role": "environment study"
+      }
+    ],
+    "asset_prompts": {
+      "character": "Match the approved irregular dark ink, matte local color and soft directional light. Give this character a large asymmetric white head, slightly flattened with uneven jaw, expressive brows, small low pupils, angled mouth, imperfect hair, with connected chin and neck, compact painted clothes, thin dark #2B1D19 line limbs and readable hand contacts. Retain the requested era, pose, clothing and distinctive expression. Preserve the reference line weight, hand-inked silhouette, uneven brow levels and readable expression at thumbnail size across all views. Avoid symmetry drift toward a cute round mascot, glossy vector highlights, default pink cheek circles or centered button eyes. In the finished shot keep head connected, no tags, bottom bars or polished 3D anatomy.",
+      "plate": "Paint an original unoccupied 2D animation set or prop in the exact drawing hand of the two attached B6 exterior and interior paintings. Match their edge weight, matte material, detail density and midtone range. Use independent depth planes and clear space for the action. No people, lettering, labels or watermarks. Preserve the requested setting and subject."
+    },
+    "study": {
+      "channel": "https://www.youtube.com/@RicksClips3000",
+      "authority": "inspiration only",
+      "appearance": "从故事选择场所，V44 仅用作画法参考。对照街景和室内原画，匹配深色压感墨线、平涂笔触、明暗层次，再等头宽比较人物与衣身。",
+      "action": "先排空间转场。远景定位、随前景掠过进入第二空间、反打或局部特写，结果镜用熟悉的地标接回。每个空间都要有独立构图，同一背景的裁放只算一个机位。",
+      "source": "assets/b6/reference/eiffel-portrait-v44.mp4",
+      "times": [
+        0.6,
+        5.6,
+        7.8,
+        21,
+        41.1,
+        42.67
+      ],
+      "art": "Use the approved B6 V44 art to study the drawing technique only. Uneven dark-plum ink of varying pressure, broad matte gouache shapes, soft local brush texture and clearly separated warm and cool midtones. Keep grounded contact shadows, pale violet undersides, restrained light and simple silhouettes at phone size. Choose the place from the brief. When unspecified, build it around the action. Exclude geographic identifiers, skyline, period and architecture from the reference images unless the story calls for them. Camera and motion references have no influence on the drawing, palette or lighting."
+    }
+  },
+  "B7": {
+    "source_policy": {
+      "characters": "按像素网格制作人物、道具和环境。",
+      "code": "允许原生逐像素绘制和动作状态切换。",
+      "check": "检查像素比例、轮廓、反应和结尾，禁止把通用插画整体像素化冒充原生表演。"
+    },
+    "appearance": "低分辨率整数像素，固定几何与角色朝向，最近邻整倍数放大。",
+    "action": "动作有准备和落点，检查手物接触、反打、结尾打字和同步声，禁止平滑缩放。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b7/approved-v6-v11/paths-v6-full.mp4",
+        "sha256": "ef34ef602d97502ae295b91d282afe5eea3f69c4ee88855832c7a11e7bb482d8"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b7/approved-v6-v11/fast-forward-v11-full.mp4",
+        "sha256": "5aa572a5efc3855ec0455523664c0c23bd5e9d8a6337c04ed53869c40e50ae90"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b7/approved-portrait/fast-forward-portrait-v3-10s.mp4",
+        "sha256": "b0aa0e97c3b74dbccc79b8cde042efaf25e98e98273e78a55be7485524345a8b"
+      }
+    ],
+    "repair": "核对原生像素和整倍放大，先修手物落点、远近景朝向和字音同步。保留有叙事理由的静止。",
+    "guides": [
+      "b7-pixel-theater.md",
+      "b7-review.md"
+    ],
+    "study": {
+      "channel": null,
+      "authority": "approved implementation",
+      "appearance": "有层次的像素场景、透视地面、克制的颜色和明暗反差，人物与道具在一套像素网格。",
+      "action": "插入一次道具视角或动作后果，人物要准备、接触、再反应。结尾字和落音同时收住。",
+      "source": "assets/b7/approved-v6-v11/paths-v6-full.mp4",
+      "times": [
+        6.4,
+        14.4,
+        49.2
+      ]
+    }
+  },
+  "B8": {
+    "source_policy": {
+      "characters": "包括提案在内，所有出镜角色均须由图像模型生成或复用可核对的整姿原图。每个人物镜头绑定身份图与实际图像结果。",
+      "code": "允许整姿定位、状态切换、相机、景深、光影和效果。禁止代码画脸、拼接或补画四肢。",
+      "check": "缺少原图、身份图或生成记录时停止人物制作。逐镜对照肩、发须、前臂长度与接触，保留失败和待确认项。"
+    },
+    "appearance": "Midas 的深棕线稿、简化手腕和分层光影。奥林匹斯诸神按认可人设板保留白面、雕塑感发须、黑线肢和小圆手。",
+    "action": "用 Midas 核对表演与分镜。逐姿势检查接触方、支撑、视轴和结果，禁止以漂移代替动作。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b8/approved-midas-r3-v1/midas-b8-r3-full-v1.mp4",
+        "sha256": "30a056a2c8c6aead01a0ef295eefaa475781f4421265df32e28d177a3dbc15de"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b8/approved-midas-r3-v1/midas-b8-portrait-v5.mp4",
+        "sha256": "87f6a4297ed4cdd487620cdd8384bf40bfa1ddf6cb870ab3e4a4919b8873e6f9"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b8/kingdom-without-dawn.mp4",
+        "sha256": "e905e508bde3ddf63f6e0492219192f702bcacaaf6c9e1ec95a048a62090d3b8",
+        "role": "Olympian staging, atmosphere and scale"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b8/approved-midas-r3-v1/dawn-s04-s08-motion-v1.mp4",
+        "sha256": "a84642fc335d72d3dbe1437130f704ffc7d64249bf6d675c56ebb1dbad8b3703",
+        "role": "contact to release, follow and reaction"
+      }
+    ],
+    "lighting": "众神场景先看 Kingdom Without Dawn 的人物与环境统一性。Midas 用于空间、接触、色块与光向。遵循用户认可的明度和细节密度。",
+    "repair": "保留已通过的角色设定和光向，只重绘出错的整姿或接触状态，登记进同一工程后再检查动作衔接。",
+    "guides": [
+      "b8-installed-workflow.md",
+      "b8-visual-quality-gates.md",
+      "b8-approved-standard.md",
+      "b8-director-proposal-board.md",
+      "b8-inspiration-source.md"
+    ],
+    "artwork": [
+      {
+        "file": "assets/b8/olympian-pantheon-v1/olympian-pantheon-board.jpg",
+        "sha256": "5aeadb64bdb0f2c112f6ffb0767c51e4682655ca2a77d39205adc8d4428f06c8",
+        "role": "cast style study, use the selected turnaround for poses"
+      },
+      {
+        "file": "assets/b8/approved-midas-r3-v1/character-style-board.jpg",
+        "sha256": "0cde56fd778bc4fec4063352aeaae7ee8ad98a56d3985cb6659f7fa2d4470183",
+        "role": "shared character drawing"
+      },
+      {
+        "file": "assets/b8/approved-midas-r3-v1/shot-language-board.jpg",
+        "sha256": "0023dda373e7dbaa72aeee5b3e27d87c81917b85bdebb468f84d276b71ccfed4",
+        "role": "space and shot design"
+      },
+      {
+        "file": "assets/b8/approved-midas-r3-v1/contact-sequence-board.jpg",
+        "sha256": "1c90f97a773e041cc43d49fbc3c1f61541e20cc0b9d3148c788992cae92e219c",
+        "role": "interaction"
+      },
+      {
+        "file": "assets/b8/approved-midas-r3-v1/portrait-opening-contact-board.jpg",
+        "sha256": "0e00cb26c3b070b15d1233fd1d75145c9e4d8406af9ed7a73e5ceaa6eb8e30ca",
+        "role": "portrait opening"
+      },
+      {
+        "file": "assets/b8/approved-midas-r3-v1/portrait-fullbody-board.jpg",
+        "sha256": "d28bd7e6eec7d09120b4f2294c1c8c92985f5657b3a3436197a0bf59414a85d9",
+        "role": "portrait stance"
+      },
+      {
+        "file": "assets/b8/approved-midas-r3-v1/portrait-arm-direction-board.jpg",
+        "sha256": "f54e721711141d980dda20b72b9a67b322ac477369fecda363dabd4bf4829187",
+        "role": "portrait arm direction"
+      },
+      {
+        "file": "assets/b8/midas-replay-v1/backgrounds/court.png",
+        "sha256": "8012ab80f2a7ed27e6b8e0febc7607ff9abd6b447b667022678e4ac0331c7a30",
+        "role": "environment study"
+      }
+    ],
+    "asset_prompts": {
+      "character": "Follow the attached shared drawing board and this cast member’s own approved identity sheet. Preserve identity, costume and proportions. Draw one whole pose with a load-bearing foot, a natural wrist and reachable contact. Use dark brown contours, grouped cel shadows, compact round hands and simplified slender limbs. For Olympian stick figures preserve the oval white face, sculpted hair, single dark line limbs and small white hands of the supplied turnaround. Avoid extra cuffs, thick flesh tubes and separated mannequin parts. A new neutral standing design can use 36–38% head-to-height as a guide. For an established cast, match their exact silhouette including hair and beard without changing the head size. Preserve open shoulders under the beard, a readable tunic, stable arm lengths, wrist direction and silhouette. For a group proposal use the selected identity sheet for each figure.",
+      "plate": "Paint an empty mythic background with grouped cel shadows, atmospheric depth and readable pools of light in the established palace or landscape palette. Keep floor anchors and acting space unobstructed. No figures or lettering. Match the simplicity of the cast outlines. Group architecture and clouds into a few broad planes. Avoid heavy color casts, over-detailed masonry and dense engraving.",
+      "prop": "Isolate the requested mythic object in the established cel-shaded drawing family. Match scene lighting and keep its grip and support edges readable. Preserve the requested state and camera angle. No captions."
+    },
+    "study": {
+      "channel": "https://www.youtube.com/@HeyHistorically",
+      "authority": "inspiration only",
+      "appearance": "众神用该人物本人的整姿。先对照宙斯的留白、云层与发须轮廓，再看迈达斯的空间和接触。",
+      "action": "对照黎明片段的接触、抛出、跟随和落点。大动作需要准备、明确变化、停顿或反应。",
+      "source": "assets/b8/kingdom-without-dawn.mp4",
+      "times": [
+        11.8,
+        17.3,
+        22.9
+      ],
+      "art": "Keep shapes and lighting simple enough to coexist with the inked figures. Use atmospheric value steps only when the shot includes a setting. Do not add a backdrop to a transparent asset."
+    },
+    "previous_character_prompt_sha256": "9ff88b524c5c3069e10b6eccf538bd9c654dde1a96421f7d1246ac95c71dc2c1"
+  },
+  "B9": {
+    "source_policy": {
+      "characters": "使用手绘笔画序列，保留鼠标和真实对象的编辑关系。",
+      "code": "允许原生单笔绘制、选中、复制、拖动与变换。",
+      "check": "核对笔尖、光标热点、选框和目标状态。不能用整体滑动替代用户操作。"
+    },
+    "appearance": "白板主轮廓清楚，细节轻于主线。圆润手写、单笔顺序，标准鼠标箭头与八个控点。",
+    "action": "先画出完整的一个想法，手写小字紧贴所指物。笔尖沿线条前进，编辑时才换箭头。松手撤框留白，下一层意思可以另起一页。鼠标操作只服务故事。先结束笔画，再用标准指针选中。按故事需要复制、拖动、缩放或吸附，核对松手后的真实状态及原件归属。编辑期间停笔。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b9/approved-landscape-v29.mp4",
+        "sha256": "fafa6a72c4ee2d8f45a86a536c027b339a0b7f97caf40fd83f75c282aef9e6c2"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b9/b9-bridge.mp4",
+        "sha256": "bee2718e563ebd9cf4dc936195969f3ca81718ea247d5e6847b9d564f03539e5"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b9/b9-umbrella.mp4",
+        "sha256": "43c1b127fd3a9a181df8897984cc8e2efed4734777da66723e3c4206af1bafcc"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b9/approved-portrait-v30.mp4",
+        "sha256": "7285205dda3ce9f894a70564941a092fd69068f879e1d64e23a27086467b3d50"
+      }
+    ],
+    "repair": "查看同画幅 pen_review 的参考和候选值，分开核对主线、内部细节和笔端。检查留白、线条轻重、每页信息层次与局部手写，再检查交接、选框、锚点、拖动落点和音效。核对实际曲目和署名。",
+    "guides": [
+      "b9-live-sketch.md",
+      "b9-live-sketch-acceptance.md",
+      "b9-inspiration-source.json"
+    ],
+    "study": {
+      "channel": "https://www.youtube.com/@abettermind",
+      "authority": "inspiration only",
+      "appearance": "白纸、黑色手绘主线、轻细的内部线条和圆润手写字。留白服务下一笔，光标和选框与画布相称。",
+      "action": "先画出完整的一个想法，手写小字紧贴所指物。笔尖沿线条前进，编辑时才换箭头。松手撤框留白，下一层意思可以另起一页。鼠标操作只服务故事。",
+      "source": "assets/b9/b9-bridge.mp4",
+      "times": [
+        3.7,
+        6.9,
+        10.0
+      ]
+    }
+  },
+  "B10": {
+    "source_policy": {
+      "characters": "按所选画幅与冷暖样片在工程内分层制作角色及场景。",
+      "code": "允许本地分层调度、光影和镜头。",
+      "check": "检查前后景、主体与光源一致性。拒绝整张平面图配推拉替代分层动作。"
+    },
+    "appearance": "冷夜与暖生活同等有效，保持所选色调、人物比例和真实的环境层次。",
+    "action": "统一动作、支撑与接触、语义字幕、音乐和拟音的事件时间轴。核对动作后果、时间变化和手机观看尺寸。默认无旁白。",
+    "references": [
+      {
+        "ratio": "16:9",
+        "file": "assets/b10/landscape-dark-v5/reference.mp4",
+        "sha256": "2ea1edda24c60bd951653e516c958e62a179010a06dbebe5c585b2f848ca972d"
+      },
+      {
+        "ratio": "16:9",
+        "file": "assets/b10/landscape-warm-v1/reference.mp4",
+        "sha256": "29a5a9b68411957a83f1d227553bd4dfe1bae7dd49e3279c47239f1d665d2649"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b10/dark-v20/reference.mp4",
+        "sha256": "3b8976f0fbbda9111b4de9d3ccddd67c663afed1e8d75cf37b681b90c2509610"
+      },
+      {
+        "ratio": "9:16",
+        "file": "assets/b10/warm-v7/reference.mp4",
+        "sha256": "b6ca24d8bb2cb9e0e5082c9e4dd40814a15fc972111ecf167781d89e13670507"
+      }
+    ],
+    "repair": "先按所选冷暖基准校对人景层次，再修动作支撑与时间变化。区分计算帧、留存采样与实际观看的范围。",
+    "guides": [
+      "b10-installed-workflow.md",
+      "b10-scene-storytelling-acceptance.md",
+      "b10-performance-direction.md"
+    ],
+    "study": {
+      "channel": null,
+      "authority": "approved implementation",
+      "appearance": "时间、主光和环境层级可辨。选择冷夜或暖室，按本画幅看同色基准。",
+      "action": "同一处景物从动作前到结果要有可对照的改变。无旁白时用动作、短字幕和拟音交代原因。",
+      "source": "assets/b10/landscape-dark-v5/reference.mp4",
+      "times": [
+        0.6,
+        8.0,
+        15.5
+      ],
+      "variants": [
+        {
+          "ratio": "16:9",
+          "source": "assets/b10/landscape-dark-v5/reference.mp4",
+          "times": [
+            0.6,
+            8.0,
+            15.5
+          ]
+        },
+        {
+          "ratio": "16:9",
+          "source": "assets/b10/landscape-warm-v1/reference.mp4",
+          "times": [
+            0.6,
+            8.0,
+            15.5
+          ]
+        },
+        {
+          "ratio": "9:16",
+          "source": "assets/b10/dark-v20/reference.mp4",
+          "times": [
+            0.6,
+            8.0,
+            15.5
+          ]
+        },
+        {
+          "ratio": "9:16",
+          "source": "assets/b10/warm-v7/reference.mp4",
+          "times": [
+            0.6,
+            8.0,
+            15.5
+          ]
+        }
+      ]
+    }
+  }
+}

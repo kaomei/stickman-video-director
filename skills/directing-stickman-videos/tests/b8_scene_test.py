@@ -221,6 +221,10 @@ class SceneTest(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg unavailable")
     def test_encoder_and_no_overwrite(self):
+        import b8_art_fixtures as fixtures
+        self.plan['characters'] = [{'id':'king'}]
+        self.plan['shots'][0]['characters'] = ['king']
+        fixtures.populate(self.base, self.plan)
         planfile = self.base / "plan.json"
         planfile.write_text(json.dumps(self.plan))
         movie = self.base / "movie.mp4"

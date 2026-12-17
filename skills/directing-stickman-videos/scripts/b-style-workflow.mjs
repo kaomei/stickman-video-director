@@ -1,17 +1,19 @@
+import {testState} from './b-simulation.mjs';
 import {hashFile} from './file-sha256.mjs';
 // Installed, read-only routing. This describes existing gates; it cannot pass them.
 import fs from 'node:fs';
+import {styleCheck} from './b-style-check.mjs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
-const common = ['autopilot.md', 'autopilot-production-qa.md', 'autopilot-sound-system.md', 'b-delivery-completeness.md'];
+const common = ['b-story-transfer.md', 'autopilot.md', 'autopilot-production-qa.md', 'autopilot-sound-system.md', 'b-delivery-completeness.md'];
 const definitions = {
   B1: {production: ['b1-minimal-handdrawn.md', 'b1-production-qa.md', 'autopilot-runtime.md'], acceptance: ['b1-b2-b3-reference-acceptance.md'], samples: ['assets/b1/approved-2026-10-23.mp4'], author: 'Author story-specific drawing, varied readable acting, contact, sequential semantic builds and handwritten hierarchy; the pose demo is not the production target.'},
   B2: {production: ['b2-colorful-handdrawn.md', 'autopilot-runtime.md'], acceptance: ['b1-b2-b3-reference-acceptance.md'], samples: ['assets/b2/public-showcases/b2-colorful-sleep.mp4', 'assets/b2/public-showcases/b2-colorful-phone-weather.mp4'], author: 'Author warm paper, irregular fine ink, muted colored settings, contextual reactions and meaningful prop/state progression; keep B2 caption labels and do not import B1 acting or B3 finish.'},
   B3: {production: ['b3-television.md', 'b3-semantic-motion.md', 'autopilot-runtime.md'], acceptance: ['b1-b2-b3-reference-acceptance.md'], samples: ['assets/b3/public-showcases/b3-tv-night-signal.mp4', 'assets/b3/public-showcases/b3-tv-dog.mp4'], author: 'Author rounded artwork and cue-linked purposeful events/graphics with before/process/after; inspect clean contact first, then television finish. Noise and global movement cannot supply semantic motion.'},
   B4: {production: ['b4-survival-storytelling.md', 'b4-asset-origin.md', 'b4-picture-animation.md', 'b4-audio-direction.md', 'b4-opening-direction.md', 'autopilot-runtime.md'], acceptance: ['b4-repeatability-check.md', 'b4-typography-acceptance.md', 'b4-picture-animation.md'], samples: ['assets/b4/public-showcases/b4-dispatch.mp4', 'assets/b4/public-showcases/b4-death-clock.mp4'], author: 'Read the complete white-glove style lock and five drawing anchors. Create new story artwork, opening, local picture-state changes, text motion, native-rate Brian audio unless overridden, sound and production ledger. Every principal picture state/shot stays within the existing three-second gate.'},
-  B5: {production: ['b5-first-preview.md', 'b5-character-explainer.md', 'b5-accepted-baselines.md', 'b5-avatar-motion.md', 'b5-left-stage-motion.md', 'b5-production-gate.md', 'b5-sound-qa.md'], acceptance: ['b5-first-preview.md'], samples: ['assets/b5/local-baselines/mei-event-relay/approved-sample.mp4', 'assets/b5/approved-sample.mp4'], author: 'Start from the neutral new-story stage. Read/view the latest approved Mei filled example, sample and actual source/rig, original prompt and scene template once. Fill the current script plan, author native layout and production metadata using approved voice/timings, then render and encode an internal candidate. One actual-candidate audiovisual review is the default; strict evidence/plan-lock/blind PNG workflows are opt-in.'},
+  B5: {production: ['b5-first-preview.md', 'b5-character-explainer.md', 'b5-accepted-baselines.md', 'b5-avatar-motion.md', 'b5-left-stage-motion.md', 'b5-production-gate.md', 'b5-sound-qa.md'], acceptance: ['b5-first-preview.md'], samples: ['assets/b5/local-baselines/mei-event-relay/approved-sample.mp4', 'assets/b5/approved-sample.mp4', 'assets/b5/local-baselines/crazymei/approved-sample.mp4'], author: 'Start from the neutral new-story stage. Read/view the latest approved Mei filled example, sample and actual source/rig, original prompt and scene template once. Fill the current script plan, author native layout and production metadata using approved voice/timings, then render and encode an internal candidate. One actual-candidate audiovisual review is the default; strict evidence/plan-lock/blind PNG workflows are opt-in.'},
   B6: {production: ['b6-dynamic-meme.md', 'b6-installed-production.md', 'b6-art-direction.md', 'b6-character-binding.md', 'b6-puppet-api.md', 'b6-native-formats.md', 'b6-code-runtime.md'], acceptance: ['b6-sample-1-acceptance.md', 'b6-motion-review.md'], samples: ['assets/b6/reference/eiffel-portrait-v44.mp4', 'assets/b6/reference/hong-kong-v90-20s.mp4'], author: 'Author new painted characters and wide layered worlds, calibrate per-view cuff/head/neck/limb/prop contacts, test action at a fixed camera, then native camera. Preserve irregular ink, meme expressions, soft light and Sample 1 relative limb weight. Walking needs authored stance/view/foot-contact work; the helper does not generate gait.'}
 };
 
@@ -92,7 +94,9 @@ export function installedWorkflow({style, ratio = '16:9', project} = {}) {
     const py = ['<PYTHON_EXECUTABLE>', at('run.py')], run = (action, ...args) => [...py, action, projectDir, '--ratio', ratio, ...args];
     const b6Review = 'Inspect the actual current preview and primary reference at original speed with sound, all cast/contacts and all 35 subchecks. Use an independent reviewer when available/permitted; otherwise record the actual inspector and limitation. Unviewed or failing effects remain pending and block a matched-quality claim.';
     commands.push(step('init', [...auto, 'init', projectDir, '--style', style, '--ratio', ratio], 'Fresh production authoring project, not a copied calibration/test/example.'));
+    commands.push(step('cast-preflight', run('preflight'), 'Check the registered painted cast before narration. Keep diagnostic or example assets out of the new story.'));
     commands.push(step('validate', cmd('validate', '--ratio', ratio), 'Complete authored metadata, full-duration native plans/captions and original-speed mix first, even for a shorter preview.'));
+    commands.push(step('camera-probe', run('probe', '--events', '<CAMERA_AND_CONTACT_SECONDS_CSV>', '--trusted-code', '--output', 'outputs/probe-01'), 'Inspect scene.py first. Include the tightest crop, moves towards and away from the camera, pickup, shared grip and release as applicable. The probe adds both sides of each cut. Check the contact sheet and visible hands. Use frames --start and --seconds for continuous intervals or older projects.'));
     commands.push(step('preview', run('preview', '--trusted-code', '--seconds', '<PREVIEW_SECONDS>', '--output', 'outputs/preview-01'), 'Inspect scene.py first. Calibrate actual art/contacts at a fixed camera before testing the planned camera.'));
     commands.push(step('review-pack', run('review-pack', '--report', 'outputs/preview-01/report.json', '--output', 'outputs/review-01')));
     templates.push({phase: 'preview', track: 'motion-35-subchecks', path: at('outputs/review-01/motion-review.json'), created_by: 'review-pack', initial_status: 'pending'});
@@ -113,8 +117,15 @@ export function installedWorkflow({style, ratio = '16:9', project} = {}) {
   const samplePaths = [...def.samples];
   if (ratio === '9:16' && ['B1', 'B2', 'B3'].includes(style)) samplePaths.push(`assets/${style.toLowerCase()}/portrait-approved-2026-11-13.mp4`);
   if (ratio === '9:16' && style === 'B4') samplePaths.push('assets/b4/portrait-opening-approved.mp4');
+  const direction=styleCheck({style,ratio});
+  if(style!=='B5') {
+    const cmd=direction.delivery.verify.map(value=>value==='<CURRENT_PROJECT_DIR>'?projectDir:value);
+    commands.push(step('verify-delivery',cmd,'After actual review. Bind the comparison and the checked record to the intended encode and its scope.'));
+  }
   const result = {
+    direction,
     schema: 'b-style-installed-workflow/1', read_only: true, style, ratio,
+    style_check: {guide: existing('references/b-style-check.md'), before: ['node', 'scripts/autopilot.mjs', 'style-check', '--style', style, '--ratio', ratio], after: 'Append --media FILE --output NEW_DIR to compare the encode with the style references.'},
     status: 'guide_only', quality_verified: false, guide: existing('references/b-style-installed-workflow.md'),
     production: {documents: docs([...common, ...def.production, ...(ratio === '9:16' && ['B1', 'B2', 'B3'].includes(style) ? ['b1-b2-b3-native-portrait.md'] : [])]), authoring: def.author},
     acceptance: {documents: docs(def.acceptance), rule: 'Compare actual encoded playback with the selected approved references. Technical checks, independent creative review and genuine user acceptance remain separate. Repair observed failures within existing authorization; a missing tool/review stays disclosed and pending, never a fabricated pass.'},
@@ -134,6 +145,17 @@ export function installedWorkflow({style, ratio = '16:9', project} = {}) {
     delivery: ['Whole-film playback with original-speed sound; semantic captions cover actual speech in order; inspect all cast/contact/cut boundaries.', 'Preserve the original approved showcase. Deliver the requested new story plus containing-folder link, sidecars, source/checkpoint and truthful QA scope.', 'No command here creates user approval, extra budget, paid calls, uploads or publication authority.'],
     limitations: style === 'B5' ? ['Review the requested preview before extending to a full film when the user asked for a preview first. Update affected output when inputs change; formal evidence invalidation applies only to the selected strict workflow. There is no generic B5 approve/render command.', 'Outputs/reviews belong outside the project; adding them changes its fingerprint. No default repeat cold start, independent blind audit or publication is implied.'] : style === 'B6' ? ['The full project is fingerprinted; later authored input/plan/audio changes invalidate its approval. Each ratio needs its own current preview/review/approval.', 'The primary Sample 1 remains portrait V44 even for native landscape. All 35 subchecks, original-speed AV and final visible character evidence are required.', 'Select the Python interpreter verified by doctor (B6_PYTHON/venv). The full film is outputs/film-01/preview.mp4; its technical report remains pending until the final actual-media review.'] : ['The initialized empty manifest does not author native compositions or media. Preview and full film have different evidence/review records.']
   };
+  const test=project && testState(projectDir, ['B1','B2','B3','B4'].includes(style) ? JSON.parse(fs.readFileSync(path.join(projectDir,'project.json'),'utf8')) : null);
+  if(test){
+    if(test.style!==style || test.ratio!==ratio) throw Error('Simulation style/ratio mismatch');
+    result.simulation=test;
+    result.limitations=['Simulation decisions apply only to this local preview. Keep the original sample and actual visual/audio checks.'];
+    if(style==='B4')result.production.authoring=test.next;
+    result.commands=commands.filter(c=>['doctor','drawing-lock','opening','validate-preview','preview','preview-audio','validate','frames','encode-candidate','review-pack','check-preview-review'].includes(c.id));
+    result.commands.push(step('test-caption-check',direction.delivery.captions,'Check actual preview and inspect the decoded crops.'));
+    result.templates.items=templates.filter(t=>t.phase==='preview');
+    result.delivery=['Local test only. Record issues and real observations. No production, billing, publication or user approvals.'];
+  }
   return result;
 }
 

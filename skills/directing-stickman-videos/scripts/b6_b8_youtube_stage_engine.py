@@ -6,11 +6,11 @@ Implements the empirically verified YouTube replication standards:
    hyperbolic 3D Z-plane accordion virtual camera (`0.95x <-> 2.25x` whip push-ins,
    pull-backs, whip-pans with 180-deg shutter blend) + rotation-safe chin-anchored meme
    heads (drawn ABOVE arms so zero ink lines ever cross faces) + live-scale Sample-1 limbs.
-2. B8 (@HeyHistorically): 1:2.3 pure chalk-white (#F6F1EC) noseless stickman heads +
-   closed conical sleeveless Greek chitons + solid #0F0D0D 2-bone black stick-arms
-   (`0.235 * body_h` overhead reach) & walking/planted stick-legs + bold-outlined #F6F1EC
-   cartoon mitts + `project_bg_px()` 0.0px-slip registration on 2K inked cel stages +
-   3D portal push-through Greek-key bronze double gates & 2D cel-shaded animated fire.
+2. B8 uses only environment, projection and camera helpers for new work.
+   People come from verified whole-pose artwork, including proposal figures.
+   Procedural B8 limb routines are retained for legacy replay only.
+   Register approved actors and props in the same projection space.
+   Animate portal layers, painted clouds, fire and light separately.
 """
 from __future__ import annotations
 
@@ -284,7 +284,7 @@ def build_b8_continuous_arm_curve(
     reach: float,
     outward_sign: int,
 ) -> tuple[np.ndarray, tuple[float, float], float]:
-    """B6-inspired C^inf continuous quadratic Bezier arm path for B8 (zero pole flips, zero 90-deg kinks)."""
+    """Legacy replay only. Do not construct new B8 limbs in code."""
     sx, sy = sh
     tx, ty = wr_target
     dx, dy = tx - sx, ty - sy
@@ -315,7 +315,7 @@ def paint_b8_tapered_limb(
     w_end: float,
     ink_rgb: tuple[int, int, int] = (26, 18, 16),
 ) -> None:
-    """3x-supersampled dark espresso-ink (#1A1210) B8 stick-limb tapering naturally into narrow wrist."""
+    """Legacy replay only. Never patch a new B8 character in code."""
     cw, ch = canvas.size
     pad = max(w_start, w_end) * 2.0 + 8
     x0 = max(0, int(math.floor(pts[:, 0].min() - pad)))

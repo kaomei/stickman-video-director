@@ -512,7 +512,7 @@
     },
     {
       "path": "scripts/b8_portable.py",
-      "sha256": "1ded4a169d9cdf51218d71fb105023e63a40ecf5c6cf574dc640729100c660ea"
+      "sha256": "8b0467ce1fa336edde0642232cbdc0d69a68e159a1b445397f38155e782fc1c5"
     },
     {
       "path": "scripts/_b8_midas_intro.py",

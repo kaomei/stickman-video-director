@@ -1,5 +1,9 @@
 # B1–B10 · Default captions, SFX and music completeness
 
+Before final verification follow [caption comparison](b-caption-simulation.md). Bind `components.captions.comparison` to the same encoded media and exact caption plan. Include the evidence path, SHA-256, appearance, phrasing, timing and a review of any warnings. A simulated preview cannot authorize a delivery.
+
+Follow [the current B reference and delivery commands](b-style-check.md) for the selected style. Use `art-brief` for supported generated artwork and pass the actual reference images. Bind the comparison, declared scope and completed record to the intended file with `autopilot.mjs verify-delivery`. Keep ordinary B5 previews on the single actual-review path.
+
 Required automatically for every new B preview and full-film delivery, without a user reminder. Selecting a style selects its actual approved sample's drawing, motion, caption treatment and sound-design target; it does not select a generic B soundtrack or B4 text preset. Use this gate **alongside every original style/ratio/language gate**. A picture/text/geometry/encode pass alone is not finished-video acceptance.
 
 ## Default production contract

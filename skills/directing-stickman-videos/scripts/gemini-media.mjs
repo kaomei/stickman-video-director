@@ -18,16 +18,25 @@ async function main() {
   const output = path.resolve(required('--output')), receipt = `${output}.request.json`;
   if (fs.existsSync(output) || fs.existsSync(receipt)) throw new Error('Output or prior request receipt exists; inspect it before any retry');
   const input = fs.readFileSync(required(kind === 'speech' ? '--text' : '--prompt'), 'utf8');
-  const parts = [];
+  const parts = [], refs = [];
   parts.push({text: input});
   for (let i = 0; i < args.length; i++) if (args[i] === '--reference') {
     if (kind !== 'image') throw new Error('References only supported for images');
     const f = path.resolve(args[++i]); if (!/\.(png|jpe?g)$/i.test(f) || fs.statSync(f).size > 10 * 1024 * 1024) throw new Error('Reference must be PNG/JPEG up to 10 MiB');
+    refs.push(f);
     parts.push({inlineData: {mimeType: /\.png$/i.test(f) ? 'image/png' : 'image/jpeg', data: fs.readFileSync(f).toString('base64')}});
+  }
+  let direction;
+  if (args.includes('--b-style') || args.includes('--asset')) {
+    if (kind !== 'image') throw Error('Art direction only applies to images');
+    const {artBrief}=await import('./b-art-direction.mjs');
+    const brief=artBrief({style:required('--b-style'),asset:required('--asset'),prompt:input,references:refs});
+    parts[0].text=brief.prompt;
+    direction=brief.direction;
   }
   const config = kind === 'speech' ? {responseModalities: ['AUDIO'], speechConfig: {voiceConfig: {prebuiltVoiceConfig: {voiceName: required('--voice')}}}} : {responseModalities: ['TEXT', 'IMAGE']};
   fs.mkdirSync(path.dirname(output), {recursive: true});
-  const record = {kind, model, requested_at: new Date().toISOString(), request_id: crypto.randomUUID(), status: 'submitted_or_unknown', warning: 'One request only; inspect provider history before retrying'};
+  const record = {kind, model, ...(direction ? {direction} : {}), requested_at: new Date().toISOString(), request_id: crypto.randomUUID(), status: 'submitted_or_unknown', warning: 'One request only; inspect provider history before retrying'};
   fs.writeFileSync(receipt, JSON.stringify(record, null, 2), {flag: 'wx'});
   try {
     const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {method: 'POST', headers: {'Content-Type': 'application/json', 'x-goog-api-key': key}, body: JSON.stringify({contents: [{role: 'user', parts}], generationConfig: config}), signal: AbortSignal.timeout(180000)});

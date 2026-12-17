@@ -40,12 +40,19 @@ test('B5 init from another working directory materializes the real portable Mei 
   assert.equal(receipt.scaffold_type,'neutral_new_story');
   assert.equal(fs.readFileSync(path.join(project,'scene/stage.cjs'),'utf8'),fs.readFileSync(path.join(root,'examples/b5-mei-event-relay/new-story-stage.cjs'),'utf8'));
   assert.notEqual(sha(path.join(project,'scene/stage.cjs')),sha(path.join(root,'assets/b5/example/stage.cjs')));
-  assert.equal(fs.readFileSync(path.join(project,'scene/renderer.cjs'),'utf8'),fs.readFileSync(path.join(root,'assets/b5/example/renderer.cjs'),'utf8'));
+  const renderer=fs.readFileSync(path.join(project,'scene/renderer.cjs'),'utf8');
+  const historicalRenderer=fs.readFileSync(path.join(root,'assets/b5/example/renderer.cjs'),'utf8');
+  assert.equal(renderer,historicalRenderer
+    .replace('const react=pulse(t,1.84,.17)+pulse(t,7.52,.17)+pulse(t,16.9,.17);','')
+    .replace('const gesture=gestures.pose(t);','const gesture=gestures.pose(t); const react=gesture.activity;')
+    .replace('sad:t>10.6?.25:0','sad:0'));
+  assert.doesNotMatch(renderer,/pulse\(t,1\.84|sad:t>10\.6/);
   const historicalProject=path.join(tmp,'historical-reference');
   const historical=spawnSync(process.execPath,[path.join(root,'scripts/character-explainer.mjs'),'init',historicalProject,'--reference-scaffold'],{cwd:tmp,encoding:'utf8'});
   assert.equal(historical.status,0,historical.stderr);assert.equal(JSON.parse(historical.stdout).scaffold_type,'historical_reference');
   assert.equal(sha(path.join(historicalProject,'scene/stage.cjs')),sha(path.join(root,'assets/b5/example/stage.cjs')));
   assert.equal(fs.existsSync(path.join(historicalProject,'preview-ready.json')),false);
+  assert.equal(fs.readFileSync(path.join(historicalProject,'scene/renderer.cjs'),'utf8'),historicalRenderer);
   const study=spawnSync(process.execPath,[path.join(root,'scripts/character-explainer.mjs'),'reference-study',project,'--output',path.join(tmp,'reference-evidence')],{cwd:tmp,encoding:'utf8'});
   assert.equal(study.status,0,study.stderr);
   const extracted=JSON.parse(study.stdout),pending=JSON.parse(fs.readFileSync(extracted.study,'utf8'));
@@ -63,7 +70,7 @@ test('B5 init from another working directory materializes the real portable Mei 
   assert.match(extracted.next,/actual independent whole-storyboard/);
   assert.equal(pending.viewing_mode,'unobserved');assert.equal(pending.listening_performed,false);
   assert(fs.existsSync(extracted.board));assert.equal(fs.existsSync(path.join(project,'preview-ready.json')),false);
-  assert.equal(fs.readFileSync(path.join(project,'scene/renderer.cjs'),'utf8'),fs.readFileSync(path.join(root,'assets/b5/example/renderer.cjs'),'utf8'));
+  assert.equal(fs.readFileSync(path.join(project,'scene/renderer.cjs'),'utf8'),renderer);
   assert.equal(fs.readFileSync(path.join(project,'scene/stage.cjs'),'utf8'),fs.readFileSync(path.join(root,'examples/b5-mei-event-relay/new-story-stage.cjs'),'utf8'));
  } finally {fs.rmSync(tmp,{recursive:true,force:true});}
 });

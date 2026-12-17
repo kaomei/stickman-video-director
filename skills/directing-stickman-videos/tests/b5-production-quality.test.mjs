@@ -7,6 +7,8 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
 import {spawnSync} from 'node:child_process';
+import {recordArt} from '../scripts/b-art-result.mjs';
+import {artBrief} from '../scripts/b-art-direction.mjs';
 import {validateB5Production, checkB5Motion} from '../scripts/b5-production-quality.mjs';
 
 const require = createRequire(import.meta.url), sharp = require('sharp');
@@ -36,6 +38,11 @@ async function fixture(t) {
     sound_review:'Engineering fixture only; no physical listening claimed', mix:lock('mix.wav'),
     motion:[{start:0, end:4, role:'prop', reason:'Test square shifts locally', region:[10,20,100,100]}]
   };
+  const brief=artBrief({style:'B5',asset:'character',prompt:q.presenter.source.prompt,suggest:true});
+  write(path.join(tmp,'test-brief.json'),brief);
+  Object.assign(q.presenter.source,{prompt:brief.prompt,art_receipt:'test-receipt.json'});
+  recordArt({project:scene,style:'B5',asset:'character',image:path.join(scene,'presenter.png'),brief:path.join(tmp,'test-brief.json'),
+    tool:'other_image_model',resultId:'TEST-ONLY',receipt:q.presenter.source.art_receipt});
   const save = () => write(path.join(scene, 'production.json'), q);
   save();
   const render = {qualityFrame:svg, frame:svg, productionAssets:[lock('presenter.png')]};
@@ -157,6 +164,8 @@ test('B5 rejects static/fake raster/missing render-path evidence and samples rea
   f.q.motion[0].role='prop'; f.q.motion[0].region=[0,0,320,180]; f.save(); assert.throws(f.validate,/local picture region/);
   fs.writeFileSync(path.join(f.scene,'fake.png'),Buffer.from([137,80,78,71,13,10,26,10]));
   Object.assign(f.q.presenter,f.lock('fake.png')); f.q.motion=[{start:0,end:4,role:'prop',reason:'Test motion',region:[10,20,100,100]}]; f.save();
+  assert.throws(f.validate,/wrong image|changed output/);
+  f.q.presenter.source={type:'user_supplied',references:[]}; f.save();
   await assert.rejects(checkB5Motion(f.validate(),{...f.render,productionAssets:[f.lock('fake.png')]},sharp),/corrupt|invalid|pngload|header|input/i);
 });
 
@@ -327,4 +336,18 @@ test('B5 technical custom-font render cannot bypass final PNG two-stage review',
   r=run(args); assert.notEqual(r.status,0); assert.match(r.stderr,/Project changed/);
   fs.appendFileSync(path.join(f.scene,'custom.ttf'),'changed font');
   r=run(['validate',f.dir]); assert.notEqual(r.status,0); assert.match(r.stderr,/hash changed/);
+});
+
+test('B5 checks recorded presenter result and actual reference list', async t => {
+  const f = await fixture(t);
+  const source=f.q.presenter.source;
+  const saved=source.art_receipt;
+  delete source.art_receipt; f.save();
+  assert.throws(f.validate, /art_receipt/);
+  source.art_receipt=saved;
+  source.references=[{role:'identity',...f.lock('presenter.png')}]; f.save();
+  assert.throws(f.validate, /declared production reference missing/);
+  source.references=[];
+  source.prompt+=' unrelated'; f.save();
+  assert.throws(f.validate, /prompt does not match/);
 });

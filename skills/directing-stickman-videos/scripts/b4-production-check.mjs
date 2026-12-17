@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Evidence/timing checks only. This neither renders B4 nor certifies aesthetics/listening.
+import {testRoot} from './b-simulation.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -17,6 +18,7 @@ export function checkB4Production(ledgerFile, {planning = false, skillRoot} = {}
   const filename = fs.realpathSync(ledgerFile);
   const root = path.dirname(filename);
   const data = JSON.parse(fs.readFileSync(filename, 'utf8'));
+  requireThat(!testRoot(filename) && !data.test_only && !data.simulation, 'Test decisions are not production approval');
   const lock = verifyB4StyleLock(skillRoot);
   const pending = [];
   const file = (relative, expected, label, optional = false) => {

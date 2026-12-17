@@ -31,6 +31,12 @@ class DrawingJobsTest(unittest.TestCase):
     def jobs(self):
         return build_jobs(self.d, self.base, 'B8 SHARED FAMILY')['jobs']
 
+    def test_shared_style_board_does_not_replace_individual_identity(self):
+        for refs in ([], ['style.png']):
+            self.d['characters'][0]['references'] = refs
+            with self.assertRaisesRegex(ValueError, 'identity sheet'):
+                self.jobs()
+
     def test_every_role_has_real_common_refs_and_cast_keeps_own_identity(self):
         original = copy.deepcopy(self.d)
         jobs = self.jobs()

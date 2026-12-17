@@ -73,18 +73,62 @@ export function drawB3Shape(ctx, l) {
   if (l.fill !== 'none') { ctx.fillStyle = l.fill || '#dedfdf'; ctx.fill(); }
   if (l.stroke && l.stroke !== 'none') { ctx.strokeStyle = l.stroke; ctx.lineWidth = l.lineWidth ?? 3; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.stroke(); }
 }
+// One composition-level treatment shared by both orientations. The scratch
+// canvas is reused. Keep this module importable without native canvas bindings.
 export function televisionFinish(ctx, source, width, height, intensity = 0.45) {
   if (!intensity) return;
-  ctx.save(); ctx.resetTransform();
-  // A soft secondary image, subtle scanlines and vignette; no random full-screen
-  // glitches. Applied once to the scene, before clean captions are composited.
-  ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = 0.14 * intensity;
-  ctx.filter = `blur(${Math.max(0.4, width / 640)}px)`; ctx.drawImage(source, 0, 0);
-  ctx.filter = 'none'; ctx.globalAlpha = 0.045 * intensity; ctx.drawImage(source, Math.max(1, width / 1280), 0);
-  ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1;
-  ctx.fillStyle = `rgba(0,0,0,${0.12 * intensity})`;
-  for (let y = 0; y < height; y += Math.max(3, Math.round(height / 240))) ctx.fillRect(0, y, width, 1);
-  const vignette = ctx.createRadialGradient(width / 2, height / 2, width * 0.2, width / 2, height / 2, width * 0.7);
-  vignette.addColorStop(0, 'rgba(0,0,0,0)'); vignette.addColorStop(1, `rgba(0,0,0,${0.3 * intensity})`);
-  ctx.fillStyle = vignette; ctx.fillRect(0, 0, width, height); ctx.restore();
+  const scale = Math.min(width, height) / 720;
+  const amount = intensity <= .45 ? intensity / .45 : 1 + (intensity - .45) * .7;
+  const {screen, reduced, diffusion} = source;
+  const w = reduced.width, h = reduced.height;
+  const work = screen.getContext('2d'), small = reduced.getContext('2d');
+  const light = diffusion.getContext('2d');
+  // Full-size beam. The diffuse light is deliberately low-frequency, so
+  // collect both radii on a smaller surface while preserving edge detail.
+  work.save(); work.resetTransform();
+  work.globalCompositeOperation = 'copy';
+  work.filter = 'blur(' + Math.max(.32, scale * .68) + 'px)';
+  work.drawImage(ctx.canvas, 0, 0);
+  const beam = work.getImageData(0, 0, width, height).data;
+  const original = ctx.getImageData(0, 0, width, height);
+  const out = original.data;
+  small.imageSmoothingQuality = 'high';
+  small.drawImage(ctx.canvas, 0, 0, w, h);
+  light.clearRect(0, 0, w, h);
+  light.globalCompositeOperation = 'lighter';
+  for (const [radius, weight] of [[4.5, .50], [17, .50]]) {
+    light.globalAlpha = weight;
+    light.filter = 'blur(' + (scale * radius * w / width) + 'px)';
+    light.drawImage(reduced, 0, 0);
+  }
+  work.filter = 'none';
+  work.drawImage(diffusion, 0, 0, width, height);
+  const spread = work.getImageData(0, 0, width, height).data;
+  work.restore();
+  // Left side cool, right side warm. Clamp at the ends of each scan line.
+  const offset = Math.max(1, Math.ceil(scale * .99));
+  const shift = Math.min(.97, amount * scale * .95 / offset);
+  const soft = Math.min(1, amount), stride = width * 4;
+  const period = Math.max(2, Math.round(scale * 2));
+  for (let y = 0; y < height; ++y) {
+    const v = 2 * (y + .5) / height - 1;
+    const row = .095 * v * v + (y % period ? .034 : 0);
+    for (let x = 0, i = y * stride; x < width; ++x, i += 4) {
+      const u = 2 * (x + .5) / width - 1;
+      const gain = 1 - amount * (row + .078 * u * u);
+      const red = beam[i] + shift * (beam[i - Math.min(x, offset) * 4] - beam[i]);
+      const blue = beam[i+2] + shift * (beam[i + Math.min(width - x - 1, offset) * 4 + 2] - beam[i+2]);
+      for (let c = 0; c < 3; ++c) {
+        const k = i + c, value = c === 0 ? red : c === 1 ? beam[k] : blue;
+        const core = out[k] + soft * (value - out[k]);
+        // Preserve black negative space and overlap grays. Let highlights
+        // spill onto adjacent dark pixels without bleaching midtone props.
+        const halo = .465 * Math.max(0, spread[k] - 8);
+        out[k] = gain * (core + amount * (halo * (1 - .70 * core / 255) - Math.min(5, core * .75)));
+      }
+      out[i+3] = 255;
+    }
+  }
+  ctx.save(); ctx.resetTransform(); ctx.putImageData(original, 0, 0); ctx.restore();
 }
+

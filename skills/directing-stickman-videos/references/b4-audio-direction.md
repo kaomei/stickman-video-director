@@ -1,5 +1,7 @@
 # B4 · Locked narrator and automatic story-led audio
 
+For explicit new-user simulations follow [B4 local tests](b-caption-simulation.md). Choose and freeze the test script, use an existing compatible track or free local voice and keep the actual sound checks. Skip routine user approval and paid provider steps only in that test. Never submit a simulated approval as production evidence.
+
 Required alongside the [B4 visual contract](b4-survival-storytelling.md) and [B sound system](autopilot-sound-system.md), before casting, voice generation, sound spotting or audio QA. This is agent-executed production guidance, not a new renderer or a guarantee that any TTS take will act correctly. It applies only to B4; other B styles retain their voice defaults and A is unchanged. Explicit user choices take precedence. Preserve accepted recordings when starting from an existing project.
 
 ## Fixed main narrator
@@ -61,3 +63,5 @@ Execute **dry performance → scene perspective → dialogue-first balance → f
 Before delivery, check the actual final audio from beginning to end: Brian identity/continuity, secondary-role text and emotional fit, all critical SFX, cause/contact/tail timing, channel perspective, quiet-bed cleanliness, dialogue masking, joins/loop fatigue, mono compatibility and safe peaks. Measure the encoded output against a declared client spec or labeled project heuristic; a LUFS/peak pass is not proof of good acting or convincing glass. Compare disputed repairs in matched-level old/new full mixes and optional effects-only excerpts. Record real listening/device checks separately from automated/tool-assisted diagnostics; leave unavailable checks pending and never claim that meters or static tests heard the film. Fix failed regions and their adjacent transitions only, retaining accepted narration/art/captions elsewhere.
 
 Deliver the complete requested film, not just repair excerpts, with its verified local folder shortcut and checkpoint. The ordinary sample/full-production authorization and final user review remain in force. Do not automatically regenerate accepted media, synchronize installed copies, change READMEs/gallery or publish projects without separate user authorization.
+
+Before a paid narration job, verify the chosen voice, the user’s text approval, available balance and spending authority. If the balance is insufficient, keep the script intact and report the block. Offer a free voice and use it only with an authorized override. Record the actual provider and voice.

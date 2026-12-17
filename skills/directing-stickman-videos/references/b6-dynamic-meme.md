@@ -1,5 +1,7 @@
 # B6 · 动感 Meme 风 / Dynamic Meme Animation
 
+开工先读[动作检查 B6](b-action-review.md)。先排空间转场。远景定位、随前景掠过进入第二空间、反打或局部特写，结果镜用熟悉的地标接回。每个空间都要有独立构图，同一背景的裁放只算一个机位。
+
 Use this module inside **directing-stickman-videos**. B6 is not a new Skill, B5 presenter layout, a video-model preset or a promise of a one-click 1:1 replica. It combines deliberately imperfect painted meme characters, soft light, large layered environments and code-directed acting/camera work. Changing the story or cast must preserve the drawing grammar, not Victor's identity.
 
 An older local experiment called “B6 / Animated Meme” was renamed B5. This current **B6 / Dynamic Meme Animation** is the separate wide-world story-animation route described here; keep those two routes distinct.
@@ -9,6 +11,14 @@ Required before planning: [Sample 1 acceptance matrix](b6-sample-1-acceptance.md
 The required [installed production workflow](b6-installed-production.md) owns new-story execution. Apply the [motion execution and review gate](b6-motion-review.md) before authoring and at preview review: lock the relevant moving-reference abilities, verify their actual implementation, and separate technical results from motion quality and the user's decision. The user's brief must lead to a finished film through the agent; documentation, copied assets and unchanged V90 reproduction alone do not satisfy it. The default authoring project now carries the mature painted engine. The six-second blocking renderer is only an explicitly selected internal calibration example.
 
 Use the [faster authoring path](b6-fast-iteration.md): [preflight imported characters](b6-character-preflight.md) before new paid narration/full encoding, schedule compatible fitted poses with [action helpers](b6-actions.md), then inspect a true lower-resolution 30fps draft using `scene.draft_frame` and `context.viewport`. Repair affected ranges before the current native preview. Drafts and change worklists grant no review passes; preserve all 35 final checks, original-speed full AV inspection, input fingerprints and the user's actual decision.
+
+### Keep painting and camera direction separate
+
+For a B6 request with an additional motion reference, inspect the motion privately. Write down the camera path, relative travel of near and far landmarks, occlusion timing, focus change, anticipation and release. Send these observations to the scene animator. Keep motion stills, channel lighting, weather, genre and palette out of image prompts and attachments unless the user also specifically asks for that appearance.
+
+Use the installed V44 street and interior paintings returned by \`art-brief --style B6 --asset plate\` for new locations and painted objects. Use the V21b character design for \`--asset character\`. Match the mark, scale, light and material while designing the requested world. In \`project.json\`, register each image-model original under \`art_results\` with its role, path and receipt. Keep the original bytes as story inputs even if the actor uses fitted parts. Earlier standalone projects keep their own renderer and receipts. When changing their art, retain provenance for valid unchanged parts and apply the current role check to new results.
+
+Before a full preview, compare the actual first exterior and interior compositions and the widest and closest actor frames against V44. Check dry ink, garment taper, head proportions, shadows under the chin and feet, and sufficient separation from the background. Compare arm strokes at equal head width. Fix mismatches at the source. Then check depth in motion with a visible foreground crossing, a midground destination and a slower background feature. Shot counts or a successful decode cannot establish either match.
 
 ## Reference hierarchy and honest capability
 

@@ -1,5 +1,7 @@
 # B9 · Whiteboard Animation — mandatory acceptance
 
+Record the actual MP4 digest as `output_sha256`. Reconcile the final music plan with the used track, credits, rights and source file. Use [the linked review command](b-style-check.md#复核实际文件) with `--project` set to the directory holding the actual sound plan.
+
 Use with [production](b9-live-sketch.md), the [reference index](../assets/b9/reference-index.json) and [review template](b9-live-sketch-review-template.json). V29 is the user-approved complete 16:9 baseline; V30 is the user-approved complete 9:16 baseline. Compare drawing processes as well as finished compositions. New-script subject matter, coordinates and absolute times are not copied from the samples.
 
 ## Six gates; no average score
@@ -56,7 +58,7 @@ The maker performs repair without adding a user approval stage. Tool limitations
 
 ## Default audiovisual completeness
 
-Selecting B9 automatically requires the [B1–B9 final delivery completeness gate](b-delivery-completeness.md) together with the existing B9 style/creative gates. Produce sample-directed captions, causal SFX and suitable background music by default, then verify each in the actual final MP4. Missing components, unchecked review or unavailable tools block a complete/pass claim. Sidecar captions, downloaded audio or successful encoding are insufficient. Keep the single-pen drawing/edit-drag process, static gray handwritten semantic captions, restrained action cues, and the existing automatic Tiptoes mix plus written permission/credit notice. Document explicit user exemptions and narrative local silence under the shared gate; production difficulty is not an exemption.
+Selecting B9 automatically requires the [B1–B10 final delivery completeness gate](b-delivery-completeness.md) together with the existing B9 style/creative gates. Produce sample-directed captions, causal SFX and suitable background music by default, then verify each in the actual final MP4. Missing components, unchecked review or unavailable tools block a complete/pass claim. Sidecar captions, downloaded audio or successful encoding are insufficient. Keep the single-pen drawing/edit-drag process, static gray handwritten semantic captions, restrained action cues, and the existing automatic Tiptoes mix plus written permission/credit notice. Document explicit user exemptions and narrative local silence under the shared gate; production difficulty is not an exemption.
 
 ```sh
 node scripts/b-delivery-completeness.mjs init --style B9 --ratio 16:9 --media /absolute/candidate.mp4 --output /absolute/completeness-review.json

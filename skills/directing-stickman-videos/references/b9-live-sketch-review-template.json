@@ -6,6 +6,7 @@
   "scope_seconds": [],
   "baseline_video": "",
   "output_video": "",
+  "output_sha256": "",
   "format": {
     "aspect_ratio": "",
     "output_size_pixels": [],

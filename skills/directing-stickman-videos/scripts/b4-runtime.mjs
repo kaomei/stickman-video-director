@@ -1,4 +1,5 @@
 // Provider-independent B1–B4 native-rate tracks; B4 identity remains style-scoped.
+import {testState} from './b-simulation.mjs';
 import {verifyB4StyleLock} from './b4-style-lock.mjs';
 
 export const BRIAN = {name: 'Brian', id: 'nPczCjzI2devNBz1zQrb'};
@@ -15,7 +16,8 @@ export function prepareB4(p, context) {
   const {assets} = context;
   const lock = verifyB4StyleLock();
   for (const item of [...lock.references, lock.prompt]) assets.add(item.path);
-  if (!((p.voice.name === BRIAN.name && p.voice.id === BRIAN.id) ||
+  const testing=p.test_only && testState(context.base,p);
+  if (!testing && !((p.voice.name === BRIAN.name && p.voice.id === BRIAN.id) ||
     (text(p.voice.user_override) && text(p.voice.name) && text(p.voice.id)))) throw new Error('B4 requires verified Brian identity or an explicit narrator user_override');
   if ((p.voice.lead ?? 0) > 0.1 && !text(p.opening_audio_override)) throw new Error('B4 has no silent title pad; remove voice lead or record opening_audio_override');
   return prepareAudioTracks(p, context);

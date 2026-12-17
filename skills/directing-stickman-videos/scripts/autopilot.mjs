@@ -11,17 +11,66 @@ import {canonicalJson} from './canonical-json.mjs';
 const [command, ...args] = process.argv.slice(2);
 const option = (flag, fallback) => args.includes(flag) ? args[args.indexOf(flag) + 1] : fallback;
 async function main() {
+  if (command==='simulate') {
+    const {simulate}=await import('./b-simulation.mjs');
+    console.log(JSON.stringify(simulate(args[0],{style:option('--style'),ratio:option('--ratio'),script:option('--script'),request:option('--request')}),null,2));
+    return;
+  }
+  if (command==='caption-check') {
+    const {checkCaptions}=await import('./b-caption-check.mjs');
+    console.log(JSON.stringify(checkCaptions({style:option('--style'),ratio:option('--ratio'),media:option('--media'),
+      script:option('--script'),cues:option('--cues'),words:option('--words'),output:option('--output')}),null,2));
+    return;
+  }
+  if (args[0] && ['approve','render','deliver','preview','validate','proposal','keyposes','test-review'].includes(command)) {
+    const {testRoot,testState}=await import('./b-simulation.mjs');
+    const dir=testRoot(args[0]);
+    if(dir) {
+      if (['approve','render','deliver'].includes(command)) throw Error('Simulation supports local previews only. No real approval, full render or delivery');
+      const file=path.join(dir,'project.json');
+      const p=fs.existsSync(file)?json(file):null;
+      testState(dir,p && ['B1','B2','B3','B4','B8'].includes(p.style)?p:null);
+    }
+  }
   // B8 owns drawn-cel production; never alias it to the generic still-image painter.
-  const b8Commands=['doctor','init','proposal','keyposes','prompts','validate','approve','preview','render','deliver','demo'];
+  const b8Commands=['doctor','init','proposal','keyposes','prompts','bind-art','validate','approve','test-review','preview','render','deliver','demo'];
   let b8Project=false;
-  if (args[0] && ['proposal','keyposes','prompts','validate','approve','preview','render','deliver'].includes(command)) {
+  if (args[0] && ['proposal','keyposes','prompts','bind-art','validate','approve','test-review','preview','render','deliver'].includes(command)) {
     const candidate=path.resolve(args[0]);
     if (fs.existsSync(candidate)) { const file=fs.statSync(candidate).isDirectory()?path.join(candidate,'project.json'):candidate; if(fs.existsSync(file)) b8Project=json(file).style==='B8'; }
   }
   if ((option('--style')==='B8' && b8Commands.includes(command)) || b8Project) {
     const {runB8}=await import('./b8-workflow.mjs');process.exitCode=runB8(command,args);return;
   }
-  if (command === 'workflow') {
+  if (command === 'verify-delivery') {
+    const {verifyDelivery}=await import('./b-delivery-check.mjs');
+    for (const flag of ['--style','--ratio','--media','--scope','--report','--comparison','--project']) {
+      if (args.includes(flag) && (!option(flag) || option(flag).startsWith('--'))) throw Error('Missing value for '+flag);
+    }
+    console.log(JSON.stringify(verifyDelivery({style:option('--style'),ratio:option('--ratio'),media:option('--media'),
+      scope:option('--scope'),report:option('--report'),comparison:option('--comparison'),project:option('--project'),
+      strictB5:args.includes('--strict-b5')}),null,2));
+  } else if (command === 'record-art' || command === 'verify-art') {
+    const {recordArt,verifyArt}=await import('./b-art-result.mjs');
+    const cast=args.flatMap((v,i)=>v==='--character'?[args[i+1]]:[]);
+    const opts={project:option('--project'),brief:option('--brief'),receipt:option('--receipt'),
+      image:option('--image'),tool:option('--tool'),resultId:option('--result-id'),
+      style:option('--style'),asset:option('--asset'),cast};
+    for (const k of ['project','receipt','image','style','asset',...(command==='record-art'?['brief','tool','resultId']:[])])
+      if(!opts[k] || opts[k].startsWith('--'))throw Error('Missing value for '+k);
+    console.log(JSON.stringify(command==='record-art'?recordArt(opts):verifyArt(opts),null,2));
+  } else if (command === 'art-brief') {
+    const {artBrief}=await import('./b-art-direction.mjs');
+    const prompt=option('--prompt-file') ? fs.readFileSync(option('--prompt-file'),'utf8') : option('--prompt');
+    const references=args.flatMap((flag,i)=>flag==='--reference'?[args[i+1]]:[]);
+    console.log(JSON.stringify(artBrief({style:option('--style'),asset:option('--asset'),prompt,references,suggest:true}),null,2));
+  } else if (command === 'style-check') {
+    const {styleCheck} = await import('./b-style-check.mjs');
+    for (const flag of ['--style', '--ratio', '--media', '--output', '--beats']) {
+      if (args.includes(flag) && (!option(flag) || option(flag).startsWith('--'))) throw Error('Missing value for ' + flag);
+    }
+    console.log(JSON.stringify(styleCheck({beats: args.includes('--beats')?option('--beats'):undefined, style: option('--style'), ratio: option('--ratio'), media: option('--media'), output: option('--output')}), null, 2));
+  } else if (command === 'workflow') {
     console.log(JSON.stringify(installedWorkflow({style: option('--style'), ratio: option('--ratio', '16:9'), project: option('--project')}), null, 2));
   } else if (command === 'doctor') {
     const checks = {node: Number(process.versions.node.split('.')[0]) >= 20};
@@ -41,7 +90,7 @@ async function main() {
       const {checkPack} = await import('./b6-dynamic-meme.mjs');
       try { checks.b6_complete_pack = checkPack().ok; } catch { checks.b6_complete_pack = false; }
     }
-    console.log(JSON.stringify({checks, gemini_key_present: Boolean(process.env.GEMINI_API_KEY), network_checked: false, note: 'Key presence is not quota/billing verification'}, null, 2));
+    console.log(JSON.stringify({checks, ...(!checks.canvas || !checks.sharp ? {setup: 'From this Skill directory with Node 20+ run npm ci --prefer-offline --no-audit, then repeat doctor. Installation may need network access.'} : {}), gemini_key_present: Boolean(process.env.GEMINI_API_KEY), network_checked: false, note: 'Key presence is not quota/billing verification'}, null, 2));
     if (Object.values(checks).some(v => !v)) process.exitCode = 1;
   } else if (command === 'probe') console.log(JSON.stringify(probe(path.resolve(args[0])), null, 2));
   else if (command === 'init') {
@@ -59,8 +108,8 @@ async function main() {
     const dir = path.resolve(args[0]); if (fs.existsSync(dir)) throw new Error('Project directory already exists; will not overwrite');
     if (dir.startsWith(ROOT + path.sep)) throw new Error('Create projects outside the installed Skill');
     fs.mkdirSync(dir, {recursive: true});
-    save(path.join(dir, 'project.json'), {version: 1, style, width: ratio === '9:16' ? 720 : 1280, height: ratio === '9:16' ? 1280 : 720, fps: 30, voice: {path: 'narration.wav', lead: 0, tail: 0, ...(style === 'B4' ? BRIAN : {})}, captions: [], shots: [], sfx: [], ...(['B1', 'B2', 'B3'].includes(style) ? {reference_review: {author_id: '', capability: {mode: 'sample_target', environment: '', limitations: []}}} : {}), ...(style === 'B3' ? {television: {enabled: true, intensity: 0.45}} : {}), ...(style === 'B4' ? {ambience: [], dialogue: [], audio_cuts: [], picture_motion: {author_id: '', shots: []}, opening: {version: 1, preset: ratio === '9:16' ? B4_PORTRAIT.id : B4_HOOK.id, shadow: '', setup: '', payoff: '', picture: {before: '', after: '', meaning: '', region: {}}}} : {})});
-    console.log(JSON.stringify({project: path.join(dir, 'project.json'), stage: 'scaffold; add approved narration, aligned captions and authored native scenes before rendering', next_workflow: workflowHint(style, ratio)}));
+    save(path.join(dir, 'project.json'), {version: 1, style, captionProfile: 'sample-v2', width: ratio === '9:16' ? 720 : 1280, height: ratio === '9:16' ? 1280 : 720, fps: 30, voice: {path: 'narration.wav', lead: 0, tail: 0, ...(style === 'B4' ? BRIAN : {})}, captions: [], shots: [], sfx: [], ...(['B1', 'B2', 'B3'].includes(style) ? {reference_review: {author_id: '', capability: {mode: 'sample_target', environment: '', limitations: []}}} : {}), ...(style === 'B3' ? {television: {enabled: true, intensity: 0.37}} : {}), ...(style === 'B4' ? {ambience: [], dialogue: [], audio_cuts: [], picture_motion: {author_id: '', shots: []}, opening: {version: 1, preset: ratio === '9:16' ? B4_PORTRAIT.id : B4_HOOK.id, shadow: '', setup: '', payoff: '', picture: {before: '', after: '', meaning: '', region: {}}}} : {})});
+    console.log(JSON.stringify({project: path.join(dir, 'project.json'), word_cue_guide:['B1','B2'].includes(style)?path.join(ROOT,'references/b-style-check.md'):undefined, stage: 'scaffold; add approved narration, aligned captions and authored native scenes before rendering', next_workflow: workflowHint(style, ratio)}));
   } else if (command === 'captions') {
     if (!args[0] || !args[1]) throw new Error('Aligned word input and output file required');
     if (fs.existsSync(args[1])) throw new Error('Caption output exists; will not overwrite');
@@ -91,7 +140,7 @@ async function main() {
       const picture_motion = p.style === 'B4' ? await (await import('./b4-picture-review.mjs')).checkB4PicturePaintAsync(p, {draw, picture}) : undefined;
       const portrait = await (await import('./b-style-portrait-paint.mjs')).checkBStylePortraitPaint(p, draw);
       const b3_semantics = p.style === 'B3' ? (await import('./b3-semantic-motion.mjs')).planB3Semantics(p) : undefined;
-      console.log(JSON.stringify({typography, ...(picture_motion ? {picture_motion} : {}), ...(portrait ? {portrait} : {}), ...(b3_semantics ? {b3_semantics} : {}), valid: true, ...(['B1', 'B2', 'B3', 'B4'].includes(p.style) ? {status: 'technical_only', visual_acceptance: 'not_reviewed', delivery_ready: false} : {}), fingerprint: p.fingerprint, duration: p.duration, checked_seconds: p.rangeEnd, shots: p.shots.length, ...(opening_visual ? {opening_visual} : {})})); return;
+      console.log(JSON.stringify({word_cue_review:p.word_cue_review,typography, ...(picture_motion ? {picture_motion} : {}), ...(portrait ? {portrait} : {}), ...(b3_semantics ? {b3_semantics} : {}), valid: true, ...(['B1', 'B2', 'B3', 'B4'].includes(p.style) ? {status: 'technical_only', visual_acceptance: 'not_reviewed', delivery_ready: false} : {}), fingerprint: p.fingerprint, duration: p.duration, checked_seconds: p.rangeEnd, shots: p.shots.length, ...(opening_visual ? {opening_visual} : {})})); return;
     }
     const base = p?.base ?? path.dirname(fs.realpathSync(path.resolve(args[0])));
     const out = outputDir(p ?? {base, inputs: []}), approvalPath = path.join(out, 'approval.json'), reportPath = path.join(out, 'preview-report.json');
@@ -178,6 +227,6 @@ async function main() {
       if (a.preview_fingerprint !== reviewed.fingerprint || a.preview_seconds !== report.preview_seconds || a.preview_sha256 !== report.output_sha256) throw new Error('Approval invalidated; preview and user approval required again');
     }
     const {render} = await import('./autopilot-render.mjs'); console.log(JSON.stringify(await render(p, {full: command === 'render', seconds, replace: args.includes('--replace')}), null, 2));
-  } else throw new Error('Commands: workflow --style B1..B6 [--ratio 16:9|9:16] [--project PATH] | doctor | probe FILE | init DIR | preflight B6_PROJECT --ratio R | draft B6_PROJECT --ratio R --trusted-code [--draft-scale 0.5|0.75] [--output PATH] | plan-iteration B6_PROJECT --ratio R --report FILE | review-pack B6_PROJECT --ratio R --report FILE --output outputs/review | check-review B6_PROJECT --ratio R --review FILE | captions WORDS OUTPUT [--lead N] | validate PROJECT [--seconds N] | preview PROJECT [--seconds N] [--replace] | approve PROJECT --note TEXT [--visual-review REVIEW_JSON] [--text-review REVIEW_JSON] [--picture-review REVIEW_JSON] | render PROJECT [--replace] | accept-text PROJECT --review REVIEW_JSON | accept-picture PROJECT --review REVIEW_JSON | accept-visual PROJECT --review REVIEW_JSON');
+  } else throw new Error('Commands: simulate NEW_DIR --style B1..B10 --ratio R --script FILE | caption-check --style B1..B10 --ratio R --script FILE --cues JSON --media FILE --output DIR [--words JSON] | style-check --style B1..B10 --ratio 16:9|9:16 [--media FILE --output DIR] | workflow --style B1..B6 [--ratio 16:9|9:16] [--project PATH] | doctor | probe FILE | init DIR | preflight B6_PROJECT --ratio R | draft B6_PROJECT --ratio R --trusted-code [--draft-scale 0.5|0.75] [--output PATH] | plan-iteration B6_PROJECT --ratio R --report FILE | review-pack B6_PROJECT --ratio R --report FILE --output outputs/review | check-review B6_PROJECT --ratio R --review FILE | captions WORDS OUTPUT [--lead N] | validate PROJECT [--seconds N] | preview PROJECT [--seconds N] [--replace] | approve PROJECT --note TEXT [--visual-review REVIEW_JSON] [--text-review REVIEW_JSON] [--picture-review REVIEW_JSON] | render PROJECT [--replace] | accept-text PROJECT --review REVIEW_JSON | accept-picture PROJECT --review REVIEW_JSON | accept-visual PROJECT --review REVIEW_JSON');
 }
 main().catch(e => { console.error(e.message); process.exitCode = 1; });

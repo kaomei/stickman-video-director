@@ -1,6 +1,6 @@
 // B1–B3 native portrait layout. Pure planning data; never visual acceptance.
 const STYLES = ['B1', 'B2', 'B3'];
-const LANDSCAPE_CAPTIONS = {B1: 34, B2: 40, B3: 34};
+export const LANDSCAPE_CAPTIONS = Object.freeze({B1: 28, B2: 27, B3: 34});
 export const PORTRAIT_CAPTIONS = Object.freeze({B1: 64, B2: 72, B3: 64});
 export const PORTRAIT_PRESET = 'b123-native-portrait-v1';
 const DEFAULT_SAFE = Object.freeze({left: .06, right: .12, top: .08, bottom: .18});
@@ -36,7 +36,22 @@ function layout(p) {
 export function bStyleCaptionLayout(p) {
   if (isBStylePortrait(p)) return layout(p).caption;
   const height = 1280 * p.height / p.width;
-  return {font_size: p.captionSize ?? LANDSCAPE_CAPTIONS[p.style] ?? 34, x: 640, y: height - 60, max_width: 1120, band_top: height - 110, padding_x: 22, box_height: 66};
+  if (p.captionProfile === 'sample-v2' && p.style === 'B4') {
+    const portrait = p.height > p.width, y = portrait ? height * .845 : height - 60;
+    const font_size = p.captionSize ?? (portrait ? 60 : 38);
+    return {font_size, x:640, y, max_width:portrait ? 1040 : 1120, band_top:y-60, padding_x:12, box_height:font_size+32};
+  }
+  if (p.captionProfile === 'sample-v2' && p.style === 'B2') {
+    const size = p.captionSize ?? 39, box = Math.round(size * 1.69);
+    const y = height - Math.max(68,box/2+16);
+    return {font_size:size, x:640, y, max_width:1120, band_top:y-box/2-12, padding_x:22, box_height:box};
+  }
+  const sizes = p.captionProfile==='sample-v2' ? {B1:32, B3:28} : LANDSCAPE_CAPTIONS;
+  const size = p.captionSize ?? sizes[p.style] ?? 34;
+  const pill = p.style === 'B2';
+  const box = pill ? Math.round(size * 1.78) : 66;
+  const y = p.style==='B3' && p.captionProfile==='sample-v2' ? height-80 : height - (pill ? Math.max(54, box / 2 + 16) : 60);
+  return {font_size: size, x: 640, y, max_width: 1120, band_top: Math.min(height - 110, y - box / 2 - 12), padding_x: 22, box_height: box};
 }
 export function planBStylePortrait(p) {
   if (!isBStylePortrait(p)) return null;

@@ -45,7 +45,10 @@ test('B2 has paper captions/no B1 grid and rejects the B1 character atlas', asyn
   // B1 grid columns/rows must not leak into the B2 background, even with grid:true.
   assert.deepEqual(pixel(16,35), pixel(17,35));
   assert.deepEqual(pixel(16,35), pixel(5,5));
-  const band = pixel(320,319);
+  // The 27-unit label occupies y=321..345 at half scale. Check both edges.
+  assert.deepEqual(pixel(320,319), pixel(5,5));
+  assert.deepEqual(pixel(320,347), pixel(5,5));
+  const band = pixel(320,323);
   assert.ok(band[0] > 246 && band[1] > 242, 'Ivory paper label must be visible behind dark text');
   const region = pixels.getImageData(245,320,150,22).data;
   assert.ok(region.some((v,i) => i%4===0 && v<100), 'Caption must contain dark ink');

@@ -33,6 +33,19 @@ export function initB5(project,{referenceScaffold=false}={}){
  if(artKit){
   fs.mkdirSync(path.dirname(artKit),{recursive:true});
   fs.copyFileSync(path.join(ROOT,'scripts/b5-art-kit.cjs'),artKit);
+  fs.copyFileSync(path.join(ROOT,'scripts/b5-gesture-track.cjs'),path.join(out,'scene/runtime/b5-gesture-track.cjs'));
+  fs.writeFileSync(path.join(out,'scene/presenter-cues.json'),'[]\n');
+  // The portable example compositor contains story-specific nods and a late
+  // sad expression. Retain its rig and drawing math, never those story beats.
+  const renderer=path.join(out,'scene/renderer.cjs'), source=fs.readFileSync(renderer,'utf8');
+  const reactions='const react=pulse(t,1.84,.17)+pulse(t,7.52,.17)+pulse(t,16.9,.17);';
+  const emotion='sad:t>10.6?.25:0';
+  assert(source.includes(reactions)&&source.includes(emotion),'Review the updated B5 sample compositor before adapting its presenter');
+  fs.writeFileSync(renderer,source.replace(reactions,'').replace('const gesture=gestures.pose(t);',
+    'const gesture=gestures.pose(t); const react=gesture.activity;').replace(emotion,'sad:0'));
+  fs.writeFileSync(path.join(out,'scene/presenter-gestures.cjs'),
+    "const {build}=require('./runtime/b5-gesture-track.cjs');\n"+
+    "module.exports=build(require('./word-timings.json').words,require('./presenter-cues.json'));\n");
  }
  // Shared compositor/assets are reusable; a historical actor scene is not a new story.
  if(!referenceScaffold)fs.copyFileSync(path.join(ROOT,'examples/b5-mei-event-relay/new-story-stage.cjs'),path.join(out,'scene/stage.cjs'));
@@ -45,7 +58,7 @@ export function initB5(project,{referenceScaffold=false}={}){
  fs.writeFileSync(meiPlan,'# Fill the Mei scene plan before implementation\n\nThis is an unfilled planning template, not an approved storyboard or accepted movie. Replace placeholders using the current approved script and actual voice timing. Plan successive main visuals; apply contact mechanics only where physical actions appear.\n\n```text\n'+template[1]+'\n```\n');
  fs.writeFileSync(path.join(out,'project.json'),JSON.stringify({version:1,style:'B5',renderer:'character-explainer-code-v1',stage:referenceScaffold?'historical Spider reference scaffold; inspection only':'neutral new-story stage; author current script from the Mei scene plan',scaffold_type:referenceScaffold?'historical_reference':'neutral_new_story',reference:'approved-reference.mp4',entry:'scene/renderer.cjs',art_kit:referenceScaffold?null:'scene/runtime/b5-art-kit.cjs'},null,2)+'\n');
  recordB5AuthoringStart(out);
- return {project:path.join(out,'project.json'),art_kit:artKit,art_kit_guide:path.join(ROOT,'references/b5-art-kit.md'),mei_scene_plan:meiPlan,mei_original_prompt:path.join(ROOT,'references/b5-mei-original-prompt.md'),required_first_use,reference_study_next:'Read/view the required latest sample, filled example and approved stage source/rig once, then fill the current Mei scene plan. reference-study is optional structured evidence for strict QA; extraction does not certify viewing',route:'scripts/character-explainer.mjs',scaffold_type:referenceScaffold?'historical_reference':'neutral_new_story',stage:(referenceScaffold?'Historical sample inspection only. ':'Neutral starter includes portable artwork, whole poses and relay helpers; it intentionally renders no story until authored. ')+ 'First read/view all required_first_use resources, fill the Mei Voiceover / On-Screen Text / multi-step Animation Action / SFX scene plan, then author, validate, render and encode an internal candidate. Review the actual candidate once before delivery; plan-lock and blind PNG evidence are optional strict QA, not the default preview path; no effect acceptance yet'};
+ return {project:path.join(out,'project.json'),art_kit:artKit,presenter_cues:artKit?path.join(out,'scene/presenter-cues.json'):null,gesture_note:artKit?'Plan brief gestures on actual words. Replace sample word timings, caption groups and font atlas together. Inspect the visible hands at normal speed.':null,art_kit_guide:path.join(ROOT,'references/b5-art-kit.md'),mei_scene_plan:meiPlan,mei_original_prompt:path.join(ROOT,'references/b5-mei-original-prompt.md'),required_first_use,reference_study_next:'Read/view the required latest sample, filled example and approved stage source/rig once, then fill the current Mei scene plan. reference-study is optional structured evidence for strict QA; extraction does not certify viewing',route:'scripts/character-explainer.mjs',scaffold_type:referenceScaffold?'historical_reference':'neutral_new_story',stage:(referenceScaffold?'Historical sample inspection only. ':'Neutral starter includes portable artwork, whole poses and relay helpers; it intentionally renders no story until authored. ')+ 'First read/view all required_first_use resources, fill the Mei Voiceover / On-Screen Text / multi-step Animation Action / SFX scene plan, then author, validate, render and encode an internal candidate. Review the actual candidate once before delivery; plan-lock and blind PNG evidence are optional strict QA, not the default preview path; no effect acceptance yet'};
 }
 export function checkBaseline(){
  const lock=read(path.join(PACK,'baseline-lock.json'));
@@ -80,9 +93,15 @@ async function main(){
   const plan_checkpoint=opt('--plan-lock')?validateB5PlanCheckpoint(project,opt('--plan-lock')):null;
   const before=fingerprint(dir),sharp=require('sharp'),renderer=require(path.join(dir,'scene/renderer.cjs'));
   const production=await checkB5Motion(quality,renderer,sharp);
+  const gestures=require.cache[path.join(dir,'scene/presenter-gestures.cjs')]?.exports;
+  gestures?.resetTrace?.();
   const out=fresh(opt('--output'),[dir]);
   for(const f of indexes)await sharp(renderer.frame(f/c.fps)).png().toFile(path.join(out,String(f).padStart(6,'0')+'.png'));assert.equal(fingerprint(dir),before,'Project changed during render');
-  fs.writeFileSync(path.join(out,'frames.json'),JSON.stringify({style:'B5',status:'technical_frames',visual_acceptance:'not_reviewed',project:dir,input_sha256:before,production,plan_checkpoint,frames:indexes,complete:indexes.length===n,config:c,files:indexes.map(f=>{const name=String(f).padStart(6,'0')+'.png';return {name,sha256:hash(path.join(out,name))}})},null,2)+'\n');console.log(JSON.stringify({output:out,frames:indexes.length,complete:indexes.length===n,status:'technical_frames',visual_acceptance:'not_reviewed',preview_eligibility:'actual_candidate_review_required'}));return
+  if(production.mode==='new_story'){
+    const trace=gestures?.trace?.()??{status:'custom_track_unobserved',limits:'Check actual on-screen rest, phrase gesture and return in the same preview.'};
+    production.presenter_gestures={...trace,scope:indexes.length===n?'full':'selected_frames'};
+  }
+  fs.writeFileSync(path.join(out,'frames.json'),JSON.stringify({style:'B5',status:'technical_frames',visual_acceptance:'not_reviewed',project:dir,input_sha256:before,production,plan_checkpoint,frames:indexes,complete:indexes.length===n,config:c,files:indexes.map(f=>{const name=String(f).padStart(6,'0')+'.png';return {name,sha256:hash(path.join(out,name))}})},null,2)+'\n');console.log(JSON.stringify({output:out,presenter_gestures:production.presenter_gestures,frames:indexes.length,complete:indexes.length===n,status:'technical_frames',visual_acceptance:'not_reviewed',preview_eligibility:'actual_candidate_review_required'}));return
  }
  if(['png-review-pack','png-first-read-seal','png-review-check','png-revision-review-pack'].includes(action)){
   const project=config(args[0]),framesDir=opt('--frames-dir');assert(framesDir,'--frames-dir required');
@@ -108,7 +127,7 @@ async function main(){
   }
   const out=fresh(opt('--output'),[dir,frameDir,audio]),mp4=path.join(out,'video.mp4');command(ffmpeg,['-v','error','-nostdin','-n','-framerate',String(c.fps),'-i',path.join(frameDir,'%06d.png'),'-i',audio,'-map','0:v:0','-map','1:a:0','-t',String(c.duration),'-c:v','libx264','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',mp4]);command(ffmpeg,['-v','error','-i',mp4,'-f','null','-']);
   assert.equal(fingerprint(dir),ledger.input_sha256,'Project changed during encode');
-  fs.writeFileSync(path.join(out,'candidate.json'),JSON.stringify({schema:1,style:'B5',status:'pending_visual_review',visual_acceptance:'not_reviewed',review_mode:strict_review?'strict':'standard_preview',preview_eligibility:'actual_candidate_review_required',plan_checkpoint,png_review,output:mp4,output_sha256:hash(mp4),audio_input_sha256:hash(audio),project_fingerprint:ledger.input_sha256,frame_ledger_path:path.join(frameDir,'frames.json'),frame_ledger_sha256:hash(path.join(frameDir,'frames.json')),approval_context:note||null,metadata:probe(mp4),full_decode:'pass',creative_review:'required; encoding is not creative acceptance or preview readiness'},null,2)+'\n');console.log(JSON.stringify({output:mp4,folder:out,full_decode:'pass',status:'pending_visual_review',visual_acceptance:'not_reviewed',preview_eligibility:'actual_candidate_review_required'}));return
+  fs.writeFileSync(path.join(out,'candidate.json'),JSON.stringify({schema:1,style:'B5',status:'pending_visual_review',visual_acceptance:'not_reviewed',presenter_gestures:ledger.production?.presenter_gestures,review_mode:strict_review?'strict':'standard_preview',preview_eligibility:'actual_candidate_review_required',plan_checkpoint,png_review,output:mp4,output_sha256:hash(mp4),audio_input_sha256:hash(audio),project_fingerprint:ledger.input_sha256,frame_ledger_path:path.join(frameDir,'frames.json'),frame_ledger_sha256:hash(path.join(frameDir,'frames.json')),approval_context:note||null,metadata:probe(mp4),full_decode:'pass',creative_review:'required; encoding is not creative acceptance or preview readiness'},null,2)+'\n');console.log(JSON.stringify({output:mp4,folder:out,presenter_gestures:ledger.production?.presenter_gestures,full_decode:'pass',status:'pending_visual_review',visual_acceptance:'not_reviewed',preview_eligibility:'actual_candidate_review_required'}));return
  }
  if(action==='review-pack'){
   const project=config(args[0]),candidateDir=fs.realpathSync(opt('--candidate-dir'));

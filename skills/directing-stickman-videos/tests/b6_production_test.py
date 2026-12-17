@@ -314,3 +314,31 @@ class CaptionSidecars(unittest.TestCase):
             self.assertTrue(vtt.startswith('WEBVTT\n'));self.assertIn('00:00:01.400 --> 00:00:02.000',vtt)
 
 if __name__=='__main__':unittest.main()
+
+class SavedArtInputTest(unittest.TestCase):
+    def test_linked_receipt_and_project_reference_are_required_and_fingerprinted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            ref = 'assets/b6/reference/approved-character-v21b.png'
+            for f in ['input.png', 'id.png']:
+                (base / f).write_bytes(('synthetic digest test only ' + f).encode())
+            p = {'art_results': [{'role': 'character', 'path': 'input.png', 'receipt': 'result.json'}]}
+            record = {'schema': 'b-image-result-v1', 'style': 'B6', 'asset': 'character',
+                      'tool': 'imagegen', 'result_id': 'TEST-ONLY', 'prompt': 'test',
+                      'prompt_sha256': hashlib.sha256(b'test').hexdigest(),
+                      'output': {'path': 'input.png', 'sha256': runtime.sha(base / 'input.png')},
+                      'reference_sha256': [runtime.sha(ROOT / ref), runtime.sha(base / 'id.png')],
+                      'references': [{'scope': 'skill', 'path': ref}, {'scope': 'project', 'path': 'id.png'}]}
+            def check():
+                runtime.save(base / 'result.json', record)
+                return runtime.art_inputs(base, p, {'input.png'})
+            self.assertEqual(check(), ['result.json', 'id.png'])
+            (base / 'id.png').write_bytes(b'changed')
+            with self.assertRaisesRegex(ValueError, 'reference changed'):
+                check()
+            record['references'].pop()
+            with self.assertRaisesRegex(ValueError, 'count mismatch'):
+                check()
+            with self.assertRaisesRegex(ValueError, 'bind a current'):
+                runtime.art_inputs(base, p, set())
+

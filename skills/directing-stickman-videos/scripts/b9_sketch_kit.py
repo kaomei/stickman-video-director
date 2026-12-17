@@ -7,7 +7,7 @@ Provides:
 4) Borderless #FEFEFC whiteboard canvas & static #565656 handwritten caption renderer
 """
 import math
-from PIL import ImageDraw
+from PIL import Image, ImageDraw
 
 CANVAS_BG = (254, 254, 252)   # #FEFEFC borderless whiteboard
 INK = (22, 22, 22)            # #161616
@@ -15,6 +15,7 @@ RED = (184, 41, 36)           # #B82924
 GRAY = (135, 138, 144)
 CAP_GRAY = (86, 86, 86)       # #565656
 SEL_BLUE = (74, 134, 232)
+HANDLE_INK = (49, 72, 103)  # darker than the translucent marquee after chroma subsampling
 
 
 def clamp(x, a=0.0, b=1.0):
@@ -230,6 +231,44 @@ def layout_rounded_text(text: str, x: float, y: float, cap_h: float = 25.0):
     return cx - x, subpaths
 
 
+# Design widths on the 1280-long-side board. Resolve once, before copying.
+PEN_WIDTHS = dict(contour=4.85, scenery=4.5, object=4.25, detail=2.9,
+                  fine=2.25, label=2.25)
+
+
+def draw_stroke(draw, stroke, t, offset=(0, 0), ss=2, scale=1):
+    """Paint one stored path. Return the active nib in board units before supersampling."""
+    begin, end = stroke["start"], stroke["end"]
+    if not all(math.isfinite(v) for v in (begin, end, t, ss, scale, stroke['width'])) or \
+            end <= begin or min(ss, scale, stroke['width']) <= 0:
+        raise ValueError("Expected an ordered stroke and positive scales")
+    if t <= begin:
+        return None
+    points = stroke["pts"]
+    if len(points) < 2:
+        raise ValueError("Stroke needs two points")
+    if t < end:
+        lengths = [math.dist(a, b) for a, b in zip(points, points[1:])]
+        remaining = sum(lengths) * (t - begin) / (end - begin)
+        for i, length in enumerate(lengths):
+            if length > 0 and remaining <= length:
+                tip = tuple(lerp(a, b, remaining/length) for a, b in zip(points[i], points[i+1]))
+                points = [*points[:i+1], tip]
+                break
+            remaining -= length
+    x, y = offset
+    board = [(x + scale*a, y + scale*b) for a, b in points]
+    pixels = [(round(ss*a), round(ss*b)) for a, b in board]
+    color = tuple(stroke["color"]) if isinstance(stroke["color"], list) else stroke["color"]
+    width = max(1, round(ss * scale * stroke["width"]))
+    draw.line(pixels, fill=color, width=width, joint="curve")
+    r = (width-1)/2
+    if r:
+        for px, py in (pixels[0], pixels[-1]):
+            draw.ellipse((px-r, py-r, px+r, py+r), fill=color)
+    return board[-1] if t < end else None
+
+
 class SerialPen:
     """Global single-pen stroke queue enforcing peak_simultaneous_writing == 1."""
     def __init__(self, strokes_list: list, scene: int, t0: float):
@@ -241,7 +280,12 @@ class SerialPen:
         if nt > self.t:
             self.t = round(nt, 4)
 
-    def add_path(self, gid: str, pts: list, dur: float, lift: float = 0.03, color=INK, width: float = 3.0, wobble: float = 0.65):
+    def add_path(self, gid: str, pts: list, dur: float, lift: float = 0.03, color=INK, width=None, wobble: float = 0.65, *, role="contour"):
+        if role not in PEN_WIDTHS:
+            raise ValueError("Unknown B9 stroke role")
+        width = PEN_WIDTHS[role] if width is None else width
+        if not math.isfinite(width) or width <= 0:
+            raise ValueError("Expected a positive B9 pen width")
         st = round(self.t, 4)
         en = round(st + dur, 4)
         self.strokes.append({
@@ -256,7 +300,7 @@ class SerialPen:
         })
         self.t = round(en + lift, 4)
 
-    def add_label(self, gid: str, text: str, x: float, y: float, cap_h: float = 24.0, dur: float = 0.48, lift_after: float = 0.04, color=INK, width: float = 2.4):
+    def add_label(self, gid: str, text: str, x: float, y: float, cap_h: float = 24.0, dur: float = 0.48, lift_after: float = 0.04, color=INK, width=None):
         _, sps = layout_rounded_text(text, x, y, cap_h)
         if not sps:
             return
@@ -265,38 +309,94 @@ class SerialPen:
         lens = [max(1.5, sum(math.hypot(p[i + 1][0] - p[i][0], p[i + 1][1] - p[i][1]) for i in range(len(p) - 1))) for p in sps]
         tot = sum(lens)
         for i, (sp, ln) in enumerate(zip(sps, lens)):
-            self.add_path(gid, sp, max(0.012, avail * (ln / tot)), lift=(lift_after if i == len(sps) - 1 else ml), color=color, width=width, wobble=0.18)
+            self.add_path(gid, sp, max(0.012, avail * (ln / tot)), lift=(lift_after if i == len(sps) - 1 else ml), color=color, width=width, wobble=0.18, role="label")
 
 
 def draw_handles(d: ImageDraw.ImageDraw, bounds: tuple, ss: int = 2):
     x, y, w, h = bounds
-    d.rectangle([x * ss, y * ss, (x + w) * ss, (y + h) * ss], outline=SEL_BLUE, width=max(2, ss + 1))
-    hs = 4.5
+    d.rectangle([x * ss, y * ss, (x + w) * ss, (y + h) * ss], outline=HANDLE_INK, width=max(2, 2 * ss))
+    hs = 5.5
     for hx in (x, x + w * 0.5, x + w):
         for hy in (y, y + h * 0.5, y + h):
             if abs(hx - (x + w * 0.5)) < 1e-4 and abs(hy - (y + h * 0.5)) < 1e-4:
                 continue
-            d.rectangle([(hx - hs) * ss, (hy - hs) * ss, (hx + hs) * ss, (hy + hs) * ss], fill=(255, 255, 255), outline=SEL_BLUE, width=max(2, ss))
+            d.rectangle([(hx - hs) * ss, (hy - hs) * ss, (hx + hs) * ss, (hy + hs) * ss], fill=(255, 255, 255), outline=HANDLE_INK, width=max(2, 2 * ss))
 
 
 def draw_cursor(d: ImageDraw.ImageDraw, cx: float, cy: float, mode: str = "arrow", ss: int = 2):
-    if mode == "stretch_ew":
-        y0 = cy * ss
-        pts = [
-            ((cx - 12) * ss, y0), ((cx - 5) * ss, y0 - 5 * ss), ((cx - 5) * ss, y0 - 2 * ss),
-            ((cx + 5) * ss, y0 - 2 * ss), ((cx + 5) * ss, y0 - 5 * ss), ((cx + 12) * ss, y0),
-            ((cx + 5) * ss, y0 + 5 * ss), ((cx + 5) * ss, y0 + 2 * ss), ((cx - 5) * ss, y0 + 2 * ss),
-            ((cx - 5) * ss, y0 + 5 * ss),
-        ]
-        d.polygon(pts, fill=INK, outline=(255, 255, 255))
+    """Anchor normal pointers at the tip and resize cursors at their centre."""
+    if mode in ("stretch_ew", "stretch_nwse", "stretch_nesw", "stretch_ns"):
+        angle = {"stretch_ew": 0, "stretch_ns": 90, "stretch_nwse": 45, "stretch_nesw": -45}[mode] * math.pi / 180
+        co, si = math.cos(angle), math.sin(angle)
+        shape = [(-15,0),(-7,-7),(-7,-2),(7,-2),(7,-7),(15,0),(7,7),(7,2),(-7,2),(-7,7)]
+        shape = [(x*co-y*si, x*si+y*co) for x,y in shape]
     else:
-        pts = [(cx * ss, cy * ss), (cx * ss, (cy + 18) * ss), ((cx + 4.5) * ss, (cy + 14) * ss), ((cx + 12) * ss, (cy + 12) * ss)]
-        d.polygon(pts, fill=INK, outline=(255, 255, 255))
+        shape = [(0,0),(0,27),(9,21),(14.5,32),(20,29),(15,18),(24,18)]
+    pts = [(round((cx+x)*ss),round((cy+y)*ss)) for x,y in shape]
+    border = pts + pts[:2]
+    # Match the gallery cursor. A white core separates the arrow from the
+    # object's ink. A thin halo keeps the outer contour readable over strokes.
+    white = (255, 255, 255)
+    if mode in ("stretch_ew", "stretch_ns", "stretch_nwse", "stretch_nesw"):
+        d.line(border, fill=white, width=max(4, 4 * ss), joint="curve")
+        d.polygon(pts, fill=INK)
+    else:
+        d.line(border, fill=white, width=6 * ss, joint="curve")
+        d.polygon(pts, fill=white)
+        d.line(border, fill=INK, width=max(2, round(2.6 * ss)), joint="curve")
 
 
-def draw_b9_caption(d: ImageDraw.ImageDraw, text: str, center_x: float = 640.0, y: float = 642.0, cap_h: float = 22.0, ss: int = 2):
-    tot_w, sps = layout_rounded_text(text, 0.0, 0.0, cap_h)
-    ox = center_x - tot_w / 2.0
-    lw = max(2, int(round(1.55 * ss)))
-    for sp in sps:
-        d.line([((ox + px) * ss, (y + py) * ss) for px, py in sp], fill=CAP_GRAY, width=lw)
+# Original project letter paths, with coverage for new names and numbers.
+from functools import lru_cache
+from pathlib import Path
+import json
+
+@lru_cache(maxsize=1)
+def _letters():
+    return json.loads((Path(__file__).resolve().parents[1]/'assets/b9/pen-alphabet.json').read_text())
+
+def draw_b9_caption(d: ImageDraw.ImageDraw, text: str, center_x: float = 640., y: float = 638., cap_h: float = 26., ss: int = 2, *, stroke_width=None):
+    alphabet = _letters()
+    text = text.translate(str.maketrans("‘’“”–—", """''""--"""))
+    paths, cursor = [], 0.
+    for i,ch in enumerate(text):
+        if ch not in alphabet:
+            raise ValueError("B9 missing handwriting for "+repr(ch)+". Supply reviewed strokes for this language")
+        strokes,advance = alphabet[ch]
+        stretch = 1+.022*math.sin(i*2.38+.4)
+        slant = .018*math.sin(i*1.9)
+        shift = .012*math.sin(i*1.7)
+        for stroke in strokes:
+            paths.append([((x+slant*v)*cap_h+cursor, (v*stretch+shift)*cap_h) for x,v in stroke])
+        cursor += (advance+.015)*cap_h
+    xs = [x for line in paths for x,_ in line]
+    if not xs or max(xs)-min(xs) > 1.8*center_x:
+        raise ValueError("B9 needs a visible, fitting phrase. Regroup by meaning")
+    dx = center_x-(min(xs)+max(xs))/2
+    if stroke_width is None:
+        stroke_width = (2/39 if cap_h==39 and center_x==540 else 1.45/26)*cap_h
+    width = max(1,round(stroke_width*ss))
+    for stroke in paths:
+        d.line([((dx+x)*ss,(y+v)*ss) for x,v in stroke],fill=CAP_GRAY,width=width,joint="curve")
+
+
+def paint_b9_caption(image, text):
+    """Apply static, antialiased V29/V30 handwriting after drawing the board."""
+    portrait = image.height>image.width
+    scale = image.width/(1080 if portrait else 1280)
+    top = round((1581 if portrait else 638)*scale)
+    h = (39 if portrait else 26)*scale
+    if top+1.7*h>image.height:
+        raise ValueError("Use a native 16:9 or 9:16 B9 board")
+    ss,margin=4,round(.4*h)
+    size=image.width,round(2.2*h)
+    band = Image.new("RGBA", (size[0]*ss,size[1]*ss))
+    # V30 logical strokes are enlarged in the final export. Match the
+    # measured ink coverage of the encoded samples after antialiasing.
+    draw_b9_caption(ImageDraw.Draw(band),text,image.width/2,margin,h,ss,
+                    stroke_width=(3.25 if portrait else 1.75)*scale)
+    band = band.resize(size,Image.Resampling.LANCZOS)
+    if image.mode=="RGBA":
+        image.alpha_composite(band,(0,top-margin))
+    else:
+        image.paste(band,(0,top-margin),band)

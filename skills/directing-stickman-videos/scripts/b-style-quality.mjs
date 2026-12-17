@@ -7,7 +7,8 @@ import {requireB4Glyphs} from './b4-font-coverage.mjs';
 import {planBStylePortrait, bStyleCaptionLayout, isBStylePortrait} from './b-style-portrait.mjs';
 import {planB3Semantics} from './b3-semantic-motion.mjs';
 
-export const CAPTION_PRESETS = Object.freeze({B1: 34, B2: 40, B3: 34});
+import {LANDSCAPE_CAPTIONS} from './b-style-portrait.mjs';
+export const CAPTION_PRESETS = LANDSCAPE_CAPTIONS;
 const text = x => typeof x === 'string' && x.trim().length > 0;
 const MAX_INACTIVE = 2.5, SAMPLE_STEP = .25;
 function* layerTree(layers, ancestors = []) {
@@ -30,7 +31,12 @@ export function defaultHandFont(root) {
   return path.join(root, 'assets/fonts/Caveat.ttf');
 }
 export function defaultBStyleCaptionFont(p, {root, mediaPath}) {
-  if (p.style === 'B1' && isBStylePortrait(p))
+  if (p.captionProfile === 'sample-v2') {
+    if (p.style === 'B3') return path.join(root,'assets/fonts/Poppins-ExtraBold.ttf');
+    if (p.style === 'B2') return path.join(root,'assets/fonts/Poppins-Bold.ttf');
+    if (p.style === 'B4') return path.join(root,'assets/fonts/Nunito.ttf');
+  }
+  if (p.style === 'B1' && (isBStylePortrait(p) || p.captionProfile === 'sample-v2'))
     return p.font ? mediaPath(p.base, p.font) : process.env.AUTOPILOT_FONT ? mediaPath(p.base, process.env.AUTOPILOT_FONT) : defaultHandFont(root);
   return path.join(root, 'assets/fonts/NotoSans.ttf');
 }
@@ -41,7 +47,7 @@ export function prepareBStyleQuality(p, {root, hashFile, mediaPath}) {
   const presetSize = bStyleCaptionLayout({...p, captionSize: undefined}).font_size;
   const override = p.caption_override;
   const defaultFont = defaultBStyleCaptionFont(p, {root, mediaPath});
-  const defaultTreatment = p.style === 'B1' && isBStylePortrait(p) ? 'selected handwritten portrait font' : 'bundled Noto Sans';
+  const defaultTreatment = p.captionProfile === 'sample-v2' ? path.basename(defaultFont) : p.style === 'B1' && isBStylePortrait(p) ? 'selected handwritten portrait font' : 'bundled Noto Sans';
   const captionFontHash = p.captionFont ? hashFile(mediaPath(p.base, p.captionFont)) : null;
   const b1AllowedChalkFonts = p.style === 'B1'
     ? [defaultHandFont(root), path.join(root, 'assets/fonts/ComicNeue-Regular.ttf'), path.join(root, 'assets/fonts/ComicNeue-Bold.ttf')].filter(f => fs.existsSync(f)).map(hashFile)

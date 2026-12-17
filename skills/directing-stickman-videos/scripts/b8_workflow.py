@@ -5,6 +5,7 @@ writing a record cannot create user consent or prove image quality.
 """
 import argparse, copy, datetime, hashlib, json, math, os, pathlib, shutil, subprocess, sys
 import b8_visual_review as visual
+import b8_art_source as art
 from b8_portable import sha_file as sha
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ANCHOR = ('Expressive 2D cartoon in the attached approved B8 drawing family: dark-brown contours, '
@@ -12,7 +13,11 @@ ANCHOR = ('Expressive 2D cartoon in the attached approved B8 drawing family: dar
           'hands and naturally narrow wrists. Match drawing density, stylization and lighting grammar '
           'across the cast. Hands and face share the same degree of simplification. Preserve the '
           'separately specified identity, skin tone, hair, costume and accessories. No photorealistic '
-          'hands, extra limbs, new cuffs or stretched arms.')
+          'hands, extra limbs, new cuffs or stretched arms. For Olympians use the individual '
+          'turnaround: preserve exact individual proportions. For a new neutral standing design only, aim for a head including hair around 36–38% of height. Never resize the head or beard of an existing pose. Keep readable '
+          'shoulders and tunic, pale mask face, single ink line limbs, small white hands. '
+          'Preserve upper/lower arm lengths across poses. Keep the figure and setting in the same '
+          'drawing family. Use broad light and shadow shapes, avoid dense background filigree.')
 REFERENCE = ROOT/'assets/b8/approved-midas-r3-v1'
 STAGES = ('proposal', 'keyposes', 'sample')
 
@@ -62,15 +67,18 @@ def init(directory,ratio='16:9'):
     (target/'assets/fonts').mkdir()
     for filename in ('NotoSans.ttf','OFL-NotoSans.txt'): shutil.copy2(ROOT/'assets/fonts'/filename,target/'assets/fonts'/filename)
     w,h=(1280,720) if ratio=='16:9' else (720,1280)
+    from b8_scene import midas_style
     d={'schema_version':1,'style':'B8','title':'','width':w,'height':h,'fps':60,'duration':0,
        'checkpoint':'checkpoint.json','drawing_family':{'baseline':'approved-midas-r3-v1','anchor':ANCHOR,
        'references':['references/b8/character-style-board.jpg','references/b8/contact-sequence-board.jpg'] + (['references/b8/portrait-fullbody-board.jpg','references/b8/portrait-arm-direction-board.jpg','references/b8/portrait-opening-contact-board.jpg'] if ratio=='9:16' else [])},
-       'script':'','narration':None,'audio_master':None,'captions':[],'caption_style':{'font':'assets/fonts/NotoSans.ttf','font_sha256':sha(ROOT/'assets/fonts/NotoSans.ttf'),'size':round(h*0.043),'color':[255,255,255],'stroke_color':[35,24,15],'stroke_width':1,'y':round(h*0.91),'max_width':round(w*0.9)},'story_rules':[], 'characters':[], 'assets':{}, 'shots':[]}
+       'script':'','narration':None,'audio_master':None,'captions':[],'caption_style':midas_style(w,h),'story_rules':[], 'characters':[], 'assets':{}, 'shots':[]}
     write(target/'project.json',d)
     from b8_portable import install_runtime
     runtime=install_runtime(target,ROOT)
     save_state(target/'project.json',d,'director_proposal_required',next='Author complete story/shot/cast/contact plan; generate proposal board before new accurate poses or animation.',paid_calls=0)
-    return {'project':str(target/'project.json'),'stage':'director_proposal_required','reference_pack':'references/b8','default_drawing_family':True,'local_runtime':runtime,'note':'Scaffold with a project-local runtime; no invented narration, missing artwork or user approvals.'}
+    return {'project':str(target/'project.json'),'stage':'director_proposal_required','reference_pack':'references/b8','default_drawing_family':True,'local_runtime':runtime,'source_guide':'references/b-art-results.md',
+            'before_drawing':'Use the shared drawing board and each own identity. Bind every depicted figure, including proposals, with bind-art. Keep shots pending if images are missing. No code drawing of people.',
+            'note':'Project-local runtime created. No narration, artwork or user approvals were created.'}
 
 def selected(d,start=0,end=None):
     end=d['duration'] if end is None else end
@@ -133,15 +141,36 @@ def covers(intervals,start,end):
         if cursor>=end-1e-9: return True
     return False
 
-def approval_ok(p,d,stage,shots,start=None,end=None):
+def test_mode(p,d):
+    marker=pathlib.Path(p).parent/'simulation.json'
+    if not (marker.exists() or d.get('test_only')): return False
+    if not (marker.is_file() and d.get('test_only') is True):
+        raise ValueError('Incomplete simulation project')
+    m=read(marker)
+    if (any(m.get(k) is not False for k in ('paid','publish','production_authorized'))
+            or (marker.parent/'test-script.txt').read_text()!=d['script']
+            or m.get('schema')!='b-simulation-v1' or m.get('style')!='B8' or m.get('test_only') is not True
+            or m.get('script_sha256')!=hashlib.sha256(d['script'].encode()).hexdigest()
+            or m.get('ratio')!=('9:16' if d['height']>d['width'] else '16:9')):
+        raise ValueError('Stale simulation. Start a fresh test for this script/ratio')
+    return True
+
+def approval_ok(p,d,stage,shots,start=None,end=None,*,test_only=False):
+    if test_only and (not test_mode(p,d) or stage not in ('proposal','keyposes')):
+        raise ValueError('Test reviews require a simulation proposal or keyposes')
+    invalid=[s['id'] for s in shots if art.errors(d,p.parent,[s],production=stage!='proposal',
+        require_board=True,boards_only=stage=='proposal')]
+    if invalid: return False,sorted(invalid)
     _,_,flow=checkpoint(p,d);glob=global_digest(d,stage,p.parent)
     requested={s['id']:(max(s['start'],s['start'] if start is None else start),min(s['end'],s['end'] if end is None else end)) for s in shots}
     requested={sid:span for sid,span in requested.items() if span[0]<span[1]}
     hashes={s['id']:shot_digest(d,s,stage,p.parent) for s in shots}
     intervals={sid:[] for sid in requested}
-    for a in flow.get('approvals',[]):
+    for a in flow.get('test_reviews' if test_only else 'approvals',[]):
         if a.get('stage')!=stage or a.get('global_digest')!=glob: continue
-        if not a.get('user_message','').strip(): continue
+        if test_only:
+            if a.get('test_only') is not True or 'user_message' in a: continue
+        elif a.get('test_only') or not a.get('user_message','').strip(): continue
         if not valid_range(a.get('range'),d['duration']): continue
         review=a.get('quality_review_manifest')
         if review:
@@ -234,6 +263,7 @@ def validate(d,base,production=False):
                     if not hits:errors.append(str(sid)+': material change needs matching contact audit layer_id')
                     elif any(layer['material']['start']+s['start']<c['phase_times']['contact'] for c in hits):errors.append(str(sid)+': material change precedes physical contact')
     if not shots or abs(cursor-d.get('duration',0))>1e-6: errors.append('shot ledger must cover the complete duration')
+    errors.extend(art.errors(d,base,production=production,require_board=production))
     signatures=[(s.get('scene'),s.get('framing'),s.get('action')) for s in shots]
     for i in range(2,len(signatures)):
         if signatures[i]==signatures[i-1]==signatures[i-2]: warnings.append('Repeated scene/framing/action at '+str(shots[i]['id'])+'; review information and staging')
@@ -275,15 +305,20 @@ def prompts(d,base):
 
 def make_boards(p,d,stage):
     p=pathlib.Path(p).resolve()
-    if stage=='keyposes' and not approval_ok(p,d,'proposal',d['shots'])[0]:raise ValueError('Approve the actual director proposal before accurate-keypose production')
+    testing=test_mode(p,d)
+    if stage=='proposal':
+        from b8_scene import freeze_midas
+        if freeze_midas(d,p.parent): write(p,d)
+    if stage=='keyposes' and not approval_ok(p,d,'proposal',d['shots'],test_only=testing)[0]:raise ValueError('Inspect the current proposal and run test-review before keyposes' if testing else 'Approve the actual director proposal before accurate-keypose production')
     from PIL import Image,ImageDraw,ImageFont,ImageOps
     result=validate(d,p.parent,production=stage=='keyposes')
     if not result['ok']: raise ValueError('\n'.join(result['errors']))
-    out=p.parent/'outputs/b8-review'/digest({'quality_review_version':visual.VERSION,'plan':d,'stage':stage,'global_digest':global_digest(d,stage,p.parent),'shot_digests':{s['id']:shot_digest(d,s,stage,p.parent) for s in d['shots']}})[:16]
+    out=p.parent/'outputs/b8-review'/digest({'quality_review_version':visual.VERSION,'character_sources':1,'plan':d,'stage':stage,'global_digest':global_digest(d,stage,p.parent),'shot_digests':{s['id']:shot_digest(d,s,stage,p.parent) for s in d['shots']}})[:16]
     if out.exists():
         manifest=out/'review-manifest.json'
         if manifest.exists(): return {'review_manifest':str(manifest),**read(manifest)}
         raise ValueError('Incomplete review folder exists; preserve and use a new plan version')
+    jobs=prompts(d,p.parent)  # Fail a missing identity before creating any review artifacts.
     out.mkdir(parents=True)
     font=ImageFont.truetype(str(ROOT/'assets/fonts/NotoSans.ttf'),16)
     small=ImageFont.truetype(str(ROOT/'assets/fonts/NotoSans.ttf'),13)
@@ -310,24 +345,43 @@ def make_boards(p,d,stage):
         return [(label+' / '+aid,[aid]) for aid in ids] or [(label,[])]
     shots=d['shots']
     director=grid([(str(s['id'])+'  '+str(s['start'])+'-'+str(s['end'])+'s',([s['proposal_composition_asset']] if s.get('proposal_composition_asset') else [])) for s in shots],'director-board.jpg',missing='COMPOSITION REQUIRED')
-    cast=grid([('COMMON B8 DRAWING FAMILY',['@reference:'+f]) for f in d['drawing_family']['references'][:1]]+[page for c in d['characters'] for page in pages(c['id'],[aid for aid,a in d.get('assets',{}).items() if a.get('character_id')==c['id']])],'cast-style-board.jpg')
+    # Put each actual identity sheet beside the drawings that are visible in this version.
+    comparisons=[('COMMON B8 DRAWING FAMILY',['@reference:'+f]) for f in d['drawing_family']['references'][:1]]
+    for character in d['characters']:
+        cid=character['id']
+        comparisons.extend((cid+' / IDENTITY',['@reference:'+f]) for f in character.get('references',[]))
+        visible=[s for s in shots if cid in s.get('characters',[])]
+        drawings=[s['proposal_composition_asset'] for s in visible if s.get('proposal_composition_asset')]
+        if stage!='proposal':
+            drawings.extend(a for a in pose_assets(visible) if d['assets'][a].get('character_id')==cid)
+        comparisons.extend(pages(cid,list(dict.fromkeys(drawings))))
+    cast=grid(comparisons,'cast-style-board.jpg')
     keyposes=grid([page for s in shots for page in pages(str(s['id'])+'  CONTACT / RESULT',pose_assets([s]))],'keypose-board.jpg')
-    write(out/'drawing-prompts.json',prompts(d,p.parent));write(out/'shot-ledger.json',{'title':d['title'],'rules':d['story_rules'],'shots':shots,'cast':d['characters'],'warnings':result['warnings']})
+    write(out/'drawing-prompts.json',jobs);write(out/'shot-ledger.json',{'title':d['title'],'rules':d['story_rules'],'shots':shots,'cast':d['characters'],'warnings':result['warnings']})
     import html
     text=html.escape(json.dumps({'title':d['title'],'rules':d['story_rules'],'shots':shots,'cast':d['characters'],'warnings':result['warnings']},ensure_ascii=False,indent=2))
-    (out/'shot-ledger.html').write_text('<!doctype html><meta charset="utf-8"><title>B8 Director Proposal</title><style>body{max-width:1200px;margin:30px auto;background:#f1e7d3;color:#3c2418;font:16px/1.6 system-ui}img{width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>B8 · '+html.escape(d['title'])+'</h1><p>Proposal drawings may be rough or missing. Review the full ledger; this export is not approval.</p><img src="director-board.jpg"><img src="cast-style-board.jpg"><img src="keypose-board.jpg"><pre>'+text+'</pre>')
+    (out/'shot-ledger.html').write_text('<!doctype html><meta charset="utf-8"><title>B8 Director Proposal</title><style>body{max-width:1200px;margin:30px auto;background:#f1e7d3;color:#3c2418;font:16px/1.6 system-ui}img{width:100%}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>B8 · '+html.escape(d['title'])+'</h1><p>Missing drawings remain pending. Check the complete shot ledger and compare each character with its own approved sheet before any approval.</p><img src="director-board.jpg"><img src="cast-style-board.jpg"><img src="keypose-board.jpg"><pre>'+text+'</pre>')
     files=[director,cast,keyposes,out/'drawing-prompts.json',out/'shot-ledger.json',out/'shot-ledger.html']
     report={'schema_version':1,'stage':stage,'created_at':now(),'global_digest':global_digest(d,stage,p.parent),'shot_digests':{s['id']:shot_digest(d,s,stage,p.parent) for s in shots},'artifacts':[{'path':str(f.relative_to(p.parent)),'sha256':sha(f)} for f in files],'approval':'pending','warnings':result['warnings'],'quality_review':visual.template(d,shots,stage)}
+    if testing:
+        report.update(test_only=True,approval='test_review_required')
     write(out/'review-manifest.json',report)
-    save_state(p,d,stage+'_pending_user_review',files+[out/'review-manifest.json'],next='Show actual boards and ledger; record genuine user approval for this version before the next production stage.')
+    review_stage=stage+('_pending_test_review' if testing else '_pending_user_review')
+    next_step=('Inspect the current boards and ledger. Record test-review only. No user approval requested.' if testing else
+               'Show actual boards and ledger; record genuine user approval for this version before the next production stage.')
+    save_state(p,d,review_stage,files+[out/'review-manifest.json'],next=next_step)
     return {'review_manifest':str(out/'review-manifest.json'),**report}
 
-def approve(p,d,stage,artifact,note,start=0,end=None,authorize_through=None):
+def approve(p,d,stage,artifact,note,start=0,end=None,authorize_through=None,*,test_only=False):
     p=pathlib.Path(p).resolve()
-    if not note or not note.strip(): raise ValueError('Record the actual explicit user message; CLI invocation is not consent')
+    if test_only!=test_mode(p,d):raise ValueError('Keep simulated reviews separate from real approvals')
+    if test_only and (stage not in ('proposal','keyposes') or authorize_through!=None or note):
+        raise ValueError('Test reviews cannot record user messages, sample approval or production scope')
+    if not test_only and (not note or not note.strip()): raise ValueError('Record the actual explicit user message; CLI invocation is not consent')
     reviewfile=pathlib.Path(artifact).resolve()
     if not reviewfile.is_relative_to(p.parent): raise ValueError('Review manifest must be inside project')
     report=read(reviewfile);shots=selected(d,start,end)
+    if bool(report.get('test_only'))!=test_only:raise ValueError('Review belongs to a different production or test scope')
     finish=d['duration'] if end is None else end
     if stage=='proposal':
         for shot in shots:
@@ -343,23 +397,33 @@ def approve(p,d,stage,artifact,note,start=0,end=None,authorize_through=None):
         if not valid_range(actual,d['duration']) or actual[0]>start+1e-9 or actual[1]<finish-1e-9:
             raise ValueError('Sample approval range must be covered by the actual encoded sample range')
     elif report.get('stage')!=stage: raise ValueError('Review stage mismatch')
+    issues=art.errors(d,p.parent,shots,production=stage!='proposal',require_board=True,boards_only=stage=='proposal')
+    if issues: raise ValueError('\n'.join(issues))
     if report.get('global_digest')!=global_digest(d,stage,p.parent): raise ValueError('Review changed; export/review affected artifacts again')
     for s in shots:
         if report.get('shot_digests',{}).get(s['id'])!=shot_digest(d,s,stage,p.parent): raise ValueError('Stale/missing shot review: '+s['id'])
     for f in report.get('artifacts',[]):
         if sha(local(p.parent,f['path']))!=f['sha256']: raise ValueError('Reviewed artifact changed')
     if not report.get('artifacts'): raise ValueError('No actual reviewed artifacts')
-    errors=visual.known_failures(report)+visual.errors(report.get('quality_review'),d,shots,stage,report['artifacts'])
+    errors=visual.known_failures(report)+visual.errors(report.get('quality_review'),d,shots,stage,report['artifacts'], report.get('range'))
     if errors: raise ValueError('Visual review required:\n'+'\n'.join(errors))
     # Freeze the reviewed version; finishing other shots in the pending report must
     # not revoke an otherwise unchanged earlier partial approval.
-    approved=reviewfile.parent/('approved-'+stage+'-'+digest({'report':report,'range':[start,finish]})[:20]+'.json')
+    approved=reviewfile.parent/(('simulated-' if test_only else 'approved-')+stage+'-'+digest({'report':report,'range':[start,finish]})[:20]+'.json')
     if approved.exists():
         if read(approved)!=report: raise ValueError('Approved review snapshot conflict')
     else:
         with approved.open('x') as stream: stream.write(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     cp,state,flow=checkpoint(p,d)
     record={'stage':stage,'user_message':note,'recorded_at':now(),'global_digest':report['global_digest'],'shot_digests':{s['id']:report['shot_digests'][s['id']] for s in shots},'range':[start,d['duration'] if end is None else end],'artifacts':report['artifacts'],'quality_review_manifest':{'path':str(approved.relative_to(p.parent)),'sha256':sha(approved)},'quality_review':copy.deepcopy(report['quality_review'])}
+    if test_only:
+        del record['user_message']
+        record['test_only']=True
+        flow.setdefault('test_reviews',[]).append(record)
+        flow.update(stage=stage+'_simulation',updated_at=now(),next='Prepare keyposes and inspect them.' if stage=='proposal' else 'Render and inspect a local test preview only.')
+        state['updated_at']=now()
+        write(cp,state)
+        return {'test_only':True,'recorded':stage,'checkpoint':str(cp),'production_authorized':False}
     flow.setdefault('approvals',[]).append(record)
     if authorize_through is not None:
         if stage!='sample' or not start<authorize_through<=d['duration']: raise ValueError('authorize-through is an explicit production scope on a genuine sample approval')
@@ -370,12 +434,14 @@ def approve(p,d,stage,artifact,note,start=0,end=None,authorize_through=None):
 
 def render_project(p,d,output,start=0,end=None,full=False):
     p=pathlib.Path(p).resolve()
+    testing=test_mode(p,d)
+    if testing and full: raise ValueError('Simulation supports local preview only')
     result=validate(d,p.parent,production=True)
     if not result['ok']: raise ValueError('\n'.join(result['errors']))
     shots=selected(d,start,end)
     finish=d['duration'] if end is None else end
     for stage in ('proposal','keyposes'):
-        ok,missing=approval_ok(p,d,stage,shots,start,finish)
+        ok,missing=approval_ok(p,d,stage,shots,start,finish,test_only=testing)
         if not ok: raise ValueError(stage+' approval missing/stale for: '+', '.join(missing))
     if full:
         for label in ('narration','audio_master'):
@@ -417,7 +483,8 @@ def render_project(p,d,output,start=0,end=None,full=False):
         ms=round(t*1000);h,ms=divmod(ms,3600000);m,ms=divmod(ms,60000);s,ms=divmod(ms,1000);return f'{h:02}:{m:02}:{s:02},{ms:03}'
     cues=[c for c in d.get('captions',[]) if c['start']<finish and c['end']>start]
     srt.write_text(''.join(f"{i+1}\n{stamp(max(0,c['start']-start))} --> {stamp(min(finish,c['end'])-start)}\n{c['text']}\n\n" for i,c in enumerate(cues)))
-    result={'kind':'b8_encoded_sample' if not full else 'b8_encoded_film','created_at':now(),'range':[start,finish],'global_digest':global_digest(d,'sample',p.parent),'shot_digests':{s['id']:shot_digest(d,s,'sample',p.parent) for s in shots},'artifacts':[{'path':str(out.relative_to(p.parent)),'sha256':sha(out)},{'path':str(srt.relative_to(p.parent)),'sha256':sha(srt)}],'technical':report,'quality_review':visual.template(d,shots,'film' if full else 'sample'),'visual_review':'pending','actual_listening':'pending','user_acceptance':'pending'}
+    result={'kind':'b8_encoded_sample' if not full else 'b8_encoded_film','created_at':now(),'range':[start,finish],'global_digest':global_digest(d,'sample',p.parent),'shot_digests':{s['id']:shot_digest(d,s,'sample',p.parent) for s in shots},'artifacts':[{'path':str(out.relative_to(p.parent)),'sha256':sha(out)},{'path':str(srt.relative_to(p.parent)),'sha256':sha(srt)}],'technical':report,'quality_review':visual.template(d,shots,'film' if full else 'sample', [start, finish]),'visual_review':'pending','actual_listening':'pending','user_acceptance':'pending'}
+    if testing: result.update(test_only=True,production_authorized=False)
     reportfile=out.with_suffix('.report.json');write(reportfile,result)
     save_state(p,d,'film_pending_review' if full else 'sample_pending_review',[out,srt,reportfile],next='Review actual encoded motion/contacts, original audio and semantic caption timing. Technical success does not approve the film.')
     return {'output':str(out),'folder':str(out.parent),'report':str(reportfile),**result}
@@ -435,7 +502,8 @@ def review_report(p,d,artifact):
     elif stage in ('proposal','keyposes'): shots=d['shots']
     else: raise ValueError('Expected actual B8 board/sample/film report')
     digest_stage='sample' if stage=='film' else stage
-    errors=visual.known_failures(report)
+    errors=art.errors(d,p.parent,shots,production=stage!='proposal',require_board=True,boards_only=stage=='proposal')
+    errors.extend(visual.known_failures(report))
     if report.get('global_digest')!=global_digest(d,digest_stage,p.parent): errors.append('Stale global review')
     for shot in shots:
         if report.get('shot_digests',{}).get(shot['id'])!=shot_digest(d,shot,digest_stage,p.parent): errors.append('Stale/missing shot review: '+shot['id'])
@@ -446,7 +514,7 @@ def review_report(p,d,artifact):
             file=local(p.parent,item['path'])
             if not file.is_file() or sha(file)!=item['sha256']: errors.append('Reviewed artifact changed: '+item['path'])
         except (OSError,KeyError,ValueError,TypeError): errors.append('Invalid contained artifact')
-    errors.extend(visual.errors(report.get('quality_review'),d,shots,stage,artifacts))
+    errors.extend(visual.errors(report.get('quality_review'),d,shots,stage,artifacts, report.get('range')))
     return {'ok':not errors,'stage':stage,'errors':errors,'review_manifest':str(reviewfile),
             'scope':'Current report, artifacts and recorded visual checks only; no automated aesthetic judgment, listening or user acceptance.',
             'actual_listening':report.get('actual_listening','not recorded'),'user_acceptance':report.get('user_acceptance',report.get('approval','pending'))}
@@ -477,6 +545,9 @@ def doctor(project_path=None):
         from b8_captions import assert_font_coverage
         ImageFont.truetype(str(ROOT/'assets/fonts/NotoSans.ttf'),32)
         assert_font_coverage(ROOT/'assets/fonts/NotoSans.ttf','ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,!?')
+        from b8_scene import _georgia
+        try: details['new_caption_face']=str(_georgia())
+        except ValueError as exc: details['new_caption_face']=str(exc)
         checks['default_caption_font']=True
     except (ImportError,OSError,ValueError):checks['default_caption_font']=False
     portable=(ROOT/'runtime-manifest.json').exists()
@@ -499,9 +570,13 @@ def doctor(project_path=None):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('command',choices=['doctor','init','proposal','keyposes','prompts','validate','approve','preview','render','deliver','demo','help'])
+    ap.add_argument('command',choices=['doctor','init','proposal','keyposes','prompts','bind-art','validate','approve','test-review','preview','render','deliver','demo','help'])
     ap.add_argument('project',nargs='?');ap.add_argument('--style');ap.add_argument('--ratio',default='16:9');ap.add_argument('--output');ap.add_argument('--stage',choices=STAGES);ap.add_argument('--review');ap.add_argument('--note');ap.add_argument('--start',type=float,default=0);ap.add_argument('--end',type=float);ap.add_argument('--seconds',type=float);ap.add_argument('--production',action='store_true');ap.add_argument('--authorize-through',type=float);ap.add_argument('--fps',type=int);ap.add_argument('--width',type=int);ap.add_argument('--height',type=int)
     ap.add_argument('--film')
+    ap.add_argument('--asset')
+    ap.add_argument('--receipt',help='Project-relative b-image-result-v1 record')
+    ap.add_argument('--sheet',help='Project-relative original approved character sheet')
+    ap.add_argument('--crop',nargs=4,type=int,metavar=('L','T','R','B'))
     a=ap.parse_args()
     if a.command=='help':ap.print_help();return
     if a.command=='doctor':r=doctor(a.project);print(json.dumps(r,indent=2));return 0 if r['ok'] else 2
@@ -515,7 +590,16 @@ def main():
     else:
         if not a.project:raise ValueError('Project path required')
         p,d=project(a.project)
-        if a.command=='deliver':
+        if a.command=='bind-art':
+            if not a.asset: raise ValueError('bind-art requires --asset ID')
+            source=art.binding(p.parent,d,a.asset,a.receipt,a.sheet,a.crop)
+            item=d['assets'][a.asset]
+            if item.get('art_source')!=source:
+                item['art_source']=source
+                item.pop('review',None)
+                write(p,d)
+            r={'ok':True,'asset':a.asset,'art_source':source,'visual_acceptance':'not_granted_by_binding'}
+        elif a.command=='deliver':
             if not a.output:raise ValueError('deliver requires --output NEW_DIR')
             from b8_portable import deliver
             r=deliver(p,a.output,film=a.film,review=a.review)
@@ -525,9 +609,9 @@ def main():
             dest=local(p.parent,a.output or 'outputs/drawing-prompts.json')
             if dest.exists():raise ValueError('Prompt output exists; choose a new filename')
             write(dest,prompts(d,p.parent));r={'output':str(dest)}
-        elif a.command=='approve':
+        elif a.command in ('approve','test-review'):
             if not a.stage or not a.review:raise ValueError('approve requires --stage and --review manifest.json')
-            r=approve(p,d,a.stage,a.review,a.note,a.start,a.end,a.authorize_through)
+            r=approve(p,d,a.stage,a.review,a.note,a.start,a.end,a.authorize_through,test_only=a.command=='test-review')
         elif a.command in ('preview','render'):
             end=a.end if a.end is not None else (min(d['duration'],a.start+a.seconds) if a.seconds else None)
             r=render_project(p,d,a.output or str(p.parent/'outputs'/('film.mp4' if a.command=='render' else 'sample.mp4')),a.start,end,a.command=='render')

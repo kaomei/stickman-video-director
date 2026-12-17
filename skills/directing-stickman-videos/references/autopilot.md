@@ -1,5 +1,11 @@
 # B · Autopilot 自动成片
 
+For explicit new-user simulations use [the local test route](b-caption-simulation.md) before any routine confirmation or provider steps. Retain the style and scope checks. The normal approval and voice rules below apply to production.
+
+Follow [the current B reference and delivery commands](b-style-check.md) for the selected style. Use `art-brief` for supported generated artwork and pass the actual reference images. Bind the comparison, declared scope and completed record to the intended file with `autopilot.mjs verify-delivery`. Keep ordinary B5 previews on the single actual-review path.
+
+B1–B10 选定画风与画幅后先做[样片校准与跑偏检查](b-style-check.md)。以当前风格认可画面和当前画幅的制作规范为准。
+
 For every B style, read the shared [automatic music workflow](music-sourcing-and-license.md) when music is used and the [B sound system](autopilot-sound-system.md) for SFX, ambience, sound transitions and final mix. These are B-wide production rules, independent of any new style release. Script-prompt resources, when available, are shared with A; adapt them through this B contract rather than importing A's clip or prompt-only workflow.
 
 This is mode B of **directing-stickman-videos**, not a second installation. Run in an agent that can read/write files and execute commands. The agent performs research, scriptwriting and visual direction; bundled scripts validate and render the resulting project, not invent factual scripts from an arbitrary URL by themselves.

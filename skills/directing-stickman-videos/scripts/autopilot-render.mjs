@@ -44,11 +44,37 @@ function wrap(ctx, text, maxWidth) {
   if (line) lines.push(line);
   return lines;
 }
-export async function painter(p, {pictureOnly = false, boundedAssets = false} = {}) {
+// Optional synchronous drawing for trusted local JS studies. There is no
+// module path, callback or executable expression in a project manifest.
+export async function painter(p, {pictureOnly = false, boundedAssets = false, storyLayers} = {}) {
+  const draws = new Map();
+  if (storyLayers !== undefined) {
+    if (!(storyLayers instanceof Map) || !storyLayers.size || pictureOnly || p.captionProfile !== 'sample-v2')
+      throw Error('Use named story groups in a sample-v2 study. Keep picture-only evidence separate.');
+    for (const [id, draw] of storyLayers) {
+      if (typeof id !== 'string' || !id.trim() || typeof draw !== 'function')
+        throw Error('Expected a group id and a drawing function');
+      let found = false;
+      for (const shot of p.shots) {
+        const slots = [...walkLayers(shot.layers)].filter(l => l.id === id);
+        if (!slots.length) continue;
+        if (slots.length > 1 || slots[0].type !== 'group' || slots[0].children?.length !== 0 ||
+            (p.style === 'B4' && shot === p.shots[0]))
+          throw Error('Use one empty group per shot outside the B4 opening for '+id);
+        found = true;
+      }
+      if (!found) throw Error('Missing story group '+id);
+      draws.set(id,draw);
+    }
+  }
   const fonts = fontPaths(p);
   const plane = designPlane(p), captionLayout = bStyleCaptionLayout(p), captionBand = captionLayout.band_top;
   const portraitPlan = planBStylePortrait(p);
-  if (!GlobalFonts.registerFromPath(fonts.hand, 'B1Hand') || !GlobalFonts.registerFromPath(fonts.caption, 'B1Caption')) throw new Error('Font registration failed');
+  const sample = p.captionProfile === 'sample-v2';
+  const captionFamily = sample ? 'Caption'+p.style+(portraitPlan?'Portrait':'Wide') : 'B1Caption';
+  const weight = p.style==='B1' ? 400 : !sample && p.style==='B2' && portraitPlan ? 500 :
+    sample ? ({B2:700,B3:800,B4:p.height>p.width?900:800}[p.style] ?? 600) : 600;
+  if (!GlobalFonts.registerFromPath(fonts.hand, 'B1Hand') || !GlobalFonts.registerFromPath(fonts.caption, captionFamily)) throw new Error('Font registration failed');
   if (fonts.hook && !GlobalFonts.registerFromPath(fonts.hook, B4_HOOK.family)) throw new Error('B4 opening: fixed rounded font registration failed; no fallback is allowed');
   if (fonts.cinematic && !GlobalFonts.registerFromPath(fonts.cinematic, 'B4Cinematic')) throw new Error('B4 cinematic font registration failed');
   if (p.style === 'B4') {
@@ -60,7 +86,9 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
     for (const [i, cue] of p.captions.entries()) requireB4Glyphs(fonts.caption, p.style === 'B3' ? cue.text.toUpperCase() : cue.text, `caption ${i}`, p.style);
   }
   const canvas = createCanvas(p.width, p.height), ctx = canvas.getContext('2d');
-  const sceneCopy = p.style === 'B3' ? createCanvas(p.width, p.height) : null;
+  const small = () => createCanvas(Math.ceil(p.width / 3), Math.ceil(p.height / 3));
+  const sceneCopy = p.style === 'B3' && p.television?.enabled !== false && p.television?.intensity !== 0
+    ? {screen: createCanvas(p.width, p.height), reduced: small(), diffusion: small()} : null;
   const images = new Map();
   const filesByShot = new Map(p.shots.map(shot => [shot, new Set(
     [...walkLayers(shot.layers)].filter(layer => ['image', 'pose'].includes(layer.type))
@@ -113,7 +141,7 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
     for (let i = 0; i < lengths.length && left > 0; i++) { const f = Math.min(1, left / Math.max(0.001, lengths[i])); ctx.lineTo(points[i][0] + (points[i + 1][0] - points[i][0]) * f, points[i][1] + (points[i + 1][1] - points[i][1]) * f); left -= lengths[i]; }
     ctx.stroke();
   }
-  function frame(t, {omitIds = [], focusIds = [], hookSettled = false, principalMotionOnly = false, freezeAncestorsAt} = {}) {
+  function frame(t, {omitIds = [], focusIds = [], hookSettled = false, principalMotionOnly = false, cleanScene = false, freezeAncestorsAt} = {}) {
     ctx.resetTransform(); ctx.clearRect(0, 0, p.width, p.height); ctx.scale(p.width / plane.width, p.width / plane.width);
     ctx.fillStyle = ['B3', 'B4'].includes(p.style) ? '#111316' : p.style === 'B2' ? '#f4f0e5' : '#FDFDFC'; ctx.fillRect(0, 0, plane.width, plane.height);
     if (!focusIds.length && p.style === 'B1' && p.grid !== false) {
@@ -140,7 +168,13 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
       ctx.save(); ctx.globalAlpha *= clamp(l.alpha ?? 1); ctx.translate(x, y);
       const px = l.pivotX || 0, py = l.pivotY || 0;
       ctx.translate(px, py); ctx.rotate(l.angle || 0); ctx.scale(l.scaleX ?? 1, l.scaleY ?? 1); ctx.translate(-px, -py);
-      if (l.type === 'group') paintLayers(l.children, selected);
+      if (draws.has(layer.id)) {
+        // Same transforms, visibility, typography and single CRT pass as other layers.
+        ctx.beginPath();
+        const result = draws.get(layer.id)(ctx, t, {localTime, shotId:shot.id, plane});
+        if (typeof result?.then === 'function') throw Error('Preload artwork before drawing a synchronous frame');
+        ctx.beginPath();
+      } else if (l.type === 'group') paintLayers(l.children, selected);
       else if (['path', 'rect', 'ellipse'].includes(l.type)) drawB3Shape(ctx, l);
       else if (l.type === 'image') {
         const img = images.get(mediaPath(p.base, l.path)), h = l.h || w * img.height / img.width;
@@ -173,7 +207,7 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
           ctx.restore(); continue;
         }
         const treatment = p.style === 'B4' ? l.b4Type : undefined;
-        const family = hook ? B4_HOOK.family : treatment === 'cinematic' ? 'B4Cinematic' : treatment === 'handwritten' ? 'B1Hand' : ['B3', 'B4'].includes(p.style) ? 'B1Caption' : 'B1Hand';
+        const family = hook ? B4_HOOK.family : treatment === 'cinematic' ? 'B4Cinematic' : treatment === 'handwritten' ? 'B1Hand' : ['B3', 'B4'].includes(p.style) ? captionFamily : 'B1Hand';
         const size = l.size || 52; ctx.font = `${hook ? B4_HOOK.weight : treatment === 'cinematic' ? 400 : l.bold ? 700 : 400} ${size}px ${family}`; ctx.fillStyle = hook ? B4_HOOK[l.b4Hook] : l.color || (['B3', 'B4'].includes(p.style) ? '#e9eaea' : '#191916'); ctx.textBaseline = 'top';
         const lines = wrap(ctx, l.text, l.w || 1080 - x);
         lines.forEach((s, i) => {
@@ -208,10 +242,8 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
       ctx.restore();
     } }
     paintLayers(shot.layers);
-    if (!focusIds.length && sceneCopy && p.television?.enabled !== false) {
-      sceneCopy.getContext('2d').drawImage(canvas, 0, 0);
-      televisionFinish(ctx, sceneCopy, p.width, p.height, p.television?.intensity ?? 0.45);
-    }
+    const finish = sceneCopy && !focusIds.length && !principalMotionOnly && !pictureOnly && !cleanScene;
+    let captionInk;
     const cueIndex = p.captions.findIndex(c => t >= c.start && t < c.end), cue = p.captions[cueIndex];
     const cueId = `caption-${cueIndex}`;
     if (cue && !pictureOnly && !omitIds.includes(cueId) && (!focusIds.length || focusIds.includes(cueId))) {
@@ -220,10 +252,10 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
         const entrance = clamp((t - cue.start) / .16), ease = 1 - (1 - entrance) ** 3;
         ctx.globalAlpha *= entrance; ctx.translate(0, 12 * (1 - ease));
       }
-      ctx.font = `${p.style === 'B1' ? 400 : p.style === 'B2' ? 500 : 600} ${p.style === 'B1' && p.width > p.height ? 28 : captionLayout.font_size}px B1Caption`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.font = `${weight} ${captionLayout.font_size}px ${captionFamily}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       if (/[\r\n]/.test(cue.text)) throw new Error('B captions allow at most one line; split the timed cue at a semantic boundary');
       const lines = wrap(ctx, p.style === 'B3' ? cue.text.toUpperCase() : cue.text, captionLayout.max_width);
-      if (lines.length > 1) throw new Error('B captions allow at most one line; split the timed cue at a semantic boundary');
+      if (lines.length > 1 || ctx.measureText(lines[0]).width > captionLayout.max_width) throw new Error('B captions allow at most one line; split the timed cue at a semantic boundary');
       const cy = captionLayout.y, cx = captionLayout.x;
       if (portraitPlan) {
         const m = ctx.measureText(lines[0]), safe = portraitPlan.safe_area, pad = p.style === 'B2' ? 0 : 4;
@@ -233,17 +265,29 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false} = 
       if (p.style === 'B2') {
         const width = Math.max(...lines.map(s => ctx.measureText(s).width));
         const padding = captionLayout.padding_x, boxHeight = captionLayout.box_height;
-        ctx.fillStyle = 'rgba(249,246,235,.94)'; ctx.beginPath(); ctx.roundRect(cx - width / 2 - padding, cy - boxHeight / 2, width + padding * 2, boxHeight + (lines.length - 1) * 43, portraitPlan ? 16 : 9); ctx.fill();
-        lines.forEach((s, i) => { ctx.fillStyle = '#38382f'; ctx.fillText(s, cx, cy + i * 43); });
+        ctx.fillStyle = 'rgba(249,246,235,.94)'; ctx.beginPath(); ctx.roundRect(cx - width / 2 - padding, cy - boxHeight / 2, width + padding * 2, boxHeight + (lines.length - 1) * 43, portraitPlan ? 16 : 10); ctx.fill();
+        if (!portraitPlan) { ctx.strokeStyle = 'rgba(182,173,155,.68)'; ctx.lineWidth = 1.5; ctx.stroke(); }
+        lines.forEach((s, i) => { ctx.fillStyle = portraitPlan || sample ? '#38382f' : '#231F1D'; ctx.fillText(s, cx, cy + i * 43); });
       } else lines.forEach((s, i) => {
         const y = cy + i * 43;
         ctx.strokeStyle = p.style === 'B4' ? '#303234' : p.style === 'B3' ? '#111316' : '#FDFDFC';
-        ctx.lineWidth = ['B3', 'B4'].includes(p.style) ? 3 : 7;
+        ctx.lineWidth = sample && p.style==='B4' ? 5 : ['B3', 'B4'].includes(p.style) ? 3 : 7;
         if (p.style === 'B4') { ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 2; ctx.shadowOffsetY = 2; }
-        ctx.strokeText(s, cx, y); ctx.fillStyle = p.style === 'B4' ? '#f8f5ed' : p.style === 'B3' ? '#f4f5f5' : p.style === 'B1' ? '#535353' : '#20231F'; ctx.fillText(s, cx, y);
+        ctx.strokeText(s, cx, y); ctx.fillStyle = p.style === 'B4' ? (sample && p.height>p.width ? '#fff1d7' : '#f8f5ed') : p.style === 'B3' ? '#f4f5f5' : p.style === 'B1' ? '#535353' : '#20231F'; ctx.fillText(s, cx, y);
+        if (finish) captionInk = {text: s, x: cx, y, font: ctx.font, color: ctx.fillStyle};
         ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
       });
       ctx.textAlign = 'left'; ctx.restore();
+    }
+    if (finish) {
+      televisionFinish(ctx, sceneCopy, p.width, p.height, p.television?.intensity);
+      // The lettering emits into the same field. Restore only the solid ink
+      // to retain the fixed single-line type and readable white counters.
+      if (captionInk) {
+        ctx.save(); ctx.font = captionInk.font; ctx.fillStyle = captionInk.color;
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText(captionInk.text, captionInk.x, captionInk.y); ctx.restore();
+      }
     }
     return canvas;
   }
@@ -369,7 +413,7 @@ export async function render(p, {full = false, seconds = 20, replace = false} = 
         if (layer.type === 'image') files.add(mediaPath(p.base, layer.path));
         if (layer.type === 'pose') files.add(mediaPath(p.base, '@b1/character-pose-sheet-v6.png'));
       }
-      const key = sha(JSON.stringify({shot, first, last, style: p.style, television: p.television, width: p.width, height: p.height, fps: p.fps, captions: p.captions.filter(c => c.end > first / p.fps && c.start < last / p.fps), captionSize: p.captionSize, ...(portraitEvidence ? {portrait_caption_layout: bStyleCaptionLayout(p)} : {}), grid: p.grid, inputs: p.inputs.filter(f => files.has(f.path)), rendererHash}));
+      const key = sha(JSON.stringify({shot, first, last, style: p.style, television: p.television, width: p.width, height: p.height, fps: p.fps, captions: p.captions.filter(c => c.end > first / p.fps && c.start < last / p.fps), captionSize: p.captionSize, captionProfile:p.captionProfile, ...(portraitEvidence ? {portrait_caption_layout: bStyleCaptionLayout(p)} : {}), grid: p.grid, inputs: p.inputs.filter(f => files.has(f.path)), rendererHash}));
       const clip = path.join(cache, `${key}.mp4`); let valid = false;
       if (fs.existsSync(clip)) try { const info = probe(clip); valid = Number(info.streams[0].nb_frames) === last - first; } catch {}
       if (valid) reused++; else { done(`rendering shot ${i + 1}/${p.shots.length}`); const tmp = path.join(cache, `${key}.partial.mp4`); await encode(p, frame, first, last - first, tmp); fs.renameSync(tmp, clip); }
@@ -393,17 +437,11 @@ export async function render(p, {full = false, seconds = 20, replace = false} = 
     const partial = path.join(out, `${kind}.partial.mp4`);
     args.push('-filter_complex', filters.join(';'), '-map', '0:v:0', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', String(count / p.fps), '-movflags', '+faststart', partial);
     run(FFMPEG, args); run(FFMPEG, ['-v', 'error', '-i', partial, '-f', 'null', '-']); fs.renameSync(partial, target);
-    const cues = p.captions.filter(c => c.start < duration).map(c => ({...c, end: Math.min(c.end, duration)}));
+    const cues = sidecarCues(p, duration);
     fs.writeFileSync(path.join(out, `${kind}.srt`), cues.map((c, i) => `${i + 1}\n${stamp(c.start)} --> ${stamp(c.end)}\n${c.text}\n`).join('\n'));
     fs.writeFileSync(path.join(out, `${kind}.vtt`), 'WEBVTT\n\n' + cues.map(c => `${stamp(c.start, true)} --> ${stamp(c.end, true)}\n${c.text}\n`).join('\n'));
     const cellHeight = p.height > p.width ? Math.round(320 * p.height / p.width) : 180;
-    const sheet = createCanvas(960, cellHeight * 3), sc = sheet.getContext('2d');
-    for (let i = 0; i < 9; i++) {
-      const time = Math.min(duration - 1 / p.fps, (i + 0.5) * duration / 9);
-      await frame.prepare([time]);
-      sc.drawImage(frame(time), (i % 3) * 320, Math.floor(i / 3) * cellHeight, 320, cellHeight);
-    }
-    fs.writeFileSync(path.join(out, `${kind}-contact-sheet.png`), sheet.toBuffer('image/png'));
+    writeContactSheet(target, path.join(out, `${kind}-contact-sheet.png`), count, p.fps, cellHeight);
     const info = probe(target), report = {fingerprint: p.fingerprint, preview_seconds: full ? null : duration, output: target, output_sha256: hashFile(target), original_voice_sha256: hashFile(p.voicePath), original_voice_duration: p.voiceDuration, voice_rate: 'unchanged; leading/trailing padding only', frames: count, duration: Number(info.format.duration), cache_hits: reused, shot_count: clips.length, full_decode: 'pass', caption_count: cues.length, human_review: 'required; technical checks are not acceptance', inputs: p.inputs};
     report.local_motion = motionEvidence;
     if (portraitEvidence) report.portrait = portraitEvidence;
@@ -435,7 +473,31 @@ export async function render(p, {full = false, seconds = 20, replace = false} = 
       save(path.join(out, `${kind}-opening-audio.json`), report.opening_audio);
       save(path.join(out, `${kind}-opening-visual.json`), report.opening_visual);
     }
+    if(p.word_cue_review)report.word_cue_review=p.word_cue_review;
+    report.compare_command = [process.execPath,path.join(ROOT,'scripts/autopilot.mjs'),'style-check','--style',p.style,
+      '--ratio',p.width>p.height?'16:9':'9:16','--media',target,'--output','<NEW_EXTERNAL_DIRECTORY>'];
     save(reportPath, report); done('complete'); return report;
   } catch (e) { done(`failed: ${e.message}`); throw e; }
   finally { fs.unlinkSync(lock); }
+}
+
+// Extract from the actual CFR encode. A painter can return the same mutable
+// surface repeatedly, which some canvas backends defer reading until export.
+export function writeContactSheet(source, file, count, fps, height) {
+  const filter = ['fps=' + (fps * 9 / count) + ':round=near', 'scale=320:' + height, 'setsar=1', 'tile=3x3'];
+  run(FFMPEG, ['-v', 'error', '-y', '-i', source, '-an', '-vf', filter.join(','), '-frames:v', '1', file]);
+  if (!fs.statSync(file).size) throw Error('Empty encoded contact sheet');
+}
+
+// B4's poster already contains its opening line. Optional timed transcript
+// restores that speech to accessibility tracks without painting it twice.
+export function sidecarCues(p, duration) {
+  const cue = p.style === 'B4' ? p.openingCaption : undefined;
+  if (cue !== undefined && (!cue || typeof cue.text !== 'string' || !cue.text.trim() ||
+      /[\r\n]/.test(cue.text) || !Number.isFinite(cue.start) || !Number.isFinite(cue.end) ||
+      cue.start < 0 || cue.end <= cue.start || cue.end > (p.captions[0]?.start ?? p.duration) ||
+      cue.end > p.shots[0].end + 1 / p.fps))
+    throw Error('B4 openingCaption must fit the opening and precede all body captions');
+  return (cue ? [cue, ...p.captions] : p.captions)
+    .filter(c => c.start < duration).map(c => ({...c, end: Math.min(c.end, duration)}));
 }

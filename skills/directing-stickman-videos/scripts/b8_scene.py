@@ -58,8 +58,109 @@ def _file(base, value):
     return resolved
 
 
+def midas_style(w, h):
+    """The approved 1280 × 720 replay uses Georgia 34, baseline 662."""
+    portrait = h > w
+    return dict(preset="midas-v2", face="Georgia", size=max(8, round(w/720*36 if portrait else h/720*34)),
+                color=[246,237,223], stroke_color=[24,26,28], stroke_width=max(1, round(w/1280)),
+                y=round(h*(.86 if portrait else 662/720)), max_width=round(w*.9),
+                shade_height=round(h*(.32 if portrait else 185/720)))
+
+def _georgia():
+    candidates = [os.environ.get("B8_GEORGIA"), "/System/Library/Fonts/Supplemental/Georgia.ttf",
+                  "C:/Windows/Fonts/georgia.ttf", str(Path.home()/".fonts/georgia.ttf")]
+    for name in candidates:
+        if name and Path(name).is_file() and ImageFont.truetype(name,34).getname() == ("Georgia","Regular"):
+            return Path(name)
+    raise ValueError("B8 Midas needs local Georgia Regular (B8_GEORGIA) for new text. Use existing frozen cue masks or explicitly review an alternate portable caption_style.")
+
+def _key(style, text):
+    import json
+    attrs = {k:v for k,v in style.items() if k != "masks"}
+    return hashlib.sha256(json.dumps([attrs,text],sort_keys=True).encode()).hexdigest()
+
+def _check_mask(base, style, text):
+    item = style.get("masks", {}).get(_key(style,text))
+    if not item:
+        raise ValueError("caption text/style changed. Rebuild the proposal to freeze fresh lettering")
+    path = _file(base,item["path"])
+    if hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]:
+        raise ValueError("caption mask SHA-256 mismatch")
+    with Image.open(path) as im:
+        if im.mode != "RGBA" or im.width > style["max_width"] or im.getbbox() is None:
+            raise ValueError("invalid or overly wide caption mask")
+        return item["top"], im.convert("RGBA")
+
+def freeze_midas(plan, base):
+    """Freeze only rendered text, never distribute the system font."""
+    style = plan.get("caption_style",{})
+    if style.get("preset") != "midas-v2" or not plan.get("captions"):
+        return False
+    texts = list(dict.fromkeys(c["text"] for c in plan["captions"]))
+    if style.get("masks") and set(style["masks"]) == {_key(style,t) for t in texts}:
+        for text in texts:
+            _check_mask(base,style,text)
+        return False
+    source = _georgia()
+    active = {k:v for k,v in style.items() if k!="masks"}
+    active["source_sha256"] = hashlib.sha256(source.read_bytes()).hexdigest()
+    errors = _caption_errors(dict(plan,caption_style=active),base)
+    if errors:
+        raise ValueError("\n".join(errors))
+    font = ImageFont.truetype(str(source),active["size"])
+    masks = {}
+    for text in texts:
+        key = _key(active,text)
+        image = Image.new("RGBA",(plan["width"],plan["height"]))
+        _letter(image,active,text,font)
+        box = image.getbbox()
+        if not box:
+            raise ValueError("blank caption")
+        from io import BytesIO
+        buf = BytesIO()
+        image.crop(box).save(buf,format="PNG")
+        data = buf.getvalue()
+        sha = hashlib.sha256(data).hexdigest()
+        rel = "assets/captions/"+sha+".png"
+        out = (Path(base)/rel).resolve()
+        if not out.is_relative_to(Path(base).resolve()):
+            raise ValueError("mask path escapes project")
+        out.parent.mkdir(parents=True,exist_ok=True)
+        if not out.exists():
+            out.write_bytes(data)
+        elif out.read_bytes()!=data:
+            raise ValueError("modified caption mask")
+        masks[key] = dict(path=rel,sha256=sha,top=box[1],left=box[0])
+    plan["caption_style"] = dict(active,masks=masks)
+    return True
+
+def _letter(canvas,style,text,font):
+    ImageDraw.Draw(canvas).text((canvas.width/2,style.get("y",canvas.height-30)),text,
+        font=font,anchor="ms",fill=tuple(style.get("color",[255,255,255])),
+        stroke_width=style.get("stroke_width",1),stroke_fill=tuple(style.get("stroke_color",[30,20,15])))
+
+def paint_caption(canvas,plan,base,text,font=None):
+    style=plan["caption_style"]
+    if style.get("preset")=="midas-v2":
+        n=min(canvas.height,style["shade_height"])
+        shade=Image.new("RGBA",(1,n))
+        shade.putdata([(0,0,0,int(i*190/max(n-1,1))) for i in range(n)])
+        canvas.alpha_composite(shade.resize((canvas.width,n)),(0,canvas.height-n))
+        if style.get("masks"):
+            top, image = _check_mask(base,style,text)
+            canvas.alpha_composite(image,(style["masks"][_key(style,text)]["left"],top))
+            return
+        layer = Image.new("RGBA",canvas.size)
+        _letter(layer,style,text,font or _caption_font(plan,base))
+        canvas.alpha_composite(layer)
+        return
+    _letter(canvas,style,text,font or _caption_font(plan,base))
+
+
 def _caption_font(plan, base):
     style = plan["caption_style"]
+    if style.get("preset") == "midas-v2":
+        return None if style.get("masks") else ImageFont.truetype(str(_georgia()),style["size"])
     location = _file(base, style.get("font"))
     if hashlib.sha256(location.read_bytes()).hexdigest() != style.get("font_sha256"):
         raise ValueError("caption font SHA-256 mismatch")
@@ -79,6 +180,7 @@ def _caption_errors(plan, base):
     style = plan.get("caption_style")
     if not isinstance(style, dict):
         return ["nonempty captions require a caption_style with portable font"]
+    midas = style.get("preset") == "midas-v2"
     for field, default in (("color", [255, 255, 255]), ("stroke_color", [30, 20, 15])):
         value = style.get(field, default)
         if not isinstance(value, list) or len(value) != 3 or not all(isinstance(n, int) and not isinstance(n, bool) and 0 <= n <= 255 for n in value):
@@ -91,6 +193,8 @@ def _caption_errors(plan, base):
     width, height = plan.get("width"), plan.get("height")
     if not _finite(width) or not _finite(height) or width <= 0 or height <= 0:
         return errors + ["caption bounds require valid frame dimensions"]
+    if midas and width >= 640 and any(style.get(k)!=v for k,v in midas_style(width,height).items()):
+        errors.append("Midas caption preset changed. Restore defaults or use a reviewed custom profile")
     max_width, y = style.get("max_width", width * 0.9), style.get("y", height - 30)
     if not _finite(max_width) or not 0 < max_width <= width:
         errors.append("caption_style max_width outside frame")
@@ -117,9 +221,17 @@ def _caption_errors(plan, base):
         if text_errors:
             errors.extend(f"{label}: {error}" for error in text_errors)
             continue
+        if midas and style.get("masks"):
+            try:
+                top, image = _check_mask(base,style,text)
+                left = style["masks"][_key(style,text)]["left"]
+                if top<0 or top+image.height>plan["height"] or abs(2*left+image.width-plan["width"])>10:
+                    errors.append(f"{label}: mask is outside frame or not centered")
+            except (ValueError,OSError,KeyError,TypeError) as exc:
+                errors.append(f"{label}: {exc}")
         if font:
             try:
-                _caption_support.assert_font_coverage(_file(base, style.get("font")), text, font_index=style.get("font_index", 0))
+                _caption_support.assert_font_coverage(_georgia() if midas else _file(base, style.get("font")), text, font_index=style.get("font_index", 0))
             except (ValueError, OSError) as exc:
                 errors.append(f"{label}: {exc}")
             if _finite(max_width) and isinstance(stroke, int) and not isinstance(stroke, bool) and 0 <= stroke <= 10 and _finite(y):
@@ -227,6 +339,8 @@ def validate_plan(plan, base):
             if isinstance(lid, str):
                 ids.add(lid)
             ll = f"{label} layer {lid}"
+            if layer.get("motion_curve", "smooth") not in ("smooth", "flow"):
+                errors.append(f"{ll}: motion_curve must be smooth or flow")
             asset = _lookup(assets, layer.get("asset"))
             if not isinstance(asset, dict):
                 errors.append(f"{ll}: unknown asset")
@@ -330,6 +444,60 @@ def _smooth(p):
     return p * p * (3.0 - 2.0 * p)
 
 
+def _flow(points, index, u):
+    """Shape-preserving cubic for registered waypoints, with stopped endpoints."""
+    def slope(j):
+        if j == 0 or j == len(points) - 1:
+            return 0.0
+        (ta, a), (tb, b), (tc, c) = points[j-1:j+2]
+        left, right = tb-ta, tc-tb
+        before, after = (b-a)/left, (c-b)/right
+        if before * after <= 0:
+            return 0.0
+        w1, w2 = 2*right + left, 2*left + right
+        return (w1 + w2) / (w1/before + w2/after)
+    (ta, a), (tb, b) = points[index:index+2]
+    return (a + (b-a)*_smooth(u)
+            + (tb-ta)*u*(1-u)*((1-u)*slope(index) - u*slope(index+1)))
+
+
+def motion_alerts(plan, shot, interval=None):
+    """Flag isolated in-shot anchor jumps for viewing. Never infer anatomy or approval.
+
+    Compare camera-independent design coordinates. Scale by the frame's short side.
+    Ignore cuts, invisible intervals and steady fast travel. The encoded review still
+    needs to inspect changes *inside* a cel where the layer anchor never moves.
+    """
+    fps = plan['fps']
+    lo, hi = interval if interval is not None else (0, plan['duration'])
+    left = max(0, math.ceil((shot['start']-lo)*fps-1e-9))
+    right = math.ceil((min(hi, shot['end'])-lo)*fps-1e-9)
+    short = min(plan['width'], plan['height'])
+    if right-left < 2:
+        return []
+    alerts = []
+    for layer in shot['layers']:
+        if plan['assets'][layer['asset']]['kind'] not in ('cel', 'prop'):
+            continue
+        if not any('x' in q or 'y' in q for q in layer.get('keyframes', ())):
+            continue
+        # Reuse the renderer's exact interpolation and clock. No pixel decodes.
+        values = [_at(layer, lo+i/fps-shot['start']) for i in range(left, right)]
+        distances = [math.hypot(v['x']-u['x'], v['y']-u['y'])
+                     if min(u['opacity'], v['opacity']) >= .1 else 0.
+                     for u, v in zip(values, values[1:])]
+        for j, step in enumerate(distances):
+            if step < .065*short:
+                continue
+            neighbours = distances[max(0, j-2):j]+distances[j+1:j+3]
+            if neighbours and step < 2.5*max(neighbours):
+                continue
+            n = left+j
+            alerts.append(dict(layer=layer['id'], frames=[n, n+1],
+                               at=round(lo+(n+1)/fps, 6), distance_px=round(step, 2)))
+    return alerts
+
+
 def _at(layer, t):
     result = {key: layer.get(key, default) for key, default in (("x", 0), ("y", 0), ("rotation", 0), ("scale", 1), ("opacity", 1))}
     for field in result:
@@ -343,9 +511,13 @@ def _at(layer, t):
         if t >= points[-1][0]:
             result[field] = points[-1][1]
         else:
-            for (a, x), (b, y) in zip(points, points[1:]):
+            for index, ((a, x), (b, y)) in enumerate(zip(points, points[1:])):
                 if a <= t < b:
-                    result[field] = x + (y - x) * _smooth((t - a) / (b - a))
+                    u = (t - a) / (b - a)
+                    if layer.get("motion_curve") == "flow" and field in ("x", "y"):
+                        result[field] = _flow(points, index, u)
+                    else:
+                        result[field] = x + (y - x) * _smooth(u)
                     break
     return result
 
@@ -449,12 +621,7 @@ def render_frame(plan, base, t, *, load_image=None, caption_font=None):
         canvas.alpha_composite(transformed)
     for cue in plan.get("captions", []):
         if cue["start"] <= t < cue["end"]:
-            style = plan["caption_style"]
-            ImageDraw.Draw(canvas).text((width / 2, style.get("y", height - 30)), cue["text"],
-                                       font=caption_font or _caption_font(plan, base), anchor="ms",
-                                       fill=tuple(style.get("color", [255, 255, 255])),
-                                       stroke_width=style.get("stroke_width", 1),
-                                       stroke_fill=tuple(style.get("stroke_color", [30, 20, 15])))
+            paint_caption(canvas,plan,base,cue["text"],caption_font)
             break
     return canvas
 
@@ -475,6 +642,10 @@ def render(planfile, output, start=0, end=None, width=None, height=None, fps=Non
         raise ValueError("encoded dimensions must be positive even integers >=16")
     if abs(width / height - plan["width"] / plan["height"]) > 1e-6:
         raise ValueError("render size must preserve authored aspect ratio")
+    from b8_art_source import errors as source_errors
+    issues = source_errors(plan, planfile.parent, production=True)
+    if issues:
+        raise ValueError("invalid B8 artwork: " + "; ".join(issues))
     if output.exists():
         raise FileExistsError("render output exists; choose a new version")
     executable = ffmpeg or os.environ.get("FFMPEG") or shutil.which("ffmpeg")

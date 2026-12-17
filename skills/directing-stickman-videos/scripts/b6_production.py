@@ -7,7 +7,7 @@ from contextlib import contextmanager
 
 sys.dont_write_bytecode=True
 # Validation may parse local package data, but must never execute an edited helper.
-TRUSTED_PUPPET_RUNTIME_SHA256='adc4bd4ddcbe2bb184381d080e99ebe1f4bd1beb3b0b6b1a841930ae15d5bed8'
+TRUSTED_PUPPET_RUNTIME_SHA256='a0a1232a30ed9f840dd3cff522b7aa2549c6f47218ba1ff2f64d56b69ab2b660'
 TRUSTED_CAPTION_RUNTIME_SHA256='5fc03a3f38dce9f55609f2059077125ecc30b7f5fa1d31580f9e007fcf23200b'
 TRUSTED_ASSET_ROLES_SHA256='34355da32469e49ceb1ebdbbb1c443d025b4ae4e76aa8394789075f9ef18f1f2'
 TRUSTED_MOTION_REVIEW_SHA256='2f5134a0e7bd62ae8718d2e5d3c723cbd50d7948dd98f1984f594cb94f3a893f'
@@ -188,6 +188,56 @@ def caption_helper():
     if not helper.exists():helper=Path(__file__).with_name('b6_caption.py')
     return verified_module('b6_caption_runtime',helper,TRUSTED_CAPTION_RUNTIME_SHA256,'caption runtime')
 
+# Installed references are compared by exact path and digest. The portable
+# renderer has the same two role contracts as art-brief and verify-art.
+B6_ART_ANCHORS = {
+    "character": {
+        "assets/b6/reference/approved-character-v21b.png": "1437e6ac129d6d8dbd38b38b6142a0c2e99552a8913989034a3fc2dbd9b2c7da"
+    },
+    "plate": {
+        "assets/b6/paint/hotel-panorama.png": "b1071cdd85f08ba06dd6137d6ddf4bf7b933d872b0f64387cf2d60b49b77ade8",
+        "assets/b6/paint/paris-panorama.png": "add28a0940ba591573103edf37ab0640346463e336bd424b5cf3d8a136bbb35f"
+    }
+}
+
+
+def art_inputs(base, project, current):
+    # Keep the local runner portable. The approved design board is comparison
+    # material. Its digest belongs in the receipt, never in the scene inputs.
+    files=[]
+    for entry in project.get('art_results',[]):
+        require(isinstance(entry,dict) and entry.get('role') in ('character','plate'),'B6 image role required')
+        receipt=entry.get('receipt')
+        require(receipt and entry.get('path') in current,'B6 art result must bind a current story or character file')
+        data=read(local(base,receipt))
+        require(data.get('schema')=='b-image-result-v1' and data.get('style')=='B6' and data.get('asset')==entry['role'],
+                'B6 image result role mismatch')
+        require(data.get('tool') in ('imagegen','openai','gemini','apimart','comfyui','other_image_model')
+                and str(data.get('result_id') or '').strip(),'B6 missing tool or result ID')
+        expected=B6_ART_ANCHORS[entry['role']]
+        hashes=data.get('reference_sha256')
+        require(isinstance(hashes,list) and isinstance(data.get('prompt'),str) and
+                hashlib.sha256(data['prompt'].encode()).hexdigest()==data.get('prompt_sha256'),
+                'B6 invalid image prompt or attachment list')
+        require(set(expected.values()).issubset(hashes),
+                'B6 missing required '+entry['role']+' artwork. See the current B6 art-brief.')
+        output=data['output']
+        require(output['path']==entry['path'] and sha(local(base,entry['path']))==output['sha256']
+                and output['sha256'] not in data['reference_sha256'],'B6 image result changed')
+        files.append(receipt)
+        refs=data.get('references')
+        require(isinstance(refs,list) and len(refs)==len(data['reference_sha256']),'B6 attachment count mismatch')
+        for ref,digest in zip(refs,data['reference_sha256']):
+            if ref.get('scope')=='skill':
+                require(ref.get('path') in expected and expected[ref['path']]==digest,
+                        'B6 wrong installed reference for '+entry['role'])
+            else:
+                require(ref.get('scope')=='project','B6 attachment scope mismatch')
+                require(sha(local(base,ref['path']))==digest,'B6 image reference changed')
+                files.append(ref['path'])
+    return files
+
+
 def load(base,ratio):
     base=Path(base).resolve()
     p=read(base/'project.json')
@@ -247,6 +297,7 @@ def load(base,ratio):
     protected=roles.audit_inputs(base,[*story_inputs,*declared_character_files],purpose)
     puppet_runtime,character_packages,registry,character_files=character_registry(base,p,cast_ids)
     files.extend(character_files)
+    files.extend(art_inputs(base,p,set(files)))
     files.append('b6_asset_roles.py')
     for helper in ['b6_actions.py','b6_iteration.py','b6_character_preflight.py']:
         if (base/helper).is_file():files.append(helper)
@@ -319,8 +370,46 @@ class Engine:
         self.source_frame=round(source_time*30);self.used_source_draw=True
         return self.scene.draw(source_time)
 
+def framing_review(rendered, bounds=None):
+    """Advisory only. Intentional close-ups and negative space require a visual check."""
+    flags = []
+    for arm in rendered.qa["arms"]:
+        if not arm["root_in_frame"] and arm["wrist_in_frame"]:
+            flags.append(["wrist_without_shoulder", arm["limb_id"]])
+    if bounds:
+        x0,y0,x1,y1 = bounds
+        for actor in rendered.qa["actors"]:
+            area=actor.get("head_screen_bounds")
+            if area and x0<area[2] and area[0]<x1 and y0<area[3] and area[1]<y1:
+                flags.append(["caption_near_head", actor["actor_id"]])
+        for key,mask in rendered.part_masks.items():
+            if (key.startswith('prop:') or key.endswith((':hand', ':foot'))) and (mask[y0:y1,x0:x1]>32).any():
+                flags.append(["caption_near_action", key])
+    return flags
+
+
+def probe_indices(shots, events, count):
+    """Frame on each side of a cut, and three frames around each action time."""
+    points = {0, count-1}
+    for shot in shots[1:]:
+        first = math.ceil(30 * shot['start'])
+        # Match the exact actor inventory predicate, including floating-point cuts.
+        if (first-1)/30 >= shot['start']:
+            first -= 1
+        points.update((first-1, first))
+    require(isinstance(events, str) and events.strip(), 'Specify camera extremes and contacts as --events seconds,seconds')
+    for token in events.split(','):
+        t = float(token)
+        require(math.isfinite(t) and 0 <= t < count/30, 'Event outside timeline')
+        mid = min(count-1, round(30*t))
+        points.update((mid-1, mid, mid+1))
+    return sorted(i for i in points if 0 <= i < count)
+
+
 def run(a):
     began=time.perf_counter();base=Path(a.project).resolve()
+    probing = a.command == 'probe'
+    require(probing or getattr(a,'events',None) is None,'Use --events only with the sparse probe')
     if a.command=='preflight':
         # Runs before narration, captions or the scene are authored. No authored
         # Python is imported; use the same pinned package/alpha validator.
@@ -365,6 +454,11 @@ def run(a):
     require(a.trusted_code,'Inspect authored source, then allow --trusted-code')
     start=round(a.start*30);end=round((a.start+(a.seconds if a.seconds is not None else p['duration']-a.start))*30)
     require(0<=start<end<=round(p['duration']*30),'Invalid authored timeline range')
+    indices = range(start,end)
+    if probing:
+        require(start == 0 and a.seconds is None and a.start == 0, 'Probe uses absolute story times, omit --start and --seconds')
+        require(c.purpose=='production' and c.puppet_runtime is not None, 'Use the current production cast. Example and diagnostic actors cannot serve as new-story probes')
+        indices = probe_indices(c.plan['shots'], a.events, end)
     if a.command=='render':
         approval_path=base/f"approval-{a.ratio.replace(':','x')}.json"
         require(approval_path.is_file(),'Missing user approval: '+str(approval_path)+
@@ -376,6 +470,7 @@ def run(a):
         require(reviewed.get('review') and sha(local(base,reviewed['review']))==reviewed.get('sha256'),'Creative review missing/changed since user approval')
         motion_review().validate_review(c,reviewed['review'])
         start,end=0,round(p['duration']*30)
+        indices=range(start,end)
     require(a.command not in ('preview','draft') or end-start<=1800,'Preview at most 60 seconds')
     draft=a.command=='draft'
     iteration=workflow_helper(base,'b6_iteration',TRUSTED_ITERATION_SHA256) if (base/'b6_iteration.py').is_file() else None
@@ -412,7 +507,8 @@ def run(a):
     import numpy as np
     out.mkdir(parents=True);native_w,native_h=c.plan['width'],c.plan['height']
     w,h=c.viewport.size if iteration is not None else (native_w,native_h)
-    thumbs=[];arms=legs=0;maxcontact=0
+    thumb_indices=set(indices[::max(1,math.ceil(len(indices)/48))])|{indices[-1]} if probing else set(np.linspace(start,end-1,12,dtype=int))
+    thumbs=[];arms=legs=0;maxcontact=0;framing=[]
     captions=caption_helper();caption_raster=captions.CaptionRenderer(base,a.ratio,native_w,native_h,c.plan['caption']);caption_observations={};draft_captions={}
     timings={'load_seconds':loaded-began,'setup_seconds':time.perf_counter()-loaded,'scene_seconds':0.,'validation_seconds':0.,'caption_seconds':0.,'encoder_write_seconds':0.,'mux_seconds':0.}
     encoder=None
@@ -420,12 +516,17 @@ def run(a):
         encoder=subprocess.Popen(['ffmpeg','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{w}x{h}','-r','30','-i','-','-an','-c:v','libx264','-preset','ultrafast' if draft else 'fast','-crf','23' if draft else '18','-pix_fmt','yuv420p',str(out/'silent.mp4')],stdin=subprocess.PIPE,stderr=open(out/'encode.log','w'))
     try:
         with open(out/'limb-frames.jsonl','w') as log:
-            for i in range(start,end):
+            for i in indices:
                 t=i/30
                 if e is not None:e.used_source_draw=False;e.source_frame=None;e.rig.reset(i)
                 tick=time.perf_counter()
                 with scene_scope(),read_scope():
-                    rendered=draw_frame(t,c)
+                    try:
+                        rendered=draw_frame(t,c)
+                    except (ValueError, RuntimeError, AssertionError) as error:
+                        if not probing:
+                            raise
+                        raise ValueError(f'B6 probe frame {i} ({t:.3f}s). Check camera crop and active cast. {error}') from error
                 timings['scene_seconds']+=time.perf_counter()-tick;tick=time.perf_counter()
                 check_story_reads()
                 if c.puppet_runtime is not None:
@@ -433,7 +534,12 @@ def run(a):
                     visible_shots={s['id'] for s in c.plan['shots'] if s['start']<=t<s['end']}
                     active={a['id'] for a in c.plan['cast_inventory'] if visible_shots.intersection(a['shot_ids'])}
                     expected=active.intersection(c.character_packages)
-                    c.puppet_runtime.validate_render_result(rendered,expected_actor_ids=expected)
+                    try:
+                        c.puppet_runtime.validate_render_result(rendered,expected_actor_ids=expected)
+                    except (ValueError, RuntimeError, AssertionError) as error:
+                        if not probing:
+                            raise
+                        raise ValueError(f'B6 probe frame {i} ({t:.3f}s), cast {sorted(expected)}. {error}') from error
                     require(rendered.qa['frame_index']==i,'Stale character evidence')
                     declared={a['id']:a for a in c.character_registry['actors']}
                     for actor in rendered.qa['actors']:
@@ -473,13 +579,19 @@ def run(a):
                     else:bounds=caption_raster.draw(im,cue['text'])
                     key=(cue['start'],cue['end'],cue['text'])
                     caption_observations[key]={**cue,'raster_bounds':bounds}
+                if c.puppet_runtime is not None and not draft:
+                    flags=framing_review(rendered,bounds if cue else None)
+                    if flags:
+                        framing.append(dict(frame=i,flags=flags))
                 if draft:
                     overlay=ImageDraw.Draw(im);overlay.rectangle((0,0,w,22),fill='#392f2f');overlay.text((6,5),'B6 DRAFT - NOT FOR FINAL REVIEW',fill='#fff0c5')
                 timings['caption_seconds']+=time.perf_counter()-tick;tick=time.perf_counter()
                 if encoder:encoder.stdin.write(im.tobytes())
                 timings['encoder_write_seconds']+=time.perf_counter()-tick
-                if i in np.linspace(start,end-1,12,dtype=int):
-                    im.save(out/f'frame-{i:04}.png');thumbs.append((t,im.resize((320,round(320*h/w)))))
+                if probing or i in thumb_indices:
+                    im.save(out/f'frame-{i:04}.png')
+                if i in thumb_indices:
+                    thumbs.append((t,im.resize((320,round(320*h/w)))))
                 if (i-start)%60==0:print(json.dumps({'checked_frame':i,'total':end-start}),flush=True)
         if encoder:
             encoder.stdin.close();require(encoder.wait()==0,'Video encoder failed')
@@ -492,9 +604,20 @@ def run(a):
     tileh=thumbs[0][1].height+24;board=Image.new('RGB',(1280,math.ceil(len(thumbs)/4)*tileh),'#f3e8da');d=ImageDraw.Draw(board)
     for j,(t,im) in enumerate(thumbs):x=j%4*320;y=j//4*tileh;board.paste(im,(x,y+24));d.text((x+6,y+5),f'{t:.2f}s',fill='#382b28')
     board.save(out/'contact-sheet.jpg',quality=95)
+    if probing:
+        # Never emit a continuous report, approval target or delivery media for sparse samples.
+        project_reads=check_resource_reads(reads,c.inputs,out.relative_to(base))
+        result=dict(kind='probe',indices=indices,checked_frames=len(indices),ratio=a.ratio,
+                    framing_review=framing,fingerprint=c.fingerprint,reviewable=False,delivery_ready=False,
+                    max_prop_contact_error_px=maxcontact, purpose=c.purpose,
+                    sheet_indices=sorted(thumb_indices),scope='Selected native frames only. Inspect the contact sheet and run the full preview.')
+        save(out/'probe.json',result)
+        save(out/'resource-audit.json',{'project_reads':sorted(project_reads),'external_media_reads':sorted(outside)})
+        return result
     caption_sidecars(out,c.cues,start/30,end/30)
     project_reads=check_resource_reads(reads,c.inputs,out.relative_to(base))
     result={'status':'automated_checks_passed_pending_visual_and_user_review','kind':a.command,'technical_fixture':c.purpose!='production','purpose':c.purpose,'delivery_ready':False,'protected_inputs':c.protected_inputs,'ratio':a.ratio,'fingerprint':c.fingerprint,'checked_frames':end-start,'arm_poses_checked':arms,'straight_legs_checked':legs,'max_prop_contact_error_px':maxcontact,'external_media_reads':sorted(outside),'voice_speed':1,'new_story_acceptance':'not implied by reusing a tested performance'}
+    result['framing_review']=framing
     result.update(time_range={'start':start/30,'end':end/30},technical_status='pass',creative_status='pending_actual_playback_and_source_review',user_acceptance='not_inferred',review_required='review-pack then check-review; numeric QC never certifies motion quality')
     result.update(inputs=dict(c.inputs),caption_cues=c.cues,render_profile='draft-viewport-v1' if draft else 'native',dimensions=[w,h],native_dimensions=[native_w,native_h],fps=30,reviewable=not draft)
     timings['total_seconds']=time.perf_counter()-began;result['timings']={k:round(v,4) for k,v in timings.items()}
@@ -507,5 +630,6 @@ def run(a):
     return result
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('command',choices=['validate','frames','draft','preflight','plan-iteration','preview','review-pack','check-review','approve','render']);ap.add_argument('project');ap.add_argument('--ratio',required=True,choices=['16:9','9:16']);ap.add_argument('--trusted-code',action='store_true');ap.add_argument('--start',type=float,default=0);ap.add_argument('--seconds',type=float);ap.add_argument('--output',default='outputs/preview-01');ap.add_argument('--report');ap.add_argument('--review');ap.add_argument('--note',default='');ap.add_argument('--draft-scale',type=float,choices=[.5,.75],default=.5);ap.add_argument('--required-views')
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('command',choices=['validate','probe','frames','draft','preflight','plan-iteration','preview','review-pack','check-review','approve','render']);ap.add_argument('project');ap.add_argument('--ratio',required=True,choices=['16:9','9:16']);ap.add_argument('--trusted-code',action='store_true');ap.add_argument('--start',type=float,default=0);ap.add_argument('--seconds',type=float);ap.add_argument('--output',default='outputs/preview-01');ap.add_argument('--report');ap.add_argument('--review');ap.add_argument('--note',default='');ap.add_argument('--draft-scale',type=float,choices=[.5,.75],default=.5);ap.add_argument('--required-views')
+    ap.add_argument('--events')
     print('\nRESULT '+json.dumps(run(ap.parse_args()),ensure_ascii=False))
