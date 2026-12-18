@@ -3,7 +3,7 @@
     "source_policy": {
       "characters": "沿用获准的细线画法，按故事定格整姿。生图时带两张原始人物参考。",
       "code": "允许图解、手绘线条、姿势调度和逐词揭示。",
-      "check": "检查脚底、抓握和物件接触。通用姿势演示不能直接交付。"
+      "check": "检查脚底、抓握和物件接触。通用姿势演示不能直接交付。沿肩到腕逐条数臂，检查双手握点和转动件。深浅底和实际画幅对照原图逐处检查。白脸、双手、双鞋、握柄、细实心件和白色道具不透底，臂间和真实开孔透底。核对 alpha_checks 覆盖范围，未覆盖处逐一目检。歧义先隔离，动势线须独立。"
     },
     "appearance": "白纸浅格、手写层级、细线火柴人和少量强调色。",
     "action": "固定人物整姿，依词时引导视线到实物落点。先确定要看清的原因和结果，再选局部、对照、数字或图标。换意思就换整幅插图或切到物件细节，默认不走路、不摆臂、不做关节动画。图示和标签按语音逐项揭示。不要照搬示例的图标排布。删掉装饰后，观众应能指出变化发生在哪里。引线终点要准，路径避开脸和四肢。",
@@ -19,7 +19,7 @@
         "sha256": "1158501e08340f4b01a7ea0ad54da953ae83f1916d841233e8f5b11704d40c83"
       }
     ],
-    "repair": "人物跑偏时只重做该角色姿势，保留两张参考并核对头发、眼睛和触点。标签提前时修词时和片头偏移。",
+    "repair": "人物跑偏时只重做该角色姿势，保留两张参考并核对头发、眼睛和触点。标签提前时修词时和片头偏移。多余笔画、错握点或道具自带动势线时隔离问题素材，不用代码重绘肢体。",
     "guides": [
       "b1-minimal-handdrawn.md",
       "b1-production-qa.md",
@@ -53,6 +53,10 @@
         20.8
       ],
       "art": "Keep negative space, tiny ink features, natural imperfect curves and a convincing weight shift. Reserve accent colour for the point of the shot."
+    },
+    "asset_guards": {
+      "character": "For a full figure, trace exactly two arms. Each follows ONE fine stroke from shoulder through elbow to a small hand. No parallel or spare stroke, speed lines or duplicate fingers. Keep the white face opaque inside its closed ink outline. Preserve the gaps between arms. For two-handed contact give each hand one distinct functional grip, on the fixed handles if present. Keep fingers off rotating parts.",
+      "prop": "Draw the prop alone as a still cel. Keep white material opaque. Give each required tie, pivot or grip a distinct visible contact point. No baked-in swooshes, action arcs, lettering or motion trails. These are separate animation elements."
     }
   },
   "B2": {
@@ -160,7 +164,7 @@
     "source_policy": {
       "characters": "依照白手套角色原画和本故事内容制作，生图选择相关原画并附完整画风规范。",
       "code": "允许局部状态切换、镜头和文字动画。",
-      "check": "拒用示例故事原图充当新图，分别复核构图、动作、文字与声音。"
+      "check": "拒用示例故事原图充当新图，分别复核构图、动作、文字与声音。同机位的局部变化要用原始底图锁区，区内有变化，区外逐像素一致。"
     },
     "appearance": "暗色漫画分层插图、白手套和本画幅的开场海报。",
     "action": "核对连续状态的局部改变、视线与手部方向。开头台词、正文和声音都要完整。",
@@ -181,7 +185,7 @@
         "sha256": "b1d78c6287d693b23fbe624002419ee17b9ec75d5849e0a34f010b6a0620a540"
       }
     ],
-    "repair": "手套、头部或暗部失真时选同视角锚点，仅重画偏移的状态。连续三秒检查主体变化及独立文字节奏。",
+    "repair": "手套、头部或暗部失真时选同视角锚点，仅重画偏移的状态。连续三秒检查主体变化及独立文字节奏。检查变更范围、边缘、接触与阴影，超界先调整选区，禁止整幅替换。",
     "guides": [
       "b4-survival-storytelling.md",
       "b4-asset-origin.md",
@@ -238,6 +242,10 @@
         18.7
       ],
       "art": "Keep the subject clear against a restrained, graphic layer of environmental light. One readable visual contradiction, simple ink, crisp contact silhouettes and negative space for typography. Avoid glossy 3D lighting."
+    },
+    "asset_guards": {
+      "scene": "For a local state change, match the supplied BEFORE frame exactly in lens, framing, scale, ink and light. Keep the entire change inside the specified edit area with room for blending. Anchor the changed object to the indicated surface. Leave all unrelated details, cast and edges unchanged.",
+      "plate": "For a local state change, match the supplied BEFORE frame exactly in lens, framing, scale, ink and light. Keep the entire change inside the specified edit area with room for blending. Anchor the changed object to the indicated surface. Leave all unrelated details, cast and edges unchanged."
     }
   },
   "B5": {
@@ -305,7 +313,7 @@
     "source_policy": {
       "characters": "使用审核过的绘制角色包。新角色按人物参考生成相应视图或分件，独立核对空景。",
       "code": "用原生绑定控制表情、姿态、手臂、接触和镜头。",
-      "check": "检查角色包指纹、接缝和动作连续性。简单占位图不得用作正式人物。"
+      "check": "检查角色包指纹、接缝和动作连续性。简单占位图不得用作正式人物。深色衬底和实景分别检查脸、瞳孔、衣服、手套、肘腰空隙和双臂线宽。 新人物入镜前运行 scripts/b6-face-review.mjs，按等脸宽对照 V21b、原图、抠图及同人定稿。逐项记录脸颊、宽缓下颌、颈部遮挡、眼型、身份与姿态，再用 verify-art --for-layer 核验。未审或任一项偏移须退回。"
     },
     "appearance": "先对齐 V44 的大头表情、下巴连接、短衣身与深色线肢，再用 V90 核对工程。",
     "action": "先排空间转场。远景定位、随前景掠过进入第二空间、反打或局部特写，结果镜用熟悉的地标接回。每个空间都要有独立构图，同一背景的裁放只算一个机位。动作、反应、反转保持因果和声画同步。地点由故事决定，原画只供核对画法。柜脚等固定接触点与地面共用相机投影，用 anchors 逐帧查相对滑移。手持物单独跟手。",
@@ -327,7 +335,7 @@
       }
     ],
     "lighting": "画法与用光由埃菲尔 V44 决定。用原版室内和户外画稿对照中间调、受光边与阴影。运动参考只读运镜与节拍，不能据此添加霓虹、雨夜或其他材质。",
-    "repair": "先对照 V44 检查原画、角色与场景合成、远景与近景，再测试分层穿行和焦点变换。偏离先修素材，滤镜和增加镜数无效。检查角色预检、V44 表演与 35 项验收。",
+    "repair": "先对照 V44 检查原画、角色与场景合成、远景与近景，再测试分层穿行和焦点变换。偏离先修素材，滤镜和增加镜数无效。检查角色预检、V44 表演与 35 项验收。禁止全局删白或回填所有闭孔。先修蒙版，单臂变粗等原画错误须另行修正。 原图先检查鼓腮、尖下巴、圆脸、眼白放大和换脸。原图已偏就退回人物设计，只有抠图偏时仅修蒙版。",
     "guides": [
       "b6-installed-production.md",
       "b6-motion-review.md",
@@ -352,8 +360,12 @@
         "role": "environment study"
       }
     ],
+    "previous_character_prompt_sha256": "193bc51e4a10e87d9fbc1eb384cf477fe4bdb38a37cad6283f225e5bc9f2ded4",
+    "asset_study": {
+      "character": "Use V21b for the head shape, facial marks and rendering. Invent the requested identity and clothing. Keep pressure-varying dark plum ink, heavier under the jaw, a pale violet painted shadow just inside it, matte gouache, restrained directional light. For a full figure use a large head seated on the collar, compact painted torso, fine single dark #2B1D19 stick limbs and clear hand contacts. No glossy vectors, pink cheek discs, labels or bottom bars."
+    },
     "asset_prompts": {
-      "character": "Match the approved irregular dark ink, matte local color and soft directional light. Give this character a large asymmetric white head, slightly flattened with uneven jaw, expressive brows, small low pupils, angled mouth, imperfect hair, with connected chin and neck, compact painted clothes, thin dark #2B1D19 line limbs and readable hand contacts. Retain the requested era, pose, clothing and distinctive expression. Preserve the reference line weight, hand-inked silhouette, uneven brow levels and readable expression at thumbnail size across all views. Avoid symmetry drift toward a cute round mascot, glossy vector highlights, default pink cheek circles or centered button eyes. In the finished shot keep head connected, no tags, bottom bars or polished 3D anatomy.",
+      "character": "B6 V21b character construction. For any visible face, follow the attached white head's geometry closely. First draw the broad, slightly flattened, subtly tilted head underneath the hair and hat. Keep the cheeks full but smooth, with gentle asymmetry. One long shallow unbroken ink arc runs under both cheeks, across the entire chin in front of the narrow neck or collar. Keep the jaw wide deep into its lower third. No protruding cheek lobe, pinched or pointed chin, jaw melting into the throat, circular ball or symmetric mascot. Default eyes at rest: two short heavy near-horizontal upper lids, each with a very small dark solid pupil touching its underside. Leave the rest of the face white. No outlined white eyeballs, extra lower eye loops or wide button eyes. Act through uneven brows, pupil direction and an off-center angled mouth. Keep the requested expression. Preserve this facial structure when changing hair, hat, costume, view or emotion. For a returning character match their supplied approved design and eye spacing in the new perspective. Draw only the requested parts.",
       "plate": "Paint an original unoccupied 2D animation set or prop in the exact drawing hand of the two attached B6 exterior and interior paintings. Match their edge weight, matte material, detail density and midtone range. Use independent depth planes and clear space for the action. No people, lettering, labels or watermarks. Preserve the requested setting and subject."
     },
     "study": {
@@ -371,6 +383,10 @@
         42.67
       ],
       "art": "Use the approved B6 V44 art to study the drawing technique only. Uneven dark-plum ink of varying pressure, broad matte gouache shapes, soft local brush texture and clearly separated warm and cool midtones. Keep grounded contact shadows, pale violet undersides, restrained light and simple silhouettes at phone size. Choose the place from the brief. When unspecified, build it around the action. Exclude geographic identifiers, skyline, period and architecture from the reference images unless the story calls for them. Camera and motion references have no influence on the drawing, palette or lighting."
+    },
+    "asset_guards": {
+      "character": "Respect the exact part list. For a head, coat or rig part, draw only that part. For a complete pose keep both arms equally thin single ink strokes, with matching wrists. Do not inflate one arm into a painted sleeve. Keep the white face, gloves and costume opaque inside closed contours. On isolation paper, all negative spaces including the gap between elbow and waist must match the flat exterior paper. No cast shadow on the backing.",
+      "plate": "Keep the approved matte paint and depth through separated near, middle and far planes. Match the direction and hue of the key and shadow in the requested setting. Reserve clear contact surfaces for the figure and unobstructed space for the planned camera move. Keep fixed architecture on its own plane."
     }
   },
   "B7": {

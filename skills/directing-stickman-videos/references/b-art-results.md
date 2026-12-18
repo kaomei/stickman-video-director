@@ -6,7 +6,31 @@
 - B3、B7、B9 各自保留原生代码绘制。B10 走原有分层场景。不要强行给这些路线登记虚构的生图作业。
 - B8 从提案第一张图开始，所有出现的人物、远景背影、群众和手部都要有实际生图结果，或逐像素匹配的同一人物内置整姿裁图。禁止用 Canvas、SVG、程序线条先画一个人占位。暂时不能生图时，提交文字分镜并注明具体缺图。空景明确填 `characters: []`。不得把有人物的图当空景。
 
+## B1、B4、B6 的素材处理
+
+APIMart 默认推荐 `gpt-image-2.6-sunburst`（medium），备选 Nano Banana 3（`--model nano-banana-3`）。仅在明确选择后切换，失败不自动重试。保留原有内置生图路线和费用确认流程。
+
+从 `style-check` 的 `art_preparation` 取命令。内置生图和已保存原图都能离线处理。下面文件名和坐标只是示例，选区要按本镜实际变化确定。
+
+```sh
+node scripts/b-cutout.mjs --b-style B1 --asset character --input actor.png --output ready.png
+node scripts/b-cutout.mjs --b-style B1 --asset prop --input prop.png --output object.png
+node scripts/b-cutout.mjs --b-style B6 --asset character --input pose.jpg --output pose-ready.png
+node scripts/b4-lock-region.mjs --before before.png --after after.png --region 320,90,250,360 --plane 1280x720 --feather 11 --output locked.png
+```
+
+- B1 全身姿势从肩到手沿线检查，确认两条手臂、两个合理握点、转动件没有被手穿过。道具保留白色材料，把速度线、路径和标签留给动画。先查闭合轮廓、成对触点及相连部件，再决定垫白或去底。对照原图，在深浅两色底上按原尺寸及成片尺寸检查白脸、双手、鞋、握柄、细实心件和白色道具。两臂之间的空隙即使近方形或倾斜也须透底。不可按颜色一键删白或填满所有闭孔。
+- B1 人物抠图在 `.prep.json` 记录 `alpha_checks`，含角色部位、原图坐标、像素量和异常数。成图按识别区域逐一验透明度。未覆盖的部位仍须目检。登记和校验处理图都会根据原图复算，旧记录的空 `issues` 不能放行有缺陷的图。可单独运行 `node scripts/b-cutout.mjs --check-b1-alpha --input actor.png --prepared ready.png`。漏空、残底、接触不明或多余笔画先复核，保留原图并另存修正版。`.review.png` 或退出码 2 表示隔离待查，禁止改名使用或用代码重绘肢体。
+- B6 白底人物（包括 Nano Banana 3 的白底 JPEG）先按上面的 B6 命令抠图。仅对四角为白纸的全不透明原图，在透明边缘沿深墨线估算混入的白底色和原有覆盖率。发丝间的小块残纸需符合白脸相对位置、纸色和外缘条件才清除。原生透明图跳过这项去白边处理。白底图的 `.prep.json` 中 `edge_checks` 记录处理的墨线像素数及发丝间隙原图坐标。
+- 登记及 `verify-art --for-layer` 会从白底原图复算边缘和透空区。可离线运行 `node scripts/b-cutout.mjs --check-b6-edges --input pose.jpg --prepared pose-ready.png`。若报告 `B6_EDGE_CHECK` 或 `B6_CROP_CHECK`，保留旧记录，用原图重新处理到新路径，重新登记并做人物验收，无需重新生图。复算只能核对处理是否一致。深底放大检查帽檐、卷发末端和肘弯是否有白色锯齿，同时检查深色细线是否断裂。浅色笔触、内侧高光和不确定的孔隙仍要目检。
+- B6 完整姿势检查双臂线宽和肘腰间隙。分件按指定部位生成，禁止把整人要求套到单个头或外套。先放在深色衬底，再按实际尺寸放回实景，检查瞳孔、白脸、手套、衣服、发丝和内侧白边。形状不明确时保留原像素，人工复核蒙版。不得一键删白或全局填孔。
+- B4 仅同机位局部变化锁区。生成时附本镜原底图和规定的原画参考。检查区内确有变化、区外逐像素相同，再看边缘、落点和阴影。画幅变化、超出边界或目标被切断时先复核构图和选区。全新镜头另走原流程。
+- 走 APIMart 时带 `--b-style B1` 或 `--b-style B6`、对应 `--asset`、全部必要参考和 `--cutout`。B4 局部改动用 `--b-style B4 --asset scene --reference before.png --lock-before before.png --lock-region x,y,w,h`。已得到处理图时无需再抠一次。保留原始返回文件 `<输出>.source.*`、请求记录及 `<输出>.prep.json`。
+- 登记时给原有 `record-art` 命令传 `--image 原始文件 --prepared 处理图.png`，两者都放入工程。`verify-art --image 处理图.png` 核对原图、处理图和处理记录的指纹。图层使用处理图，B6 的 `art_results[].path` 也指向它。新 B1 生图人物和道具图层须经过这一步。检查通过只说明来源和文件匹配，不能代替目视审查。遇到原画错误只退回该素材。
+
 ## 空景与人物分工
+
+B6 新人物须按[人物验收流程](b6-installed-production.md#character-review)生成 V21b 等脸宽对照，逐项目视记录，再用 `verify-art --for-layer` 核对。普通 `verify-art` 只核对来源。重复出镜需同时附上本角色定稿，不能用上一张偏移图当定稿。
 
 B6、B8 的 `plate` 任务自动带对应空景原画。参考它的笔触、色阶和空间，不照搬建筑、地名或光照时段。人物图不替代环境参考。B8 的人物任务仍携共同画风板与本人设定，角色造型以本人原图优先。旧版空景若缺少新要求的来源，保留原图及原记录，按实际来源单独复核，不伪造新增附件。
 

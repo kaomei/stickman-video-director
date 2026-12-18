@@ -201,6 +201,52 @@ B6_ART_ANCHORS = {
 }
 
 
+def check_face_review(base, receipt, data):
+    """Validate the evidence of an actual visual decision, never infer it from alpha or file size."""
+    report, sheet = receipt+'.face.json', receipt+'.face.png'
+    require((Path(base)/report).is_file(), 'B6 face review missing. Run scripts/b6-face-review.mjs before layering')
+    r = read(local(base,report))
+    ref = next(iter(B6_ART_ANCHORS['character'].values()))
+    require(r.get('schema')=='b6-face-review-v1' and ref in data['reference_sha256']
+            and r.get('v21b_sha256')==ref and r.get('receipt_sha256')==sha(local(base,receipt))
+            and r.get('source_sha256')==data['output']['sha256']
+            and r.get('layer_sha256')==data.get('prepared',data['output'])['sha256']
+            and r.get('sheet_sha256')==sha(local(base,sheet)), 'B6 face review evidence changed')
+    require(r.get('decision')=='pass', 'B6 face review pending or returned for revision')
+    require(isinstance(r.get('reviewer'),str) and r['reviewer'].strip(), 'B6 face reviewer missing')
+    def valid_box(box):
+        return (isinstance(box,list) and len(box)==4 and all(type(v) is int and v>=0 for v in box)
+                and min(box[2:])>=16)
+    files=[report,sheet]
+    if r.get('mode')=='part':
+        require(data['prompt'].split('\n\n')[-1].startswith('FACELESS PART: ') and r.get('face') is None,
+                'B6 part exemption requires a declared faceless part')
+        fields=['part_scope','identity','pose']
+    else:
+        require(r.get('mode') in ('design','repeat') and valid_box(r.get('face')), 'B6 face crop or role missing')
+        fields=['cheeks','jaw','neck','eyes','identity','pose']
+        if r['mode']=='repeat':
+            path=r.get('identity_path')
+            require(valid_box(r.get('identity_face')) and isinstance(path,str)
+                    and any(ref.get('scope')=='project' and ref.get('path')==path and digest==r.get('identity_sha256')
+                            for ref,digest in zip(data['references'],data['reference_sha256']))
+                    and sha(local(base,path))==r.get('identity_sha256'),'B6 same-character reference missing or changed')
+            files.append(path)
+        else:
+            require(not any(a.get('scope')=='project' for a in data['references']),
+                    'B6 additional face reference requires repeat review')
+    if 'prepared' in data:
+        fields.append('cutout')
+    seen=set()
+    for key in fields:
+        item=r.get('checks',{}).get(key,{})
+        note=item.get('observed') if isinstance(item,dict) else None
+        require(isinstance(note,str) and len(note.strip())>=5 and item.get('result')=='pass'
+                and note.strip() not in seen, 'B6 face check pending, failed or lacks distinct evidence: '+key)
+        seen.add(note.strip())
+    return files
+
+
 def art_inputs(base, project, current):
     # Keep the local runner portable. The approved design board is comparison
     # material. Its digest belongs in the receipt, never in the scene inputs.
@@ -222,8 +268,22 @@ def art_inputs(base, project, current):
         require(set(expected.values()).issubset(hashes),
                 'B6 missing required '+entry['role']+' artwork. See the current B6 art-brief.')
         output=data['output']
-        require(output['path']==entry['path'] and sha(local(base,entry['path']))==output['sha256']
-                and output['sha256'] not in data['reference_sha256'],'B6 image result changed')
+        require(sha(local(base,output['path']))==output['sha256'] and output['sha256'] not in hashes,
+                'B6 image result changed')
+        if 'prepared' in data:
+            p=data['prepared']
+            require(entry['role']=='character' and p['path']==entry['path'] and p['path']!=output['path']
+                    and not p['path'].endswith('.review.png') and p['evidence']==p['path']+'.prep.json'
+                    and sha(local(base,p['path']))==p['sha256'] and p['sha256'] not in hashes
+                    and sha(local(base,p['evidence']))==p['evidence_sha256'],'B6 preparation changed')
+            proof=read(local(base,p['evidence']))
+            require(proof.get('schema')=='b-prep-v1' and proof.get('operation')=='cutout'
+                    and proof.get('style')=='B6' and proof.get('asset')=='character' and proof.get('issues')==[]
+                    and proof.get('source_sha256')==output['sha256'] and proof.get('sha256')==p['sha256'],
+                    'B6 unmatched or flagged preparation')
+            files.extend([output['path'],p['evidence']])
+        else:
+            require(output['path']==entry['path'],'B6 image result changed')
         files.append(receipt)
         refs=data.get('references')
         require(isinstance(refs,list) and len(refs)==len(data['reference_sha256']),'B6 attachment count mismatch')
@@ -235,6 +295,8 @@ def art_inputs(base, project, current):
                 require(ref.get('scope')=='project','B6 attachment scope mismatch')
                 require(sha(local(base,ref['path']))==digest,'B6 image reference changed')
                 files.append(ref['path'])
+        if entry['role']=='character' and (project.get('version',1)>=2 or data['prompt'].startswith('B6 V21b character construction.')):
+            files.extend(check_face_review(base,receipt,data))
     return files
 
 

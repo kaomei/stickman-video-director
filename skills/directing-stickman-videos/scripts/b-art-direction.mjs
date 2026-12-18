@@ -31,7 +31,8 @@ export function artBrief({style,asset,prompt,references=[],suggest=false}) {
   }
   if (style==='B4' && !anchors.some(has)) throw Error('Choose a relevant B4 drawing via --reference from style-check artwork');
   const lock=profiles[style].style_lock;
-  const prefix = (lock?fs.readFileSync(verifyReference(lock).file,'utf8').trim()+'\n\n':'')+prompts[asset]+'\n\n'+profiles[style].study.art+'\n\n';
+  const prefix = (lock?fs.readFileSync(verifyReference(lock).file,'utf8').trim()+'\n\n':'')+prompts[asset]+'\n\n'+(profiles[style].asset_study?.[asset] ?? profiles[style].study.art)+'\n\n'
+    +(profiles[style].asset_guards?.[asset]?profiles[style].asset_guards[asset]+'\n\n':'');
   const task = prompt.trim();
   const text = task.startsWith(prefix) ? task : prefix+task;
   return {prompt:text, references:files, source_policy:profiles[style].source_policy, output_state:'brief_only', direction:{style,asset,

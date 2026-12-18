@@ -2,7 +2,7 @@
 // Standalone offline helper to composite an edited B4 state image's changed region
 // cleanly back onto the exact unchanged pixels of the before image (preventing outside-region drift).
 import path from 'node:path';
-import { lockRegionOntoBefore } from './apimart-image.mjs';
+import { lockRegionOntoBefore, parseLock } from './apimart-image.mjs';
 
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
@@ -17,13 +17,8 @@ const before = get('--before'), after = get('--after'), output = get('--output')
 if (!before || !after || !output || !regionStr) {
   throw new Error('Required: --before, --after, --output, --region x,y,w,h');
 }
-const [x, y, w, h] = regionStr.split(',').map(Number);
-const [pw, ph] = (get('--plane') || '1280x720').split('x').map(Number);
-const feather = Number(get('--feather') || '18');
-const res = await lockRegionOntoBefore(path.resolve(before), path.resolve(after), path.resolve(output), {
-  region: { x, y, w, h },
-  plane: { width: pw || 1280, height: ph || 720 },
-  feather: Number.isFinite(feather) ? feather : 18,
-  overwrite: true,
-});
+for(const flag of ['--plane','--feather'])if(args.includes(flag)&&!get(flag))throw Error('Missing value for '+flag);
+const spec=parseLock(regionStr,get('--plane')??undefined,get('--feather')??undefined);
+const res = await lockRegionOntoBefore(path.resolve(before),path.resolve(after),path.resolve(output),
+  {...spec,overwrite:false,evidence:true});
 console.log(JSON.stringify(res));

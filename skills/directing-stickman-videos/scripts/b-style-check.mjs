@@ -123,6 +123,12 @@ export function styleCheck({style, ratio, media, output, beats}) {
     const common=['--project','<DIR>','--style',style,'--asset',role,'--image','<ACTUAL_IMAGE>','--receipt','<RELATIVE_JSON>'];
     report.record_art=[...cli,'record-art',...common,'--brief','<SAVED_BRIEF>','--tool','<IMAGE_TOOL>','--result-id','<JOB_OR_FILE_ID>'];
     report.verify_art=[...cli,'verify-art',...common];
+    if(checks.asset_guards) report.art_preparation={
+      guide:report.artwork_source_guide,check:checks.source_policy.check,
+      offline:style==='B4'?[process.execPath,path.join(ROOT,'scripts/b4-lock-region.mjs'),'--before','<BEFORE>','--after','<RAW>','--region','<x,y,w,h>','--plane','<WxH>','--output','<READY.png>']:
+        [process.execPath,path.join(ROOT,'scripts/b-cutout.mjs'),'--b-style',style,'--asset',style==='B6'?'character':'<character|prop>','--input','<RAW>','--output','<READY.png>'],
+      scope:style==='B4'?'Local state changes only. Include the before frame as an authorized reference. Check contact and feather at native resolution.':'Isolated artwork only. Inspect on a dark backing and the final scene.',
+      binding:'For prepared artwork, record-art --image <RAW> --prepared <READY.png>. Use READY as the layer. New B1 generated characters and props require preparation. Stop on review flags.'};
     if(style==='B8') report.character_source={
       record:'Append --character ID for each visible person to record-art for a character result.',
       bind:[...cli,'bind-art','<DIR>','--asset','<ASSET_ID>','--receipt','<RELATIVE_JSON>'],

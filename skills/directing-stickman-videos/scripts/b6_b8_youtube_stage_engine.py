@@ -138,19 +138,29 @@ def sanitize_cutout_sprite(
     keep_largest_component: bool = True,
     defringe_white: bool = True,
 ) -> Image.Image:
-    """Close small contour gaps, fill interior white-face holes, strip detached squiggles & white rim."""
+    """Preserve negative space. Optional face backing is confined to one closed upper oval."""
     im = path_or_im.convert("RGBA") if isinstance(path_or_im, Image.Image) else Image.open(path_or_im).convert("RGBA")
     arr = np.asarray(im).copy()
     alpha = arr[:, :, 3] > 26
     if not alpha.any():
         return im
-    closed = cv2.morphologyEx(alpha.astype(np.uint8), cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))) > 0
-    filled = ndimage.binary_fill_holes(closed)
-    holes = filled & (~alpha)
-    if fill_holes_rgb is not None and np.any(holes):
-        arr[holes, 0], arr[holes, 1], arr[holes, 2] = fill_holes_rgb
-        arr[holes, 3] = 255
-        alpha = arr[:, :, 3] > 26
+    if fill_holes_rgb is not None:
+        # Never close open strokes or re-fill a keyed elbow, handle or clothing gap.
+        ys = np.where(alpha)[0]
+        top, height = ys.min(), ys.max() - ys.min() + 1
+        holes = ndimage.binary_fill_holes(alpha) & ~alpha
+        count, labels, stats, _ = cv2.connectedComponentsWithStats(holes.astype(np.uint8), connectivity=4)
+        heads = []
+        for k in range(1, count):
+            x, y, w, h, area = stats[k]
+            if (y-top < height*.16 and y+h-top <= height*.52 and h > height*.16
+                    and .72 <= w/h <= 1.4 and .50 < area/(w*h) < .86):
+                heads.append(k)
+        if len(heads) == 1:
+            face = (labels == heads[0]) & (arr[:, :, 3] < 16)
+            arr[face, :3] = fill_holes_rgb
+            arr[face, 3] = 255
+            alpha = arr[:, :, 3] > 26
 
     if defringe_white:
         eroded = cv2.erode(alpha.astype(np.uint8), np.ones((3, 3), np.uint8), iterations=1) > 0
@@ -159,6 +169,8 @@ def sanitize_cutout_sprite(
         arr[bright_rim, 3] = 0
         alpha = arr[:, :, 3] > 24
 
+    if not alpha.any():
+        return im
     if keep_largest_component:
         num_l, labels, stats, _ = cv2.connectedComponentsWithStats(alpha.astype(np.uint8), connectivity=8)
         if num_l > 2:

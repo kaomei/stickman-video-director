@@ -54,8 +54,10 @@ async function main() {
     const {recordArt,verifyArt}=await import('./b-art-result.mjs');
     const cast=args.flatMap((v,i)=>v==='--character'?[args[i+1]]:[]);
     const opts={project:option('--project'),brief:option('--brief'),receipt:option('--receipt'),
-      image:option('--image'),tool:option('--tool'),resultId:option('--result-id'),
+      image:option('--image'),prepared:args.includes('--prepared')?option('--prepared'):undefined,tool:option('--tool'),resultId:option('--result-id'),
       style:option('--style'),asset:option('--asset'),cast};
+    if(command==='verify-art')opts.forLayer=args.includes('--for-layer');
+    if(args.includes('--prepared') && (!opts.prepared || opts.prepared.startsWith('--') || command!=='record-art'))throw Error('Use record-art --prepared READY.png');
     for (const k of ['project','receipt','image','style','asset',...(command==='record-art'?['brief','tool','resultId']:[])])
       if(!opts[k] || opts[k].startsWith('--'))throw Error('Missing value for '+k);
     console.log(JSON.stringify(command==='record-art'?recordArt(opts):verifyArt(opts),null,2));

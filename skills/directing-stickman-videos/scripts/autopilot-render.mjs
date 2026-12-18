@@ -100,7 +100,15 @@ export async function painter(p, {pictureOnly = false, boundedAssets = false, st
     const needed = new Set(shots.flatMap(shot => [...filesByShot.get(shot)]));
     loadedShots.clear();
     for (const file of images.keys()) if (!needed.has(file)) images.delete(file);
-    for (const file of needed) if (!images.has(file)) images.set(file, await loadImage(file));
+    for (const file of needed) if (!images.has(file)) {
+      try { images.set(file,await loadImage(file)); }
+      catch (err) {
+        if(p.style!=='B4'||!err.message.includes('Invalid SVG image'))throw err;
+        const {default:sharp}=await import('sharp');
+        const bytes=await sharp(file).png().toBuffer();
+        images.set(file,await loadImage(bytes));
+      }
+    }
     loadedShots = new Set(shots);
   }
   function prepare(times) {

@@ -4,13 +4,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { createCanvas, loadImage } from '@napi-rs/canvas';
+import {cutoutOuterBackground,savePreparation} from './b-cutout.mjs';
+export {cutoutOuterBackground};
 import sharp from 'sharp';
 
 export const APIMART_SIGNUP_URL = 'https://go.apimart.ai/tw-stickman-video-director';
 const API_BASE = 'https://api.apimart.ai/v1';
 
+const DEFAULT_IMAGE_MODEL = 'gpt-image-2.6-sunburst';
 const MODEL_ALIASES = {
+  [DEFAULT_IMAGE_MODEL]: { apiModel: DEFAULT_IMAGE_MODEL, lowercaseRes: true, maxRefs: 16, quality: 'medium' },
   'nano-banana-2': { apiModel: 'gemini-3.1-flash-image-preview', lowercaseRes: false, maxRefs: 14 },
   'nano-banana-2-ext': { apiModel: 'gemini-3.1-flash-image-preview', lowercaseRes: false, maxRefs: 14 },
   'gemini-3.1-flash-image-preview': { apiModel: 'gemini-3.1-flash-image-preview', lowercaseRes: false, maxRefs: 14 },
@@ -26,132 +29,39 @@ const MODEL_ALIASES = {
   'gpt-image-2-official': { apiModel: 'gpt-image-2-official', lowercaseRes: true, maxRefs: 16 },
 };
 
-export async function cutoutOuterBackground(rawPngBuffer, outPath, { cleanHoles = false } = {}) {
-  const img = await loadImage(rawPngBuffer);
-  const w = img.width, h = img.height;
-  const c = createCanvas(w, h);
-  const ctx = c.getContext('2d');
-  ctx.drawImage(img, 0, 0);
-  const imgData = ctx.getImageData(0, 0, w, h);
-  const d = imgData.data;
+export function validateLock(region,plane,feather) {
+  const {x,y,w,h}=region||{};
+  const {width,height}=plane||{};
+  if(![x,y,w,h,width,height,feather].every(Number.isFinite)||width<=0||height<=0||w<=0||h<=0||
+      x<0||y<0||x+w>width||y+h>height||feather<0)
+    throw Error('Invalid lock: use a positive region inside its plane and a nonnegative feather');
+}
 
-  // Sample corner background color so both pure #FFFFFF and warm-cream (#F5F2EB) studio grounds strip cleanly,
-  // using FIXED_RANGE tolerance against the corner seed so interior #FFFFFF stickman faces & ball hands stay opaque!
-  const seeds = [0, w - 1, (h - 1) * w, (h - 1) * w + (w - 1)];
-  let sr = 255, sg = 255, sb = 255;
-  for (const s of seeds) {
-    const o = s * 4;
-    if (d[o + 3] > 180 && d[o] > 220 && d[o + 1] > 216 && d[o + 2] > 206) {
-      sr = d[o]; sg = d[o + 1]; sb = d[o + 2];
-      break;
-    }
-  }
-
-  const visited = new Uint8Array(w * h);
-  const isBg = idx => {
-    const o = idx * 4;
-    const r = d[o], g = d[o + 1], b = d[o + 2], a = d[o + 3];
-    if (a < 16) return true;
-    const nearWhite = r > 236 && g > 236 && b > 234 && Math.max(r, g, b) - Math.min(r, g, b) < 18;
-    const nearCorner = Math.abs(r - sr) <= 14 && Math.abs(g - sg) <= 14 && Math.abs(b - sb) <= 16 && r > 220;
-    return nearWhite || nearCorner;
-  };
-
-  const queue = new Int32Array(w * h);
-  let head = 0, tail = 0;
-  const push = idx => {
-    if (!visited[idx] && isBg(idx)) {
-      visited[idx] = 1;
-      queue[tail++] = idx;
-    }
-  };
-  for (let x = 0; x < w; x++) { push(x); push((h - 1) * w + x); }
-  for (let y = 0; y < h; y++) { push(y * w); push(y * w + (w - 1)); }
-
-  while (head < tail) {
-    const idx = queue[head++];
-    d[idx * 4 + 3] = 0;
-    const x = idx % w, y = (idx - x) / w;
-    if (x > 0) push(idx - 1);
-    if (x < w - 1) push(idx + 1);
-    if (y > 0) push(idx - w);
-    if (y < h - 1) push(idx + w);
-  }
-
-  // Strip 1px outer anti-alias halo next to flood-filled background
-  for (let i = 0; i < w * h; i++) {
-    const o = i * 4;
-    if (d[o + 3] > 0 && d[o] > 228 && d[o + 1] > 224 && d[o + 2] > 216) {
-      const x = i % w, y = (i - x) / w;
-      if ((x > 0 && visited[i - 1]) || (x < w - 1 && visited[i + 1]) || (y > 0 && visited[i - w]) || (y < h - 1 && visited[i + w])) {
-        d[o + 3] = 0;
-      }
-    }
-  }
-  if (cleanHoles) {
-    for (let i = 0; i < w * h; i++) {
-      if (visited[i]) continue;
-      const o = i * 4;
-      const r = d[o], g = d[o + 1], b = d[o + 2], a = d[o + 3];
-      if (a > 0 && Math.max(r, g, b) - Math.min(r, g, b) < 14 && (
-        (r > 240 && g > 238 && b > 234) ||
-        (Math.abs(r - sr) <= 10 && Math.abs(g - sg) <= 10 && Math.abs(b - sb) <= 12 && r > 226)
-      )) {
-        d[o + 3] = 0;
-      }
-    }
-  }
-  ctx.putImageData(imgData, 0, 0);
-
-  let minX = w, minY = h, maxX = 0, maxY = 0;
-  for (let y = 0; y < h; y++) {
-    for (let x = 0; x < w; x++) {
-      if (d[(y * w + x) * 4 + 3] > 16) {
-        if (x < minX) minX = x;
-        if (x > maxX) maxX = x;
-        if (y < minY) minY = y;
-        if (y > maxY) maxY = y;
-      }
-    }
-  }
-  if (maxX <= minX || maxY <= minY) {
-    fs.writeFileSync(outPath, rawPngBuffer, { flag: 'wx' });
-    return { w, h };
-  }
-  const pad = 4;
-  minX = Math.max(0, minX - pad);
-  minY = Math.max(0, minY - pad);
-  maxX = Math.min(w - 1, maxX + pad);
-  maxY = Math.min(h - 1, maxY + pad);
-  const tw = maxX - minX + 1, th = maxY - minY + 1;
-  const tc = createCanvas(tw, th);
-  tc.getContext('2d').drawImage(c, minX, minY, tw, th, 0, 0, tw, th);
-  fs.writeFileSync(outPath, tc.toBuffer('image/png'), { flag: 'wx' });
-  return { w: tw, h: th };
+export function parseLock(value,plane='1280x720',feather='18') {
+  const values=value.split(',');
+  if(values.length!==4||values.some(v=>!v.trim())||!/^\d+x\d+$/.test(plane)||!String(feather).trim())
+    throw Error('Expected --region x,y,w,h and --plane WIDTHxHEIGHT');
+  const [x,y,w,h]=values.map(Number),[width,height]=plane.split('x').map(Number);
+  const result={region:{x,y,w,h},plane:{width,height},feather:Number(feather)};
+  validateLock(result.region,result.plane,result.feather);
+  return result;
 }
 
 export async function lockRegionOntoBefore(beforePath, afterInput, outPath, {
   region,
   plane = { width: 1280, height: 720 },
   feather = 18,
-  overwrite = true,
+  overwrite = false, evidence = false,
 } = {}) {
-  if (!region || !Number.isFinite(region.x) || !Number.isFinite(region.y) || !Number.isFinite(region.w) || !Number.isFinite(region.h)) {
-    throw new Error('lockRegionOntoBefore requires numeric region {x,y,w,h}');
-  }
-  const beforeImg = await loadImage(fs.readFileSync(beforePath));
-  const afterBuf = Buffer.isBuffer(afterInput) ? afterInput : fs.readFileSync(afterInput);
-  const afterImg = await loadImage(afterBuf);
-  const w = beforeImg.width, h = beforeImg.height;
-
-  const bc = createCanvas(w, h), bctx = bc.getContext('2d');
-  bctx.drawImage(beforeImg, 0, 0, w, h);
-  const bd = bctx.getImageData(0, 0, w, h);
-
-  const ac = createCanvas(w, h), actx = ac.getContext('2d');
-  actx.drawImage(afterImg, 0, 0, w, h);
-  const ad = actx.getImageData(0, 0, w, h);
-
+  validateLock(region,plane,feather);
+  if([beforePath,afterInput].some(p=>typeof p==='string'&&path.resolve(p)===path.resolve(outPath)))
+    throw Error('Keep before and after files separate from the locked output');
+  const beforeBuf=fs.readFileSync(beforePath);
+  const afterBuf=Buffer.isBuffer(afterInput)?afterInput:fs.readFileSync(afterInput);
+  // Decode raster bytes with libvips. No SVG sniffing or canvas alpha round trip.
+  const rgba=input=>sharp(input).toColourspace('srgb').ensureAlpha();
+  const {data:out,info:{width:w,height:h}}=await rgba(beforeBuf).raw().toBuffer({resolveWithObject:true});
+  const src=await rgba(afterBuf).resize(w,h,{fit:'fill'}).raw().toBuffer();
   const sx = w / plane.width, sy = h / plane.height;
   const rx0 = Math.max(0, Math.floor(region.x * sx));
   const ry0 = Math.max(0, Math.floor(region.y * sy));
@@ -159,7 +69,7 @@ export async function lockRegionOntoBefore(beforePath, afterInput, outPath, {
   const ry1 = Math.min(h, Math.ceil((region.y + region.h) * sy));
   const fPx = Math.max(0, feather);
 
-  const out = bd.data, src = ad.data;
+  const outside=Buffer.from(out);
   for (let y = ry0; y < ry1; y++) {
     const dy = Math.min(y - ry0, ry1 - 1 - y);
     for (let x = rx0; x < rx1; x++) {
@@ -177,17 +87,30 @@ export async function lockRegionOntoBefore(beforePath, afterInput, outPath, {
       out[o + 3] = Math.round(out[o + 3] * (1 - alpha) + src[o + 3] * alpha);
     }
   }
-  bctx.putImageData(bd, 0, 0);
-  fs.mkdirSync(path.dirname(path.resolve(outPath)), { recursive: true });
-  fs.writeFileSync(outPath, bc.toBuffer('image/png'), overwrite ? {} : { flag: 'wx' });
-  return { w, h, regionPx: { x: rx0, y: ry0, w: rx1 - rx0, h: ry1 - ry0 } };
+  const png=await sharp(out,{raw:{width:w,height:h,channels:4}}).png().toBuffer();
+  const pixels=await rgba(png).raw().toBuffer();
+  let changed=0;
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+    const i=(y*w+x)*4;
+    if(pixels.readUInt32LE(i)===outside.readUInt32LE(i))continue;
+    if(x<rx0||x>=rx1||y<ry0||y>=ry1)throw Error('B4 lock changed pixels outside the requested region');
+    changed++;
+  }
+  if(!changed)throw Error('B4 lock has no visible pixel change in region. Inspect the source and coordinates.');
+  const result={w,h,regionPx:{x:rx0,y:ry0,w:rx1-rx0,h:ry1-ry0},changedInside:changed,changedOutside:0};
+  fs.mkdirSync(path.dirname(path.resolve(outPath)),{recursive:true});
+  if(evidence&&fs.existsSync(outPath+'.prep.json'))throw Error('Use a fresh output for this lock');
+  fs.writeFileSync(outPath,png,overwrite?{}:{flag:'wx'});
+  if(evidence)savePreparation(outPath,afterBuf,png,{...result,style:'B4',asset:'scene',operation:'lock',region,plane,feather,
+    before_sha256:crypto.createHash('sha256').update(beforeBuf).digest('hex'),issues:[],visual_acceptance:'pending'});
+  return result;
 }
 
-export function resolveApimartModel(modelFlag = 'gpt-image-2', sizeFlag = '1K') {
-  const entry = MODEL_ALIASES[modelFlag];
-  if (!entry) {
-    throw new Error('Supported --model values: gpt-image-2, nano-banana-2, nano-banana-2.1, nano-banana-3');
+export function resolveApimartModel(modelFlag = DEFAULT_IMAGE_MODEL, sizeFlag = '1K') {
+  if (!Object.hasOwn(MODEL_ALIASES, modelFlag)) {
+    throw new Error(`Supported --model values: ${Object.keys(MODEL_ALIASES).join(', ')}`);
   }
+  const entry = MODEL_ALIASES[modelFlag];
   const normalizedUpper = String(sizeFlag || '1K').toUpperCase();
   if (!['1K', '2K', '4K'].includes(normalizedUpper)) {
     throw new Error('Supported --size values: 1K, 2K, 4K');
@@ -197,6 +120,7 @@ export function resolveApimartModel(modelFlag = 'gpt-image-2', sizeFlag = '1K') 
     apiModel: entry.apiModel,
     apiResolution: entry.lowercaseRes ? normalizedUpper.toLowerCase() : normalizedUpper,
     maxRefs: entry.maxRefs,
+    ...(entry.quality ? { quality: entry.quality } : {}),
   };
 }
 
@@ -206,12 +130,18 @@ function printHelp() {
     'Usage:',
     '  node scripts/apimart-image.mjs --prompt "..." --output out.png --allow-network \\',
     '    [--prompt-file prompt.txt] [--reference ref.png ...] \\',
-    '    [--model gpt-image-2|nano-banana-2|nano-banana-2.1|nano-banana-3] [--aspect 16:9|9:16|1:1] [--size 1K|2K|4K] [--cutout] [--clean-holes] \\',
+    '    [--model MODEL] [--aspect 16:9|9:16|1:1] [--size 1K|2K|4K] [--cutout] [--clean-holes] \\',
     '    [--lock-before before.png --lock-region x,y,w,h]',
     '',
-    'Models & Pricing Highlights:',
-    '  - gpt-image-2 (default & recommended primary, $0.0085/img @ 1K, $0.015/img @ 2K): prioritized for strongest B1/B2/B4/B5/B6/B8 --reference character/style fidelity & lowest cost',
-    '  - nano-banana-2 ($0.012/img, 80+ imgs/$1), nano-banana-2.1, nano-banana-3: optional alternatives when explicitly requested',
+    'APIMart still images:',
+    `  - ${DEFAULT_IMAGE_MODEL} (default, GPT Image 2.6 Sunburst, quality ${MODEL_ALIASES[DEFAULT_IMAGE_MODEL].quality}, up to ${MODEL_ALIASES[DEFAULT_IMAGE_MODEL].maxRefs} references)`,
+    '    Token billing includes the prompt, reference images and generated image. Confirm the estimate before submission.',
+    '  - gpt-image-2, gpt-image-2-ext, gpt-image-2-official: explicit choices for GPT Image 2',
+    '  - nano-banana-3 (gemini-nano-banana-3): recommended alternative, explicit choice only. No automatic failover.',
+    '  - nano-banana-2 and nano-banana-2.1: legacy explicit choices. Verify current pricing before use.',
+    '  - --cutout --b-style B1|B6 --asset character: protect faces and check inner spaces. Use prop for B1 objects.',
+    '  - --clean-holes is conservative. It never deletes all white pixels. Inspect the composited result.',
+    '  - Keep the .source file and .prep.json. Review-only files are not production assets.',
     '',
     'Environment: set APIMART_API_KEY (never paste secret keys in chat).',
     'Safety: requires explicit --allow-network after user authorization; writes <output>.request.json with zero automatic paid retries.',
@@ -260,7 +190,10 @@ async function runCli(args) {
   if (!prompt || !outArg) throw new Error('Required --prompt (or --prompt-file) and --output');
   if (!/\.png$/i.test(outArg)) throw new Error('Output path must end with .png');
 
-  const resolvedModel = resolveApimartModel(getVal('--model') || 'gpt-image-2', getVal('--size') || '1K');
+  const requestedModel = getVal('--model');
+  if (args.includes('--model') && !requestedModel) throw new Error('Missing value for --model');
+  const resolvedModel = resolveApimartModel(requestedModel ?? undefined, getVal('--size') || '1K');
+  const quality = resolvedModel.quality ? { quality: resolvedModel.quality } : {};
   const aspect = getVal('--aspect') || '1:1';
   if (!/^(?:auto|\d+:\d+)$/.test(aspect)) {
     throw new Error('Invalid --aspect ratio (e.g. 16:9, 9:16, 1:1, or auto)');
@@ -270,15 +203,16 @@ async function runCli(args) {
   const lockBefore = getVal('--lock-before');
   const lockRegionStr = getVal('--lock-region');
   let lockSpec = null;
-  if (lockBefore || lockRegionStr) {
+  if (cleanHoles&&!cutout)throw Error('--clean-holes requires --cutout');
+  if (args.includes('--lock-before') || args.includes('--lock-region')) {
+    if(cutout)throw Error('Choose cutout or lock, not both');
     if (!lockBefore || !lockRegionStr) throw new Error('--lock-before and --lock-region x,y,w,h must be passed together');
-    const parts = lockRegionStr.split(',').map(Number);
-    if (parts.length !== 4 || parts.some(v => !Number.isFinite(v))) throw new Error('Invalid --lock-region; expected x,y,w,h');
-    const planeStr = getVal('--lock-plane') || '1280x720';
-    const [pw, ph] = planeStr.split('x').map(Number);
-    const feather = Number(getVal('--lock-feather') || '18');
-    lockSpec = { beforePath: path.resolve(lockBefore), region: { x: parts[0], y: parts[1], w: parts[2], h: parts[3] }, plane: { width: pw || 1280, height: ph || 720 }, feather: Number.isFinite(feather) ? feather : 18 };
+    for(const flag of ['--lock-plane','--lock-feather'])
+      if(args.includes(flag)&&!getVal(flag))throw Error('Missing value for '+flag);
+    lockSpec={beforePath:path.resolve(lockBefore),...parseLock(lockRegionStr,getVal('--lock-plane')??undefined,getVal('--lock-feather')??undefined)};
+    await sharp(fs.readFileSync(lockSpec.beforePath)).metadata();
   }
+  if(!lockSpec&&(args.includes('--lock-plane')||args.includes('--lock-feather')))throw Error('Incomplete lock request');
 
   const refs = getAll('--reference').map(r => {
     const resolved = path.resolve(r);
@@ -296,9 +230,18 @@ async function runCli(args) {
     throw new Error(`Model ${resolvedModel.requestedModel} supports at most ${resolvedModel.maxRefs} --reference images`);
   }
 
+  if(cutout&&direction&&!(direction.asset==='character'||direction.style==='B1'&&direction.asset==='prop'))
+    throw Error('Use cutout for an isolated character or B1 prop only');
+  if(lockSpec&&direction&&(direction.style!=='B4'||direction.asset!=='scene'))throw Error('Lock requires a B4 scene');
+  if(lockSpec&&direction?.style==='B4'){
+    const baseHash=crypto.createHash('sha256').update(fs.readFileSync(lockSpec.beforePath)).digest('hex');
+    if(!direction.reference_sha256.includes(baseHash))
+      throw Error('Include the B4 before frame explicitly as an authorized --reference for this local edit');
+  }
   const output = path.resolve(outArg);
   const receipt = `${output}.request.json`;
-  if (fs.existsSync(output) || fs.existsSync(receipt)) {
+  if (fs.existsSync(output) || fs.existsSync(receipt) || ((cutout||lockSpec)&&
+      ['.prep.json','.review.png','.review.png.prep.json','.source.png','.source.jpg','.source.webp'].some(s=>fs.existsSync(output+s)))) {
     throw new Error('Output or prior request receipt exists; inspect it before any retry');
   }
 
@@ -307,6 +250,7 @@ async function runCli(args) {
     provider: 'apimart',
     model: resolvedModel.requestedModel,
     api_model: resolvedModel.apiModel,
+    ...quality,
     aspect,
     size: resolvedModel.apiResolution,
     cutout,
@@ -329,6 +273,7 @@ async function runCli(args) {
       prompt,
       size: aspect,
       resolution: resolvedModel.apiResolution,
+      ...quality,
       n: 1,
     };
     if (refs.length > 0) {
@@ -372,17 +317,32 @@ async function runCli(args) {
 
     const dl = await fetch(outUrl, { signal: AbortSignal.timeout(60000) });
     if (!dl.ok) throw new Error(`Image download HTTP ${dl.status}`);
-    const rawPng = await sharp(Buffer.from(await dl.arrayBuffer())).png().toBuffer();
+    const original=Buffer.from(await dl.arrayBuffer());
+    const meta=await sharp(original).metadata();
+    if(cutout||lockSpec){
+      const suffix={png:'png',jpeg:'jpg',webp:'webp'}[meta.format];
+      if(!suffix)throw Error('Expected a PNG, JPEG or WebP for local preparation');
+      record.source=output+'.source.'+suffix;
+      fs.writeFileSync(record.source,original,{flag:'wx'});
+      record.source_sha256=crypto.createHash('sha256').update(original).digest('hex');
+    }
 
     let dims;
     if (cutout) {
-      dims = await cutoutOuterBackground(rawPng, output, { cleanHoles });
+      dims=await cutoutOuterBackground(original,output,{cleanHoles,style:direction?.style,asset:direction?.asset,evidence:true});
+      record.preparation=dims;
+      if(dims.issues.length){
+        record.status='needs_review';
+        console.error('Inspect the saved candidate. Do not retry or animate it.',JSON.stringify(dims));
+        process.exitCode=2;
+        return;
+      }
     } else if (lockSpec) {
-      dims = await lockRegionOntoBefore(lockSpec.beforePath, rawPng, output, { region: lockSpec.region, plane: lockSpec.plane, feather: lockSpec.feather, overwrite: false });
+      dims=await lockRegionOntoBefore(lockSpec.beforePath,original,output,{...lockSpec,overwrite:false,evidence:true});
+      record.preparation=dims;
     } else {
-      fs.writeFileSync(output, rawPng, { flag: 'wx' });
-      const img = await loadImage(rawPng);
-      dims = { w: img.width, h: img.height };
+      fs.writeFileSync(output,await sharp(original).png().toBuffer(),{flag:'wx'});
+      dims={w:meta.width,h:meta.height};
     }
     const finalBytes = fs.readFileSync(output);
     Object.assign(record, {
@@ -394,7 +354,7 @@ async function runCli(args) {
     });
     console.log(JSON.stringify({ output, receipt, model: resolvedModel.requestedModel, cutout, ...dims }));
   } catch (err) {
-    record.status = 'failed_or_unknown';
+    record.status = record.source_sha256?'local_preparation_failed':'failed_or_unknown';
     record.error = err.message;
     throw err;
   } finally {

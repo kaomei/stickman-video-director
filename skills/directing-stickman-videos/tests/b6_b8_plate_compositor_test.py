@@ -20,6 +20,21 @@ import b6_b8_youtube_stage_engine as yt_eng  # noqa: E402
 
 
 class B6B8YouTubeStageEngineTest(unittest.TestCase):
+    def test_face_backing_does_not_fill_lateral_openings(self):
+        from PIL import ImageDraw
+        sprite = Image.new("RGBA", (160, 280))
+        pen = ImageDraw.Draw(sprite)
+        pen.ellipse((20, 0, 119, 99), outline="black", width=4)
+        pen.line([(70, 98), (70, 279)], fill="black", width=5)
+        pen.line([(70, 120), (151, 158), (70, 195)], fill="black", width=5)
+        kwargs = dict(keep_largest_component=False, defringe_white=False)
+        raw = yt_eng.sanitize_cutout_sprite(sprite, **kwargs)
+        backed = yt_eng.sanitize_cutout_sprite(sprite, fill_holes_rgb=(250, 246, 240), **kwargs)
+        self.assertEqual(raw.getpixel((50, 50))[3], 0)
+        self.assertEqual(backed.getpixel((50, 50)), (250, 246, 240, 255))
+        self.assertEqual(backed.getpixel((80, 159))[3], 0)
+        self.assertTrue(np.array_equal(np.asarray(raw)[110:], np.asarray(backed)[110:]))
+
     def test_hyperbolic_camera_creates_multiplane_parallax_and_zero_bg_slip(self):
         cam_wide = yt_eng.StageCamera25D(0.0, 0.0, actor_zoom=1.0)
         cam_push = yt_eng.StageCamera25D(45.0, -30.0, actor_zoom=2.2)

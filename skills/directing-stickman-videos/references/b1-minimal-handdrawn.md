@@ -50,7 +50,9 @@ The included three-pose atlas/declarative runtime example is an engineering fixt
 
 ## Cross-Platform Stability Rules (Codex / Claude Code / Antigravity / OpenCode)
 
-When running B1 across hosts or using API image/TTS providers (e.g., `scripts/apimart-image.mjs` prioritizing `gpt-image-2` by default with optional `nano-banana-2`/`3`, and `scripts/edge-tts-narrate.mjs`), enforce these six locks:
+For isolated model art follow [cutout checks](b-art-results.md). Count both arms to the grips and keep action arcs separate from prop cels. Stop on a flagged review image.
+
+When running B1 across hosts or using API image/TTS providers (e.g., `scripts/apimart-image.mjs` prioritizing `gpt-image-2.6-sunburst` by default with optional `nano-banana-3`, and `scripts/edge-tts-narrate.mjs`), enforce these six locks:
 
 1. **Three-image face lock (zero character drift):** First generate one story-specific anchor character (`char-anchor.png`) using `assets/b1/character-acting-reference.png` + `assets/b1/approved-2026-10-23-motion-sheet.png`. Pass **all three** (`character-acting-reference.png` + `approved-2026-10-23-motion-sheet.png` + `char-anchor.png`) for every subsequent pose, explicitly requiring tiny close-set solid black vertical oval eyes, two curved top hair tufts, thin black ink on pure `#FFFFFF`, and forbidding cartoon eyes/shading/filled torsos.
 2. **Strict character & cutout-prop separation:** Generate characters and props as separate transparent `--cutout` PNGs (flood-fill outer white so interior white head stays opaque). Never bake props into character PNGs; pop props via `relWordAt(words, ...)` in sync with narration.

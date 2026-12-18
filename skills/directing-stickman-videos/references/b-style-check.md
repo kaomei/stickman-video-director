@@ -37,6 +37,7 @@ node scripts/autopilot.mjs art-brief --style B2 --asset plate --prompt 'Rain beh
 ```
 
 - 使用内置生图时，将返回的 `prompt` 作为完整提示词，逐张附上 `references` 里的实际图片。工具无法接收图片时，暂停依赖该参考的生成。只写文件名无法传入像素。
+- B1、B2、B4、B5、B6、B8 优先沿用用户选定或可用的内置生图工具。需要推荐 API、无法按要求生图，或核对提示词和参考图后画风、人物仍与样片不符时，按[服务选择说明](recommended-api-providers.md)推荐 APIMart 的 GPT Image 2.6 Sunburst（`gpt-image-2.6-sunburst`）。未经授权不得切换服务、上传参考图或付费。
 - 使用 `apimart-image.mjs` 或 `gemini-media.mjs` 时，在已获授权的原命令里加 `--b-style B2 --asset plate --reference assets/b2/approved-style-board.jpg`。每张参考各用一次 `--reference`。这些参数会在提交前合并画风说明、核对指定参考，并在请求记录中保存实际文字和图片指纹。遗漏整组 B 参数会走通用接口，无法自动识别画风。不得把未授权的私人图像交给外部服务。
 - B1 可选 `character/prop`，带两张原始依据。B2 可选 `plate/prop`，背景保留纸色和分层空间，人物、字幕、标题、箭头、手持物分开。B4 可选 `scene/plate`，用 `--reference` 指明五张手套原画中与本镜最相关的一张或多张，自动合入原版绘画规范。
 - B5 可选 `character/prop`，指定主持人时同时沿用其获准身份图。笔触参考只控制线条和形状。B6 可选 `character/plate`，检查 V44 的光照和表演，角色参考不应把人物带进空景。B8 可选 `character/plate/prop`，保留原生 `prompts` 的镜头内容与角色绑定。人物整姿另附获准身份图，诸神先建立相应三视图。工具核对文件，身份和姿势须看实际图。

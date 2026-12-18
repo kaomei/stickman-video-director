@@ -2,6 +2,12 @@
 
 Apply to **every character and environment**, not just one traced face. **B6 works best in portrait (9:16). Sample 1, the portrait V44 version of “The Man Who Sold the Eiffel Tower”, is the user-confirmed primary, strict acceptance reference** for drawing, limb weight, meme acting, soft light, spatial depth, camera movement and rhythm. Inspect its moving reference as well as `assets/b6/reference/approved-character-v21b.png` and the matching `paint/` layers before new work. Sample 2, Hong Kong V90, is a secondary binding/engineering reference; its finer arms do not replace Sample 1's drawing standard. Rejected polished/vector trials are not style alternatives.
 
+## Face continuity before rigging
+
+Use the V21b **character** board for facial geometry. Reserve the V44 environment studies for plates. Compare at equal cheek width, preserving aspect and perspective. Start at the widest point of each cheek. Follow one shallow broad curve under the chin in front of the neck. Reject a lateral bulge, a pinched throat, a ball-shaped jaw or a painted neck that erases the lower contour. Hair, hats, new costumes and a raised brow can change without moving the cheek line.
+
+For a new default face compare the short upper lids and tiny solid pupils touching their underside. Check eye spacing, gaze and mouth height. A big closed outline around white eyeballs changes this design. For an approved alternate expression, profile or existing actor, use that actor's own visible landmarks and perspective. Preserve asymmetry without tracing the board or turning every role into the reference actor. Keep the hat, hair, costume, prop contacts and acting beat stable. [Make the comparison sheet and record each observation](b6-installed-production.md#character-review).
+
 ## Shape and brush
 
 - White head: slightly flattened, tilted, asymmetric contour; uneven jaw and imperfect hair mass. Do not substitute an exact circle/ellipse or a generic round-head stickman.

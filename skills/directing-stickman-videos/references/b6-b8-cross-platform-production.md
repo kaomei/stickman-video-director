@@ -1,6 +1,6 @@
 # B6 (`@RicksClips3000`) & B8 (`@HeyHistorically`) Cross-Platform YouTube Replication Guide
 
-When an AI Agent on **Claude Code, Antigravity, OpenCode, or Codex** produces a new **B6 (Dynamic Meme)** or **B8 (Greek Mythology)** story via an external still-image API (e.g., Codex native image generation or [APIMart](recommended-api-providers.md) `scripts/apimart-image.mjs` prioritizing `gpt-image-2` by default, with optional `nano-banana-2` / `2.1` / `3`), use the empirically verified **2K Multi-Plane Stage + Stickman Puppet Rig Architecture** in [`scripts/b6_b8_youtube_stage_engine.py`](../scripts/b6_b8_youtube_stage_engine.py).
+When an AI Agent on **Claude Code, Antigravity, OpenCode, or Codex** produces a new **B6 (Dynamic Meme)** or **B8 (Greek Mythology)** story with a built-in image generator or an external still-image API (e.g., [APIMart](recommended-api-providers.md) `scripts/apimart-image.mjs` prioritizing `gpt-image-2.6-sunburst` by default, with optional `nano-banana-3`), use the empirically verified **2K Multi-Plane Stage + Stickman Puppet Rig Architecture** in [`scripts/b6_b8_youtube_stage_engine.py`](../scripts/b6_b8_youtube_stage_engine.py).
 
 ---
 
@@ -8,13 +8,13 @@ When an AI Agent on **Claude Code, Antigravity, OpenCode, or Codex** produces a 
 
 Before batching, choose one actual approved environment frame and the corresponding character sheet as distinct references. Log their roles and the observed time. In the stage prompt describe the approved value range, saturation, brush texture, light direction, contact shadows and distance haze. Use B6 Eiffel V44 for its acting and an approved B6 setting for the palette. Use B8 Midas for light and depth and the Olympian sheet for anatomy. Compare one composited pose at delivery size and at the strongest push-in. A character sheet alone cannot establish scene lighting. Preserve the original anchors across batches and record only provider/model identifiers actually returned by the tool.
 
-1. **Prioritize `gpt-image-2` by Default (`--size 2K` Stages, `--size 1K --cutout` Sprites)**:
-   - Recommend **`gpt-image-2`** first (`$0.0085/1K`, `$0.015/2K`, up to `15` reference slots; CLI default when `--model` is omitted) because controlled benchmarks show it holds the strongest `--reference` adherence (preserving costumes, lighting, props, and lineweight) at the lowest cost; **`nano-banana-2` / `nano-banana-2.1`** (`$0.012/img`, up to `14` reference slots) and **`nano-banana-3`** remain available if explicitly requested. Keep person-free `--size 2K` matte-gouache stages separate from `--size 1K --cutout` closed-contour character sprites paired with bundled `--reference` sheets. Never generate full-bleed multi-character comic-book scenes in a single shot.
+1. **APIMart default for stills: `gpt-image-2.6-sunburst` (`--size 2K` Stages, `--size 1K --cutout` Sprites, pass `--b-style B6 --asset character` for B6)**:
+   - For APIMart use GPT Image 2.6 Sunburst (`medium`, up to 16 references) unless the user selects another supported model. Follow the [provider guide](recommended-api-providers.md) for pricing and authorization. Keep person-free `--size 2K` matte-gouache stages separate from `--size 1K --cutout` closed-contour character sprites paired with bundled `--reference` sheets. Never generate full-bleed multi-character comic-book scenes in a single shot.
    - Always generate persistent wide stage backgrounds at **`2K` (`2752×1536` for `16:9` or `1536×2752` for `9:16`)** so `2.1x–2.25x` camera push-ins stay `1:1` native crisp with zero upscaling blur.
 2. **B6 puppet parts only**. Closed tunic silhouettes without attached limbs apply only to a B6 part rig. B8 always uses complete drawn poses, including hands and limbs.
    - Generate character torsos/tunics with **solid closed outer contours from collar straight to hem** (`"solid closed conical/trapezoid poncho-like tunic/coat silhouette with unbroken outer ink contour — STRICTLY NO armholes, NO sleeve openings, NO arms, NO hands, NO legs, NO feet"`).
    - Chain expression variants (`scheming`, `wink`, `greedy`, `shock`, `sweat`, `triumph`, `strain`) by passing the generated neutral head/sprite as `--reference` so hats, monocles, mustaches, curls, and crowns stay 100% locked.
-   - Sanitize every cutout via `sanitize_cutout_sprite()` (`cv2.MORPH_CLOSE` + `scipy.ndimage.binary_fill_holes` for `#FAF6F0`/`#F6F1EC` white faces + `connectedComponentsWithStats` keeping only the largest component to strip stray floating squiggles).
+   - Keep elbow gaps open. Use [B6 cutout preparation](b-art-results.md) for isolated characters and inspect the result on the actual stage. Leave `fill_holes_rgb=None` on prepared artwork. Optional face backing only applies to one closed upper oval. Keep separate elements with `keep_largest_component=False`. Never fill every enclosed region.
 
 ---
 

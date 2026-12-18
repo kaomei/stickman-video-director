@@ -189,10 +189,12 @@ export function loadProject(file, {seconds} = {}) {
       for (const k of ['x', 'y', 'w', 'h', 'size', 'angle', 'alpha', 'progress', 'lineWidth', 'pivotX', 'pivotY', 'scaleX', 'scaleY']) if (l[k] !== undefined) number(l[k], k, -10000, 10000);
       if (l.w !== undefined && l.w <= 0 || l.size !== undefined && l.size <= 0) throw new Error('Layer dimensions must be positive');
       if (l.type === 'shadow') { number(l.w, 'shadow width', 1, 10000); number(l.h, 'shadow height', 1, 10000); }
-      if (l.type === 'image') { const f = mediaPath(base, l.path); if (!/\.(png|jpe?g)$/i.test(f)) throw new Error('Only PNG/JPEG image layers'); if(p.style==='B4')assertB4StoryAsset(f);
+      if (l.type === 'image') { const f = mediaPath(base, l.path);
+        if (p.style==='B1' && /\.review\.png$/i.test(f)) throw Error('Do not animate a B1 review candidate');
+        if (!/\.(png|jpe?g)$/i.test(f)) throw new Error('Only PNG/JPEG image layers'); if(p.style==='B4')assertB4StoryAsset(f);
         if (l.art_receipt || ['image_model','image_tool'].includes(l.source?.type || l.source)) {
           if(!l.art_receipt || !l.art_role)throw Error('Generated layer requires art_role and art_receipt');
-          const checked=verifyArt({style:p.style,asset:l.art_role,image:f,project:base,receipt:l.art_receipt});
+          const checked=verifyArt({forLayer:true,style:p.style,asset:l.art_role,image:f,project:base,receipt:l.art_receipt});
           for (const input of checked.inputs) assets.add(input);
         }
         assets.add(f);

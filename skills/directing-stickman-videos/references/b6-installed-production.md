@@ -6,7 +6,7 @@ The user's outcome is a new film at the demonstrated drawing/animation quality. 
 
 ## Default route
 
-> **Cross-platform `@RicksClips3000` YouTube replication guardrails (Claude Code / Antigravity / OpenCode / Codex):** Before generating brand-new B6 stories via an external image API, read [B6 & B8 cross-platform YouTube replication](b6-b8-cross-platform-production.md) and `scripts/b6_b8_youtube_stage_engine.py`: use `--size 2K` (prioritizing `gpt-image-2` by default, or optional `nano-banana-2`/`2.1`/`3`) persistent 2D hand-inked matte gouache stages + `StageCamera25D` hyperbolic multi-plane accordion camera (`0.95x ↔ 2.25x` intra-scene whip push-ins, pull-backs, and whip-pans over foreground tables inside the same stage rather than static medium plates or detached macro B-roll), generate closed-contour coats (`NO armholes/arms/legs`), composite rotation-safe chin-anchored meme heads (`paste_anchored_sprite`) ABOVE Sample-1 `#2B1D19` stick-arms, and render background signs (`POLICE`) deterministically onto blank lanterns.
+> **Cross-platform `@RicksClips3000` YouTube replication guardrails (Claude Code / Antigravity / OpenCode / Codex):** Before generating brand-new B6 stories via an external image API, read [B6 & B8 cross-platform YouTube replication](b6-b8-cross-platform-production.md) and `scripts/b6_b8_youtube_stage_engine.py`: use `--size 2K` (APIMart defaults to `gpt-image-2.6-sunburst`, or optional `nano-banana-3`) persistent 2D hand-inked matte gouache stages + `StageCamera25D` hyperbolic multi-plane accordion camera (`0.95x ↔ 2.25x` intra-scene whip push-ins, pull-backs, and whip-pans over foreground tables inside the same stage rather than static medium plates or detached macro B-roll), generate closed-contour coats (`NO armholes/arms/legs`), composite rotation-safe chin-anchored meme heads (`paste_anchored_sprite`) ABOVE Sample-1 `#2B1D19` stick-arms, and render background signs (`POLICE`) deterministically onto blank lanterns.
 
 Resolve the requested ratio through the [installed workflow](b-style-installed-workflow.md) first. The `16:9` commands below illustrate landscape only; for portrait, use the query's `9:16` arguments consistently through initialization, preview, review, approval and full render. Each ratio needs its own authored plans and evidence.
 
@@ -32,6 +32,26 @@ It creates `project.json`, `story.json`, `captions.json`, `scene.py`, `formats/l
 ### Keep painting and camera direction separate
 
 For a B6 request with an additional motion reference, inspect the motion privately. Write down the camera path, relative travel of near and far landmarks, occlusion timing, focus change, anticipation and release. Send these observations to the scene animator. Keep motion stills, channel lighting, weather, genre and palette out of image prompts and attachments unless the user also specifically asks for that appearance.
+
+## Character review
+
+For each new B6 character, use the character brief from `art-brief`. Attach only the V21b board for a first design. For subsequent views also supply the approved actor design as a project `--reference`. Keep unrelated plates and props out of that set. Declare an isolated garment or other entirely faceless part by starting the shot paragraph with `FACELESS PART: `. Never use that exception for a complete actor. Keep one actor/view per review.
+
+After `record-art`, run this locally from the Skill root. Replace the rectangle with the original image's x, y, cheek span and head height in pixels. Exclude hats and the torso. The sheet uses the preparation offsets automatically.
+
+```sh
+node scripts/b6-face-review.mjs --project PROJECT --receipt reviews/person.json --face 250,180,470,400
+```
+
+For a returning identity also pass `--identity actors/approved.png --identity-face x,y,width,height` using the exact project attachment. For an isolated faceless part replace `--face` with `--part-only`. Open `reviews/person.json.face.png` and examine [face construction](b6-art-direction.md#face-continuity-before-rigging) at matched width, plus the original and the dark-backed layer at full size. Check the actual plate separately before animation.
+
+The reviewing agent fills `reviews/person.json.face.json`. Record the reviewer, a specific `observed` note and `result` of `pass` or `revise` for each item. Inspect cheeks, jaw, neck overlap, eyelids and pupils, identity landmarks, pose and contacts, plus cutout damage whenever prepared. For an isolated head, describe the lower edge and planned neck overlap. For parts verify the declared scope, actor match and attachment. Give `decision` a pass only when every item passes. A declared part or a comparison sheet alone cannot establish visual quality. Keep user approval separate.
+
+```sh
+node scripts/autopilot.mjs verify-art --for-layer --style B6 --asset character --project PROJECT --receipt reviews/person.json --image PROJECT/processed/person.png
+```
+
+Use the actual layer path. The layer check and current production preflight verify the same evidence, including the receipt, source, active layer, board, repeat identity and comparison sheet. Retain the report and sheet in the project. Pending or failed reviews stop use. For a changed source or layer create a fresh receipt and comparison. If only the extraction failed, fix the matte from the same source. For drift visible in the original, reject the design before rigging. Get authorization before any paid retry.
 
 Use the installed V44 street and interior paintings returned by \`art-brief --style B6 --asset plate\` for new locations and painted objects. Use the V21b character design for \`--asset character\`. Match the mark, scale, light and material while designing the requested world. In \`project.json\`, register each image-model original under \`art_results\` with its role, path and receipt. Keep the original bytes as story inputs even if the actor uses fitted parts. Earlier standalone projects keep their own renderer and receipts. When changing their art, retain provenance for valid unchanged parts and apply the current role check to new results.
 

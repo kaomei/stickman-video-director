@@ -21,8 +21,10 @@ test('APIMart adapter exposes canonical signup URL, pricing highlights, and offl
   assert.equal(r.status, 0, r.stderr);
   assert.match(r.stdout, /https:\/\/go\.apimart\.ai\/tw-stickman-video-director/);
   assert.match(r.stdout, /--allow-network/);
-  assert.match(r.stdout, /0\.012/);
-  assert.match(r.stdout, /0\.0085/);
+  assert.match(r.stdout, /nano-banana-3 \(gemini-nano-banana-3\).*recommended alternative/);
+  assert.match(r.stdout, /No automatic failover/);
+  assert.match(r.stdout, /gpt-image-2\.6-sunburst \(default/);
+  assert.match(r.stdout, /Token billing/);
 });
 
 test('resolveApimartModel maps friendly aliases to exact APIMart model IDs and resolution casing', () => {
@@ -41,7 +43,14 @@ test('resolveApimartModel maps friendly aliases to exact APIMart model IDs and r
   assert.equal(nb3.maxRefs, 14);
 
   const defaultModel = resolveApimartModel();
-  assert.equal(defaultModel.apiModel, 'gpt-image-2');
+  assert.equal(defaultModel.apiModel, 'gpt-image-2.6-sunburst');
+  assert.equal(defaultModel.requestedModel, defaultModel.apiModel);
+  assert.equal(defaultModel.quality, 'medium');
+  assert.equal(defaultModel.maxRefs, 16);
+  assert.deepEqual(resolveApimartModel('gpt-image-2.6-sunburst'), defaultModel);
+  assert.equal(resolveApimartModel('gpt-image-2.6-sunburst', '4K').apiResolution, '4k');
+  assert.equal(resolveApimartModel('gpt-image-2-ext').apiModel, 'gpt-image-2');
+  assert.equal(resolveApimartModel('gpt-image-2-official').apiModel, 'gpt-image-2-official');
   assert.equal(defaultModel.apiResolution, '1k');
 
   const gpt2 = resolveApimartModel('gpt-image-2', '2K');
@@ -51,6 +60,59 @@ test('resolveApimartModel maps friendly aliases to exact APIMart model IDs and r
 
   assert.throws(() => resolveApimartModel('unknown-model', '1K'), /Supported --model values/);
   assert.throws(() => resolveApimartModel('nano-banana-2', '3K'), /Supported --size values/);
+});
+
+test('APIMart sends Sunburst medium once, honors explicit overrides and records the actual request offline', t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'apimart-offline-'));
+  t.after(() => fs.rmSync(dir, {recursive:true, force:true}));
+  const stub = path.join(dir, 'capture.mjs');
+  const trace = path.join(dir, 'trace.jsonl');
+  const ref = path.join(dir, 'ref.png');
+  fs.writeFileSync(ref, createCanvas(2, 2).toBuffer('image/png'));
+  fs.writeFileSync(stub, `
+    import fs from 'node:fs';
+    globalThis.fetch = async (url, options) => {
+      const {model, quality, resolution, size, n, image_urls} = JSON.parse(options.body);
+      fs.appendFileSync(process.env.TRACE, JSON.stringify({
+        url, method: options.method, model, quality, resolution, size, n, refs: image_urls.length
+      }) + '\\n');
+      throw Error('offline stop');
+    };
+  `);
+  const invoke = (output, args, count) => spawnSync(process.execPath, [
+    '--import', stub, SCRIPT, '--allow-network', '--prompt', 'Test scene',
+    '--aspect', '16:9', '--size', '2K', '--output', output, ...args,
+    ...Array(count).fill(['--reference', ref]).flat(),
+  ], { encoding:'utf8', env:{PATH:process.env.PATH, TRACE:trace, APIMART_API_KEY:'fixture-only'} });
+  const rows = () => fs.existsSync(trace) ? fs.readFileSync(trace, 'utf8').trim().split('\n').map(line => JSON.parse(line)) : [];
+  const result = path.join(dir, 'test.png');
+  assert.match(invoke(result, [], 17).stderr, /at most 16/);
+  assert.match(invoke(result, ['--model','unknown'], 1).stderr, /Supported --model/);
+  assert.match(invoke(result, ['--model'], 1).stderr, /Missing value/);
+  assert.equal(rows().length, 0);
+  assert.ok(!fs.existsSync(result + '.request.json'));
+  for (const [label, flags, model, quality, refs] of [
+    ['implicit', [], 'gpt-image-2.6-sunburst', 'medium', 16],
+    ['explicit', ['--model','gpt-image-2.6-sunburst'], 'gpt-image-2.6-sunburst', 'medium', 1],
+    ['legacy', ['--model','gpt-image-2'], 'gpt-image-2', undefined, 1],
+    ['nano3', ['--model','nano-banana-3'], 'gemini-nano-banana-3', undefined, 1],
+    ['nano', ['--model','nano-banana-2'], 'gemini-3.1-flash-image-preview', undefined, 1],
+  ]) {
+    const output = path.join(dir, label + '.png');
+    const before = rows().length;
+    const run = invoke(output, flags, refs);
+    assert.match(run.stderr, /offline stop/);
+    const expected = {url:'https://api.apimart.ai/v1/images/generations',method:'POST',model,
+      resolution:label.startsWith('nano') ? '2K' : '2k',size:'16:9',n:1,refs};
+    if (quality) expected.quality = quality;
+    assert.deepEqual(rows().slice(before), [expected]);
+    const receipt = JSON.parse(fs.readFileSync(output + '.request.json'));
+    assert.equal(receipt.status, 'failed_or_unknown');
+    assert.equal(receipt.api_model, model);
+    assert.equal(receipt.quality, quality);
+    assert.equal(receipt.model, flags[1] ?? model);
+    assert.ok(!JSON.stringify(receipt).includes('fixture-only'));
+  }
 });
 
 test('APIMart adapter blocks network calls unless --allow-network is passed', () => {
@@ -138,8 +200,10 @@ test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and 
   assert.match(rec, /B7 · Pixel Theater.*0` API calls/);
   assert.match(rec, /B9 · Whiteboard Sketch.*0` API calls/);
   assert.match(rec, /B10 · Slice of Life.*0` API calls/);
-  assert.match(rec, /gpt-image-2/);
-  assert.match(rec, /prioritize `gpt-image-2`/i);
+  const defaults = rec.split('\n').filter(line => line.startsWith('| **B') && line.includes('--model '));
+  assert.deepEqual(defaults.map(line => line.split(' ·')[0].slice(4)), ['B1','B2','B4','B5','B6','B8']);
+  for (const line of defaults) assert.ok(line.includes('`--model ' + resolveApimartModel().apiModel + '`'), line);
+  assert.match(rec, /prioritize `gpt-image-2\.6-sunburst`/i);
   assert.match(rec, /nano-banana-2/);
   assert.match(rec, /sd-2\.0-mini/);
   assert.match(rec, /kimi-k3\.1-pro/);
@@ -219,7 +283,7 @@ test('all B1-B9 primary style docs wire explicit bundled references or pure-code
     assert.ok(b5Kit[fn], `Missing B5 arm-geometry export: ${fn}`);
   }
   const b6b8Doc = fs.readFileSync(path.join(ROOT, 'references/b6-b8-cross-platform-production.md'), 'utf8');
-  assert.match(b6b8Doc, /Prioritize `gpt-image-2` by Default/);
+  assert.ok(b6b8Doc.includes('`' + resolveApimartModel().apiModel + '`'));
 });
 
 test('lockRegionOntoBefore isolates B4 state changes cleanly to the declared region with zero outside drift', async t => {
